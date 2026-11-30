@@ -1,0 +1,1083 @@
+{
+  "id": "tipo/alberi-mediterranei",
+  "livello": "tipo",
+  "nome": "alberi mediterranei sempreverdi",
+  "siApplicaA": "Alberi e grandi arbusti sempreverdi del Mediterraneo: olivo, alloro, carrubo, lentisco, corbezzolo e fillirea, in piena terra o in vaso.",
+  "eccezioni": [
+    "Il lentisco è il più delicato al freddo: secondo la RHS (una fonte sola) non regge il gelo, quindi dove gela si tiene in vaso e d'inverno si ripara.",
+    "Il carrubo teme il gelo più dell'olivo. Ha piante maschili e femminili: i baccelli li fanno solo le femmine, e serve un maschio vicino.",
+    "Corbezzolo e fillirea reggono il freddo meglio dell'olivo e crescono anche a mezz'ombra. Il corbezzolo fiorisce in autunno, mentre maturano i frutti dell'anno prima.",
+    "L'alloro regge bene la potatura e si usa per siepi e forme. Non va confuso con il lauroceraso, che ha foglie simili ma è velenoso.",
+    "Alcune varietà ornamentali di olivo (per esempio 'Swan Hill' e 'Wilsoni') non fanno frutti: niente olive da raccogliere e niente mosca."
+  ],
+  "riassunto": "Alberi sempreverdi da sole, abituati a estati calde e secche e inverni miti. Vogliono un terreno che scoli bene: temono i ristagni più della siccità. Da adulti in piena terra bevono poco; in vaso e da giovani vanno annaffiati con regolarità. L'olivo teme il gelo forte; il carrubo e il lentisco ancora di più.",
+  "coseDaFare": [
+    "Mettili al sole, in un posto riparato dai venti freddi.",
+    "Usa un terreno che scoli bene e non lasciare mai l'acqua ferma.",
+    "Annaffia con regolarità i primi 2-3 anni e le piante in vaso; da adulti in piena terra bastano poche annaffiature a fondo.",
+    "Pota l'olivo tra fine inverno e inizio primavera, togliendo i rami secchi, malati e i polloni.",
+    "Quando è previsto un gelo forte, copri la chioma con un telo di tessuto non tessuto e ripara i vasi."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Sono piante da sole pieno: l'olivo, il carrubo e il lentisco vogliono almeno 6 ore di sole diretto. Alloro, corbezzolo e fillirea crescono bene anche a mezz'ombra. Tutti preferiscono un posto riparato dai venti freddi.",
+        "coseDaFare": [
+          "Scegli il posto più soleggiato, per esempio davanti a un muro esposto a sud.",
+          "Per alloro, corbezzolo e fillirea va bene anche qualche ora d'ombra.",
+          "Riparali dai venti freddi e secchi d'inverno."
+        ],
+        "valori": [
+          {
+            "etichetta": "Olivo, carrubo, lentisco",
+            "valore": "sole pieno, almeno 6 ore di sole diretto",
+            "fonti": [
+              2,
+              6,
+              21,
+              22,
+              23
+            ]
+          },
+          {
+            "etichetta": "Alloro, corbezzolo, fillirea",
+            "valore": "sole o mezz'ombra",
+            "fonti": [
+              16,
+              17,
+              20,
+              24,
+              25
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          6,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Da adulti, in piena terra, reggono bene la siccità: l'olivo in un anno normale può vivere con la sola pioggia. Le piante giovani e quelle in vaso invece vanno annaffiate con regolarità. Il pericolo più grande è il terreno sempre bagnato, che fa marcire le radici.",
+        "coseDaFare": [
+          "Nei primi 2-3 anni annaffia a fondo ogni 7-10 giorni quando fa caldo.",
+          "Sull'olivo adulto, un'annaffiatura abbondante al mese durante la fioritura e la crescita dei frutti aiuta ad avere più olive.",
+          "In vaso, nella stagione di crescita, annaffia bene e aspetta che la superficie si asciughi prima di bagnare di nuovo.",
+          "Alza i vasi su piedini, così l'acqua in più scola via.",
+          "L'alloro in piena terra va bagnato solo nel primo anno, quando è secco; poi non serve.",
+          "D'inverno, in vaso, bagna poco: il terriccio fradicio fa marcire le radici."
+        ],
+        "valori": [
+          {
+            "etichetta": "Olivo giovane (primi 2-3 anni)",
+            "valore": "a fondo ogni 7-10 giorni con il caldo",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Olivo adulto in piena terra",
+            "valore": "in un anno normale basta la pioggia; un'annaffiatura al mese aiuta i frutti",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Resistenza alla siccità da adulti",
+            "valore": "buona per olivo, carrubo, corbezzolo e lentisco",
+            "fonti": [
+              6,
+              20,
+              22,
+              23
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          6,
+          7,
+          8,
+          9,
+          16,
+          20,
+          22,
+          23
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Amano estati calde e inverni miti. L'olivo adulto regge qualche grado sotto zero, ma con un gelo forte si rovinano rami e frutti; giovani e piante in vaso sono più delicati. Per fiorire l'olivo ha bisogno di un inverno fresco. Corbezzolo e fillirea sono i più resistenti al freddo; carrubo e lentisco i più delicati.",
+        "coseDaFare": [
+          "Quando è previsto un gelo forte, copri la chioma con un telo di tessuto non tessuto.",
+          "D'inverno sposta i vasi in un posto riparato, luminoso e senza gelo, ma non al caldo.",
+          "Riporta fuori i vasi riparati solo quando non c'è più rischio di gelate.",
+          "Proteggi soprattutto le piante giovani: reggono il freddo meno di quelle adulte.",
+          "In primavera taglia i rametti rovinati dal gelo."
+        ],
+        "valori": [
+          {
+            "etichetta": "Olivo adulto (RHS H4)",
+            "valore": "minime tra −10 e −5 °C",
+            "fonti": [
+              2,
+              5
+            ]
+          },
+          {
+            "etichetta": "Freddo che serve all'olivo per fiorire",
+            "valore": "circa due mesi tra 4 e 10 °C",
+            "fonti": [
+              6
+            ]
+          },
+          {
+            "etichetta": "Corbezzolo e fillirea (RHS H5)",
+            "valore": "minime tra −15 e −10 °C",
+            "fonti": [
+              5,
+              19,
+              24,
+              25
+            ]
+          },
+          {
+            "etichetta": "Alloro",
+            "valore": "zone USDA 8b-10b: minime fino a circa −9 °C",
+            "fonti": [
+              17
+            ]
+          },
+          {
+            "etichetta": "Carrubo (RHS H3)",
+            "valore": "minime tra −5 e 1 °C",
+            "fonti": [
+              5,
+              21
+            ]
+          },
+          {
+            "etichetta": "Lentisco (RHS H2)",
+            "valore": "tra 1 e 5 °C: non regge il gelo",
+            "fonti": [
+              5,
+              23
+            ]
+          },
+          {
+            "etichetta": "Telo di tessuto non tessuto spesso",
+            "valore": "protegge di circa 2 °C",
+            "fonti": [
+              1
+            ]
+          }
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto freddo regge l'olivo adulto",
+            "posizioni": [
+              {
+                "dice": "gli alberi adulti reggono in genere fino a circa −7 °C (20 °F); i giovani vanno coperti",
+                "fonti": [
+                  8
+                ]
+              },
+              {
+                "dice": "minime tra −10 e −5 °C; anche gli alberi adulti si danneggiano a −10 °C",
+                "fonti": [
+                  2,
+                  4
+                ]
+              }
+            ],
+            "sceltaPrudente": "Proteggi l'olivo quando sono previste minime sotto −5 °C; gli alberi giovani e quelli in vaso già alle prime gelate."
+          },
+          {
+            "tema": "Quanto freddo regge il carrubo",
+            "posizioni": [
+              {
+                "dice": "teme il gelo: minime tra −5 e 1 °C",
+                "fonti": [
+                  21
+                ]
+              },
+              {
+                "dice": "teme il gelo, ma è indicato per le zone USDA 8a-11b (minime fino a circa −12 °C)",
+                "fonti": [
+                  22
+                ]
+              }
+            ],
+            "sceltaPrudente": "Trattalo come una pianta che teme il gelo: dove si scende sotto −5 °C piantalo davanti a un muro esposto a sud o coltivalo in vaso da riparare."
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          8,
+          16,
+          17,
+          19,
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Il terreno deve scolare molto bene. L'olivo cresce anche in terreni poveri e sabbiosi, acidi o calcarei; il carrubo regge anche i terreni molto calcarei. Il corbezzolo preferisce terreni da acidi a neutri. In vaso si usa un terriccio con terra, alleggerito con ghiaietto.",
+        "coseDaFare": [
+          "In piena terra evita i punti dove l'acqua ristagna; nei terreni poveri mescola del compost alla terra della buca.",
+          "In vaso usa un terriccio con terra, mescolato con ghiaietto o perlite (circa un terzo).",
+          "Metti dei cocci sopra i fori del vaso, così l'acqua scola.",
+          "Per il corbezzolo e la fillirea a foglie larghe evita i terreni molto calcarei."
+        ],
+        "valori": [
+          {
+            "etichetta": "pH per olivo, carrubo, lentisco",
+            "valore": "acido, neutro o calcareo",
+            "fonti": [
+              2,
+              6,
+              21,
+              22,
+              23
+            ]
+          },
+          {
+            "etichetta": "pH per il corbezzolo",
+            "valore": "le fonti non sono d'accordo: da acido a neutro, fino a pH 8 (NC State); anche calcareo (RHS)",
+            "fonti": [
+              19,
+              20
+            ]
+          },
+          {
+            "etichetta": "Terriccio in vaso",
+            "valore": "con terra, più circa un terzo di ghiaietto o perlite",
+            "fonti": [
+              1,
+              3,
+              16
+            ]
+          }
+        ],
+        "disaccordi": [
+          {
+            "tema": "Terreno calcareo per il corbezzolo",
+            "posizioni": [
+              {
+                "dice": "terreni acidi o neutri",
+                "fonti": [
+                  20
+                ]
+              },
+              {
+                "dice": "va bene anche un terreno calcareo",
+                "fonti": [
+                  19
+                ]
+              }
+            ],
+            "sceltaPrudente": "Se puoi, scegli un terreno non troppo calcareo."
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          16,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "Ne vogliono poco. Troppo azoto fa crescere tanti rami e foglie ma meno olive. In vaso il concime serve di più che in piena terra. Per l'alloro in piena terra basta uno strato di compost.",
+        "coseDaFare": [
+          "Olivo in piena terra: poco concime bilanciato a inizio primavera.",
+          "Olivo in vaso: concime nella stagione di crescita, da primavera a fine estate.",
+          "Alloro in piena terra: a fine inverno uno strato di compost o letame maturo intorno alla pianta, niente altro.",
+          "Alloro in vaso: concime liquido ogni 2-3 settimane da metà primavera a fine estate.",
+          "Non esagerare con l'azoto."
+        ],
+        "valori": [
+          {
+            "etichetta": "Carrubo, corbezzolo, lentisco, fillirea",
+            "valore": "non indicato dalle fonti",
+            "fonti": []
+          }
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto spesso concimare l'olivo in vaso",
+            "posizioni": [
+              {
+                "dice": "concime liquido bilanciato una volta al mese nella stagione di crescita",
+                "fonti": [
+                  1
+                ]
+              },
+              {
+                "dice": "concime a lenta cessione, oppure liquido ricco di potassio ogni due settimane (per gli alberi da frutto in vaso in generale)",
+                "fonti": [
+                  3
+                ]
+              }
+            ],
+            "sceltaPrudente": "Un concime liquido bilanciato una volta al mese da primavera a fine estate, oppure un concime a lenta cessione in primavera."
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          8,
+          9,
+          16
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Si rinvasa quando le radici riempiono il vaso, in un vaso di poco più grande. Quando la pianta ha raggiunto il vaso definitivo, si accorciano un po' le radici e si cambia parte del terriccio.",
+        "coseDaFare": [
+          "Rinvasa quando le radici riempiono il vaso.",
+          "Scegli un vaso solo un po' più grande del precedente.",
+          "L'olivo giovane va rinvasato ogni 1-2 anni; l'alloro ogni 2-3 anni.",
+          "Nel vaso definitivo, un anno sì e uno no accorcia un po' le radici e cambia circa un terzo del terriccio.",
+          "Negli altri anni sostituisci solo lo strato di terriccio in superficie."
+        ],
+        "valori": [
+          {
+            "etichetta": "Vaso dell'olivo",
+            "valore": "almeno 30-35 cm per cominciare; 45-50 cm per un albero da frutto adulto",
+            "fonti": [
+              1,
+              3
+            ]
+          },
+          {
+            "etichetta": "Ogni quanto",
+            "valore": "olivo ogni 1-2 anni; alloro ogni 2-3 anni",
+            "fonti": [
+              3,
+              16
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          16,
+          23
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "L'olivo si pota poco, tra fine inverno e inizio primavera: si tolgono rami secchi, malati, interni e polloni. Fa le olive sui rami giovani e alcuni anni produce meno olive di altri. Le prime olive arrivano dopo 3-5 anni e si raccolgono in autunno; appena colte sono amare. Alloro e fillirea si possono potare a siepe; corbezzolo e carrubo si potano il minimo.",
+        "coseDaFare": [
+          "Pota l'olivo tra fine inverno e inizio primavera: togli i rami secchi, malati, quelli verso l'interno e i polloni alla base.",
+          "Se vuoi olive, tieni la chioma aperta al centro, così entrano luce e aria.",
+          "Sull'olivo in vaso accorcia ogni anno le punte dei rami principali, per tenerlo piccolo.",
+          "L'alloro a siepe o a forma si accorcia in estate con le forbici da potatura, non con il tosasiepi, che lascia le foglie tagliate a metà; i tagli forti si fanno a metà-fine primavera.",
+          "Corbezzolo e carrubo: pota solo per togliere i rami fuori posto.",
+          "Le olive appena raccolte sono amare: prima di mangiarle vanno messe in salamoia o sotto sale."
+        ],
+        "valori": [
+          {
+            "etichetta": "Prime olive",
+            "valore": "dopo circa 3-5 anni",
+            "fonti": [
+              8,
+              9
+            ]
+          },
+          {
+            "etichetta": "Raccolta delle olive",
+            "valore": "in autunno",
+            "fonti": [
+              1,
+              8
+            ]
+          },
+          {
+            "etichetta": "Altezza da adulti",
+            "valore": "olivo 4-8 m; alloro 10 m e oltre se non potato; corbezzolo 4-8 m; carrubo 8-12 m; lentisco 2,5-4 m; fillirea 2,5-8 m",
+            "fonti": [
+              2,
+              16,
+              19,
+              21,
+              23,
+              24,
+              25
+            ]
+          },
+          {
+            "etichetta": "Frutti di corbezzolo e carrubo",
+            "valore": "maturano in circa un anno",
+            "fonti": [
+              20,
+              22
+            ]
+          }
+        ],
+        "disaccordi": [
+          {
+            "tema": "Basta un olivo solo per avere le olive?",
+            "posizioni": [
+              {
+                "dice": "l'olivo fa frutti da solo",
+                "fonti": [
+                  3
+                ]
+              },
+              {
+                "dice": "la maggior parte delle varietà sì, ma con un'altra varietà vicina le olive sono di più",
+                "fonti": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "dice": "per avere frutti pianta due varietà",
+                "fonti": [
+                  6
+                ]
+              }
+            ],
+            "sceltaPrudente": "Un olivo solo può dare olive; se vuoi un raccolto più ricco, pianta una seconda varietà vicina."
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          9,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "Sono piante robuste. I problemi più comuni vengono dal terreno troppo bagnato e dal gelo. Sull'olivo il nemico principale è la mosca delle olive; possono comparire anche cocciniglie e, soprattutto con autunni e inverni piovosi, occhio di pavone e rogna. In alcune zone d'Italia è presente la Xylella, una malattia da quarantena.",
+        "coseDaFare": [
+          "Non lasciare mai il terreno fradicio.",
+          "Raccogli ed elimina le olive cadute e quelle rimaste sull'albero dopo la raccolta.",
+          "Tieni la chioma ariosa con la potatura: aiuta contro cocciniglie e funghi.",
+          "Se le foglie diventano appiccicose o nere, cerca le cocciniglie.",
+          "Disinfetta gli attrezzi da potatura, per non spargere la rogna da un ramo all'altro.",
+          "Non portare piante di olivo da zone colpite dalla Xylella."
+        ],
+        "fonti": [
+          2,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Terreno troppo bagnato e marciume delle radici",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie gialle o macchiate",
+            "pianta che deperisce con il terreno sempre umido",
+            "fiori che cadono (olivo)"
+          ],
+          "prevenzione": [
+            "terreno o terriccio che scola bene",
+            "vaso con i fori e sollevato da terra",
+            "d'inverno poca acqua"
+          ],
+          "fonti": [
+            6,
+            7,
+            9,
+            16,
+            17
+          ]
+        },
+        {
+          "nome": "Danni da gelo",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie scure o secche",
+            "punte dei rami secche dopo l'inverno"
+          ],
+          "prevenzione": [
+            "telo di tessuto non tessuto nelle notti di gelo",
+            "vasi in un posto riparato",
+            "togli i rametti rovinati in primavera"
+          ],
+          "fonti": [
+            1,
+            2,
+            4,
+            16
+          ]
+        },
+        {
+          "nome": "Mosca delle olive",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "puntura o macchiolina scura sulla buccia",
+            "larve e polpa marcia dentro l'oliva",
+            "olive che cadono prima del tempo"
+          ],
+          "prevenzione": [
+            "raccogli e distruggi le olive cadute e quelle rimaste dopo la raccolta",
+            "trappole a bottiglia con esca (da sole non bastano)",
+            "un velo di argilla caolino sui frutti",
+            "per un olivo solo ornamentale, una varietà senza frutti"
+          ],
+          "fonti": [
+            8,
+            10
+          ]
+        },
+        {
+          "nome": "Occhio di pavone",
+          "tipo": "malattia",
+          "frequenza": "occasionale",
+          "segni": [
+            "macchie rotonde scure sulle foglie, a volte con un alone giallo",
+            "soprattutto sulle foglie basse della chioma",
+            "foglie che cadono"
+          ],
+          "prevenzione": [
+            "chioma ariosa",
+            "trattamento preventivo con rame a fine ottobre, prima delle piogge invernali; di nuovo in primavera se continua a piovere"
+          ],
+          "fonti": [
+            9,
+            11
+          ]
+        },
+        {
+          "nome": "Rogna dell'olivo",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "escrescenze rugose sui rametti e sui rami",
+            "rametti che seccano oltre l'escrescenza"
+          ],
+          "prevenzione": [
+            "taglia i rami colpiti d'estate, col tempo secco",
+            "disinfetta spesso le forbici",
+            "evita ferite e danni da gelo",
+            "rame dopo la raccolta e in primavera"
+          ],
+          "fonti": [
+            6,
+            12
+          ]
+        },
+        {
+          "nome": "Cocciniglie (anche la cocciniglia mezzo grano di pepe)",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "scudetti scuri sui rametti",
+            "foglie appiccicose",
+            "patina nera (fumaggine)"
+          ],
+          "prevenzione": [
+            "pota per tenere la chioma aperta",
+            "lascia lavorare gli insetti utili e tieni lontane le formiche",
+            "se serve, olio bianco"
+          ],
+          "fonti": [
+            2,
+            6,
+            9,
+            13,
+            17
+          ]
+        },
+        {
+          "nome": "Verticillium",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "uno o più rami che appassiscono all'improvviso in primavera"
+          ],
+          "prevenzione": [
+            "non piantare dove per anni ci sono stati pomodori, patate, melanzane, peperoni o zucche",
+            "una volta malata non ci sono cure sicure"
+          ],
+          "fonti": [
+            6,
+            14
+          ]
+        },
+        {
+          "nome": "Xylella (disseccamento rapido dell'olivo)",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie che si bruciano e seccano",
+            "rami e piante intere che seccano"
+          ],
+          "prevenzione": [
+            "è una malattia da quarantena: in Europa lo spostamento delle piante è vietato o regolato",
+            "non portare piante o talee dalle zone colpite"
+          ],
+          "fonti": [
+            2,
+            15
+          ]
+        },
+        {
+          "nome": "Psilla dell'alloro",
+          "tipo": "parassita",
+          "frequenza": "occasionale",
+          "segni": [
+            "foglie in punta ai germogli scolorite e deformate"
+          ],
+          "prevenzione": [
+            "controlla spesso le punte dei germogli"
+          ],
+          "fonti": [
+            16,
+            17
+          ]
+        },
+        {
+          "nome": "Malattie del corbezzolo (macchie sulle foglie, antracnosi, ruggine, marciume delle radici)",
+          "tipo": "malattia",
+          "frequenza": "occasionale",
+          "segni": [
+            "macchie sulle foglie",
+            "radici marce nei terreni bagnati"
+          ],
+          "prevenzione": [
+            "soffre nei climi umidi",
+            "terreno che scola bene"
+          ],
+          "fonti": [
+            19,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "D'inverno l'olivo in vaso va portato in casa, al caldo.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "L'olivo teme il gelo forte, e in vaso è più esposto: nelle zone fredde va riparato dalle gelate. Però per fiorire ha bisogno di circa due mesi di fresco, tra 4 e 10 °C: al caldo di casa questo fresco gli manca.",
+      "inPratica": "Tienilo fuori in un posto riparato e luminoso; nelle notti di gelo forte coprilo o spostalo in un locale luminoso e non riscaldato.",
+      "fonti": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "mito": "Più concime dai all'olivo, più olive fa.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "Troppo azoto fa crescere molti rami e foglie a scapito dei frutti, e può ridurre le olive dell'anno dopo. All'olivo basta poco concime.",
+      "inPratica": "In piena terra dai poco concime bilanciato a inizio primavera.",
+      "fonti": [
+        8,
+        9
+      ]
+    },
+    {
+      "mito": "L'olivo non va mai annaffiato.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "L'olivo adulto in piena terra regge bene la siccità e in un anno normale vive con la pioggia. Ma i primi 2-3 anni vuole acqua regolare, in vaso va annaffiato, e un'annaffiatura al mese durante fioritura e crescita dei frutti dà più olive.",
+      "inPratica": "Annaffia i giovani e quelli in vaso; sugli adulti bastano poche annaffiature abbondanti, una al mese da primavera a inizio estate.",
+      "fonti": [
+        1,
+        3,
+        8
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "varia",
+    "nota": "Dipende dalla pianta. L'alloro è tossico per cani, gatti e cavalli (due fonti); il carrubo non è tossico per loro (due fonti); per il corbezzolo una fonte sola (RHS) dice di non far mangiare i frutti agli animali. Per olivo, lentisco e fillirea non abbiamo dati verificati. Per le persone non abbiamo dati verificati: olive, foglie di alloro, carrube e corbezzoli si usano in cucina. Non confondere l'alloro con il lauroceraso, che è velenoso.",
+    "fonti": [
+      17,
+      22,
+      26,
+      27,
+      28,
+      19
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Laurus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "L'alloro è tossico per cani, gatti e cavalli (due fonti): gli oli essenziali delle foglie danno vomito e diarrea, e molte foglie intere possono bloccare l'intestino. Per le persone le foglie si usano in cucina per insaporire, ma non si mangiano intere: sono dure e taglienti. Non confonderlo con il lauroceraso, che ha foglie simili ed è velenoso.",
+        "fonti": [
+          17,
+          18,
+          26,
+          28
+        ]
+      },
+      {
+        "taxa": [
+          "Ceratonia"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Il carrubo non è tossico per cani, gatti e cavalli: lo indicano due fonti concordi. Per le persone non abbiamo dati verificati: i baccelli si mangiano.",
+        "fonti": [
+          22,
+          27
+        ]
+      },
+      {
+        "taxa": [
+          "Arbutus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (RHS) avverte di non far mangiare i frutti del corbezzolo agli animali e di usare i guanti quando lo si maneggia; non è ancora confermato da una seconda fonte. Per le persone le fonti non sono d'accordo: una dice che i frutti si mangiano crudi e in marmellata, l'altra li considera ornamentali e da non mangiare. Per prudenza (non lo dice nessuna fonte) non darli ai bambini.",
+        "fonti": [
+          19,
+          20
+        ]
+      },
+      {
+        "taxa": [
+          "Olea"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Le nostre fonti non segnalano l'olivo come pianta pericolosa, ma non abbiamo due fonti che lo dicano non tossico. Per le persone non abbiamo dati verificati: le olive si mangiano dopo la salamoia. Per prudenza non far mangiare foglie e olive agli animali.",
+        "fonti": [
+          6
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow olives",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/olives/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Getting Started, Planting, Plant Care, Harvesting"
+    },
+    {
+      "id": 2,
+      "titolo": "Olea europaea (F) (olive)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/11735/olea-europaea-f/details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Size, How to care, Pests, Diseases"
+    },
+    {
+      "id": 3,
+      "titolo": "Fruit in containers",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/containers",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Choosing fruit (olives), Planting, Watering, Feeding, Repotting"
+    },
+    {
+      "id": 4,
+      "titolo": "Mediterranean garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/garden-design/design-with-plants/mediterranean-garden-plants",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Olives"
+    },
+    {
+      "id": 5,
+      "titolo": "RHS hardiness ratings",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/rhs-hardiness-rating",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "tabella H1a-H7"
+    },
+    {
+      "id": 6,
+      "titolo": "Olea europaea (Common Olive, European Olive, Olive)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/olea-europaea/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultivars, Cultural Conditions, Insects, Diseases, and Other Plant Problems"
+    },
+    {
+      "id": 7,
+      "titolo": "Olive",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/olive/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Plant identification, Optimum conditions, Pests and disorders"
+    },
+    {
+      "id": 8,
+      "titolo": "Ask a Master Gardener: olive trees",
+      "sito": "UC Master Gardener Program (UC Agriculture and Natural Resources)",
+      "url": "https://ucanr.edu/blog/savvy-sage/article/olive-trees",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "watering, pruning, fertilizing, fruiting, pests, cold"
+    },
+    {
+      "id": 9,
+      "titolo": "Olives",
+      "sito": "UF/IFAS Gardening Solutions (University of Florida)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/olive/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Characteristics, Planting and Care"
+    },
+    {
+      "id": 10,
+      "titolo": "Olive Fruit Fly (Pest Notes)",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/olive-fruit-fly/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Identification, Damage, Management"
+    },
+    {
+      "id": 11,
+      "titolo": "Peacock Spot (Olive)",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/agriculture/olive/peacock-spot",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Comments on the disease, Management"
+    },
+    {
+      "id": 12,
+      "titolo": "Olive Knot",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/agriculture/olive/olive-knot/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Comments on the disease, Management"
+    },
+    {
+      "id": 13,
+      "titolo": "Black Scale (Olive)",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/agriculture/olive/black-scale/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Damage, Management"
+    },
+    {
+      "id": 14,
+      "titolo": "Verticillium Wilt (Olive)",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/agriculture/olive/verticillium-wilt/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Management"
+    },
+    {
+      "id": 15,
+      "titolo": "Xylella fastidiosa",
+      "sito": "EFSA (European Food Safety Authority)",
+      "url": "https://www.efsa.europa.eu/en/topics/topic/xylella-fastidiosa",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "What is Xylella fastidiosa, EU measures"
+    },
+    {
+      "id": 16,
+      "titolo": "How to grow bay",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/herbs/bay/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Planting, Plant Care, Pruning And Training, Problem Solving"
+    },
+    {
+      "id": 17,
+      "titolo": "Laurus nobilis (Bay Laurel)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/laurus-nobilis/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 18,
+      "titolo": "Bay Laurel",
+      "sito": "UF/IFAS Gardening Solutions (University of Florida)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/herbs/bay-laurel/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "descrizione"
+    },
+    {
+      "id": 19,
+      "titolo": "Arbutus unedo (strawberry tree)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/1473/arbutus-unedo/details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Size, How to care, Pests, Diseases, Potentially harmful"
+    },
+    {
+      "id": 20,
+      "titolo": "Arbutus unedo (Strawberry Tree)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/arbutus-unedo/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Fruit, Insects and Diseases"
+    },
+    {
+      "id": 21,
+      "titolo": "Ceratonia siliqua (carob)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/3403/i-ceratonia-siliqua-i/details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Size, How to care"
+    },
+    {
+      "id": 22,
+      "titolo": "Ceratonia siliqua (Carob)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ceratonia-siliqua/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Fruit, Insects and Diseases, Tags"
+    },
+    {
+      "id": 23,
+      "titolo": "Pistacia lentiscus (mastic tree)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/25153/wd/details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Size, How to grow, Pests, Diseases"
+    },
+    {
+      "id": 24,
+      "titolo": "Phillyrea latifolia (green olive)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/12668/Phillyrea-latifolia/Details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Size, How to care, Pests"
+    },
+    {
+      "id": 25,
+      "titolo": "Phillyrea angustifolia (narrow-leaved mock privet)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/24488/Phillyrea-angustifolia/Details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Size, How to care, Pests"
+    },
+    {
+      "id": 26,
+      "titolo": "Bay Laurel",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/bay-laurel",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    },
+    {
+      "id": 27,
+      "titolo": "Carob",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/carob",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 28,
+      "titolo": "Prunus laurocerasus (Cherry Laurel, English Laurel)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-laurocerasus/",
+      "consultato": "2026-11-27",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-11-30",
+    "verificaIndipendente": "2026-11-30",
+    "tabellaTossicita": "2026-11-30"
+  },
+  "versione": 1,
+  "aggiornata": "2026-11-30"
+}

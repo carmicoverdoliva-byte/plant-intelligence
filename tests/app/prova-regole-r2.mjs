@@ -464,7 +464,13 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   ok(!sbagliati.length, "Alberi divisi: agrumi, mediterranei, frutto e ornamentali; kaki, giuggiolo, magnolia, albizia e melia spostati; yucca d'appartamento, ficus e avocado restano tropicali" + (sbagliati.length ? " — sbagliati: " + sbagliati.map(([s]) => s + " (" + tipoDi(s) + ")").join(", ") : ""));
   const ind = JSON.parse(readFileSync(new URL("../../src/data/tipo-per-genere.json", import.meta.url), "utf8"));
   ok(!Object.values(ind.generi).some((v) => v[0] === "alberi") && !Object.values(ind.specie).includes("alberi"), "Alberi divisi: nell'indice non resta nessun genere nel vecchio tipo \"alberi\"");
-  ok(scegliScheda("Citrus limon", "Citrus", "Rutaceae").scheda?.id === "tipo/agrumi" && scegliScheda("Olea europaea", "Olea", "Oleaceae").scheda === null, "Agrumi: il limone ha la scheda verificata; l'olivo ancora no (tipo successivo)");
+  ok(scegliScheda("Citrus limon", "Citrus", "Rutaceae").scheda?.id === "tipo/agrumi" && scegliScheda("Olea europaea", "Olea", "Oleaceae").scheda?.id === "tipo/alberi-mediterranei", "Agrumi: il limone ha la scheda verificata; l'olivo quella degli alberi mediterranei (2026-11-30)");
+  ok(tipoDi("Pistacia vera") === "alberi-frutto" && tipoDi("Pistacia lentiscus") === "alberi-mediterranei", "Pistacchio negli alberi da frutto, lentisco negli alberi mediterranei (2026-11-30)");
+  const am = t("alberi-mediterranei");
+  const z = (sp, fam) => tossicitaPerPianta(am, sp, sp.split(" ")[0], fam);
+  ok(z("Laurus nobilis", "Lauraceae").animali === "tossica" && /lauroceraso/.test(z("Laurus nobilis", "Lauraceae").nota) && z("Ceratonia siliqua", "Fabaceae").animali === "non tossica" && z("Olea europaea", "Oleaceae").animali === "non verificata" && z("Arbutus unedo", "Ericaceae").animali === "tossica (una fonte)", "Alberi mediterranei (2026-11-30): alloro tossico per gli animali (avviso lauroceraso), carrubo non tossico, olivo non verificato, corbezzolo una fonte");
+  const scm = JSON.parse(readFileSync(new URL("../../src/data/schede/tipi/alberi-mediterranei.json", import.meta.url), "utf8"));
+  ok(scm.sezioni.problemi.elenco.some((p) => /mosca/i.test(p.nome)) && scm.sezioni.problemi.elenco.some((p) => /pavone/i.test(p.nome)) && scm.falsiMiti.length >= 2 && ["luce", "acqua", "temperatura", "terriccio", "concime", "travaso", "coltivarla"].every((k) => scm.sezioni[k].lineeGuida.fonti.length >= 2), "Alberi mediterranei: mosca delle olive e occhio di pavone tra i problemi; ogni sezione con almeno due fonti");
   const ag = t("agrumi");
   const x = (sp) => tossicitaPerPianta(ag, sp, sp.split(" ")[0], "Rutaceae");
   ok(x("Citrus limon").animali === "tossica (una fonte)" && x("Citrus limon").persone === "non verificata" && /ASPCA/.test(x("Citrus limon").nota), "Agrumi: limone tossico per gli animali (una fonte, ASPCA), per le persone non verificato (si mangia)");
@@ -475,6 +481,9 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   const y = (sp) => tossicitaPerPianta(arb, sp, "Prunus", "Rosaceae");
   ok(y("Prunus laurocerasus").animali === "tossica" && y("Prunus laurocerasus").persone === "tossica (una fonte)" && /cianuro/.test(y("Prunus laurocerasus").nota) && /gravità alta/.test(y("Prunus laurocerasus").nota), "Lauroceraso: tossico per gli animali (due fonti) e per le persone (una fonte, gravità alta), cianuro in foglie e semi");
   ok(y("Prunus lusitanica").animali === "tossica" && y("Prunus lusitanica").persone === "tossica (una fonte)" && /amari/.test(y("Prunus lusitanica").nota), "Lauro portoghese: tossico per gli animali (due fonti) e per le persone (una fonte); frutti solo ben maturi");
+  const med = t("arbusti-mediterranei");
+  const yu = tossicitaPerPianta(med, "Yucca filamentosa", "Yucca", "Asparagaceae");
+  ok(yu.animali === "tossica (una fonte)" && yu.persone === "non verificata" && /una fonte sola/i.test(yu.nota) && /aloifolia/.test(yu.nota), "Yucche da giardino (2026-11-30): tossiche per gli animali (una fonte, NC State), per le persone non verificate");
   const ru = scegliScheda("Ruta graveolens", "Ruta", "Rutaceae").notaFamiglia;
   ok(ru?.famiglia === "Rutaceae" && ru.note.every((n) => n.tema === "tossicità") && /una fonte sola/i.test(ru.note[0].testo), "Rutacee: nota di famiglia solo sulla tossicità (non cambia il testo dato all'AI), con una fonte sola dichiarata");
 }

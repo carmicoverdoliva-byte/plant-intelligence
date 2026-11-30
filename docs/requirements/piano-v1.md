@@ -356,6 +356,17 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     - Decisioni dell'utente: arancio trifogliato "Tossica (una fonte)" anche per gli animali, come gli altri agrumi;
       *Yucca* (da giardino) negli arbusti mediterranei; lauroceraso e *Prunus lusitanica* negli arbusti da giardino, con
       la tossicità (fonti NC State e ASPCA); ciliegi da fiore (*Prunus serrulata* e simili) negli alberi ornamentali.
+  - **Blocco alberi mediterranei sempreverdi, scritto il 2026-11-30 (tabella della tossicità approvata lo stesso giorno):**
+    - Scheda del tipo **alberi mediterranei** (olivo, alloro, carrubo, lentisco, corbezzolo, fillirea): olivo in vaso e
+      in piena terra, gelo e freddo per la fioritura, potatura; problemi: mosca delle olive, occhio di pavone, rogna,
+      cocciniglia, verticillium, Xylella. Tossicità: alloro tossico per gli animali (due fonti, avviso sul lauroceraso),
+      carrubo non tossico (due fonti), corbezzolo "Tossica (una fonte)" per gli animali, olivo, lentisco e fillirea non
+      verificati; per le persone tutti "non verificata" (piante commestibili, decisione dell'utente).
+    - Fonti A: RHS, NC State Extension, UC IPM, UC Master Gardener, UF/IFAS Gardening Solutions, EFSA, ASPCA. NC State
+      non ha pagine su lentisco e fillirea: il lentisco resta con una fonte sola (RHS), dichiarata.
+    - Verifiche: `npm run schede:controlla -- --rete` (0 errori); verifica indipendente (17 correzioni applicate).
+    - Altre decisioni dell'utente: *Yucca* da giardino "Tossica (una fonte)" per gli animali (NC State) negli arbusti
+      mediterranei; specie *Pistacia vera* (pistacchio) negli alberi da frutto.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

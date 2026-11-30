@@ -13,6 +13,7 @@ import arbustiMed from "@/data/schede/tipi/arbusti-mediterranei.json";
 import arbustiAcid from "@/data/schede/tipi/arbusti-acidofili.json";
 import arbustiGiardino from "@/data/schede/tipi/arbusti.json";
 import agrumi from "@/data/schede/tipi/agrumi.json";
+import alberiMed from "@/data/schede/tipi/alberi-mediterranei.json";
 import { TIPI, type IdTipo } from "@/content/tipi-di-pianta";
 import type { NotaFamiglia, SchedaCura } from "./tipi";
 
@@ -29,6 +30,7 @@ const SCHEDE_TIPO: Partial<Record<IdTipo, SchedaCura>> = {
   "arbusti-acidofili": arbustiAcid as SchedaCura,
   arbusti: arbustiGiardino as SchedaCura,
   agrumi: agrumi as SchedaCura,
+  "alberi-mediterranei": alberiMed as SchedaCura,
 };
 const NOTE = new Map((famiglieDati as NotaFamiglia[]).map((n) => [n.famiglia, n]));
 const INDICE = indice as unknown as { specie: Record<string, string>; generi: Record<string, [string, string]> };

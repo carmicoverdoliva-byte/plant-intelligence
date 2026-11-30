@@ -61,7 +61,7 @@ const SPECIE = {
   "Salvia rosmarinus": "ortaggi-aromatiche", "Salvia officinalis": "ortaggi-aromatiche",
   "Allium cepa": "ortaggi-aromatiche", "Allium sativum": "ortaggi-aromatiche", "Allium porrum": "ortaggi-aromatiche",
   "Allium schoenoprasum": "ortaggi-aromatiche", "Brassica oleracea": "ortaggi-aromatiche", "Laurus nobilis": "alberi-mediterranei",
-  "Olea europaea": "alberi-mediterranei",
+  "Olea europaea": "alberi-mediterranei", "Pistacia vera": "alberi-frutto",
 };
 
 const tropicale = (clima) => /tropical/.test(clima) && clima !== "subtropical";
