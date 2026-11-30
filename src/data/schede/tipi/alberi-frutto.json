@@ -2,37 +2,35 @@
   "id": "tipo/alberi-frutto",
   "livello": "tipo",
   "nome": "alberi da frutto",
-  "siApplicaA": "Alberi da frutto a nocciolo e a pomo: pesco, nettarina, albicocco, susino, ciliegio, melo, pero, cotogno, nespolo comune e nespolo del Giappone, in piena terra o in vaso. Fico, kaki, melograno e gli altri alberi da frutto avranno la loro parte in un secondo blocco.",
-  "soloGeneri": [
-    "Prunus",
-    "Malus",
-    "Pyrus",
-    "Cydonia",
-    "Mespilus",
-    "Eriobotrya"
-  ],
+  "siApplicaA": "Alberi da frutto coltivati in giardino o in vaso: a nocciolo e a pomo (pesco, nettarina, albicocco, susino, ciliegio, melo, pero, cotogno, nespolo comune e nespolo del Giappone), fico, melograno, kaki, feijoa, giuggiolo, gelso, noce, castagno e pistacchio.",
   "eccezioni": [
     "Pesco, nettarina, albicocco, susino e ciliegio (drupacee) non si potano in autunno e in inverno: si potano in primavera o d'estate, per evitare il piombo e il cancro batterico.",
     "Pesco e albicocco fioriscono molto presto: i fiori temono il gelo e trovano pochi insetti, quindi può servire impollinarli a mano con un pennello morbido.",
     "Il cotogno fa i frutti in punta ai rami dell'anno prima, il nespolo comune in punta ai rametti laterali: non accorciare quelle punte. Le mele cotogne non si mangiano crude; le nespole si raccolgono a fine autunno e si lasciano ammezzire 2-3 settimane prima di mangiarle.",
-    "Il nespolo del Giappone è sempreverde e fiorisce tra autunno e inverno: l'albero regge circa −12 °C, ma fiori e frutti si perdono già sotto circa −2 °C."
+    "Il nespolo del Giappone è sempreverde e fiorisce tra autunno e inverno: l'albero regge circa −12 °C, ma fiori e frutti si perdono già sotto circa −2 °C.",
+    "Il fico fa i frutti senza impollinazione. I fichi del primo raccolto (fioroni) nascono a fine estate in punta ai rami, passano l'inverno piccoli come un pisello e vanno protetti dal gelo; a fine estate togli i fichi più grandi di un pisello, che non maturerebbero. La sua linfa irrita la pelle: pota con i guanti.",
+    "Il kaki non ha bisogno di potatura ogni anno e può fare frutti senza impollinazione. I kaki astringenti (per esempio 'Hachiya') si mangiano solo quando sono molto morbidi; quelli non astringenti (per esempio 'Fuyu' e 'Jiro') anche sodi.",
+    "Noce e castagno diventano alberi molto grandi (il noce fino a 30 m): vanno solo in giardini ampi, non in vaso. Il noce si pota tra metà estate e inizio autunno, perché negli altri periodi perde molta linfa; il castagno vuole un terreno acido o neutro.",
+    "Il pistacchio ha piante maschili e femminili separate: fa i frutti solo la femmina, con un maschio vicino perché il polline viaggia con il vento. Vuole estati lunghe, calde e secche e un inverno abbastanza freddo.",
+    "Il gelso si pota a riposo, tra la caduta delle foglie e metà inverno: negli altri periodi perde molta linfa."
   ],
-  "riassunto": "Alberi da sole, in un posto riparato e non soggetto a gelate tardive, che rovinano i fiori. Vogliono un terreno fertile che scoli bene e acqua soprattutto da giovani e mentre i frutti si ingrossano. Le pomacee (melo, pero, cotogno, nespolo) si potano d'inverno; le drupacee (pesco, albicocco, susino, ciliegio) solo in primavera o d'estate. Diradare i frutti dà frutti più grandi e sani.",
+  "riassunto": "Alberi da sole, in un posto riparato e non soggetto a gelate tardive, che rovinano i fiori. Vogliono un terreno che scoli bene e acqua soprattutto da giovani e mentre i frutti si ingrossano; melograno, giuggiolo, gelso e pistacchio adulti reggono bene la siccità. Le pomacee si potano d'inverno, le drupacee in primavera o d'estate, il noce a fine estate; fico, kaki, feijoa e gelso vogliono poca potatura. Diradare i frutti dà frutti più grandi e sani.",
   "coseDaFare": [
     "Mettili al sole pieno, lontano dai punti dove ristagna l'aria fredda.",
-    "Pota melo, pero, cotogno e nespolo d'inverno; pesco, albicocco, susino e ciliegio in primavera o d'estate, con il tempo asciutto.",
-    "Se il tuo melo o pero non è autofertile, pianta vicino un'altra varietà che fiorisce nello stesso periodo.",
+    "Pota melo, pero, cotogno, nespolo e gelso d'inverno; pesco, albicocco, susino e ciliegio in primavera o d'estate; il noce tra metà estate e inizio autunno; sempre con il tempo asciutto.",
+    "Prima di comprare controlla se l'albero fa frutti da solo: melo, pero, castagno e alcune feijoe vogliono un'altra varietà vicina, il pistacchio una pianta maschio.",
     "A inizio estate, dopo la cascola naturale, togli i frutti in più.",
     "Raccogli e butta subito i frutti marci o caduti."
   ],
   "sezioni": {
     "luce": {
       "lineeGuida": {
-        "riassunto": "Sono alberi da sole pieno: con poco sole fanno pochi frutti e meno dolci. Il posto ideale è soleggiato e riparato dal vento, che disturba gli insetti impollinatori. Il melo regge anche un po' di mezz'ombra.",
+        "riassunto": "Sono alberi da sole pieno: con poco sole fanno pochi frutti e meno dolci. Il posto ideale è soleggiato e riparato dal vento, che disturba gli insetti impollinatori. Il melo regge anche un po' di mezz'ombra. Fico, melograno, kaki, noce, castagno e pistacchio vogliono il sole pieno; feijoa, giuggiolo e gelso reggono anche un po' d'ombra, ma fanno più frutti al sole.",
         "coseDaFare": [
           "Scegli il posto più soleggiato: almeno 6 ore di sole diretto.",
           "Riparali dal vento forte, per aiutare gli insetti che impollinano i fiori.",
-          "Pesco e albicocco danno il meglio davanti a un muro esposto a sud o a sud-ovest."
+          "Pesco e albicocco danno il meglio davanti a un muro esposto a sud o a sud-ovest.",
+          "In un clima freddo metti il fico davanti a un muro esposto a sud o a sud-ovest."
         ],
         "valori": [
           {
@@ -53,6 +51,36 @@
             "fonti": [
               31
             ]
+          },
+          {
+            "etichetta": "Fico, melograno, kaki, noce, castagno, pistacchio",
+            "valore": "sole pieno, almeno 6 ore di sole diretto",
+            "fonti": [
+              43,
+              45,
+              48,
+              50,
+              51,
+              59,
+              60,
+              65,
+              66,
+              69
+            ]
+          },
+          {
+            "etichetta": "Feijoa, giuggiolo, gelso",
+            "valore": "sole pieno o mezz'ombra leggera; più frutti al sole",
+            "fonti": [
+              53,
+              54,
+              55,
+              56,
+              57,
+              70,
+              71,
+              72
+            ]
           }
         ],
         "fonti": [
@@ -65,21 +93,41 @@
           32,
           33,
           34,
-          35
+          35,
+          43,
+          45,
+          48,
+          50,
+          51,
+          53,
+          54,
+          55,
+          56,
+          57,
+          59,
+          60,
+          65,
+          66,
+          69,
+          70,
+          71,
+          72
         ]
       },
       "pollice": []
     },
     "acqua": {
       "lineeGuida": {
-        "riassunto": "Gli alberi appena piantati vanno annaffiati quando è secco per i primi due anni circa. Gli alberi adulti in piena terra di solito non ne hanno bisogno, salvo nei lunghi periodi secchi mentre i frutti si ingrossano. In vaso l'acqua deve essere costante. Troppa acqua o piogge forti quando i frutti maturano li fanno spaccare; in vaso, se il terriccio si secca d'estate, i frutti cadono.",
+        "riassunto": "Gli alberi appena piantati vanno annaffiati quando è secco per i primi due anni circa. Gli alberi adulti in piena terra di solito non ne hanno bisogno, salvo nei lunghi periodi secchi mentre i frutti si ingrossano. In vaso l'acqua deve essere costante. Troppa acqua o piogge forti quando i frutti maturano li fanno spaccare; in vaso, se il terriccio si secca d'estate, i frutti cadono. Il fico vuole terreno sempre un po' umido mentre cresce, mai fradicio. Melograno, giuggiolo, gelso e pistacchio adulti reggono la siccità, ma con un po' d'acqua fanno più frutti; la feijoa con una siccità lunga perde frutti e foglie.",
         "coseDaFare": [
           "Nei primi due anni dopo la piantagione annaffia quando non piove.",
           "Sugli alberi adulti annaffia a fondo solo nei lunghi periodi secchi, soprattutto mentre i frutti crescono.",
           "In vaso tieni il terriccio sempre leggermente umido, mai fradicio: aspetta che la superficie si asciughi.",
           "Annaffia la mattina presto o la sera, vicino alla base, se puoi con acqua piovana.",
           "Non bagnare troppo quando i frutti maturano: ciliegie e pesche si spaccano.",
-          "Stendi uno strato di pacciame di almeno 5 cm a fine inverno o in primavera, lasciando libero il tronco."
+          "Stendi uno strato di pacciame di almeno 5 cm a fine inverno o in primavera, lasciando libero il tronco.",
+          "Al fico in vaso o con le radici ristrette controlla l'acqua ogni giorno quando fa caldo.",
+          "Al melograno dai acqua con regolarità a fine estate: i frutti si spaccano meno."
         ],
         "valori": [
           {
@@ -102,6 +150,45 @@
               4,
               6
             ]
+          },
+          {
+            "etichetta": "Fico",
+            "valore": "terreno umido durante la crescita, mai fradicio; in vaso controlla ogni giorno con il caldo",
+            "fonti": [
+              43,
+              45
+            ]
+          },
+          {
+            "etichetta": "Melograno",
+            "valore": "resiste alla siccità, ma per i frutti serve acqua; senza pioggia circa ogni 7-10 giorni",
+            "fonti": [
+              46,
+              47,
+              48,
+              49
+            ]
+          },
+          {
+            "etichetta": "Giuggiolo, gelso, pistacchio adulti",
+            "valore": "reggono bene la siccità; più frutti con un po' d'acqua",
+            "fonti": [
+              57,
+              58,
+              68,
+              69,
+              71,
+              72
+            ]
+          },
+          {
+            "etichetta": "Feijoa",
+            "valore": "acqua regolare per avere buoni frutti; con siccità lunga perde frutti e foglie",
+            "fonti": [
+              53,
+              54,
+              55
+            ]
           }
         ],
         "fonti": [
@@ -114,19 +201,37 @@
           7,
           8,
           12,
-          13
+          13,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          53,
+          54,
+          55,
+          57,
+          58,
+          68,
+          69,
+          70,
+          71,
+          72
         ]
       },
       "pollice": []
     },
     "temperatura": {
       "lineeGuida": {
-        "riassunto": "Gli alberi reggono bene il freddo d'inverno; il punto debole sono i fiori, che le gelate tardive rovinano. Pesco, albicocco, susino e pero fioriscono presto e rischiano di più; l'albicocco è il più delicato. Il nespolo del Giappone teme il freddo più degli altri.",
+        "riassunto": "Gli alberi reggono bene il freddo d'inverno; il punto debole sono i fiori, che le gelate tardive rovinano. Pesco, albicocco, susino e pero fioriscono presto e rischiano di più; l'albicocco è il più delicato. Il nespolo del Giappone teme il freddo più degli altri. Noce, castagno e gelso sono molto rustici, ma le gelate di primavera rovinano germogli e fiori del noce. Melograno, kaki, feijoa e pistacchio temono il freddo forte e soffrono sotto circa −10/−12 °C; il fico regge fino a circa −18 °C, ma i fichi piccoli che passano l'inverno vanno protetti.",
         "coseDaFare": [
           "Evita i punti bassi dove si ferma l'aria fredda.",
           "Se è prevista una gelata durante la fioritura, copri gli alberi piccoli di notte con tessuto non tessuto o un vecchio lenzuolo, senza toccare i fiori, e scoprili di giorno per gli insetti.",
           "Gli alberi in vaso in fiore si possono spostare al riparo nelle notti di gelo.",
-          "Nelle zone fredde scegli varietà a fioritura tardiva."
+          "Nelle zone fredde scegli varietà a fioritura tardiva.",
+          "D'inverno proteggi i fichi a spalliera con paglia e tessuto non tessuto; il fico in vaso tienilo al riparo, in un luogo freddo ma senza gelo, fino a fine primavera.",
+          "Il melograno in vaso nei climi freddi passa l'inverno al chiuso, in un posto luminoso e fresco, con poca acqua."
         ],
         "valori": [
           {
@@ -178,6 +283,78 @@
             "fonti": [
               36
             ]
+          },
+          {
+            "etichetta": "Fico (zone USDA 7a-10b)",
+            "valore": "minime fino a circa −18 °C; i fichi piccoli in punta ai rami temono il gelo",
+            "fonti": [
+              43,
+              44
+            ]
+          },
+          {
+            "etichetta": "Melograno (zone USDA 8a-10b)",
+            "valore": "sotto circa −11/−12 °C si danneggia o secca fino a terra",
+            "fonti": [
+              46,
+              49
+            ]
+          },
+          {
+            "etichetta": "Kaki (zone USDA 7a-10b)",
+            "valore": "non regge sotto circa −12 °C; fiorisce a metà primavera e così evita molte gelate tardive",
+            "fonti": [
+              50,
+              51
+            ]
+          },
+          {
+            "etichetta": "Feijoa (zone USDA 8a-10b)",
+            "valore": "la pianta regge circa −9/−11 °C; i frutti si rovinano sotto circa −2 °C",
+            "fonti": [
+              53,
+              54,
+              55
+            ]
+          },
+          {
+            "etichetta": "Giuggiolo (zone USDA 6a-9b)",
+            "valore": "fiorisce tardi e di solito evita le gelate di primavera; vuole estati calde",
+            "fonti": [
+              56,
+              58
+            ]
+          },
+          {
+            "etichetta": "Noce (RHS H6; zone USDA 3a-7b)",
+            "valore": "minime tra −20 e −15 °C (RHS); le gelate di primavera rovinano germogli e fiori",
+            "fonti": [
+              59,
+              60,
+              61
+            ]
+          },
+          {
+            "etichetta": "Castagno (RHS H6; zone USDA 5a-7b)",
+            "valore": "minime tra −20 e −15 °C (RHS)",
+            "fonti": [
+              65,
+              66
+            ]
+          },
+          {
+            "etichetta": "Pistacchio",
+            "valore": "sotto circa −12 °C può morire, soprattutto da giovane; ha bisogno di circa 1.000 ore d'inverno sotto i 7 °C",
+            "fonti": [
+              68
+            ]
+          },
+          {
+            "etichetta": "Gelso bianco (zone USDA 4a-8b)",
+            "valore": "molto rustico",
+            "fonti": [
+              71
+            ]
           }
         ],
         "fonti": [
@@ -197,19 +374,39 @@
           34,
           35,
           36,
-          37
+          37,
+          43,
+          44,
+          46,
+          49,
+          50,
+          51,
+          53,
+          54,
+          55,
+          56,
+          58,
+          59,
+          60,
+          61,
+          65,
+          66,
+          68,
+          71
         ]
       },
       "pollice": []
     },
     "terriccio": {
       "lineeGuida": {
-        "riassunto": "Vogliono un terreno fertile, profondo e che scoli bene. Il ciliegio non sopporta il terreno bagnato. In vaso si usa un terriccio con terra, oppure un terriccio universale alleggerito con ghiaietto o perlite.",
+        "riassunto": "Vogliono un terreno fertile, profondo e che scoli bene. Il ciliegio non sopporta il terreno bagnato. In vaso si usa un terriccio con terra, oppure un terriccio universale alleggerito con ghiaietto o perlite. Melograno, giuggiolo e pistacchio si adattano anche ai terreni calcarei e poveri; il castagno vuole un terreno acido o neutro, il noce lo preferisce calcareo. Il fico non sopporta il terreno bagnato.",
         "coseDaFare": [
           "In piena terra evita i terreni dove l'acqua ristagna.",
           "Ogni primavera spargi compost o letame maturo intorno alla pianta, lasciando libero il tronco.",
           "In vaso usa un terriccio con terra, o un terriccio universale con circa un terzo di ghiaietto o perlite.",
-          "Metti dei cocci sopra i fori del vaso."
+          "Metti dei cocci sopra i fori del vaso.",
+          "Per il castagno evita i terreni calcarei.",
+          "Noce e pistacchio hanno una radice profonda: piantali giovani e non spostarli più."
         ],
         "valori": [
           {
@@ -228,6 +425,85 @@
             "fonti": [
               12
             ]
+          },
+          {
+            "etichetta": "Fico",
+            "valore": "che scoli bene, mai fradicio; secondo NC State da acido a neutro, non calcareo",
+            "fonti": [
+              43,
+              44,
+              45
+            ]
+          },
+          {
+            "etichetta": "Melograno",
+            "valore": "quasi tutti i terreni che scolano bene, anche calcarei",
+            "fonti": [
+              46,
+              47,
+              49
+            ]
+          },
+          {
+            "etichetta": "Kaki",
+            "valore": "profondo e che scoli bene; ideale pH 6-6,5, ma si adatta a molti terreni",
+            "fonti": [
+              50,
+              51,
+              52
+            ]
+          },
+          {
+            "etichetta": "Feijoa",
+            "valore": "ricco e leggermente acido; sui terreni sabbiosi le fonti non sono d'accordo (Morton: cresce poco; NC State: li tollera)",
+            "fonti": [
+              53,
+              54,
+              55
+            ]
+          },
+          {
+            "etichetta": "Giuggiolo",
+            "valore": "si adatta a terreni poveri e calcarei; sopra pH 7,8 può mostrare carenze",
+            "fonti": [
+              56,
+              58
+            ]
+          },
+          {
+            "etichetta": "Noce",
+            "valore": "fertile, fresco, che scoli bene; preferisce il calcareo ma si adatta",
+            "fonti": [
+              59,
+              60,
+              61
+            ]
+          },
+          {
+            "etichetta": "Castagno",
+            "valore": "che scoli bene, acido o neutro; bene anche sabbioso",
+            "fonti": [
+              65,
+              66,
+              67
+            ]
+          },
+          {
+            "etichetta": "Pistacchio",
+            "valore": "profondo e molto drenante, niente ristagni; regge calcare e sale",
+            "fonti": [
+              68,
+              69
+            ]
+          },
+          {
+            "etichetta": "Gelso",
+            "valore": "profondo, fresco ma che scoli bene; si adatta a molti terreni",
+            "fonti": [
+              70,
+              71,
+              72
+            ]
           }
         ],
         "fonti": [
@@ -240,18 +516,45 @@
           31,
           32,
           33,
-          35
+          35,
+          43,
+          44,
+          45,
+          46,
+          47,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          58,
+          59,
+          60,
+          61,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
         ]
       },
       "pollice": []
     },
     "concime": {
       "lineeGuida": {
-        "riassunto": "Se ogni anno ricevono pacciame e compost, gli alberi in piena terra di solito non hanno bisogno di concime. Si concima a inizio primavera solo se il raccolto è scarso o le foglie mostrano carenze. In vaso il concime serve sempre. Troppo azoto rende gli alberi più sensibili a monilia, colpo di fuoco e afidi.",
+        "riassunto": "Se ogni anno ricevono pacciame e compost, gli alberi in piena terra di solito non hanno bisogno di concime. Si concima a inizio primavera solo se il raccolto è scarso o le foglie mostrano carenze. In vaso il concime serve sempre. Troppo azoto rende gli alberi più sensibili a monilia, colpo di fuoco e afidi. Fico e gelso in piena terra chiedono poco. Al giuggiolo basta un po' di azoto a inizio primavera. Per kaki e feijoa serve poco azoto: al kaki troppo azoto fa cadere i frutti, alla feijoa fa crescere solo foglie.",
         "coseDaFare": [
           "In piena terra: pacciame e compost ogni anno; concime granulare a inizio primavera solo se il raccolto è scarso.",
           "In vaso: concime liquido ricco di potassio ogni due settimane da aprile ad agosto, oppure un concime granulare ogni primavera.",
-          "Non esagerare con l'azoto."
+          "Non esagerare con l'azoto.",
+          "A kaki e feijoa dai un concime povero di azoto.",
+          "Al fico in vaso dai un concime liquido ricco di potassio ogni due settimane fino a fine estate."
         ],
         "valori": [
           {
@@ -261,6 +564,44 @@
               3,
               4,
               12
+            ]
+          },
+          {
+            "etichetta": "Fico in vaso",
+            "valore": "liquido ricco di potassio ogni 2 settimane durante la crescita, fino a fine estate",
+            "fonti": [
+              43
+            ]
+          },
+          {
+            "etichetta": "Kaki, feijoa",
+            "valore": "poco azoto: al kaki troppo fa cadere i frutti, alla feijoa fa crescere solo foglie",
+            "fonti": [
+              52,
+              55
+            ]
+          },
+          {
+            "etichetta": "Gelso, fico in piena terra",
+            "valore": "di solito non serve se c'è il pacciame",
+            "fonti": [
+              43,
+              70,
+              72
+            ]
+          },
+          {
+            "etichetta": "Pistacchio",
+            "valore": "niente azoto nell'anno d'impianto; mai dopo giugno",
+            "fonti": [
+              68
+            ]
+          },
+          {
+            "etichetta": "Giuggiolo",
+            "valore": "azoto una volta a inizio primavera; nei primi due anni in tre piccole dosi, ad aprile, maggio e giugno",
+            "fonti": [
+              58
             ]
           }
         ],
@@ -276,19 +617,28 @@
           12,
           25,
           27,
-          29
+          29,
+          43,
+          52,
+          55,
+          58,
+          68,
+          70,
+          72
         ]
       },
       "pollice": []
     },
     "travaso": {
       "lineeGuida": {
-        "riassunto": "In vaso si coltivano bene gli alberi innestati su portainnesti nani, in vasi di almeno 45-50 cm. Si rinvasa ogni anno o due, dopo la caduta delle foglie o a inizio primavera. Nel vaso definitivo, un anno sì e uno no si accorciano un po' le radici e si cambia circa un terzo del terriccio.",
+        "riassunto": "In vaso si coltivano bene gli alberi innestati su portainnesti nani, in vasi di almeno 45-50 cm. Si rinvasa ogni anno o due, dopo la caduta delle foglie o a inizio primavera. Nel vaso definitivo, un anno sì e uno no si accorciano un po' le radici e si cambia circa un terzo del terriccio. Il fico sta bene in vaso, anche piccolo (circa 30 cm): le radici strette lo fanno fruttificare di più. In vaso vanno bene anche melograno, feijoa e gelso nano. Noce, castagno e pistacchio diventano alberi grandi e le fonti non ne parlano per il vaso; noce e pistacchio hanno anche una radice profonda.",
         "coseDaFare": [
           "Per il vaso scegli un albero su portainnesto nano o semi-nano e una varietà compatta.",
           "Usa un vaso di almeno 45-50 cm di diametro.",
           "Rinvasa ogni 1-2 anni, dopo la caduta delle foglie o a inizio primavera, in un vaso solo un po' più grande.",
-          "Nel vaso definitivo, un anno sì e uno no accorcia le radici e cambia circa un terzo del terriccio; negli altri anni rinnova solo lo strato in superficie."
+          "Nel vaso definitivo, un anno sì e uno no accorcia le radici e cambia circa un terzo del terriccio; negli altri anni rinnova solo lo strato in superficie.",
+          "Il fico non va messo in un vaso troppo grande: rinvasalo ogni due anni a marzo, in un vaso appena più grande; quando non si può più spostare, accorcia le radici e rimettilo nello stesso vaso.",
+          "In piena terra puoi limitare le radici del fico con una buca di circa 60 cm chiusa ai lati da lastre."
         ],
         "valori": [
           {
@@ -312,6 +662,39 @@
               7,
               12
             ]
+          },
+          {
+            "etichetta": "Fico in vaso",
+            "valore": "circa 30 cm di larghezza e profondità all'inizio; rinvaso ogni 2 anni a marzo",
+            "fonti": [
+              43
+            ]
+          },
+          {
+            "etichetta": "Gelso in vaso",
+            "valore": "almeno 50 cm di larghezza e profondità; rinvaso ogni pochi anni in primavera",
+            "fonti": [
+              70
+            ]
+          },
+          {
+            "etichetta": "Melograno, feijoa in vaso",
+            "valore": "possibile; il melograno passa l'inverno al chiuso nei climi freddi",
+            "fonti": [
+              46,
+              48,
+              53
+            ]
+          },
+          {
+            "etichetta": "Noce, castagno, pistacchio",
+            "valore": "alberi grandi, non indicati dalle fonti per il vaso; noce e pistacchio con radice profonda",
+            "fonti": [
+              59,
+              61,
+              66,
+              68
+            ]
           }
         ],
         "fonti": [
@@ -320,14 +703,23 @@
           3,
           4,
           7,
-          12
+          12,
+          43,
+          46,
+          48,
+          53,
+          59,
+          61,
+          66,
+          68,
+          70
         ]
       },
       "pollice": []
     },
     "coltivarla": {
       "lineeGuida": {
-        "riassunto": "La potatura di formazione, nei primi anni, crea una chioma aperta al centro, a vaso, con 3-5 rami ben distribuiti. Poi le pomacee si potano d'inverno, togliendo ogni anno circa un decimo o un quinto della chioma; le drupacee si potano solo in primavera o d'estate, dopo la raccolta. Molti alberi hanno bisogno di un'altra varietà vicina per fare frutti. Diradare i frutti a inizio estate dà frutti più grandi e un raccolto più regolare.",
+        "riassunto": "La potatura di formazione, nei primi anni, crea una chioma aperta al centro, a vaso, con 3-5 rami ben distribuiti. Poi le pomacee si potano d'inverno, togliendo ogni anno circa un decimo o un quinto della chioma; le drupacee si potano solo in primavera o d'estate, dopo la raccolta. Molti alberi hanno bisogno di un'altra varietà vicina per fare frutti. Diradare i frutti a inizio estate dà frutti più grandi e un raccolto più regolare. Fico, kaki, feijoa e gelso vogliono poca potatura; il melograno si forma nei primi anni con 4-6 rami e poi si tolgono solo polloni e rami secchi. Il noce si pota a fine estate, il gelso d'inverno. Fico e kaki fanno frutti senza impollinazione; il pistacchio ha bisogno di una pianta maschio, il castagno di un secondo albero.",
         "coseDaFare": [
           "Potatura di formazione: scegli un albero giovane con 3-5 buoni rami e forma una chioma aperta al centro, a vaso.",
           "Melo e pero liberi: potali da novembre a inizio marzo. Togli rami secchi, malati, che si incrociano o vanno verso il centro; accorcia di un quarto o un terzo la crescita dell'anno sui rami principali, sopra una gemma rivolta all'esterno.",
@@ -338,7 +730,16 @@
           "Pota con il tempo asciutto, meglio se sono previsti almeno due giorni senza pioggia.",
           "Diradamento: a inizio estate, dopo la cascola naturale dei frutticini, togli i frutti deformi e quelli in più; finisci entro metà luglio.",
           "Nel primo anno dopo la piantagione togli i frutticini; nel secondo lasciane pochi.",
-          "Proteggi ciliegie, albicocche e pesche dagli uccelli con una rete ben tesa."
+          "Proteggi ciliegie, albicocche e pesche dagli uccelli con una rete ben tesa.",
+          "Fico: in primavera togli i rami secchi e quelli mal messi; d'estate cima le punte dei rami nuovi. Evita le potature forti d'inverno.",
+          "Melograno: il primo anno non potarlo; dal secondo scegli 4-6 rami forti e togli spesso i polloni alla base. Fa i frutti in punta ai rami nuovi.",
+          "Kaki: forma la chioma nei primi inverni, poi pota poco; quando è carico sostieni i rami, che sono fragili.",
+          "Feijoa: pota poco, perché fa i frutti sul legno giovane.",
+          "Giuggiolo: taglia i polloni a livello del terreno appena spuntano e non zappare vicino alle radici.",
+          "Noce: pota tra metà estate e inizio autunno, solo rami secchi o che si incrociano; non sopporta i tagli forti.",
+          "Gelso: pota tra la caduta delle foglie e metà inverno; da adulto togli solo i rami secchi, rovinati o che si incrociano.",
+          "Pistacchio: forma una chioma a vaso con 3-4 rami principali a circa 1,2 m da terra.",
+          "Raccogli il fico quando è morbido e pende dal ramo; il melograno tagliandolo, non strappandolo, perché dopo la raccolta non matura più; la feijoa quando i primi frutti cadono da soli; le noci ogni giorno, con i guanti perché macchiano."
         ],
         "valori": [
           {
@@ -425,6 +826,64 @@
               7,
               11
             ]
+          },
+          {
+            "etichetta": "Frutti senza impollinazione",
+            "valore": "fico comune e kaki",
+            "fonti": [
+              43,
+              44,
+              45,
+              50,
+              51
+            ]
+          },
+          {
+            "etichetta": "Autofertili",
+            "valore": "melograno (con un'altra pianta vicina fa più frutti); gelso nero; alcune feijoe, come 'Coolidge'; noce in parte",
+            "fonti": [
+              47,
+              48,
+              49,
+              53,
+              55,
+              59,
+              70
+            ]
+          },
+          {
+            "etichetta": "Serve un secondo albero",
+            "valore": "castagno; feijoe come 'Superba'; il pistacchio vuole una pianta maschio, circa una ogni 8-10 femmine",
+            "fonti": [
+              53,
+              55,
+              67,
+              68
+            ]
+          },
+          {
+            "etichetta": "Anni prima dei frutti",
+            "valore": "feijoa innestata 2-4; melograno 2-3; kaki 3-6; noce innestato circa 4; pistacchio 4-5 dall'innesto; gelso nero circa 8",
+            "fonti": [
+              49,
+              50,
+              52,
+              54,
+              55,
+              59,
+              61,
+              68,
+              70
+            ]
+          },
+          {
+            "etichetta": "Anni alterni",
+            "valore": "kaki e pistacchio tendono ad alternare un anno carico e uno scarso",
+            "fonti": [
+              50,
+              52,
+              68
+            ]
           }
         ],
         "disaccordi": [
@@ -447,6 +906,49 @@
               }
             ],
             "sceltaPrudente": "Pota il pesco in primavera e d'estate; d'autunno togli solo i rametti secchi o malati, con il tempo asciutto."
+          },
+          {
+            "tema": "Quando potare il fico",
+            "posizioni": [
+              {
+                "dice": "in primavera e a inizio estate, con cimature estive",
+                "fonti": [
+                  43
+                ]
+              },
+              {
+                "dice": "solo dopo la raccolta, a inizio estate: una potatura forte d'inverno può togliere il raccolto",
+                "fonti": [
+                  45
+                ]
+              },
+              {
+                "dice": "una potatura leggera ogni inverno per tenere la forma",
+                "fonti": [
+                  44
+                ]
+              }
+            ],
+            "sceltaPrudente": "Pota poco, in primavera o dopo la raccolta, e niente tagli forti d'inverno."
+          },
+          {
+            "tema": "Il gelso fa frutti da solo?",
+            "posizioni": [
+              {
+                "dice": "il gelso nero è autofertile: ne basta uno",
+                "fonti": [
+                  70
+                ]
+              },
+              {
+                "dice": "alcuni gelsi hanno piante maschili e femminili separate e fa i frutti solo la femmina",
+                "fonti": [
+                  71,
+                  72
+                ]
+              }
+            ],
+            "sceltaPrudente": "Compra un gelso da frutto innestato e chiedi se è autofertile."
           }
         ],
         "fonti": [
@@ -462,21 +964,45 @@
           10,
           11,
           12,
-          35
+          35,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          61,
+          67,
+          68,
+          70,
+          71,
+          72
         ]
       },
       "pollice": []
     },
     "problemi": {
       "lineeGuida": {
-        "riassunto": "Le malattie più importanti sono la bolla del pesco, la monilia (marciume dei frutti e dei fiori), la ticchiolatura di melo e pero e il colpo di fuoco di pero, cotogno e melo. Sulle drupacee la potatura nella stagione sbagliata apre la strada a piombo e cancro batterico. Tra i parassiti ci sono la carpocapsa (il verme delle mele) e gli afidi. Molti problemi si prevengono con varietà resistenti, pulizia, potatura arieggiata e poco azoto.",
+        "riassunto": "Le malattie più importanti sono la bolla del pesco, la monilia (marciume dei frutti e dei fiori), la ticchiolatura di melo e pero e il colpo di fuoco di pero, cotogno e melo. Sulle drupacee la potatura nella stagione sbagliata apre la strada a piombo e cancro batterico. Tra i parassiti ci sono la carpocapsa (il verme delle mele) e gli afidi. Molti problemi si prevengono con varietà resistenti, pulizia, potatura arieggiata e poco azoto. Fico, kaki, feijoa, giuggiolo e gelso hanno pochi problemi seri: soprattutto cocciniglie, macchie sulle foglie e uccelli; il giuggiolo può soffrire di un marciume delle radici dove è presente nel terreno. Il melograno soffre di macchie su foglie e frutti e di frutti spaccati; il noce di macchie sulle foglie e della mosca del mallo; il castagno del cancro della corteccia; il pistacchio del verticillium.",
         "coseDaFare": [
           "Scegli varietà resistenti o tolleranti quando puoi.",
           "Raccogli e butta i frutti marci, mummificati o caduti e, sotto melo e pero, le foglie cadute in autunno.",
           "Pota per tenere la chioma aperta e disinfetta gli attrezzi quando tagli rami malati.",
           "Non esagerare con l'azoto e non bagnare fiori e foglie quando annaffi.",
           "Lascia lavorare coccinelle, forbicine e altri insetti utili; evita gli insetticidi ad ampio spettro.",
-          "Se usi un trattamento, scegli un prodotto autorizzato per i frutteti di casa e segui l'etichetta."
+          "Se usi un trattamento, scegli un prodotto autorizzato per i frutteti di casa e segui l'etichetta.",
+          "Proteggi i fichi da uccelli e scoiattoli con una rete tenuta lontana dai frutti; le noci raccoglile ogni giorno."
         ],
         "fonti": [
           14,
@@ -492,7 +1018,29 @@
           26,
           27,
           28,
-          29
+          29,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          58,
+          59,
+          60,
+          61,
+          63,
+          65,
+          66,
+          67,
+          68,
+          70,
+          71
         ],
         "disaccordi": [
           {
@@ -654,7 +1202,7 @@
           ]
         },
         {
-          "nome": "Carpocapsa (verme delle mele e delle pere)",
+          "nome": "Carpocapsa (verme delle mele, delle pere e delle noci)",
           "tipo": "parassita",
           "frequenza": "non indicata",
           "segni": [
@@ -671,7 +1219,8 @@
           ],
           "fonti": [
             20,
-            28
+            28,
+            59
           ]
         },
         {
@@ -732,6 +1281,176 @@
             6,
             32
           ]
+        },
+        {
+          "nome": "Cocciniglie e acari (fico, melograno, kaki, feijoa)",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "scudetti o batuffoli cerosi su rami e foglie",
+            "foglie punteggiate e opache (acari), soprattutto in serra"
+          ],
+          "prevenzione": [
+            "controlla spesso rami e foglie",
+            "lascia lavorare gli insetti utili; se serve, un prodotto autorizzato per i frutteti di casa"
+          ],
+          "fonti": [
+            43,
+            44,
+            46,
+            50,
+            51,
+            53
+          ]
+        },
+        {
+          "nome": "Macchie su foglie e frutti del melograno",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "piccole macchie scure sulle foglie, che diventano verde pallido e cadono presto",
+            "macchie marroni sui frutti, prima tonde e poi angolose"
+          ],
+          "prevenzione": [
+            "raccogli foglie e frutti colpiti",
+            "se serve, un trattamento autorizzato per i frutti da mangiare"
+          ],
+          "fonti": [
+            46,
+            47,
+            48,
+            49
+          ]
+        },
+        {
+          "nome": "Frutti spaccati del melograno",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "frutti che si aprono sulla pianta"
+          ],
+          "prevenzione": [
+            "acqua regolare a fine estate e inizio autunno",
+            "raccogli i frutti appena maturi, prima delle piogge"
+          ],
+          "fonti": [
+            47,
+            49
+          ]
+        },
+        {
+          "nome": "Nematodi delle radici e ruggine del fico",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "pacciame intorno alla pianta, che tiene lontani i nematodi"
+          ],
+          "fonti": [
+            44,
+            45
+          ]
+        },
+        {
+          "nome": "Cascola dei kaki",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "fiori e frutti che cadono prima di maturare"
+          ],
+          "prevenzione": [
+            "poco azoto",
+            "un'altra varietà vicina migliora l'allegagione"
+          ],
+          "fonti": [
+            50,
+            52
+          ]
+        },
+        {
+          "nome": "Macchie e antracnosi delle foglie del noce",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie marroni sulle foglie",
+            "foglie che cadono presto"
+          ],
+          "prevenzione": [
+            "raccogli e butta le foglie colpite",
+            "varietà resistenti"
+          ],
+          "fonti": [
+            59,
+            60,
+            61
+          ]
+        },
+        {
+          "nome": "Mosca del mallo del noce",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "puntini neri sul mallo, poi macchie scure e molli",
+            "guscio macchiato e mallo che resta attaccato"
+          ],
+          "prevenzione": [
+            "raccogli e butta subito le noci colpite",
+            "un telo sotto l'albero a luglio e agosto"
+          ],
+          "fonti": [
+            63
+          ]
+        },
+        {
+          "nome": "Cancro della corteccia e marciume delle radici del castagno",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "terreno che scoli bene",
+            "in Europa il cancro è meno aggressivo che in America"
+          ],
+          "fonti": [
+            65,
+            66,
+            67
+          ]
+        },
+        {
+          "nome": "Verticillium del pistacchio",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "la pianta appassisce all'improvviso e può morire in 1-2 settimane"
+          ],
+          "prevenzione": [
+            "evita i terreni dove si è coltivato il cotone, dove la malattia è comune",
+            "portainnesti resistenti"
+          ],
+          "fonti": [
+            68
+          ]
+        },
+        {
+          "nome": "Malattie delle foglie e dei rami del gelso",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie sulle foglie",
+            "patina bianca (oidio)",
+            "rami che seccano (cancro corallino)"
+          ],
+          "prevenzione": [
+            "pota solo a riposo e togli i rami secchi"
+          ],
+          "fonti": [
+            70,
+            71
+          ]
         }
       ]
     }
@@ -740,7 +1459,7 @@
     {
       "mito": "Gli alberi da frutto si potano tutti d'inverno.",
       "verdetto": "vero in parte",
-      "cosaDiconoLeFonti": "Melo, pero, cotogno e nespolo si potano d'inverno, a riposo. Pesco, albicocco, susino e ciliegio no: i tagli d'autunno e d'inverno favoriscono il piombo e il cancro batterico, quindi si potano in primavera o d'estate.",
+      "cosaDiconoLeFonti": "Melo, pero, cotogno e nespolo si potano d'inverno, a riposo. Pesco, albicocco, susino e ciliegio no: i tagli d'autunno e d'inverno favoriscono il piombo e il cancro batterico, quindi si potano in primavera o d'estate. Anche il noce non si pota d'inverno, ma tra metà estate e inizio autunno, perché perde molta linfa.",
       "inPratica": "Pomacee d'inverno; drupacee in primavera o dopo la raccolta, con il tempo asciutto.",
       "fonti": [
         3,
@@ -749,7 +1468,8 @@
         6,
         10,
         18,
-        19
+        19,
+        59
       ]
     },
     {
@@ -765,15 +1485,21 @@
     {
       "mito": "Un albero da frutto da solo non fa frutti.",
       "verdetto": "vero in parte",
-      "cosaDiconoLeFonti": "Dipende dalla specie e dalla varietà. Pesco, cotogno e amarena fanno frutti da soli, come molti susini e ciliegi moderni. Melo e pero invece di solito hanno bisogno di un'altra varietà che fiorisca nello stesso periodo.",
-      "inPratica": "Prima di comprare, controlla se la varietà è autofertile; per melo e pero pianta due varietà compatibili.",
+      "cosaDiconoLeFonti": "Dipende dalla specie e dalla varietà. Pesco, cotogno, amarena, melograno e gelso nero fanno frutti da soli, come molti susini e ciliegi moderni; fico e kaki li fanno anche senza impollinazione. Melo, pero e castagno invece hanno bisogno di un altro albero, e il pistacchio di una pianta maschio.",
+      "inPratica": "Prima di comprare, controlla se la varietà è autofertile; per melo, pero e castagno pianta due varietà compatibili, per il pistacchio anche un maschio.",
       "fonti": [
         1,
         2,
         4,
         5,
         7,
-        11
+        11,
+        43,
+        47,
+        50,
+        67,
+        68,
+        70
       ]
     }
   ],
@@ -781,7 +1507,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Pesco, albicocco, susino e ciliegio sono tossici per cani, gatti e cavalli (due fonti): foglie, rametti e semi liberano cianuro. Il melo lo è secondo una fonte sola. Per le persone non abbiamo dati verificati: i frutti si mangiano, ma non vanno masticati né rotti i noccioli e i semi.",
+    "nota": "Dipende dalla pianta. Pesco, albicocco, susino e ciliegio sono tossici per cani, gatti e cavalli (due fonti): foglie, rametti e semi liberano cianuro. Lo sono anche il noce nero per cani e cavalli (due fonti) e, secondo una fonte sola, melo, cotogno e fico. Il gelso non è tossico per gli animali (due fonti). Per le persone non abbiamo dati verificati: i frutti si mangiano, ma non vanno masticati né rotti i noccioli e i semi.",
     "fonti": [
       30,
       32,
@@ -791,7 +1517,12 @@
       39,
       40,
       41,
-      42
+      42,
+      44,
+      62,
+      64,
+      71,
+      73
     ],
     "casi": [
       {
@@ -853,6 +1584,91 @@
         "persone": "non verificata",
         "animali": "non verificata",
         "nota": "Per pero e nespolo comune non abbiamo dati verificati sulla tossicità: i frutti si mangiano, ma per prudenza non dare agli animali foglie e semi.",
+        "fonti": []
+      },
+      {
+        "taxa": [
+          "Ficus carica"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State) segnala il fico come un problema per cani, gatti e cavalli, senza dire quali disturbi dà; non è ancora confermato da una seconda fonte. Per le persone non abbiamo dati verificati: i fichi si mangiano. Una fonte sola (NC State) avverte che il lattice bianco di foglie e rami, al sole, può causare macchie e bruciature sulla pelle; anche la RHS consiglia i guanti perché irrita. Pota con i guanti e lavati se ti sporchi.",
+        "fonti": [
+          43,
+          44
+        ]
+      },
+      {
+        "taxa": [
+          "Juglans nigra"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Il noce nero è tossico per cani e cavalli (due fonti), non per i gatti. Nei cani le noci e i malli ammuffiti possono dare tremori e convulsioni; i trucioli del legno danno problemi di equilibrio; nei cavalli laminite e coliche. Raccogli le noci cadute. Per le persone non abbiamo dati verificati: le noci si mangiano.",
+        "fonti": [
+          62,
+          64
+        ]
+      },
+      {
+        "taxa": [
+          "Juglans"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per il noce comune non abbiamo dati verificati sulla tossicità. Il noce nero, un suo parente, è tossico per cani e cavalli (due fonti), soprattutto con le noci e i malli ammuffiti: per prudenza raccogli le noci cadute e non lasciarle ai cani. Le noci si mangiano.",
+        "fonti": [
+          61,
+          62,
+          64
+        ]
+      },
+      {
+        "taxa": [
+          "Morus"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Il gelso non è tossico per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati: i frutti maturi si mangiano. Una fonte sola (NC State) avverte che i frutti acerbi e il lattice bianco di foglie e germogli, se mangiati, possono dare mal di pancia e allucinazioni, con gravità bassa; un'altra (UF/IFAS) dice che il lattice può irritare la pelle. Non far mangiare ai bambini i frutti acerbi.",
+        "fonti": [
+          71,
+          72,
+          73
+        ]
+      },
+      {
+        "taxa": [
+          "Punica"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per il melograno non abbiamo dati verificati sulla tossicità per gli animali: per prudenza non dare loro foglie e bucce. Per le persone i frutti si mangiano; una fonte avverte che corteccia e radici contengono sostanze che, in dosi alte, danno vomito e disturbi alla vista: non usarle come rimedio fai da te.",
+        "fonti": [
+          49
+        ]
+      },
+      {
+        "taxa": [
+          "Diospyros kaki"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per il kaki non abbiamo dati verificati sulla tossicità. I frutti si mangiano ben maturi: una fonte consiglia di non mangiare quelli astringenti finché non sono morbidi. Per prudenza non dare agli animali foglie e frutti.",
+        "fonti": [
+          52
+        ]
+      },
+      {
+        "taxa": [
+          "Acca",
+          "Feijoa",
+          "Ziziphus",
+          "Castanea",
+          "Pistacia vera"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per feijoa, giuggiolo, castagno e pistacchio non abbiamo dati verificati sulla tossicità: i frutti si mangiano, ma per prudenza non dare agli animali foglie, ricci e gusci.",
         "fonti": []
       }
     ]
@@ -1235,6 +2051,285 @@
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    },
+    {
+      "id": 43,
+      "titolo": "How to grow figs",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/figs/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Getting Started, Planting, Plant Care, Pruning And Training, Harvesting, Problem Solving"
+    },
+    {
+      "id": 44,
+      "titolo": "Ficus carica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-carica/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Landscape (Problems)"
+    },
+    {
+      "id": 45,
+      "titolo": "Figs",
+      "sito": "UF/IFAS Gardening Solutions",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/fig/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Characteristics, Planting and Care"
+    },
+    {
+      "id": 46,
+      "titolo": "Punica granatum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/punica-granatum/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Edibility"
+    },
+    {
+      "id": 47,
+      "titolo": "Pomegranate",
+      "sito": "UF/IFAS Gardening Solutions",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/pomegranate/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Characteristics, Planting and Care"
+    },
+    {
+      "id": 48,
+      "titolo": "Punica granatum 'Wonderful'",
+      "sito": "Missouri Botanical Garden Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=253038",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Culture, Problems"
+    },
+    {
+      "id": 49,
+      "titolo": "Pomegranate (J. Morton, Fruits of Warm Climates, 1987)",
+      "sito": "Purdue University, NewCROP",
+      "url": "https://www.hort.purdue.edu/newcrop/morton/pomegranate.html",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Climate, Soil, Pollination, Culture, Harvesting and Yield, Pests and Diseases, Toxicity"
+    },
+    {
+      "id": 50,
+      "titolo": "Diospyros kaki",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 51,
+      "titolo": "Diospyros kaki 'Fuyu'",
+      "sito": "Missouri Botanical Garden Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=d401",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Culture, Noteworthy Characteristics, Problems"
+    },
+    {
+      "id": 52,
+      "titolo": "Japanese Persimmon (J. Morton, Fruits of Warm Climates, 1987)",
+      "sito": "Purdue University, NewCROP",
+      "url": "https://www.hort.purdue.edu/newcrop/morton/japanese_persimmon.html",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pollination, Climate, Soil, Culture, Cropping and Yield, Curing, Pests and Diseases"
+    },
+    {
+      "id": 53,
+      "titolo": "Acca sellowiana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/acca-sellowiana/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Cultivars"
+    },
+    {
+      "id": 54,
+      "titolo": "Pineapple Guava",
+      "sito": "UF/IFAS Gardening Solutions",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/pineapple-guava/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Characteristics, Planting and Care"
+    },
+    {
+      "id": 55,
+      "titolo": "Feijoa (J. Morton, Fruits of Warm Climates, 1987)",
+      "sito": "Purdue University, NewCROP",
+      "url": "https://www.hort.purdue.edu/newcrop/morton/feijoa.html",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Climate, Soil, Pollination, Culture, Propagation, Season and Yield, Pests and Diseases"
+    },
+    {
+      "id": 56,
+      "titolo": "Ziziphus jujuba",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions"
+    },
+    {
+      "id": 57,
+      "titolo": "Jujube",
+      "sito": "UF/IFAS Gardening Solutions",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/jujube/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Jujube"
+    },
+    {
+      "id": 58,
+      "titolo": "Jujube (fact sheet)",
+      "sito": "Texas A&M AgriLife Extension, Aggie Horticulture",
+      "url": "https://aggie-horticulture.tamu.edu/fruit-nut/fact-sheets/jujube/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Soils, Climate, Pests, Root sprouting, Fertilization"
+    },
+    {
+      "id": 59,
+      "titolo": "Walnuts",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/nuts/walnuts",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Quick facts, Cultivation, Pruning and training, Harvesting, Problems"
+    },
+    {
+      "id": 60,
+      "titolo": "Juglans regia (F)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/9504/juglans-regia-f/details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Growing conditions, Pests, Diseases"
+    },
+    {
+      "id": 61,
+      "titolo": "Juglans regia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/juglans-regia/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 62,
+      "titolo": "Juglans nigra",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/juglans-nigra/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Landscape (Problems)"
+    },
+    {
+      "id": 63,
+      "titolo": "Walnut husk fly",
+      "sito": "UC Statewide IPM Program",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/walnut-husk-fly/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Identification, Damage, Management"
+    },
+    {
+      "id": 64,
+      "titolo": "Black Walnut",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/black-walnut",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 65,
+      "titolo": "Castanea sativa",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/3191/castanea-sativa/details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Growing conditions, Pests, Diseases"
+    },
+    {
+      "id": 66,
+      "titolo": "Castanea sativa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/castanea-sativa/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 67,
+      "titolo": "Castanea sativa",
+      "sito": "Missouri Botanical Garden Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280759",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Culture, Noteworthy Characteristics, Problems"
+    },
+    {
+      "id": 68,
+      "titolo": "Growing Pistachios in New Mexico (Circular 532)",
+      "sito": "New Mexico State University",
+      "url": "https://pubs.nmsu.edu/_circulars/CR532/index.html",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Climate, Soil and Water Requirements, Pollination, Tree Nutrition, Training and Pruning, Harvest, Diseases, Insects"
+    },
+    {
+      "id": 69,
+      "titolo": "Pistachio",
+      "sito": "Utah State University Extension, Tree Browser",
+      "url": "https://extension.usu.edu/treebrowser/catalog/pistachio",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Characteristics, Landscape Use"
+    },
+    {
+      "id": 70,
+      "titolo": "How to grow mulberries",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Getting Started, Planting, Plant Care, Pruning And Training, Harvesting, Problem Solving"
+    },
+    {
+      "id": 71,
+      "titolo": "Morus alba",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/morus-alba/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 72,
+      "titolo": "Mulberry",
+      "sito": "UF/IFAS Gardening Solutions",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/mulberry/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Characteristics, Planting and Care"
+    },
+    {
+      "id": 73,
+      "titolo": "Mulberry Tree",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/mulberry-tree",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity"
     }
   ],
   "verifica": {
@@ -1242,6 +2337,6 @@
     "verificaIndipendente": "2026-11-30",
     "tabellaTossicita": "2026-11-30"
   },
-  "versione": 1,
+  "versione": 2,
   "aggiornata": "2026-11-30"
 }

@@ -380,6 +380,17 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       verifica indipendente (12 osservazioni applicate).
     - La scheda vale solo per questi generi (campo `soloGeneri`) finché non è scritto il secondo blocco; fino ad allora
       fico, kaki e gli altri restano "in preparazione". Alloro aggiunto all'elenco delle priorità (122 voci).
+  - **Blocco alberi da frutto, seconda parte, scritto il 2026-11-30 (tabella della tossicità approvata lo stesso giorno):**
+    - La stessa scheda del tipo copre ora anche fico, melograno, kaki, feijoa, giuggiolo, noce, castagno, pistacchio e
+      gelso (anche il gelso è nel tipo); tolto il limite `soloGeneri`. Potatura, impollinazione (fico e kaki senza
+      impollinazione, pistacchio con piante maschio e femmina, castagno con un secondo albero), freddo, vaso, problemi
+      (cocciniglie, macchie del melograno, mosca del mallo del noce, cancro del castagno, verticillium del pistacchio).
+    - Fonti A nuove: RHS, NC State, UF/IFAS, Missouri Botanical Garden, Purdue (J. Morton), Texas A&M, UC IPM, NMSU,
+      Utah State, ASPCA. Le pagine RHS di melograno, kaki e feijoa non esistono più; UC Home Orchard non si apre in
+      modo automatico.
+    - Tossicità: fico "Tossica (una fonte)" per gli animali; gelso non tossico per gli animali (due fonti); noce nero
+      tossico per cani e cavalli (due fonti), noce comune non verificato con l'avviso; gli altri non verificati. Per le
+      persone tutti "non verificata" (piante commestibili, decisione dell'utente), con l'avviso su lattice e frutti acerbi.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

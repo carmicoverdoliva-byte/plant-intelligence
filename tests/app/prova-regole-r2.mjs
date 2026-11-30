@@ -488,15 +488,21 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   ok(ru?.famiglia === "Rutaceae" && ru.note.every((n) => n.tema === "tossicità") && /una fonte sola/i.test(ru.note[0].testo), "Rutacee: nota di famiglia solo sulla tossicità (non cambia il testo dato all'AI), con una fonte sola dichiarata");
 }
 
-// Alberi da frutto, primo blocco (2026-11-30): drupacee e pomacee; la scheda vale solo per i generi già scritti
+// Alberi da frutto (2026-11-30): primo blocco drupacee e pomacee, secondo blocco gli altri; niente più limite soloGeneri
 {
   const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
   ok(["Prunus persica", "Prunus avium", "Malus domestica", "Pyrus communis", "Cydonia oblonga", "Mespilus germanica", "Eriobotrya japonica"].every((s) => sc(s, "Rosaceae") === "tipo/alberi-frutto"), "Alberi da frutto: pesco, ciliegio, melo, pero, cotogno e i due nespoli hanno la scheda verificata");
-  ok(sc("Ficus carica", "Moraceae") === null && sc("Diospyros kaki", "Ebenaceae") === null && sc("Punica granatum", "Lythraceae") === null && sc("Pistacia vera", "Anacardiaceae") === null, "Alberi da frutto: fico, kaki, melograno e pistacchio restano \"in preparazione\" fino al secondo blocco");
+  ok([["Ficus carica","Moraceae"],["Diospyros kaki","Ebenaceae"],["Punica granatum","Lythraceae"],["Pistacia vera","Anacardiaceae"],["Acca sellowiana","Myrtaceae"],["Ziziphus jujuba","Rhamnaceae"],["Juglans regia","Juglandaceae"],["Castanea sativa","Fagaceae"],["Morus nigra","Moraceae"]].every(([s, f]) => sc(s, f) === "tipo/alberi-frutto"), "Alberi da frutto, secondo blocco: fico, kaki, melograno, pistacchio, feijoa, giuggiolo, noce, castagno e gelso hanno la scheda verificata");
+  ok(sc("Ficus benjamina", "Moraceae") !== "tipo/alberi-frutto" && sc("Pistacia lentiscus", "Anacardiaceae") === "tipo/alberi-mediterranei", "Alberi da frutto: il ficus da appartamento e il lentisco restano nel loro tipo");
   const fr = t("alberi-frutto");
   const w = (sp, fam) => tossicitaPerPianta(fr, sp, sp.split(" ")[0], fam);
   ok(["Prunus persica", "Prunus armeniaca", "Prunus domestica", "Prunus avium"].every((s) => w(s, "Rosaceae").animali === "tossica" && w(s, "Rosaceae").persone === "non verificata") && /cianuro/.test(w("Prunus persica", "Rosaceae").nota), "Alberi da frutto: Prunus tossici per gli animali (due fonti: foglie, rametti e semi, cianuro); persone non verificate");
   ok(w("Malus domestica", "Rosaceae").animali === "tossica (una fonte)" && w("Pyrus communis", "Rosaceae").animali === "non verificata", "Alberi da frutto: melo una fonte per gli animali, pero non verificato");
+  const fi = w("Ficus carica", "Moraceae");
+  ok(fi.animali === "tossica (una fonte)" && fi.persone === "non verificata" && /una fonte sola/i.test(fi.nota) && /lattice/.test(fi.nota), "Fico (2026-11-30): una fonte per gli animali; per le persone non verificata, con l'avviso sul lattice");
+  ok(w("Juglans nigra", "Juglandaceae").animali === "tossica" && w("Juglans regia", "Juglandaceae").animali === "non verificata", "Noce: il noce nero è tossico per gli animali (due fonti), il noce comune non verificato");
+  ok(w("Morus alba", "Moraceae").animali === "non tossica" && w("Morus alba", "Moraceae").persone === "non verificata", "Gelso: non tossico per gli animali (due fonti A), persone non verificata");
+  ok(["Punica granatum", "Diospyros kaki", "Acca sellowiana", "Ziziphus jujuba", "Castanea sativa", "Pistacia vera"].every((s) => { const x = w(s, ""); return x.persone === "non verificata" && x.animali === "non verificata"; }), "Melograno, kaki, feijoa, giuggiolo, castagno e pistacchio: non verificati (nessun 'varia' generico)");
 }
 
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)

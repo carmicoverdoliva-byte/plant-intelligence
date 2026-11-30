@@ -85,7 +85,8 @@ tipici), quindi diventa una **nota**.
   lentisco, corbezzolo, fillirea), **alberi da frutto** (drupacee, pomacee, melograno, fico, kaki, feijoa, giuggiolo,
   noce, castagno, e dal 2026-11-30 il pistacchio) e **alberi ornamentali**, che è anche il tipo di riserva per tutti gli
   altri generi di alberi. Una scheda del tipo scritta a blocchi può valere per ora solo per alcuni generi (campo
-  `soloGeneri`): per gli altri resta "in preparazione" finché il blocco non è completo.
+  `soloGeneri`): per gli altri resta "in preparazione" finché il blocco non è completo (usato per gli alberi da frutto, tolto il 2026-11-30
+  quando il secondo blocco è stato scritto).
 
 Se WCVP non ha la forma di vita di un genere, si usa quella più frequente nella sua famiglia, dichiarandolo. Se manca
 anche quella, si usa una scheda universale "pianta in vaso o in giardino". **Nessuna pianta resta senza scheda.**
