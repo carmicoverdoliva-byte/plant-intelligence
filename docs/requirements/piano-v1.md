@@ -391,6 +391,17 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     - Tossicità: fico "Tossica (una fonte)" per gli animali; gelso non tossico per gli animali (due fonti); noce nero
       tossico per cani e cavalli (due fonti), noce comune non verificato con l'avviso; gli altri non verificati. Per le
       persone tutti "non verificata" (piante commestibili, decisione dell'utente), con l'avviso su lattice e frutti acerbi.
+  - **Blocco alberi ornamentali (clima temperato), scritto il 2026-11-30 (tabella della tossicità approvata lo stesso giorno):**
+    - Scheda del tipo **alberi ornamentali**, che è anche il tipo di riserva per gli altri alberi (circa 390 generi):
+      scelta del posto e dello spazio, messa a dimora (profondità del colletto, buca, tutore), acqua nei primi anni,
+      pacciamatura, potatura leggera e niente capitozzatura; eccezioni per acero, magnolia, ciliegi da fiore,
+      lagerstroemia, tiglio, betulla, albero di Giuda, albizia, melia e ginkgo. Non diviso (consiglio in ULTIMA.md).
+    - Fonti A: RHS, Penn State Extension, Clemson HGIC, NC State Extension, Missouri Botanical Garden, ASPCA.
+    - Tossicità: melia tossica per gli animali (due fonti) e per le persone "Tossica (una fonte)"; ciliegi da fiore tossici
+      per gli animali (due fonti); albizia e acero rosso (cavalli) "Tossica (una fonte)"; lagerstroemia non tossica (due
+      fonti); ginkgo "Tossica (una fonte)" per le persone; gli altri non verificati.
+    - Decisioni dell'utente: tipo non diviso; Liquidambar, Styphnolobium, Ailanthus, Firmiana, Toona e Nyssa dai tropicali
+      agli alberi ornamentali (Jacaranda, Brachychiton ed Erythrina restano tropicali).
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

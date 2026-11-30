@@ -53,6 +53,8 @@ const GENERI = {
   Bougainvillea: "rampicanti", Jasminum: "rampicanti", Trachelospermum: "rampicanti", Gardenia: "arbusti", Lantana: "arbusti",
   // Dal 2026-11-27 (alberi divisi in 4 tipi): le altre correzioni a mano sono scritte nella "nota" di tipo-per-genere.json
   Euphorbia: "universale", Passiflora: "rampicanti", Smilax: "rampicanti", Capparis: "arbusti", Celtis: "alberi-ornamentali",
+  // 2026-11-30: alberi di clima temperato tolti dai tropicali (decisione dell'utente)
+  Liquidambar: "alberi-ornamentali", Styphnolobium: "alberi-ornamentali", Ailanthus: "alberi-ornamentali", Firmiana: "alberi-ornamentali", Toona: "alberi-ornamentali", Nyssa: "alberi-ornamentali",
 };
 // Specie con un tipo diverso da quello del loro genere
 const SPECIE = {

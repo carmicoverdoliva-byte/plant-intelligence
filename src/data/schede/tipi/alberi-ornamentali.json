@@ -1,0 +1,1215 @@
+{
+  "id": "tipo/alberi-ornamentali",
+  "livello": "tipo",
+  "nome": "alberi ornamentali",
+  "siApplicaA": "Alberi da giardino e da viale di clima temperato, a foglia caduca o sempreverdi, coltivati per i fiori, le foglie o l'ombra: per esempio aceri, magnolie, ciliegi da fiore, lagerstroemia, tigli, betulle, albero di Giuda, albizia, melia e ginkgo. Vale anche, con le stesse regole generali, per gli altri alberi che non hanno un tipo più preciso.",
+  "eccezioni": [
+    "Aceri e betulle perdono molta linfa se tagliati tra fine inverno e inizio estate: si potano a riposo, tra l'autunno e l'inizio dell'inverno (gli aceri anche a fine estate).",
+    "Le magnolie a foglia caduca si potano poco e solo tra metà estate e inizio autunno; i fiori precoci temono le gelate, quindi evita i punti dove ristagna l'aria fredda. Le magnolie sempreverdi (per esempio M. grandiflora) possono soffrire sotto circa −5 °C.",
+    "I ciliegi da fiore si potano tra aprile e luglio: le potature forti, soprattutto d'inverno, favoriscono le malattie del legno. Non sopportano il terreno bagnato e soffrono anche quello molto secco.",
+    "La lagerstroemia si pota tra fine inverno e inizio primavera, perché fiorisce sui rami nuovi; non va capitozzata (la cosiddetta \"strage della lagerstroemia\"). Togli i polloni alla base quando sono ancora teneri.",
+    "L'albero di Giuda non sopporta di essere spostato: piantalo giovane nel posto definitivo. Forma i boccioli in autunno, quindi si pota dopo la fioritura.",
+    "Le betulle vivono meglio nei climi freschi: nelle zone calde vivono meno a lungo.",
+    "Albizia e melia crescono in fretta ma hanno legno fragile, si seminano da sole e in alcune zone sono invasive; l'albizia vive in media una trentina d'anni e soffre di un appassimento grave (fusariosi).",
+    "Il ginkgo femmina fa semi dalla polpa che, maturi, hanno un odore sgradevole e sporcano: si scelgono alberi maschi innestati.",
+    "Il tiglio è sensibile agli afidi, che lasciano una melata appiccicosa e scura sotto la chioma; sopporta bene le potature forti ed è tra gli alberi che si possono tenere bassi con la potatura a testa: va cominciata da giovane e ripetuta ogni anno o ogni pochi anni, di solito da un professionista. È diversa dalla capitozzatura di un albero adulto."
+  ],
+  "riassunto": "Alberi molto diversi tra loro, ma con le stesse regole di base: scegli un albero che da adulto stia nello spazio che hai, piantalo alla giusta profondità tra autunno e inizio primavera e annaffialo con regolarità nei primi due-tre anni. Pacciamatura larga e non a contatto con il tronco, niente concime alla messa a dimora. Da adulti chiedono poca potatura: si tolgono rami secchi, malati o che si incrociano, mai più di un quinto della chioma in un anno, e non si capitozzano.",
+  "coseDaFare": [
+    "Prima di comprare controlla altezza e larghezza da adulto e scegli un albero che ci stia.",
+    "Pianta tra ottobre e aprile, con il colletto delle radici a livello del terreno.",
+    "Nei primi due anni annaffia a fondo ogni settimana quando non piove.",
+    "Stendi il pacciame in un cerchio largo, lasciando libero il tronco.",
+    "Pota poco: togli rami secchi, malati o che si incrociano; non capitozzare."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "La maggior parte degli alberi da giardino vuole un posto aperto e soleggiato; alcuni (aceri giapponesi, albero di Giuda americano, molte magnolie) reggono la mezz'ombra. Prima di piantare pensa anche all'ombra che l'albero farà da adulto, su casa, orto e vicini.",
+        "coseDaFare": [
+          "Scegli il posto guardando la grandezza da adulto: se lo spazio è poco, preferisci un albero piccolo, colonnare o ricadente.",
+          "Disegna una piantina in scala con la chioma da adulto: un albero in un angolo può fare ombra al giardino dei vicini.",
+          "All'acero giapponese dai un posto riparato dal vento e dal sole forte delle ore calde."
+        ],
+        "valori": [
+          {
+            "etichetta": "Sole",
+            "valore": "la maggior parte vuole sole pieno, almeno 6 ore di sole diretto",
+            "fonti": [
+              1,
+              13,
+              23,
+              24,
+              26,
+              27,
+              34,
+              36,
+              37
+            ]
+          },
+          {
+            "etichetta": "Mezz'ombra",
+            "valore": "acero giapponese (ombra luminosa), betulla, tiglio, albero di Giuda, alcune magnolie",
+            "fonti": [
+              14,
+              16,
+              19,
+              20,
+              21,
+              31
+            ]
+          },
+          {
+            "etichetta": "Piccoli alberi da giardino",
+            "valore": "da adulti possono arrivare a 6-8 m o più",
+            "fonti": [
+              6
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          6,
+          13,
+          14,
+          16,
+          19,
+          20,
+          21,
+          23,
+          24,
+          26,
+          27,
+          31,
+          34,
+          36,
+          37
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Il periodo critico sono i primi anni dopo la messa a dimora: le radici sono ancora corte e l'albero soffre la siccità anche in un'estate non troppo secca. In quel periodo si annaffia a fondo e con regolarità; gli alberi adulti in piena terra di solito non ne hanno bisogno, salvo nelle siccità lunghe. Anche troppa acqua fa male, soprattutto nei terreni che scolano poco.",
+        "coseDaFare": [
+          "Subito dopo la messa a dimora annaffia spesso: ogni giorno per una o due settimane, poi ogni 2-3 giorni fino a circa tre mesi, poi una volta a settimana.",
+          "Nei primi due anni, quando non piove, dai acqua abbondante ogni settimana su tutta la zona delle radici, non solo vicino al tronco.",
+          "Prima di annaffiare controlla il terreno a 15-25 cm di profondità: se è ancora umido, aspetta.",
+          "Stendi 5-10 cm di pacciame su un cerchio largo attorno all'albero, senza toccare il tronco, e tieni quel cerchio libero dall'erba.",
+          "Con siccità lunghe annaffia a fondo anche gli alberi adulti; se vedi foglie spente e opache il danno è già cominciato."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quanta acqua (primi anni)",
+            "valore": "30-50 litri per metro quadrato a settimana quando è secco, durante la stagione di crescita",
+            "fonti": [
+              1,
+              2
+            ]
+          },
+          {
+            "etichetta": "Per alberi giovani",
+            "valore": "circa 4-6 litri per ogni 2,5 cm di diametro del tronco, a ogni annaffiatura",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Per quanto tempo",
+            "valore": "almeno i primi due anni; circa un anno per ogni 2,5 cm di diametro del tronco",
+            "fonti": [
+              1,
+              2,
+              8
+            ]
+          },
+          {
+            "etichetta": "Pacciame",
+            "valore": "5-10 cm, su un cerchio largo, lasciando 10-15 cm liberi attorno al tronco; si rinnova ogni anno",
+            "fonti": [
+              1,
+              2,
+              9
+            ]
+          },
+          {
+            "etichetta": "Cerchio senza erba",
+            "valore": "almeno 0,9-1,2 m di diametro per i primi 3-5 anni",
+            "fonti": [
+              1,
+              2
+            ]
+          },
+          {
+            "etichetta": "Betulla",
+            "valore": "regolare il primo anno e nei periodi secchi per i primi tre anni",
+            "fonti": [
+              19
+            ]
+          },
+          {
+            "etichetta": "Reggono bene la siccità da adulti",
+            "valore": "acero campestre, lagerstroemia, albero di Giuda europeo, albizia, ginkgo",
+            "fonti": [
+              13,
+              26,
+              30,
+              32,
+              33,
+              36,
+              37
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          8,
+          9,
+          13,
+          19,
+          26,
+          30,
+          32,
+          33,
+          36,
+          37
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutti questi alberi reggono bene il freddo dei nostri inverni. I punti deboli sono i fiori e le foglie giovani che si aprono presto (magnolie, ciliegi da fiore, aceri), che le gelate tardive bruciano, e alcune specie che temono il caldo (la betulla) o il freddo forte (lagerstroemia, magnolie sempreverdi, melia).",
+        "coseDaFare": [
+          "Evita i punti bassi dove ristagna l'aria fredda, soprattutto per magnolie e ciliegi a fioritura precoce.",
+          "Nelle zone calde preferisci altri alberi alla betulla.",
+          "Agli aceri dai un posto riparato dal vento forte."
+        ],
+        "valori": [
+          {
+            "etichetta": "Molto rustici (zone USDA 2-4)",
+            "valore": "betulla, tiglio, ginkgo: minime fino a circa −34 °C e oltre",
+            "fonti": [
+              20,
+              21,
+              22,
+              36
+            ]
+          },
+          {
+            "etichetta": "Rustici (zone USDA 5-6)",
+            "valore": "aceri, ciliegi da fiore, albero di Giuda, albizia: minime fino a circa −23/−29 °C",
+            "fonti": [
+              13,
+              14,
+              24,
+              30,
+              31,
+              32,
+              33
+            ]
+          },
+          {
+            "etichetta": "Lagerstroemia (zone USDA 6-9)",
+            "valore": "nelle zone più fredde i rami possono gelare",
+            "fonti": [
+              26
+            ]
+          },
+          {
+            "etichetta": "Melia (zone USDA 7a-10b)",
+            "valore": "minime fino a circa −18 °C",
+            "fonti": [
+              34
+            ]
+          },
+          {
+            "etichetta": "Magnolie sempreverdi",
+            "valore": "possono non sopravvivere sotto circa −5 °C; le caducifoglie sono rustiche, ma i boccioli gelano",
+            "fonti": [
+              16
+            ]
+          },
+          {
+            "etichetta": "Betulla",
+            "valore": "vive poco nei climi caldi (oltre la zona USDA 7)",
+            "fonti": [
+              20
+            ]
+          }
+        ],
+        "fonti": [
+          12,
+          13,
+          14,
+          16,
+          20,
+          21,
+          22,
+          24,
+          26,
+          30,
+          31,
+          32,
+          33,
+          34,
+          36
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "La maggior parte vuole un terreno che scoli bene, mai fradicio. Molti si adattano a terreni diversi; magnolie e aceri preferiscono un terreno da neutro a leggermente acido, il tiglio tollera il calcare, il ginkgo quasi tutto. La cosa più importante è la profondità di impianto: un albero piantato troppo profondo deperisce e può morire.",
+        "coseDaFare": [
+          "Scava una buca larga almeno tre volte la zolla e non più profonda della zolla.",
+          "Metti l'albero con il colletto (il punto dove il tronco si allarga nelle radici) a livello del terreno; se è coperto di terriccio, toglilo.",
+          "Rompi con la forca le pareti della buca se sono compatte e controlla che le radici non girino attorno alla zolla.",
+          "Riempi la buca con la stessa terra, senza lasciare vuoti d'aria.",
+          "Lega l'albero a un tutore solo se è grande o pesante in alto; controlla le legature in primavera e in autunno e togli il tutore dopo circa due anni."
+        ],
+        "valori": [
+          {
+            "etichetta": "Buca",
+            "valore": "larga almeno tre volte la zolla, profonda quanto la zolla",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Tutore",
+            "valore": "solo per alberi grandi o pesanti; si toglie dopo circa 2 anni",
+            "fonti": [
+              1,
+              2
+            ]
+          },
+          {
+            "etichetta": "pH",
+            "valore": "magnolie e aceri da neutro a leggermente acido (alcune magnolie tollerano il calcare); tiglio anche calcareo; ginkgo, lagerstroemia, albizia quasi tutti i terreni",
+            "fonti": [
+              12,
+              16,
+              21,
+              26,
+              32,
+              36
+            ]
+          },
+          {
+            "etichetta": "Non sopportano il terreno bagnato",
+            "valore": "ciliegi da fiore, albero di Giuda, tiglio, ginkgo",
+            "fonti": [
+              21,
+              23,
+              24,
+              30,
+              31,
+              36
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          10,
+          12,
+          16,
+          21,
+          23,
+          24,
+          26,
+          30,
+          31,
+          32,
+          36
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "Alla messa a dimora non serve concime. Gli alberi in piena terra di solito non ne hanno bisogno; solo su terreni poveri si dà un concime equilibrato in primavera, a partire dall'anno dopo l'impianto. Gli alberi in vaso invece vanno concimati.",
+        "coseDaFare": [
+          "Non mettere concime nella buca quando pianti.",
+          "Su terreni poveri, dall'anno dopo spargi in primavera un concime equilibrato sulla zona delle radici.",
+          "Se usi funghi per le radici (micorrize), non aggiungere concime insieme."
+        ],
+        "valori": [
+          {
+            "etichetta": "Su terreni poveri",
+            "valore": "concime equilibrato in primavera, circa 70 g per metro quadrato, dall'anno dopo l'impianto",
+            "fonti": [
+              1
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Per gli alberi la cosa che conta è la messa a dimora. Si pianta tra ottobre e aprile, quando il terreno non è gelato né fradicio; gli alberi a radice nuda si trovano solo d'inverno e vanno piantati subito. Quelli in vaso si possono piantare tutto l'anno, ma in autunno e inverno chiedono meno acqua.",
+        "coseDaFare": [
+          "Pianta tra ottobre e aprile, con il terreno non gelato e non fradicio.",
+          "Gli alberi a radice nuda piantali appena arrivano; se non puoi, interrali provvisoriamente.",
+          "Proteggi il tronco dei giovani alberi da topi, conigli e caprioli."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando piantare",
+            "valore": "da ottobre ad aprile; in vaso tutto l'anno, evitando il caldo",
+            "fonti": [
+              1,
+              2
+            ]
+          },
+          {
+            "etichetta": "Non amano essere spostati",
+            "valore": "albero di Giuda: va piantato giovane nel posto definitivo",
+            "fonti": [
+              30,
+              31
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          30,
+          31
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Nei primi anni una potatura di formazione leggera crea un tronco libero e una chioma equilibrata. Da adulti gli alberi ornamentali chiedono poca potatura: si tolgono i rami secchi, malati, rotti o che si incrociano, mai più di un quinto della chioma in un anno. Le potature forti fanno nascere molti rami dritti e vigorosi; la capitozzatura (tagliare tutti i rami a una certa altezza) rovina l'albero e spesso lo fa morire.",
+        "coseDaFare": [
+          "Potatura di formazione (primi 4-5 anni): non tagliare la cima principale; ogni anno togli i rami bassi a poco a poco, fino all'altezza di tronco libero che vuoi.",
+          "Ogni tanto controlla l'albero e togli i rami secchi, malati, rotti, quelli che si incrociano e i polloni alla base.",
+          "Non togliere più di un quinto della chioma in un anno.",
+          "Taglia appena fuori dal collare del ramo (il rigonfiamento alla base), senza lasciare monconi e senza tagliare a filo del tronco.",
+          "I rami grossi toglili in tre tagli: uno sotto, uno sopra un po' più in là, poi il taglio finale al collare.",
+          "Non coprire i tagli con il mastice: di solito non serve (sui ciliegi, secondo la RHS, può aiutare contro il piombo).",
+          "Gli alberi a foglia caduca si potano di solito d'inverno, a riposo; gli alberi che fioriscono in primavera dopo la fioritura.",
+          "Se l'albero è troppo grande, non capitozzarlo: fai alleggerire o abbassare la chioma da un arboricoltore professionista.",
+          "Per rami più grossi di un polso o lavori in altezza chiama un professionista."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quanto potare",
+            "valore": "mai più di un quinto della chioma in un anno",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Potatura di formazione",
+            "valore": "dal primo anno per circa 4-5 anni; tronco libero di 1-2 m",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Quando potare (regola generale)",
+            "valore": "caducifoglie d'inverno a riposo; alberi che fioriscono in primavera dopo la fioritura; sempreverdi in primavera",
+            "fonti": [
+              3,
+              4,
+              11
+            ]
+          },
+          {
+            "etichetta": "Aceri e betulle",
+            "valore": "a riposo, tra autunno e inizio inverno (aceri anche da agosto a ottobre); da gennaio a luglio perdono linfa",
+            "fonti": [
+              3,
+              12,
+              19,
+              20
+            ]
+          },
+          {
+            "etichetta": "Magnolie",
+            "valore": "poca potatura, tra metà estate e inizio autunno",
+            "fonti": [
+              3,
+              7,
+              16
+            ]
+          },
+          {
+            "etichetta": "Ciliegi da fiore",
+            "valore": "da aprile a luglio; niente tagli di rami grossi in autunno e inverno (rischio di piombo e cancro batterico)",
+            "fonti": [
+              3,
+              4,
+              7,
+              23
+            ]
+          },
+          {
+            "etichetta": "Lagerstroemia",
+            "valore": "fine inverno o inizio primavera, solo diradamento; niente capitozzatura",
+            "fonti": [
+              26,
+              27,
+              28
+            ]
+          },
+          {
+            "etichetta": "Albero di Giuda",
+            "valore": "dopo la fioritura: i boccioli si formano in autunno",
+            "fonti": [
+              11
+            ]
+          }
+        ],
+        "fonti": [
+          3,
+          4,
+          5,
+          7,
+          11,
+          12,
+          16,
+          19,
+          20,
+          23,
+          26,
+          27,
+          28
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "Molti problemi degli alberi da giardino vengono dall'impianto: albero piantato troppo profondo, pacciame ammucchiato contro il tronco, poca acqua nei primi anni. Tra i parassiti i più comuni sono afidi e cocciniglie; tra le malattie oidio, macchie sulle foglie, cancri del legno e verticillium. Alcuni alberi hanno problemi tipici: la melata degli afidi sotto i tigli, l'appassimento dell'albizia, un insetto che scava nel legno e può uccidere la betulla bianca.",
+        "coseDaFare": [
+          "Controlla che il colletto del tronco sia visibile: se è coperto di terra o pacciame, scoprilo.",
+          "Disinfetta gli attrezzi quando tagli rami malati.",
+          "Togli presto i rami secchi o malati.",
+          "Non ferire tronco e radici con tosaerba e decespugliatore: tieni un cerchio libero da erba."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          2,
+          3,
+          9,
+          10,
+          12,
+          13,
+          16,
+          19,
+          20,
+          21,
+          22,
+          24,
+          26,
+          27,
+          32,
+          33
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Albero piantato troppo profondo o pacciame contro il tronco",
+          "tipo": "cura",
+          "frequenza": "frequente",
+          "segni": [
+            "tronco che entra dritto nel terreno, senza allargarsi alla base",
+            "rami che seccano, corteccia che marcisce alla base",
+            "radici che girano attorno al tronco e lo strozzano"
+          ],
+          "prevenzione": [
+            "pianta con il colletto a livello del terreno",
+            "scopri il colletto se è coperto",
+            "pacciame sottile e lontano dal tronco"
+          ],
+          "fonti": [
+            2,
+            9,
+            10
+          ]
+        },
+        {
+          "nome": "Siccità nei primi anni",
+          "tipo": "cura",
+          "frequenza": "frequente",
+          "segni": [
+            "foglie spente e opache",
+            "foglie che ingialliscono e cadono presto in estate"
+          ],
+          "prevenzione": [
+            "annaffiature regolari e abbondanti nei primi due-tre anni",
+            "pacciame sulla zona delle radici"
+          ],
+          "fonti": [
+            1,
+            2,
+            19
+          ]
+        },
+        {
+          "nome": "Afidi e cocciniglie",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "melata appiccicosa e fumaggine nera su foglie e sotto la chioma (tiglio, lagerstroemia)",
+            "scudetti o insetti sui rametti"
+          ],
+          "prevenzione": [
+            "non indicata dalle fonti"
+          ],
+          "fonti": [
+            13,
+            17,
+            20,
+            21,
+            22,
+            24,
+            26,
+            27
+          ]
+        },
+        {
+          "nome": "Oidio (mal bianco)",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "patina bianca e polverosa sulle foglie"
+          ],
+          "prevenzione": [
+            "posto soleggiato e arieggiato",
+            "varietà resistenti (lagerstroemia)",
+            "acqua nei periodi secchi per gli aceri"
+          ],
+          "fonti": [
+            12,
+            13,
+            19,
+            26,
+            27
+          ]
+        },
+        {
+          "nome": "Verticillium",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "rami o parti della chioma che appassiscono e seccano all'improvviso"
+          ],
+          "prevenzione": [
+            "evita di stressare l'albero, per esempio con la siccità"
+          ],
+          "fonti": [
+            12,
+            13,
+            19,
+            21,
+            22,
+            30,
+            31
+          ]
+        },
+        {
+          "nome": "Cancri e malattie del legno",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "zone di corteccia infossate o screpolate",
+            "rametti che seccano"
+          ],
+          "prevenzione": [
+            "pota nella stagione giusta (ciliegi da aprile a luglio)",
+            "niente monconi"
+          ],
+          "fonti": [
+            3,
+            7,
+            13,
+            23,
+            24,
+            30,
+            31
+          ]
+        },
+        {
+          "nome": "Appassimento dell'albizia (fusariosi)",
+          "tipo": "malattia",
+          "frequenza": "frequente",
+          "segni": [
+            "foglie che appassiscono e ingialliscono",
+            "rami che seccano fino alla morte dell'albero"
+          ],
+          "prevenzione": [
+            "non piantare l'albizia dove la malattia è già presente"
+          ],
+          "fonti": [
+            32,
+            33
+          ]
+        },
+        {
+          "nome": "Marciume delle radici (Phytophthora) e chiodini",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "chioma che dirada e rami che seccano",
+            "radici marce nei terreni bagnati"
+          ],
+          "prevenzione": [
+            "terreno che scoli bene",
+            "niente ristagni d'acqua"
+          ],
+          "fonti": [
+            12,
+            16,
+            19
+          ]
+        },
+        {
+          "nome": "Bruciature delle foglie dell'acero",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "margini delle foglie secchi e marroni"
+          ],
+          "prevenzione": [
+            "posto riparato dal vento e dal sole forte",
+            "acqua nei periodi secchi"
+          ],
+          "fonti": [
+            12,
+            14
+          ]
+        },
+        {
+          "nome": "Gelate sui fiori e sulle foglie giovani",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "boccioli e fiori anneriti (magnolia)",
+            "foglie giovani bruciate (acero)"
+          ],
+          "prevenzione": [
+            "evita i punti freddi",
+            "scegli varietà a fioritura più tardiva"
+          ],
+          "fonti": [
+            12,
+            14,
+            16,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "Capitozzare un albero lo rende più sicuro e più forte.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "Tagliare tutti i rami a una stessa altezza fa nascere molti rami dritti e vigorosi, spesso più cime al posto di una, e spesso fa morire l'albero. Per ridurre un albero si accorciano i rami fino a un ramo laterale abbastanza grosso, o si dirada la chioma.",
+      "inPratica": "Scegli un albero adatto allo spazio; se è troppo grande, fai ridurre la chioma da un arboricoltore.",
+      "fonti": [
+        3,
+        7,
+        11,
+        28
+      ]
+    },
+    {
+      "mito": "I tagli di potatura vanno coperti con il mastice.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "Di solito il mastice e le vernici non impediscono la carie del legno: l'albero chiude la ferita da solo se il taglio è fatto bene, appena fuori dal collare del ramo. Fanno eccezione susini e ciliegi, dove secondo la RHS può aiutare a tenere lontane le spore del piombo.",
+      "inPratica": "Taglia pulito al collare e lascia la ferita scoperta; sui ciliegi pota tra aprile e luglio.",
+      "fonti": [
+        3,
+        7,
+        11
+      ]
+    },
+    {
+      "mito": "Più pacciame metti attorno al tronco, meglio è.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "Il pacciame ammucchiato a vulcano contro il tronco tiene la corteccia bagnata, favorisce marciumi e insetti e fa crescere radici che strozzano il tronco. Serve uno strato sottile e largo, lontano dal tronco.",
+      "inPratica": "5-10 cm di pacciame su un cerchio largo, lasciando libero il colletto.",
+      "fonti": [
+        1,
+        2,
+        9,
+        10
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Dipende dall'albero. Per la maggior parte degli alberi di questo tipo non abbiamo dati verificati: per prudenza tieni bambini e animali lontani da foglie, semi e frutti. Sono tossici per gli animali la melia e i ciliegi da fiore (due fonti); l'albizia e l'acero rosso (per i cavalli) secondo una fonte sola. La lagerstroemia non è tossica per gli animali (due fonti). Per le persone una fonte sola (NC State) segnala come velenosi i frutti della melia e la polpa dei semi del ginkgo.",
+    "fonti": [
+      15,
+      18,
+      24,
+      25,
+      26,
+      29,
+      32,
+      34,
+      35,
+      36
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Melia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La melia è tossica per cani, gatti e cavalli (due fonti): i frutti maturi sono la parte più pericolosa, ma lo sono anche corteccia, foglie e fiori. Può dare vomito, diarrea, salivazione, debolezza e convulsioni. Per le persone una fonte sola (NC State) la segnala come velenosa, soprattutto i frutti e solo se se ne mangiano molti, e la indica come un pericolo per i bambini; non è ancora confermato da una seconda fonte. Raccogli i frutti caduti.",
+        "fonti": [
+          34,
+          35
+        ]
+      },
+      {
+        "taxa": [
+          "Prunus serrulata",
+          "Prunus yedoensis",
+          "Prunus subhirtella",
+          "Prunus sargentii",
+          "Prunus incisa",
+          "Prunus campanulata",
+          "Prunus speciosa",
+          "Prunus jamasakura"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "I ciliegi da fiore sono tossici per cani, gatti e cavalli (due fonti): foglie, rametti e semi contengono sostanze che liberano cianuro, soprattutto quando le foglie appassiscono. I segni sono mucose rosso mattone, pupille dilatate, fatica a respirare e shock. Raccogli i rami potati. Per le persone non abbiamo dati verificati: per prudenza non far mangiare ai bambini semi e foglie.",
+        "fonti": [
+          24,
+          25
+        ]
+      },
+      {
+        "taxa": [
+          "Albizia"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State) avverte che i semi dell'albizia contengono una sostanza che colpisce il sistema nervoso e può avvelenare cani e bestiame; non è ancora confermato da una seconda fonte. Raccogli i baccelli caduti. Per le persone non abbiamo dati verificati: per prudenza tienili lontani dai bambini.",
+        "fonti": [
+          32
+        ]
+      },
+      {
+        "taxa": [
+          "Acer rubrum"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (ASPCA) indica l'acero rosso come tossico per i cavalli, soprattutto le foglie appassite, che danneggiano il sangue; non è ancora confermato da una seconda fonte. Per cani e gatti la stessa fonte lo dà come non tossico. Non lasciare foglie cadute o rami potati dove pascolano i cavalli. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          15
+        ]
+      },
+      {
+        "taxa": [
+          "Acer"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per gli aceri non abbiamo dati verificati sulla tossicità. Una fonte (ASPCA) dice che le foglie appassite dell'acero rosso sono tossiche per i cavalli: per prudenza non lasciare foglie e rami di acero dove pascolano i cavalli e tienili lontani da bambini e animali.",
+        "fonti": [
+          15
+        ]
+      },
+      {
+        "taxa": [
+          "Lagerstroemia"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La lagerstroemia non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati: per prudenza non far mangiare ai bambini foglie e semi.",
+        "fonti": [
+          26,
+          29
+        ]
+      },
+      {
+        "taxa": [
+          "Ginkgo"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Per le persone una fonte sola (NC State) avverte che la polpa dei semi del ginkgo irrita la pelle e, se mangiata, irrita bocca e gola e dà mal di pancia, nausea e diarrea; la gravità è bassa e serve mangiarne molta. Non è ancora confermato da una seconda fonte. Usa i guanti se raccogli i semi e scegli alberi maschi. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Magnolia"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per la magnolia non abbiamo dati verificati: una fonte sola (ASPCA) dice che la magnolia stellata non è tossica per cani, gatti e cavalli, ma ne servono due per dirlo. Per prudenza tienila lontana da bambini e animali.",
+        "fonti": [
+          18
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow trees",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/trees/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Planting, Ongoing Care (watering, feeding, weeding, mulching), Pruning and Training, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "Trees and shrubs: planting guide",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "When to plant, Guide to planting, Aftercare, Problems"
+    },
+    {
+      "id": 3,
+      "titolo": "How to prune a tree",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/trees/pruning-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Ten steps, FAQ (when to prune, wound paint, large trees)"
+    },
+    {
+      "id": 4,
+      "titolo": "Trees: formative pruning",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/trees/formative-pruning",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "When, How (central leader, branched-head standard), Problems"
+    },
+    {
+      "id": 5,
+      "titolo": "Pollarding",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/trees/pollarding",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Quick facts, When, How, Problems"
+    },
+    {
+      "id": 6,
+      "titolo": "Trees for smaller gardens",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/trees/smaller-gardens",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Practical considerations"
+    },
+    {
+      "id": 7,
+      "titolo": "Trees: reducing size safely",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?PID=276",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Timing, Methods, Professional help, Problems"
+    },
+    {
+      "id": 8,
+      "titolo": "Meeting the watering needs of a newly planted tree",
+      "sito": "Penn State Extension",
+      "url": "https://extension.psu.edu/meeting-the-watering-needs-of-a-newly-planted-tree",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "How much water, When to water, Root establishment"
+    },
+    {
+      "id": 9,
+      "titolo": "Mulching landscape trees",
+      "sito": "Penn State Extension",
+      "url": "https://extension.psu.edu/mulching-landscape-trees",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Proper mulching method, Keeping mulch off the trunk, Volcano mulching"
+    },
+    {
+      "id": 10,
+      "titolo": "Visible trunk flares are critical to tree health",
+      "sito": "Penn State Extension",
+      "url": "https://extension.psu.edu/are-my-trees-buried-too-deep",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Consequences of planting too deep, How to identify and correct it"
+    },
+    {
+      "id": 11,
+      "titolo": "Pruning trees (HGIC 1003)",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/pruning-trees/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pruning time, Making the cut, Removing large branches, Heading back or thinning"
+    },
+    {
+      "id": 12,
+      "titolo": "How to grow larger acers",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/acer/larger/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Where to plant, Ongoing care, Pruning and training, Problems"
+    },
+    {
+      "id": 13,
+      "titolo": "Acer campestre",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 14,
+      "titolo": "Acer palmatum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/acer-palmatum/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 15,
+      "titolo": "Red Maple",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/red-maple",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 16,
+      "titolo": "How to grow magnolias",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Quick facts, Where to plant, Ongoing care, Pruning and training, Problems"
+    },
+    {
+      "id": 17,
+      "titolo": "Magnolia grandiflora",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/magnolia-grandiflora/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 18,
+      "titolo": "Magnolia Bush",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/magnolia-bush",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 19,
+      "titolo": "How to grow birch",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/birch/how-to-grow-birch",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Where to plant, Ongoing care, Pruning and training, Problems"
+    },
+    {
+      "id": 20,
+      "titolo": "Betula pendula",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/betula-pendula/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 21,
+      "titolo": "Tilia cordata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tilia-cordata/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 22,
+      "titolo": "Tilia tomentosa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tilia-tomentosa/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 23,
+      "titolo": "Large prunus (ornamental cherry)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/prunus/large-prunus-ornamental-cherry",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Preferences, Dislikes"
+    },
+    {
+      "id": 24,
+      "titolo": "Prunus serrulata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-serrulata/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Problems"
+    },
+    {
+      "id": 25,
+      "titolo": "Cherry",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cherry",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 26,
+      "titolo": "Lagerstroemia indica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lagerstroemia-indica/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Tags"
+    },
+    {
+      "id": 27,
+      "titolo": "Crape myrtle (HGIC 1001)",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/crape-myrtle/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Landscape use, Problems"
+    },
+    {
+      "id": 28,
+      "titolo": "Crape myrtle pruning (HGIC 1009)",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/crape-myrtle-pruning/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Excessive pruning, Flowering, Suckers"
+    },
+    {
+      "id": 29,
+      "titolo": "Crape Myrtle",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/crape-myrtle",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 30,
+      "titolo": "Cercis siliquastrum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cercis-siliquastrum/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 31,
+      "titolo": "Cercis canadensis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cercis-canadensis/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 32,
+      "titolo": "Albizia julibrissin",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/albizia-julibrissin/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Problems"
+    },
+    {
+      "id": 33,
+      "titolo": "Albizia julibrissin",
+      "sito": "Missouri Botanical Garden Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280416",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Culture, Noteworthy Characteristics, Problems"
+    },
+    {
+      "id": 34,
+      "titolo": "Melia azedarach",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/melia-azedarach/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 35,
+      "titolo": "Chinaberry Tree",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/chinaberry-tree",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 36,
+      "titolo": "Ginkgo biloba",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 37,
+      "titolo": "Ginkgo biloba",
+      "sito": "Missouri Botanical Garden Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280988",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Culture, Noteworthy Characteristics, Problems"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-11-30",
+    "verificaIndipendente": "2026-11-30",
+    "tabellaTossicita": "2026-11-30"
+  },
+  "versione": 1,
+  "aggiornata": "2026-11-30"
+}

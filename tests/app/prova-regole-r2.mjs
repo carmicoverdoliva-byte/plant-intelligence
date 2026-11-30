@@ -506,6 +506,20 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   ok(["Punica granatum", "Diospyros kaki", "Acca sellowiana", "Ziziphus jujuba", "Castanea sativa", "Pistacia vera"].every((s) => { const x = w(s, ""); return x.persone === "non verificata" && x.animali === "non verificata"; }), "Melograno, kaki, feijoa, giuggiolo, castagno e pistacchio: non verificati (nessun 'varia' generico)");
 }
 
+// Alberi ornamentali (2026-11-30): tipo di riserva per gli alberi di clima temperato
+{
+  const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
+  ok([["Acer campestre","Sapindaceae"],["Magnolia grandiflora","Magnoliaceae"],["Prunus serrulata","Rosaceae"],["Lagerstroemia indica","Lythraceae"],["Tilia cordata","Malvaceae"],["Betula pendula","Betulaceae"],["Cercis siliquastrum","Fabaceae"],["Albizia julibrissin","Fabaceae"],["Melia azedarach","Meliaceae"],["Ginkgo biloba","Ginkgoaceae"],["Quercus robur","Fagaceae"]].every(([s, f]) => sc(s, f) === "tipo/alberi-ornamentali"), "Alberi ornamentali: le dieci piante delle eccezioni e una quercia hanno la scheda verificata");
+  ok(["Liquidambar styraciflua", "Styphnolobium japonicum", "Ailanthus altissima", "Firmiana simplex", "Toona sinensis", "Nyssa sylvatica"].every((x) => tipoDi(x) === "alberi-ornamentali") && ["Jacaranda mimosifolia", "Brachychiton populneus", "Erythrina crista-galli"].every((x) => tipoDi(x) === "alberi-arbusti-tropicali"), "Alberi temperati tolti dai tropicali (2026-11-30); jacaranda, brachichiton ed eritrina restano tropicali");
+  ok(sc("Prunus persica", "Rosaceae") === "tipo/alberi-frutto" && sc("Pinus pinea", "Pinaceae") !== "tipo/alberi-ornamentali", "Alberi ornamentali: pesco e pino restano nei loro tipi");
+  const or = t("alberi-ornamentali");
+  const w = (sp, fam) => tossicitaPerPianta(or, sp, sp.split(" ")[0], fam);
+  ok(w("Melia azedarach", "Meliaceae").animali === "tossica" && w("Melia azedarach", "Meliaceae").persone === "tossica (una fonte)", "Melia: tossica per gli animali (due fonti), per le persone una fonte");
+  ok(w("Prunus serrulata", "Rosaceae").animali === "tossica" && w("Lagerstroemia indica", "Lythraceae").animali === "non tossica", "Ciliegi da fiore tossici per gli animali; lagerstroemia non tossica (due fonti)");
+  ok(w("Acer rubrum", "Sapindaceae").animali === "tossica (una fonte)" && w("Acer palmatum", "Sapindaceae").animali === "non verificata", "Acero rosso: una fonte per i cavalli; gli altri aceri non verificati");
+  ok(w("Ginkgo biloba", "Ginkgoaceae").persone === "tossica (una fonte)" && w("Quercus robur", "Fagaceae").animali === "non verificata", "Ginkgo: una fonte per le persone; gli alberi senza caso restano non verificati");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");
