@@ -816,6 +816,24 @@
         "fonti": [
           6
         ]
+      },
+      {
+        "taxa": [
+          "Pistacia"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per il lentisco non abbiamo dati verificati sulla tossicità: per prudenza tienilo lontano da bambini e animali.",
+        "fonti": []
+      },
+      {
+        "taxa": [
+          "Phillyrea"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per la fillirea non abbiamo dati verificati sulla tossicità: per prudenza tienila lontana da bambini e animali.",
+        "fonti": []
       }
     ]
   },
