@@ -1,7 +1,7 @@
 {
   "versione": 2,
   "creato": "2026-11-18",
-  "stato": "APPROVATO dall'utente il 2026-11-18 (con le aggiunte richieste); nomi controllati con GBIF il 2026-11-18; 2026-11-27: aggiunte 54 specie approvate dall'utente (nomi accettati da GBIF)",
+  "stato": "APPROVATO dall'utente il 2026-11-18 (con le aggiunte richieste); nomi controllati con GBIF il 2026-11-18; 2026-11-27: aggiunte 54 specie approvate dall'utente (nomi accettati da GBIF); 2026-11-30: aggiunto l'alloro (Laurus nobilis, nome accettato da GBIF), richiesta dell'utente",
   "scopo": "Ordine di scrittura delle schede per casa, balcone e orto (D13). Le piante all'aperto si aggiungeranno dai conteggi GBIF (docs/api-documentation/banche-dati-cura.md).",
   "criteri": [
     "piante d'appartamento più vendute e trattate dai siti istituzionali (RHS, servizi universitari), più le piante della prova D11",
@@ -785,6 +785,18 @@
       "rilascio": 2,
       "gbif": {
         "chiave": 5415040,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Laurus nobilis",
+      "nomeComune": "Alloro",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 3034015,
         "stato": "ACCEPTED",
         "rango": "SPECIES"
       }

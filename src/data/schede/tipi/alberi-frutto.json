@@ -1,0 +1,1247 @@
+{
+  "id": "tipo/alberi-frutto",
+  "livello": "tipo",
+  "nome": "alberi da frutto",
+  "siApplicaA": "Alberi da frutto a nocciolo e a pomo: pesco, nettarina, albicocco, susino, ciliegio, melo, pero, cotogno, nespolo comune e nespolo del Giappone, in piena terra o in vaso. Fico, kaki, melograno e gli altri alberi da frutto avranno la loro parte in un secondo blocco.",
+  "soloGeneri": [
+    "Prunus",
+    "Malus",
+    "Pyrus",
+    "Cydonia",
+    "Mespilus",
+    "Eriobotrya"
+  ],
+  "eccezioni": [
+    "Pesco, nettarina, albicocco, susino e ciliegio (drupacee) non si potano in autunno e in inverno: si potano in primavera o d'estate, per evitare il piombo e il cancro batterico.",
+    "Pesco e albicocco fioriscono molto presto: i fiori temono il gelo e trovano pochi insetti, quindi può servire impollinarli a mano con un pennello morbido.",
+    "Il cotogno fa i frutti in punta ai rami dell'anno prima, il nespolo comune in punta ai rametti laterali: non accorciare quelle punte. Le mele cotogne non si mangiano crude; le nespole si raccolgono a fine autunno e si lasciano ammezzire 2-3 settimane prima di mangiarle.",
+    "Il nespolo del Giappone è sempreverde e fiorisce tra autunno e inverno: l'albero regge circa −12 °C, ma fiori e frutti si perdono già sotto circa −2 °C."
+  ],
+  "riassunto": "Alberi da sole, in un posto riparato e non soggetto a gelate tardive, che rovinano i fiori. Vogliono un terreno fertile che scoli bene e acqua soprattutto da giovani e mentre i frutti si ingrossano. Le pomacee (melo, pero, cotogno, nespolo) si potano d'inverno; le drupacee (pesco, albicocco, susino, ciliegio) solo in primavera o d'estate. Diradare i frutti dà frutti più grandi e sani.",
+  "coseDaFare": [
+    "Mettili al sole pieno, lontano dai punti dove ristagna l'aria fredda.",
+    "Pota melo, pero, cotogno e nespolo d'inverno; pesco, albicocco, susino e ciliegio in primavera o d'estate, con il tempo asciutto.",
+    "Se il tuo melo o pero non è autofertile, pianta vicino un'altra varietà che fiorisce nello stesso periodo.",
+    "A inizio estate, dopo la cascola naturale, togli i frutti in più.",
+    "Raccogli e butta subito i frutti marci o caduti."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Sono alberi da sole pieno: con poco sole fanno pochi frutti e meno dolci. Il posto ideale è soleggiato e riparato dal vento, che disturba gli insetti impollinatori. Il melo regge anche un po' di mezz'ombra.",
+        "coseDaFare": [
+          "Scegli il posto più soleggiato: almeno 6 ore di sole diretto.",
+          "Riparali dal vento forte, per aiutare gli insetti che impollinano i fiori.",
+          "Pesco e albicocco danno il meglio davanti a un muro esposto a sud o a sud-ovest."
+        ],
+        "valori": [
+          {
+            "etichetta": "Sole",
+            "valore": "pieno, almeno 6 ore di sole diretto",
+            "fonti": [
+              12,
+              30,
+              32,
+              33,
+              34,
+              35
+            ]
+          },
+          {
+            "etichetta": "Melo",
+            "valore": "sole pieno o mezz'ombra",
+            "fonti": [
+              31
+            ]
+          }
+        ],
+        "fonti": [
+          5,
+          6,
+          12,
+          13,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Gli alberi appena piantati vanno annaffiati quando è secco per i primi due anni circa. Gli alberi adulti in piena terra di solito non ne hanno bisogno, salvo nei lunghi periodi secchi mentre i frutti si ingrossano. In vaso l'acqua deve essere costante. Troppa acqua o piogge forti quando i frutti maturano li fanno spaccare; in vaso, se il terriccio si secca d'estate, i frutti cadono.",
+        "coseDaFare": [
+          "Nei primi due anni dopo la piantagione annaffia quando non piove.",
+          "Sugli alberi adulti annaffia a fondo solo nei lunghi periodi secchi, soprattutto mentre i frutti crescono.",
+          "In vaso tieni il terriccio sempre leggermente umido, mai fradicio: aspetta che la superficie si asciughi.",
+          "Annaffia la mattina presto o la sera, vicino alla base, se puoi con acqua piovana.",
+          "Non bagnare troppo quando i frutti maturano: ciliegie e pesche si spaccano.",
+          "Stendi uno strato di pacciame di almeno 5 cm a fine inverno o in primavera, lasciando libero il tronco."
+        ],
+        "valori": [
+          {
+            "etichetta": "Alberi giovani",
+            "valore": "acqua nei periodi secchi per i primi due anni circa",
+            "fonti": [
+              1,
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "etichetta": "Pacciame",
+            "valore": "almeno 5 cm, tra fine inverno e primavera (o da novembre a febbraio)",
+            "fonti": [
+              1,
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Gli alberi reggono bene il freddo d'inverno; il punto debole sono i fiori, che le gelate tardive rovinano. Pesco, albicocco, susino e pero fioriscono presto e rischiano di più; l'albicocco è il più delicato. Il nespolo del Giappone teme il freddo più degli altri.",
+        "coseDaFare": [
+          "Evita i punti bassi dove si ferma l'aria fredda.",
+          "Se è prevista una gelata durante la fioritura, copri gli alberi piccoli di notte con tessuto non tessuto o un vecchio lenzuolo, senza toccare i fiori, e scoprili di giorno per gli insetti.",
+          "Gli alberi in vaso in fiore si possono spostare al riparo nelle notti di gelo.",
+          "Nelle zone fredde scegli varietà a fioritura tardiva."
+        ],
+        "valori": [
+          {
+            "etichetta": "Melo, susino (zone USDA 4a-9b)",
+            "valore": "minime fino a circa −34 °C",
+            "fonti": [
+              31,
+              34
+            ]
+          },
+          {
+            "etichetta": "Pero (zone USDA 4a-8b)",
+            "valore": "minime fino a circa −34 °C",
+            "fonti": [
+              35
+            ]
+          },
+          {
+            "etichetta": "Pesco (zone USDA 5a-9b)",
+            "valore": "minime fino a circa −29 °C",
+            "fonti": [
+              30
+            ]
+          },
+          {
+            "etichetta": "Albicocco (zone USDA 5a-7b)",
+            "valore": "minime fino a circa −29 °C; fiori molto sensibili al gelo",
+            "fonti": [
+              32
+            ]
+          },
+          {
+            "etichetta": "Ciliegio dolce (zone USDA 3a-8b)",
+            "valore": "minime fino a circa −40 °C",
+            "fonti": [
+              33
+            ]
+          },
+          {
+            "etichetta": "Cotogno (RHS H5)",
+            "valore": "minime tra −15 e −10 °C",
+            "fonti": [
+              23
+            ]
+          },
+          {
+            "etichetta": "Nespolo del Giappone",
+            "valore": "l'albero fino a circa −12 °C; fiori e frutti si perdono sotto circa −2 °C",
+            "fonti": [
+              36
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          13,
+          23,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Vogliono un terreno fertile, profondo e che scoli bene. Il ciliegio non sopporta il terreno bagnato. In vaso si usa un terriccio con terra, oppure un terriccio universale alleggerito con ghiaietto o perlite.",
+        "coseDaFare": [
+          "In piena terra evita i terreni dove l'acqua ristagna.",
+          "Ogni primavera spargi compost o letame maturo intorno alla pianta, lasciando libero il tronco.",
+          "In vaso usa un terriccio con terra, o un terriccio universale con circa un terzo di ghiaietto o perlite.",
+          "Metti dei cocci sopra i fori del vaso."
+        ],
+        "valori": [
+          {
+            "etichetta": "pH",
+            "valore": "pesco da acido a neutro; pero neutro; albicocco e melo tollerano anche il calcare",
+            "fonti": [
+              30,
+              31,
+              32,
+              35
+            ]
+          },
+          {
+            "etichetta": "Terriccio in vaso",
+            "valore": "con terra, oppure universale con un terzo di ghiaietto o perlite",
+            "fonti": [
+              12
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          7,
+          12,
+          13,
+          30,
+          31,
+          32,
+          33,
+          35
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "Se ogni anno ricevono pacciame e compost, gli alberi in piena terra di solito non hanno bisogno di concime. Si concima a inizio primavera solo se il raccolto è scarso o le foglie mostrano carenze. In vaso il concime serve sempre. Troppo azoto rende gli alberi più sensibili a monilia, colpo di fuoco e afidi.",
+        "coseDaFare": [
+          "In piena terra: pacciame e compost ogni anno; concime granulare a inizio primavera solo se il raccolto è scarso.",
+          "In vaso: concime liquido ricco di potassio ogni due settimane da aprile ad agosto, oppure un concime granulare ogni primavera.",
+          "Non esagerare con l'azoto."
+        ],
+        "valori": [
+          {
+            "etichetta": "In vaso",
+            "valore": "liquido ricco di potassio ogni 2 settimane, da aprile ad agosto",
+            "fonti": [
+              3,
+              4,
+              12
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          25,
+          27,
+          29
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "In vaso si coltivano bene gli alberi innestati su portainnesti nani, in vasi di almeno 45-50 cm. Si rinvasa ogni anno o due, dopo la caduta delle foglie o a inizio primavera. Nel vaso definitivo, un anno sì e uno no si accorciano un po' le radici e si cambia circa un terzo del terriccio.",
+        "coseDaFare": [
+          "Per il vaso scegli un albero su portainnesto nano o semi-nano e una varietà compatta.",
+          "Usa un vaso di almeno 45-50 cm di diametro.",
+          "Rinvasa ogni 1-2 anni, dopo la caduta delle foglie o a inizio primavera, in un vaso solo un po' più grande.",
+          "Nel vaso definitivo, un anno sì e uno no accorcia le radici e cambia circa un terzo del terriccio; negli altri anni rinnova solo lo strato in superficie."
+        ],
+        "valori": [
+          {
+            "etichetta": "Vaso",
+            "valore": "almeno 45-50 cm di diametro",
+            "fonti": [
+              1,
+              2,
+              4,
+              12
+            ]
+          },
+          {
+            "etichetta": "Portainnesti per il vaso",
+            "valore": "melo M9 o M26; pero e cotogno Cotogno C o Eline; ciliegio Gisela 5; susino Pixy o VVA-1; pesco e albicocco St Julien A, albicocco anche Torinel",
+            "fonti": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              12
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          12
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "La potatura di formazione, nei primi anni, crea una chioma aperta al centro, a vaso, con 3-5 rami ben distribuiti. Poi le pomacee si potano d'inverno, togliendo ogni anno circa un decimo o un quinto della chioma; le drupacee si potano solo in primavera o d'estate, dopo la raccolta. Molti alberi hanno bisogno di un'altra varietà vicina per fare frutti. Diradare i frutti a inizio estate dà frutti più grandi e un raccolto più regolare.",
+        "coseDaFare": [
+          "Potatura di formazione: scegli un albero giovane con 3-5 buoni rami e forma una chioma aperta al centro, a vaso.",
+          "Melo e pero liberi: potali da novembre a inizio marzo. Togli rami secchi, malati, che si incrociano o vanno verso il centro; accorcia di un quarto o un terzo la crescita dell'anno sui rami principali, sopra una gemma rivolta all'esterno.",
+          "Su melo e pero a spalliera o a cordone pota a fine estate.",
+          "Cotogno, nespolo e alcune varietà di melo fanno i frutti in punta ai rami: pota poco e non accorciare quelle punte.",
+          "Pesco: fa i frutti sui rami dell'anno prima, quindi ogni anno sostituisci una parte del legno che ha già fruttificato con rami giovani.",
+          "Ciliegio: pota subito dopo la raccolta, a luglio o agosto. Susino e albicocco: i giovani a inizio primavera, gli adulti d'estate.",
+          "Pota con il tempo asciutto, meglio se sono previsti almeno due giorni senza pioggia.",
+          "Diradamento: a inizio estate, dopo la cascola naturale dei frutticini, togli i frutti deformi e quelli in più; finisci entro metà luglio.",
+          "Nel primo anno dopo la piantagione togli i frutticini; nel secondo lasciane pochi.",
+          "Proteggi ciliegie, albicocche e pesche dagli uccelli con una rete ben tesa."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quanto potare melo e pero d'inverno",
+            "valore": "circa il 10-20% della chioma",
+            "fonti": [
+              10
+            ]
+          },
+          {
+            "etichetta": "Diradamento del melo",
+            "valore": "un frutto per mazzetto; uno o due frutti ogni 10-15 cm (mele da cuocere ogni 15-23 cm)",
+            "fonti": [
+              9
+            ]
+          },
+          {
+            "etichetta": "Diradamento del pero",
+            "valore": "due frutti per mazzetto, ogni 10-15 cm",
+            "fonti": [
+              2,
+              9
+            ]
+          },
+          {
+            "etichetta": "Diradamento del pesco",
+            "valore": "un frutto ogni 10 cm quando sono grandi come una nocciola, poi ogni 20-25 cm quando sono come una noce",
+            "fonti": [
+              5,
+              9
+            ]
+          },
+          {
+            "etichetta": "Diradamento del susino",
+            "valore": "un frutto ogni 5-8 cm, o una coppia ogni 15 cm",
+            "fonti": [
+              3,
+              9
+            ]
+          },
+          {
+            "etichetta": "Diradamento dell'albicocco",
+            "valore": "solo con raccolti molto abbondanti: frutti a 5-8 cm",
+            "fonti": [
+              6,
+              9
+            ]
+          },
+          {
+            "etichetta": "Impollinatori vicini",
+            "valore": "entro circa 18 m",
+            "fonti": [
+              11
+            ]
+          },
+          {
+            "etichetta": "Autofertili",
+            "valore": "pesco, nettarina, cotogno, amarena; molti susini e ciliegi dolci moderni; tutte le varietà di albicocco",
+            "fonti": [
+              4,
+              5,
+              7,
+              11,
+              12
+            ]
+          },
+          {
+            "etichetta": "Serve un'altra varietà",
+            "valore": "melo e pero (stesso periodo di fioritura); le varietà triploidi ne vogliono due",
+            "fonti": [
+              1,
+              2,
+              11,
+              12,
+              35
+            ]
+          },
+          {
+            "etichetta": "Autofertili e compagni",
+            "valore": "fanno frutti da soli, ma di solito ne fanno di più con un'altra varietà vicina",
+            "fonti": [
+              4,
+              5,
+              7,
+              11
+            ]
+          }
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quando potare il pesco",
+            "posizioni": [
+              {
+                "dice": "solo in primavera o d'estate, per evitare piombo e cancro batterico",
+                "fonti": [
+                  5,
+                  18,
+                  19
+                ]
+              },
+              {
+                "dice": "una potatura in autunno, prima del trattamento contro la bolla, riduce le spore che passano l'inverno",
+                "fonti": [
+                  24
+                ]
+              }
+            ],
+            "sceltaPrudente": "Pota il pesco in primavera e d'estate; d'autunno togli solo i rametti secchi o malati, con il tempo asciutto."
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          35
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "Le malattie più importanti sono la bolla del pesco, la monilia (marciume dei frutti e dei fiori), la ticchiolatura di melo e pero e il colpo di fuoco di pero, cotogno e melo. Sulle drupacee la potatura nella stagione sbagliata apre la strada a piombo e cancro batterico. Tra i parassiti ci sono la carpocapsa (il verme delle mele) e gli afidi. Molti problemi si prevengono con varietà resistenti, pulizia, potatura arieggiata e poco azoto.",
+        "coseDaFare": [
+          "Scegli varietà resistenti o tolleranti quando puoi.",
+          "Raccogli e butta i frutti marci, mummificati o caduti e, sotto melo e pero, le foglie cadute in autunno.",
+          "Pota per tenere la chioma aperta e disinfetta gli attrezzi quando tagli rami malati.",
+          "Non esagerare con l'azoto e non bagnare fiori e foglie quando annaffi.",
+          "Lascia lavorare coccinelle, forbicine e altri insetti utili; evita gli insetticidi ad ampio spettro.",
+          "Se usi un trattamento, scegli un prodotto autorizzato per i frutteti di casa e segui l'etichetta."
+        ],
+        "fonti": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "disaccordi": [
+          {
+            "tema": "Bolla del pesco: togliere le foglie e trattare?",
+            "posizioni": [
+              {
+                "dice": "togliere presto le foglie colpite riduce il fungo; per i giardini di casa non ci sono fungicidi",
+                "fonti": [
+                  14
+                ]
+              },
+              {
+                "dice": "togliere le foglie non ha dimostrato di servire; si usa un prodotto a base di rame dopo la caduta delle foglie",
+                "fonti": [
+                  24
+                ]
+              }
+            ],
+            "sceltaPrudente": "Togli le foglie colpite e scegli varietà resistenti; se il problema si ripete ogni anno, valuta un trattamento autorizzato per i frutteti di casa dopo la caduta delle foglie."
+          },
+          {
+            "tema": "Ticchiolatura: servono i fungicidi?",
+            "posizioni": [
+              {
+                "dice": "meglio non usarli; nei giardini di casa non ci sono prodotti per gli alberi da frutto",
+                "fonti": [
+                  16
+                ]
+              },
+              {
+                "dice": "solo con primavere piovose, tra l'apertura delle gemme e un mese dopo la caduta dei petali",
+                "fonti": [
+                  26
+                ]
+              }
+            ],
+            "sceltaPrudente": "Punta su pulizia delle foglie cadute e varietà resistenti; un trattamento autorizzato solo se le primavere sono molto piovose."
+          }
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Bolla del pesco",
+          "tipo": "malattia",
+          "frequenza": "frequente",
+          "segni": [
+            "foglie arricciate, ispessite e rosse in primavera",
+            "patina biancastra sulle foglie colpite",
+            "foglie che cadono presto"
+          ],
+          "prevenzione": [
+            "varietà resistenti",
+            "sugli alberi a spalliera, un riparo dalla pioggia da novembre a metà maggio",
+            "togli le foglie colpite prima che compaia la patina bianca (le fonti non sono d'accordo che serva)",
+            "se il problema si ripete, un trattamento a base di rame dopo la caduta delle foglie e, negli inverni piovosi, prima che si gonfino le gemme; mai durante la stagione di crescita"
+          ],
+          "fonti": [
+            14,
+            24
+          ]
+        },
+        {
+          "nome": "Monilia (marciume bruno)",
+          "tipo": "malattia",
+          "frequenza": "frequente",
+          "segni": [
+            "fiori che appassiscono e restano sui rami",
+            "frutti con macchie marroni che marciscono, con cerchi di muffa chiara",
+            "frutti mummificati che restano sull'albero"
+          ],
+          "prevenzione": [
+            "togli subito frutti marci e mummificati e i rametti secchi",
+            "proteggi i frutti dalle beccate degli uccelli e dai parassiti",
+            "chioma arieggiata e niente acqua su fiori e frutti",
+            "poco azoto"
+          ],
+          "fonti": [
+            15,
+            25
+          ]
+        },
+        {
+          "nome": "Ticchiolatura di melo e pero",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie verde oliva vellutate sulle foglie, che poi scuriscono",
+            "croste scure sui frutti, che possono spaccarsi",
+            "foglie che cadono presto"
+          ],
+          "prevenzione": [
+            "raccogli e distruggi le foglie cadute in autunno-inverno",
+            "togli i rametti con le bolle",
+            "varietà resistenti",
+            "solo se le primavere sono piovose, un trattamento autorizzato tra l'apertura delle gemme e un mese dopo la caduta dei petali (la RHS sconsiglia i fungicidi)"
+          ],
+          "fonti": [
+            16,
+            26
+          ]
+        },
+        {
+          "nome": "Colpo di fuoco batterico",
+          "tipo": "malattia",
+          "frequenza": "frequente",
+          "segni": [
+            "fiori e germogli che appassiscono e anneriscono, come bruciati",
+            "punta dei germogli piegata a uncino",
+            "foglie secche che restano attaccate"
+          ],
+          "prevenzione": [
+            "taglia subito i rami colpiti, 30 cm sotto il danno su quelli piccoli e 60 cm su quelli grandi",
+            "disinfetta le forbici tra un taglio e l'altro",
+            "togli i fiori tardivi prima che si aprano",
+            "niente acqua sui fiori e poco azoto"
+          ],
+          "fonti": [
+            17,
+            27,
+            35,
+            36,
+            23
+          ]
+        },
+        {
+          "nome": "Piombo",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie con un riflesso argentato, soprattutto sul susino",
+            "rami che poi seccano"
+          ],
+          "prevenzione": [
+            "pota le drupacee d'estate",
+            "taglia il ramo colpito 10-15 cm oltre la parte scura del legno",
+            "disinfetta gli attrezzi e porta via subito i rami potati"
+          ],
+          "fonti": [
+            18
+          ]
+        },
+        {
+          "nome": "Cancro batterico delle drupacee",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "corteccia infossata con gocce di gomma",
+            "germogli che seccano",
+            "fori rotondi nelle foglie a inizio estate"
+          ],
+          "prevenzione": [
+            "pota a luglio o agosto",
+            "taglia le parti malate fino al legno sano",
+            "brucia o porta via i rami tagliati"
+          ],
+          "fonti": [
+            19
+          ]
+        },
+        {
+          "nome": "Carpocapsa (verme delle mele e delle pere)",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "galleria con rosume fino al torsolo",
+            "forellino sulla buccia",
+            "frutti che maturano e cadono prima"
+          ],
+          "prevenzione": [
+            "controlla i frutti ogni 1-2 settimane e togli quelli colpiti",
+            "raccogli subito i frutti caduti",
+            "dirada a un frutto per mazzetto",
+            "trappole a feromoni per capire quando volano le farfalle (da sole non bastano)",
+            "favorisci uccelli e coleotteri di terra, che ne mangiano una parte (da soli non bastano)"
+          ],
+          "fonti": [
+            20,
+            28
+          ]
+        },
+        {
+          "nome": "Afidi (anche l'afide lanigero del melo)",
+          "tipo": "parassita",
+          "frequenza": "frequente",
+          "segni": [
+            "foglie arrotolate e germogli deformati in primavera",
+            "melata appiccicosa e fumaggine",
+            "sul melo, ciuffi bianchi cotonosi su tronco e rami"
+          ],
+          "prevenzione": [
+            "tollerali finché puoi: di solito non riducono molto il raccolto",
+            "schiaccia le colonie o lavale con un getto d'acqua",
+            "favorisci coccinelle, sirfidi e forbicine",
+            "tieni lontane le formiche",
+            "poco azoto"
+          ],
+          "fonti": [
+            21,
+            22,
+            29
+          ]
+        },
+        {
+          "nome": "Maculatura delle foglie del cotogno",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie sulle foglie nelle estati piovose",
+            "foglie che cadono presto"
+          ],
+          "prevenzione": [
+            "nelle zone piovose scegli varietà tolleranti"
+          ],
+          "fonti": [
+            7,
+            23
+          ]
+        },
+        {
+          "nome": "Gelate durante la fioritura",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "fiori anneriti",
+            "pochi frutti anche dopo una bella fioritura"
+          ],
+          "prevenzione": [
+            "posto riparato, non in un avvallamento",
+            "copertura notturna con tessuto non tessuto",
+            "varietà a fioritura tardiva"
+          ],
+          "fonti": [
+            3,
+            4,
+            5,
+            6,
+            32
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "Gli alberi da frutto si potano tutti d'inverno.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "Melo, pero, cotogno e nespolo si potano d'inverno, a riposo. Pesco, albicocco, susino e ciliegio no: i tagli d'autunno e d'inverno favoriscono il piombo e il cancro batterico, quindi si potano in primavera o d'estate.",
+      "inPratica": "Pomacee d'inverno; drupacee in primavera o dopo la raccolta, con il tempo asciutto.",
+      "fonti": [
+        3,
+        4,
+        5,
+        6,
+        10,
+        18,
+        19
+      ]
+    },
+    {
+      "mito": "Diradare i frutti fa perdere raccolto.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "Togliere i frutti in più dà frutti più grandi e migliori, evita che i rami si spezzino, riduce l'alternanza tra un anno carico e uno scarso e limita malattie come la monilia.",
+      "inPratica": "A inizio estate, dopo la cascola naturale, lascia i frutti alle distanze consigliate per ogni specie.",
+      "fonti": [
+        9,
+        15
+      ]
+    },
+    {
+      "mito": "Un albero da frutto da solo non fa frutti.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "Dipende dalla specie e dalla varietà. Pesco, cotogno e amarena fanno frutti da soli, come molti susini e ciliegi moderni. Melo e pero invece di solito hanno bisogno di un'altra varietà che fiorisca nello stesso periodo.",
+      "inPratica": "Prima di comprare, controlla se la varietà è autofertile; per melo e pero pianta due varietà compatibili.",
+      "fonti": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        11
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "varia",
+    "nota": "Dipende dalla pianta. Pesco, albicocco, susino e ciliegio sono tossici per cani, gatti e cavalli (due fonti): foglie, rametti e semi liberano cianuro. Il melo lo è secondo una fonte sola. Per le persone non abbiamo dati verificati: i frutti si mangiano, ma non vanno masticati né rotti i noccioli e i semi.",
+    "fonti": [
+      30,
+      32,
+      33,
+      34,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Prunus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Pesco, albicocco, susino e ciliegio sono tossici per cani, gatti e cavalli (due fonti): foglie, rametti e semi contengono sostanze che liberano cianuro, soprattutto quando le foglie appassiscono. I segni sono mucose rosso mattone, pupille dilatate, fatica a respirare, affanno e shock. Raccogli i rami potati e i noccioli caduti. Per le persone non abbiamo dati verificati: i frutti si mangiano. Una fonte sola (NC State) avverte che i semi dentro i noccioli, se rotti o masticati, possono avvelenare: togli sempre il nocciolo.",
+        "fonti": [
+          30,
+          32,
+          33,
+          34,
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "taxa": [
+          "Malus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Per cani, gatti e cavalli una fonte sola (ASPCA) indica tossici rametti, foglie e semi del melo, che liberano cianuro; non è ancora confermato da una seconda fonte. Non dare agli animali torsoli e semi. Per le persone non abbiamo dati verificati: le mele si mangiano.",
+        "fonti": [
+          38
+        ]
+      },
+      {
+        "taxa": [
+          "Cydonia"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (RHS) avverte di non far mangiare le mele cotogne agli animali, senza dire quali danni fanno; non è ancora confermato da una seconda fonte. La stessa fonte dice che i semi contengono sostanze tossiche. Per le persone non abbiamo dati verificati: le mele cotogne si mangiano cotte, togliendo i semi.",
+        "fonti": [
+          23
+        ]
+      },
+      {
+        "taxa": [
+          "Eriobotrya"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per gli animali la fonte che abbiamo si contraddice, quindi non abbiamo dati verificati: per prudenza non dare loro semi e foglie. Per le persone i frutti si mangiano; una fonte sola avverte che i semi contengono sostanze che liberano cianuro e sono pericolosi solo se se ne mangiano molti rotti: non mangiarli.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Pyrus",
+          "Mespilus"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per pero e nespolo comune non abbiamo dati verificati sulla tossicità: i frutti si mangiano, ma per prudenza non dare agli animali foglie e semi.",
+        "fonti": []
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow apples",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Choosing, Planting, Plant Care (watering, feeding, mulching, thinning), Rootstocks"
+    },
+    {
+      "id": 2,
+      "titolo": "How to grow pears",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/pears/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pollination, Plant Care, Thinning, Rootstocks"
+    },
+    {
+      "id": 3,
+      "titolo": "How to grow plums",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/plums/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pollination, Pruning And Training, Plant Care, Thinning, Rootstocks"
+    },
+    {
+      "id": 4,
+      "titolo": "How to grow cherries",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/cherries/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pollination, Pruning And Training, Plant Care, Rootstocks, Problems"
+    },
+    {
+      "id": 5,
+      "titolo": "How to grow peaches",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/peaches/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pollination, Frost, Pruning And Training, Thinning, Plant Care, Problems"
+    },
+    {
+      "id": 6,
+      "titolo": "How to grow apricots",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pollination, Pruning, Thinning, Plant Care, Rootstocks"
+    },
+    {
+      "id": 7,
+      "titolo": "How to grow quinces",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pollination, Planting, Pruning, Plant Care, Problems, Harvesting"
+    },
+    {
+      "id": 8,
+      "titolo": "How to grow medlars",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/medlars/grow-your-own",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pruning, Plant Care, Rootstocks, Harvesting"
+    },
+    {
+      "id": 9,
+      "titolo": "Fruit thinning",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/thinning",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "When to thin, How to thin (per frutto)"
+    },
+    {
+      "id": 10,
+      "titolo": "Apples and pears: winter pruning",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/apples/winter-pruning",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Quick facts, Spur- and tip-bearers, How to prune"
+    },
+    {
+      "id": 11,
+      "titolo": "Fruit pollination",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/beginners-guide/fruit-basics/fruit-pollination",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Self-fertile, Flowering groups, Triploids"
+    },
+    {
+      "id": 12,
+      "titolo": "Fruit in containers",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/containers",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Planting, Watering, Feeding, Repotting, Rootstocks, Self-fertile cultivars"
+    },
+    {
+      "id": 13,
+      "titolo": "Fruit trees",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/trees/fruit",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Site and soil"
+    },
+    {
+      "id": 14,
+      "titolo": "Peach leaf curl",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/peach-leaf-curl",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 15,
+      "titolo": "Brown rot",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/brown-rot",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 16,
+      "titolo": "Apple and pear scab",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/apple-and-pear-scab",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 17,
+      "titolo": "Fireblight",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/fireblight",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 18,
+      "titolo": "Silver leaf",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/silver-leaf",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 19,
+      "titolo": "Bacterial canker",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/bacterial-canker",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 20,
+      "titolo": "Codling moth",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/biodiversity/codling-moth",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Biology, Control"
+    },
+    {
+      "id": 21,
+      "titolo": "Fruit aphids",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/biodiversity/fruit-aphids",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Biology, Control"
+    },
+    {
+      "id": 22,
+      "titolo": "Woolly aphid",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/biodiversity/woolly-aphid",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 23,
+      "titolo": "Cydonia oblonga (F) (quince)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/5160/cydonia-oblonga-f/details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Size, Pests, Diseases, Potentially harmful"
+    },
+    {
+      "id": 24,
+      "titolo": "Peach Leaf Curl (Pest Notes)",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/peach-leaf-curl/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Management"
+    },
+    {
+      "id": 25,
+      "titolo": "Brown Rot Blossom and Twig Blight",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/FRUIT/DISEASE/brownrot.html",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Management"
+    },
+    {
+      "id": 26,
+      "titolo": "Apple and Pear Scab (Pest Notes)",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/apple-and-pear-scab/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Life cycle, Management"
+    },
+    {
+      "id": 27,
+      "titolo": "Fire Blight (Pest Notes)",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/fire-blight/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Symptoms, Management"
+    },
+    {
+      "id": 28,
+      "titolo": "Codling Moth (Pest Notes)",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/codling-moth/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Damage, Life cycle, Management"
+    },
+    {
+      "id": 29,
+      "titolo": "Aphids (Pest Notes)",
+      "sito": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Damage, Management"
+    },
+    {
+      "id": 30,
+      "titolo": "Prunus persica (Peach)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-persica/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Cultural Conditions, Insects, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 31,
+      "titolo": "Malus domestica (Apple)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/malus-domestica/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Cultural Conditions, Insects, Diseases"
+    },
+    {
+      "id": 32,
+      "titolo": "Prunus armeniaca (Apricot)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-armeniaca/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Diseases, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 33,
+      "titolo": "Prunus avium (Sweet Cherry)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-avium/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Cultural Conditions, Diseases, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 34,
+      "titolo": "Prunus domestica (Plum)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-domestica/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Cultural Conditions, Insects, Diseases, Tags"
+    },
+    {
+      "id": 35,
+      "titolo": "Pyrus communis (Pear)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pyrus-communis/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects, Diseases"
+    },
+    {
+      "id": 36,
+      "titolo": "Eriobotrya japonica (Loquat)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Diseases, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 37,
+      "titolo": "Loquat",
+      "sito": "UF/IFAS Gardening Solutions (University of Florida)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/loquat/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "descrizione e cure"
+    },
+    {
+      "id": 38,
+      "titolo": "Apple",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/apple",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    },
+    {
+      "id": 39,
+      "titolo": "Apricot",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/apricot",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    },
+    {
+      "id": 40,
+      "titolo": "Peach",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/peach",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    },
+    {
+      "id": 41,
+      "titolo": "Plum",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/plum",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    },
+    {
+      "id": 42,
+      "titolo": "Cherry",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cherry",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-11-30",
+    "verificaIndipendente": "2026-11-30",
+    "tabellaTossicita": "2026-11-30"
+  },
+  "versione": 1,
+  "aggiornata": "2026-11-30"
+}

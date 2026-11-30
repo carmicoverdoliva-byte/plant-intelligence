@@ -64,6 +64,9 @@ export interface SchedaCura {
   livello: Livello;
   nome: string; // "orchidee da appartamento"
   siApplicaA: string;
+  // Scheda del tipo scritta a blocchi (decisione dell'utente del 2026-11-30, alberi da frutto): se c'è, vale solo per
+  // questi generi; per gli altri generi del tipo la scheda resta "in preparazione" (null) finché non si completa.
+  soloGeneri?: string[];
   eccezioni: string[];
   riassunto: string;
   coseDaFare: string[];

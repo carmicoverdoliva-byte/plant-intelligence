@@ -14,6 +14,7 @@ import arbustiAcid from "@/data/schede/tipi/arbusti-acidofili.json";
 import arbustiGiardino from "@/data/schede/tipi/arbusti.json";
 import agrumi from "@/data/schede/tipi/agrumi.json";
 import alberiMed from "@/data/schede/tipi/alberi-mediterranei.json";
+import alberiFrutto from "@/data/schede/tipi/alberi-frutto.json";
 import { TIPI, type IdTipo } from "@/content/tipi-di-pianta";
 import type { NotaFamiglia, SchedaCura } from "./tipi";
 
@@ -31,6 +32,7 @@ const SCHEDE_TIPO: Partial<Record<IdTipo, SchedaCura>> = {
   arbusti: arbustiGiardino as SchedaCura,
   agrumi: agrumi as SchedaCura,
   "alberi-mediterranei": alberiMed as SchedaCura,
+  "alberi-frutto": alberiFrutto as SchedaCura,
 };
 const NOTE = new Map((famiglieDati as NotaFamiglia[]).map((n) => [n.famiglia, n]));
 const INDICE = indice as unknown as { specie: Record<string, string>; generi: Record<string, [string, string]> };
@@ -45,6 +47,9 @@ export interface SceltaScheda {
   scheda: SchedaCura | null; // null = scheda di questo tipo ancora in preparazione
   notaFamiglia: NotaFamiglia | null;
 }
+
+/** La scheda del tipo vale per questo genere? (una scheda scritta a blocchi vale solo per i generi già coperti) */
+const perQuestoGenere = (s: SchedaCura | undefined, genere: string) => (s && (!s.soloGeneri || s.soloGeneri.includes(genere)) ? s : null);
 
 export function scegliScheda(specie: string, genere: string, famiglia?: string): SceltaScheda {
   let tipo: IdTipo = "universale";
@@ -63,7 +68,7 @@ export function scegliScheda(specie: string, genere: string, famiglia?: string):
     tipo,
     nomeTipo: TIPI[tipo].nome,
     base,
-    scheda: SCHEDE_TIPO[tipo] ?? null,
+    scheda: perQuestoGenere(SCHEDE_TIPO[tipo], genere),
     notaFamiglia: (famiglia && NOTE.get(famiglia)) || null,
   };
 }

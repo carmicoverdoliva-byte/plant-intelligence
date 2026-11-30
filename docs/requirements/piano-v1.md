@@ -367,6 +367,19 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     - Verifiche: `npm run schede:controlla -- --rete` (0 errori); verifica indipendente (17 correzioni applicate).
     - Altre decisioni dell'utente: *Yucca* da giardino "Tossica (una fonte)" per gli animali (NC State) negli arbusti
       mediterranei; specie *Pistacia vera* (pistacchio) negli alberi da frutto.
+  - **Blocco alberi da frutto, prima parte (drupacee e pomacee), scritto il 2026-11-30 (tabella della tossicità approvata
+    lo stesso giorno):**
+    - Scheda del tipo **alberi da frutto** per pesco, nettarina, albicocco, susino, ciliegio, melo, pero, cotogno, nespolo
+      comune e nespolo del Giappone: potatura di formazione e di produzione (pomacee d'inverno, drupacee in primavera o
+      d'estate), impollinazione (autofertili o no), diradamento dei frutti; problemi: bolla del pesco, monilia,
+      ticchiolatura, colpo di fuoco, carpocapsa, afidi, piombo, cancro batterico. Trattamenti solo come indicazioni generali.
+    - Tossicità: *Prunus* tossici per gli animali (due fonti: foglie, rametti, semi), melo e cotogno "Tossica (una fonte)"
+      per gli animali, nespolo del Giappone, pero e nespolo comune non verificati; per le persone tutti "non verificata"
+      (piante commestibili, decisione dell'utente), con l'avviso sui semi nella nota.
+    - Fonti A: RHS, UC IPM, NC State Extension, UF/IFAS, ASPCA. Verifiche: `npm run schede:controlla -- --rete` (0 errori);
+      verifica indipendente (12 osservazioni applicate).
+    - La scheda vale solo per questi generi (campo `soloGeneri`) finché non è scritto il secondo blocco; fino ad allora
+      fico, kaki e gli altri restano "in preparazione". Alloro aggiunto all'elenco delle priorità (122 voci).
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

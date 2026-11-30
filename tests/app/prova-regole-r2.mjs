@@ -488,6 +488,17 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   ok(ru?.famiglia === "Rutaceae" && ru.note.every((n) => n.tema === "tossicità") && /una fonte sola/i.test(ru.note[0].testo), "Rutacee: nota di famiglia solo sulla tossicità (non cambia il testo dato all'AI), con una fonte sola dichiarata");
 }
 
+// Alberi da frutto, primo blocco (2026-11-30): drupacee e pomacee; la scheda vale solo per i generi già scritti
+{
+  const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
+  ok(["Prunus persica", "Prunus avium", "Malus domestica", "Pyrus communis", "Cydonia oblonga", "Mespilus germanica", "Eriobotrya japonica"].every((s) => sc(s, "Rosaceae") === "tipo/alberi-frutto"), "Alberi da frutto: pesco, ciliegio, melo, pero, cotogno e i due nespoli hanno la scheda verificata");
+  ok(sc("Ficus carica", "Moraceae") === null && sc("Diospyros kaki", "Ebenaceae") === null && sc("Punica granatum", "Lythraceae") === null && sc("Pistacia vera", "Anacardiaceae") === null, "Alberi da frutto: fico, kaki, melograno e pistacchio restano \"in preparazione\" fino al secondo blocco");
+  const fr = t("alberi-frutto");
+  const w = (sp, fam) => tossicitaPerPianta(fr, sp, sp.split(" ")[0], fam);
+  ok(["Prunus persica", "Prunus armeniaca", "Prunus domestica", "Prunus avium"].every((s) => w(s, "Rosaceae").animali === "tossica" && w(s, "Rosaceae").persone === "non verificata") && /cianuro/.test(w("Prunus persica", "Rosaceae").nota), "Alberi da frutto: Prunus tossici per gli animali (due fonti: foglie, rametti e semi, cianuro); persone non verificate");
+  ok(w("Malus domestica", "Rosaceae").animali === "tossica (una fonte)" && w("Pyrus communis", "Rosaceae").animali === "non verificata", "Alberi da frutto: melo una fonte per gli animali, pero non verificato");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");
