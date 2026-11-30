@@ -1,7 +1,7 @@
 {
   "versione": 2,
   "creato": "2026-11-18",
-  "stato": "APPROVATO dall'utente il 2026-11-18 (con le aggiunte richieste); nomi controllati con GBIF il 2026-11-18; 2026-11-27: aggiunte 54 specie approvate dall'utente (nomi accettati da GBIF); 2026-11-30: aggiunto l'alloro (Laurus nobilis, nome accettato da GBIF), richiesta dell'utente",
+  "stato": "APPROVATO dall'utente il 2026-11-18 (con le aggiunte richieste); nomi controllati con GBIF il 2026-11-18; 2026-11-27: aggiunte 54 specie approvate dall'utente (nomi accettati da GBIF); 2026-11-30: aggiunto l'alloro (Laurus nobilis, nome accettato da GBIF), richiesta dell'utente; 2026-11-30: aggiunti 13 alberi da frutto comuni in Italia (nomi accettati da GBIF; il nespolo del Giappone è Rhaphiolepis bibas, sinonimo Eriobotrya japonica), richiesta dell'utente",
   "scopo": "Ordine di scrittura delle schede per casa, balcone e orto (D13). Le piante all'aperto si aggiungeranno dai conteggi GBIF (docs/api-documentation/banche-dati-cura.md).",
   "criteri": [
     "piante d'appartamento più vendute e trattate dai siti istituzionali (RHS, servizi universitari), più le piante della prova D11",
@@ -797,6 +797,162 @@
       "rilascio": 2,
       "gbif": {
         "chiave": 3034015,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Ficus carica",
+      "nomeComune": "Fico",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 5361909,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Malus domestica",
+      "nomeComune": "Melo",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 3001244,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Pyrus communis",
+      "nomeComune": "Pero",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 5362573,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Prunus persica",
+      "nomeComune": "Pesco",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 8149923,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Prunus armeniaca",
+      "nomeComune": "Albicocco",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 7818643,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Prunus avium",
+      "nomeComune": "Ciliegio",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 3020791,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Prunus domestica",
+      "nomeComune": "Susino",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 7931731,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Diospyros kaki",
+      "nomeComune": "Kaki",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 3032984,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Punica granatum",
+      "nomeComune": "Melograno",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 5420901,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Rhaphiolepis bibas",
+      "nomeComune": "Nespolo del Giappone",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 10786206,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Juglans regia",
+      "nomeComune": "Noce",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 3054368,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Castanea sativa",
+      "nomeComune": "Castagno",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 5333294,
+        "stato": "ACCEPTED",
+        "rango": "SPECIES"
+      }
+    },
+    {
+      "livello": "specie",
+      "nome": "Corylus avellana",
+      "nomeComune": "Nocciolo",
+      "ambiente": "balcone",
+      "rilascio": 2,
+      "gbif": {
+        "chiave": 2875979,
         "stato": "ACCEPTED",
         "rango": "SPECIES"
       }
