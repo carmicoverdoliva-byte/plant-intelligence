@@ -51,7 +51,7 @@ export const TIPI: Record<IdTipo, { nome: string; dove: "casa" | "esterno" | "en
   "arbusti-acidofili": { nome: "arbusti da mezz'ombra e terreno acido", dove: "esterno" },
   rampicanti: { nome: "rampicanti da esterno", dove: "esterno" },
   "erbacee-perenni": { nome: "erbacee perenni", dove: "esterno" },
-  annuali: { nome: "piante annuali e biennali", dove: "esterno" },
+  annuali: { nome: "annuali e fiori da balcone", dove: "esterno" },
   bulbose: { nome: "bulbose", dove: "entrambi" },
   graminacee: { nome: "graminacee e bambù", dove: "esterno" },
   acquatiche: { nome: "piante acquatiche e palustri", dove: "esterno" },

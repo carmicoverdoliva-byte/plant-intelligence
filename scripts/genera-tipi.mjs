@@ -57,6 +57,8 @@ const GENERI = {
   Liquidambar: "alberi-ornamentali", Styphnolobium: "alberi-ornamentali", Ailanthus: "alberi-ornamentali", Firmiana: "alberi-ornamentali", Toona: "alberi-ornamentali", Nyssa: "alberi-ornamentali",
   // 2026-11-30: Bignonia (rustica) nei rampicanti; Rubus negli arbusti; Glycine (soia) nell'orto (decisione dell'utente)
   Bignonia: "rampicanti", Rubus: "arbusti", Glycine: "ortaggi-aromatiche",
+  // 2026-12-01: piante da balcone e da aiuola nelle annuali (decisione dell'utente)
+  Calibrachoa: "annuali", Celosia: "annuali", Ageratum: "annuali", Catharanthus: "annuali", Lobularia: "annuali", Antirrhinum: "annuali", Coleus: "annuali", Chaenostoma: "annuali", Angelonia: "annuali", Pentas: "annuali", Gazania: "annuali", Gerbera: "annuali", Osteospermum: "annuali", Argyranthemum: "annuali",
 };
 // Specie con un tipo diverso da quello del loro genere
 const SPECIE = {
@@ -78,6 +80,31 @@ const SPECIE = {
   "Lonicera implexa": "rampicanti",
   "Hydrangea anomala": "rampicanti",
   "Hydrangea petiolaris": "rampicanti",
+  // 2026-12-01: annuali e fiori da balcone (decisione dell'utente); begonie a tubero nelle bulbose
+  "Salvia splendens": "annuali",
+  "Salvia farinacea": "annuali",
+  "Salvia coccinea": "annuali",
+  "Lobelia erinus": "annuali",
+  "Verbena × hybrida": "annuali",
+  "Glandularia × hybrida": "annuali",
+  "Scaevola aemula": "annuali",
+  "Portulaca grandiflora": "annuali",
+  "Portulaca umbraticola": "annuali",
+  "Viola × wittrockiana": "annuali",
+  "Dianthus chinensis": "annuali",
+  "Dianthus barbatus": "annuali",
+  "Bellis perennis": "annuali",
+  "Begonia × semperflorens-cultorum": "annuali",
+  "Begonia cucullata": "annuali",
+  "Tropaeolum majus": "annuali",
+  "Helianthus annuus": "annuali",
+  "Ipomoea purpurea": "annuali",
+  "Ipomoea tricolor": "annuali",
+  "Thunbergia alata": "annuali",
+  "Cobaea scandens": "annuali",
+  "Lathyrus odoratus": "annuali",
+  "Begonia × tuberhybrida": "bulbose",
+  "Begonia boliviensis": "bulbose",
 };
 
 const tropicale = (clima) => /tropical/.test(clima) && clima !== "subtropical";

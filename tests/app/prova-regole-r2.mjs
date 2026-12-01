@@ -431,9 +431,9 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
 }
 // Correzione dell'indice del 2026-11-27 (decisioni dell'utente)
 {
-  const atteso = { "Lathyrus oleraceus": "ortaggi-aromatiche", "Pisum sativum": "ortaggi-aromatiche", "Vicia faba": "ortaggi-aromatiche", "Melissa officinalis": "ortaggi-aromatiche", "Santolina chamaecyparissus": "arbusti-mediterranei", "Helichrysum italicum": "arbusti-mediterranei", "Ludisia discolor": "orchidee", "Euphorbia milii": "succulente", "Euphorbia pulcherrima": "universale", "Colocasia esculenta": "foglia-tropicale", "Caladium bicolor": "foglia-tropicale", "Allium ampeloprasum": "ortaggi-aromatiche", "Lathyrus odoratus": "erbacee-perenni", "Vicia sativa": "erbacee-perenni" };
+  const atteso = { "Lathyrus oleraceus": "ortaggi-aromatiche", "Pisum sativum": "ortaggi-aromatiche", "Vicia faba": "ortaggi-aromatiche", "Melissa officinalis": "ortaggi-aromatiche", "Santolina chamaecyparissus": "arbusti-mediterranei", "Helichrysum italicum": "arbusti-mediterranei", "Ludisia discolor": "orchidee", "Euphorbia milii": "succulente", "Euphorbia pulcherrima": "universale", "Colocasia esculenta": "foglia-tropicale", "Caladium bicolor": "foglia-tropicale", "Allium ampeloprasum": "ortaggi-aromatiche", "Lathyrus odoratus": "annuali", "Vicia sativa": "erbacee-perenni" };
   const sbagliati = Object.entries(atteso).filter(([sp, tipo]) => tipoDi(sp) !== tipo);
-  ok(!sbagliati.length, "Indice 2026-11-27: pisello, fava, melissa, santolina, elicriso, Ludisia, Euphorbia milii, Colocasia, Caladium e porro nel tipo giusto; pisello odoroso e veccia restano dove sono" + (sbagliati.length ? " — sbagliati: " + sbagliati.map(([s]) => s).join(", ") : ""));
+  ok(!sbagliati.length, "Indice 2026-11-27: pisello, fava, melissa, santolina, elicriso, Ludisia, Euphorbia milii, Colocasia, Caladium e porro nel tipo giusto; veccia resta dov'è; pisello odoroso nelle annuali dal 2026-12-01" + (sbagliati.length ? " — sbagliati: " + sbagliati.map(([s]) => s).join(", ") : ""));
   const fo = t("foglia-tropicale"), orto = t("ortaggi-aromatiche");
   const cal = tossicitaPerPianta(fo, "Caladium bicolor", "Caladium", "Araceae");
   ok(cal.persone === "tossica (una fonte)" && cal.animali === "tossica (una fonte)" && tossicitaPerPianta(fo, "Monstera deliciosa", "Monstera", "Araceae").persone === "non verificata", "Caladium 'Tossica (una fonte)' per persone e animali; le altre aracee del tipo restano con le frasi di famiglia");
@@ -540,6 +540,24 @@ ok(tipoDi("Lonicera nitida") === "arbusti" && tipoDi("Hydrangea macrophylla") ==
   ok(md.persone === "tossica (una fonte)" && md.animali === "non verificata" && /una fonte sola/i.test(md.nota), "Mandevilla (2026-12-01): lattice che irrita la pelle, una fonte per le persone; animali non verificati");
   const apo = scegliScheda("Mandevilla sanderi", "Mandevilla", "Apocynaceae").notaFamiglia?.note.find((n) => n.tema === "tossicità")?.testo ?? "";
   ok(/falso gelsomino non è tossico per gli animali/.test(apo) && /mandevilla può irritare la pelle/.test(apo) && /oleandro è molto tossico/.test(apo), "Nota delle Apocinacee aggiornata (2026-12-01): falso gelsomino e mandevilla come nella scheda, oleandro invariato");
+}
+
+// Annuali e fiori da balcone (2026-12-01): indice sistemato (decisione dell'utente)
+ok(["Calibrachoa × hybrida", "Celosia argentea", "Ageratum houstonianum", "Catharanthus roseus", "Lobularia maritima", "Antirrhinum majus", "Coleus scutellarioides", "Chaenostoma cordatum", "Gazania rigens", "Gerbera jamesonii", "Osteospermum ecklonis", "Argyranthemum frutescens", "Petunia × atkinsiana"].every((x) => tipoDi(x) === "annuali"), "Annuali: i generi da balcone spostati (lista A) e la surfinia");
+ok(["Salvia splendens", "Lobelia erinus", "Verbena × hybrida", "Portulaca grandiflora", "Viola × wittrockiana", "Dianthus chinensis", "Begonia × semperflorens-cultorum", "Tropaeolum majus", "Helianthus annuus", "Ipomoea tricolor", "Lathyrus odoratus"].every((x) => tipoDi(x) === "annuali"), "Annuali: eccezioni per specie (lista B e rampicanti annuali)");
+ok(tipoDi("Salvia officinalis") === "aromatiche-mediterranee" &&tipoDi("Begonia rex") === "foglia-tropicale" && tipoDi("Begonia × tuberhybrida") === "bulbose" && tipoDi("Pelargonium × hortorum") === "arbusti-mediterranei" && tipoDi("Tropaeolum speciosum") === "rampicanti" && tipoDi("Dianthus caryophyllus") === "arbusti", "Annuali: salvia da cucina, begonie da appartamento, geranio e garofano restano nei loro tipi; begonie a tubero nelle bulbose");
+
+// Annuali e fiori da balcone (2026-12-01): scheda del tipo verificata
+{
+  const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
+  ok([["Petunia × atkinsiana","Solanaceae"],["Calibrachoa × hybrida","Solanaceae"],["Tagetes erecta","Asteraceae"],["Begonia cucullata","Begoniaceae"],["Viola × wittrockiana","Violaceae"],["Ipomoea tricolor","Convolvulaceae"],["Helianthus annuus","Asteraceae"]].every(([s, f]) => sc(s, f) === "tipo/annuali"), "Annuali e fiori da balcone: scheda verificata per petunia, calibrachoa, tagete, begonia da aiuola, viola, ipomea e girasole");
+  ok(sc("Pelargonium × hortorum", "Geraniaceae") === "tipo/arbusti-mediterranei" && sc("Begonia × tuberhybrida", "Begoniaceae") === null, "Annuali: il geranio resta negli arbusti mediterranei; le begonie a tubero nelle bulbose (in preparazione)");
+  const an = t("annuali");
+  const w = (sp, fam) => tossicitaPerPianta(an, sp, sp.split(" ")[0], fam);
+  ok(["Petunia × atkinsiana", "Calendula officinalis", "Zinnia elegans", "Celosia argentea", "Gerbera jamesonii"].every((x) => w(x, "").animali === "non tossica"), "Petunia, calendula, zinnia, celosia e gerbera non tossiche per gli animali (due fonti)");
+  ok(w("Ipomoea tricolor", "").animali === "tossica" && w("Dianthus chinensis", "").animali === "tossica" && w("Catharanthus roseus", "").persone === "tossica (una fonte)", "Ipomea e garofanini tossici per gli animali (due fonti); pervinca del Madagascar una fonte per le persone");
+  ok(["Tropaeolum majus", "Helianthus annuus", "Calendula officinalis", "Viola × wittrockiana"].every((x) => w(x, "").persone === "non verificata"), "Piante che si mangiano (nasturzio, girasole, calendula, viola del pensiero): persone non verificata (decisione dell'utente)");
+  ok(w("Cosmos bipinnatus", "").animali === "non verificata" && w("Begonia cucullata", "").animali === "tossica (una fonte)", "Cosmos senza dati: non verificata; begonia da aiuola una fonte per gli animali");
 }
 
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)

@@ -415,6 +415,21 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       ortensia rampicante, vite americana, bignonia, passiflora, caprifoglio giapponese e mandevilla (lattice, UF/IFAS).
     - Nota di famiglia delle Apocinacee aggiornata (decisione dell'utente): falso gelsomino e mandevilla come nella scheda,
       oleandro invariato.
+  - **Blocco annuali e fiori da balcone, scritto il 2026-12-01 (tabella della tossicità approvata lo stesso giorno):**
+    - Scheda del tipo **annuali** (nome mostrato "annuali e fiori da balcone") in quattro gruppi: annuali rustiche,
+      annuali delicate, perenni delicate coltivate da annuali, biennali e fiori d'inverno. Per le perenni delicate le
+      temperature minime delle fonti A (zone USDA di NC State, RHS), senza la regola fissa di buttarle a fine stagione.
+    - Indice (decisione dell'utente): 14 generi da balcone nelle annuali (tra cui calibrachoa, celosia, agerato,
+      pervinca del Madagascar, alisso, bocca di leone, coleus, bacopa, gazania, gerbera, dimorfoteca, margherita
+      arbustiva); eccezioni per specie (salvie da aiuola, lobelia, verbena da balcone, scevola, portulaca da fiore, viola
+      del pensiero, garofanini, pratolina, begonie da aiuola, nasturzio, girasole, rampicanti annuali); begonie a tubero
+      nelle bulbose; geranio negli arbusti mediterranei, primule nelle perenni.
+    - Fonti A: RHS, NC State Extension, ASPCA.
+    - Tossicità: ipomea e garofanini tossici per gli animali (due fonti); petunia, zinnia, celosia e gerbera non tossiche
+      (due fonti), calendula per cani e gatti; nasturzio "Tossica (una fonte)" con il disaccordo tra le fonti dichiarato;
+      piante che si mangiano (nasturzio, girasole, calendula, viola del pensiero) "non verificata" per le persone.
+    - Regola dell'utente: fonti su un'altra specie dello stesso genere valgono per gli avvisi di pericolo (dichiarate
+      nella nota), non per dire "non tossica".
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

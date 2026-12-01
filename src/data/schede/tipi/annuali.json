@@ -1,0 +1,1557 @@
+{
+  "id": "tipo/annuali",
+  "livello": "tipo",
+  "nome": "annuali e fiori da balcone",
+  "siApplicaA": "Fiori di stagione da balcone, vaso, cestino appeso e aiuola, in quattro gruppi: 1) annuali rustiche, che si seminano all'aperto (calendula, papavero, nigella, alisso); 2) annuali delicate, da mettere fuori dopo le ultime gelate (tagete, zinnia, cosmos, celosia, girasole, nasturzio, rampicanti annuali come ipomea e pisello odoroso); 3) perenni delicate coltivate di solito da annuali (petunia e surfinia, impatiens, begonia da aiuola, calibrachoa, verbena, lobelia, salvia splendens, gazania, dimorfoteca, margherita arbustiva, bacopa, scevola, pervinca del Madagascar, coleus, gerbera, angelonia, pentas, bocca di leone); 4) biennali e fiori d'inverno (viola del pensiero, pratolina, garofano dei poeti).",
+  "eccezioni": [
+    "Il geranio (Pelargonium) ha una scheda a parte, negli arbusti mediterranei: lì trovi concime, freddo e riparo d'inverno.",
+    "Le perenni delicate (gruppo 3) non vanno buttate per forza a fine stagione: dove d'inverno la temperatura non scende sotto il loro minimo possono restare fuori; altrimenti si riparano in un luogo senza gelo o si rifanno da talea a fine estate. I minimi sono nella sezione Temperatura.",
+    "La begonia da aiuola cresce al sole o a mezz'ombra; annaffiala senza bagnare le foglie. Le begonie a tubero sono nel tipo delle bulbose.",
+    "L'impatiens comune (I. walleriana) può prendere una peronospora che la spoglia in poco tempo; le impatiens della Nuova Guinea e le begonie da aiuola non ne soffrono.",
+    "Il nasturzio fiorisce meglio in un terreno povero: in uno ricco fa soprattutto foglie. Spesso si risemina da solo.",
+    "Il girasole vuole terreno sempre umido; le varietà alte vanno legate a un sostegno robusto e in vaso stanno bene solo le nane (30-60 cm).",
+    "Ipomea, thunbergia, cobaea, pisello odoroso e nasturzio rampicante si arrampicano: mettili vicino a reti o fili.",
+    "Lobelia e salvia da aiuola, alisso e calibrachoa non hanno bisogno di togliere i fiori appassiti.",
+    "Sulla calibrachoa le fonti non sono d'accordo: la RHS dice che non sopravvive al gelo (minime tra 1 e 5 °C), NC State la indica fino alla zona USDA 7a (circa −18 °C). Per prudenza riparala dal gelo.",
+    "Le verbene da balcone di solito muoiono con le prime gelate d'autunno; si possono rifare da talea a fine estate se hai un posto senza gelo."
+  ],
+  "riassunto": "Fiori di stagione molto diversi, ma con cure simili: quasi tutti vogliono sole, un terriccio che scoli bene e, in vaso, acqua quasi ogni giorno d'estate e un concime ricco di potassio. Le annuali delicate e le perenni delicate si mettono fuori solo dopo le ultime gelate; le annuali rustiche si seminano anche all'aperto. Togliere i fiori appassiti allunga la fioritura. A fine stagione le annuali finiscono il loro ciclo, mentre le perenni delicate si possono tenere: dove l'inverno è mite anche all'aperto.",
+  "coseDaFare": [
+    "Metti le piante delicate all'aperto solo dopo le ultime gelate, dopo averle abituate gradualmente.",
+    "In vaso e nei cestini controlla il terriccio ogni giorno d'estate e annaffia quando è asciutto a 2-3 cm di profondità.",
+    "In vaso dai un concime liquido ricco di potassio ogni due settimane, oppure mescola un concime a lenta cessione al terriccio quando pianti.",
+    "Togli spesso i fiori appassiti.",
+    "A fine stagione, prima del gelo, ripara le perenni delicate o fai delle talee, se l'inverno da te è troppo freddo per loro."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutte vogliono un posto soleggiato: con poco sole fioriscono poco. Alcune reggono anche la mezz'ombra, come la begonia da aiuola.",
+        "coseDaFare": [
+          "Metti vasi e cestini nel punto più soleggiato del balcone.",
+          "Per un angolo a mezz'ombra scegli begonie da aiuola.",
+          "La calibrachoa vuole sole e un posto riparato dal vento."
+        ],
+        "valori": [
+          {
+            "etichetta": "Sole pieno",
+            "valore": "la maggior parte, per esempio calibrachoa, nasturzio e girasole",
+            "fonti": [
+              1,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "etichetta": "Sole o mezz'ombra",
+            "valore": "begonia da aiuola",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Calibrachoa",
+            "valore": "sole; a mezz'ombra fiorisce meno",
+            "fonti": [
+              10,
+              13
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "In piena terra le annuali vogliono acqua regolare finché sono giovani, poi soprattutto nei periodi secchi o caldi. In vaso, nelle cassette e nei cestini appesi il terriccio si asciuga in fretta: d'estate va controllato ogni giorno. Troppa acqua fa marcire le radici.",
+        "coseDaFare": [
+          "Annaffia con regolarità le piantine nei primi mesi.",
+          "In vaso controlla ogni giorno, dalla primavera all'autunno, e annaffia quando il terriccio è asciutto a 2-3 cm di profondità.",
+          "Per i cestini appesi: se sollevandoli sono molto leggeri, vanno annaffiati.",
+          "Annaffia presto la mattina; la sera va bene, ma le foglie bagnate di notte favoriscono malattie.",
+          "Non bagnare le foglie della begonia.",
+          "Non lasciare acqua ferma nei sottovasi: la calibrachoa marcisce."
+        ],
+        "valori": [
+          {
+            "etichetta": "Vasi e cestini",
+            "valore": "controllo ogni giorno da primavera ad autunno; acqua quando è asciutto a 2-3 cm",
+            "fonti": [
+              5,
+              6
+            ]
+          },
+          {
+            "etichetta": "Piena terra",
+            "valore": "regolare per i primi mesi, poi nei periodi secchi o caldi",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Girasole",
+            "valore": "terreno sempre umido; in vaso anche ogni giorno quando fa caldo",
+            "fonti": [
+              11
+            ]
+          },
+          {
+            "etichetta": "Nasturzio",
+            "valore": "in piena terra solo nei periodi molto secchi; in vaso regolare",
+            "fonti": [
+              12
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          5,
+          6,
+          11,
+          12,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Le annuali rustiche reggono il freddo e si possono seminare anche in autunno dove l'inverno è mite. Le annuali delicate e le perenni delicate temono il gelo: si mettono fuori dopo le ultime gelate. Le perenni delicate però non sono per forza da buttare: ognuna ha un suo minimo, e dove l'inverno non scende sotto quel valore può restare fuori. Le biennali e i fiori d'inverno (viola del pensiero, pratolina, garofano dei poeti) reggono bene il freddo.",
+        "coseDaFare": [
+          "Controlla il minimo della tua pianta (qui sotto) e confrontalo con le minime del tuo inverno.",
+          "Se da te fa più freddo, prima del gelo porta la pianta in un posto senza gelo, con almeno 4 °C di notte, oppure fai delle talee tra metà estate e inizio autunno.",
+          "Nei cestini invernali usa un posto riparato; nelle notti più fredde il tessuto non tessuto pesante protegge di circa 2 °C."
+        ],
+        "valori": [
+          {
+            "etichetta": "Senza gelo (circa −1 °C, zone USDA 10-11)",
+            "valore": "salvia splendens, lobelia, pervinca del Madagascar, scevola, pentas, coleus, impatiens, petunia; anche celosia, nicotiana e thunbergia, che si coltivano da annuali ma dove non gela possono durare",
+            "fonti": [
+              14,
+              15,
+              16,
+              18,
+              22,
+              23,
+              29,
+              34,
+              35,
+              46,
+              48
+            ]
+          },
+          {
+            "etichetta": "Fino a circa −7 °C (zona USDA 9)",
+            "valore": "gazania, bacopa, angelonia, cobaea",
+            "fonti": [
+              25,
+              28,
+              30,
+              47
+            ]
+          },
+          {
+            "etichetta": "Fino a circa −12 °C (zona USDA 8a)",
+            "valore": "gerbera",
+            "fonti": [
+              32
+            ]
+          },
+          {
+            "etichetta": "Fino a circa −18 °C (zona USDA 7a)",
+            "valore": "bocca di leone",
+            "fonti": [
+              21
+            ]
+          },
+          {
+            "etichetta": "Calibrachoa",
+            "valore": "le fonti non sono d'accordo: RHS H2 (minime tra 1 e 5 °C, non regge il gelo); NC State fino alla zona USDA 7a",
+            "fonti": [
+              10,
+              13
+            ]
+          },
+          {
+            "etichetta": "Verbena da balcone, begonia da aiuola",
+            "valore": "temono il gelo; la begonia si ripara in un posto fresco e luminoso",
+            "fonti": [
+              3,
+              9
+            ]
+          },
+          {
+            "etichetta": "Fiori d'inverno e biennali",
+            "valore": "viola del pensiero e garofanino cinese fino a circa −23 °C (zona 6a); pratolina fino a circa −34 °C (zona 4a)",
+            "fonti": [
+              26,
+              27,
+              45
+            ]
+          },
+          {
+            "etichetta": "Posto senza gelo",
+            "valore": "almeno 4 °C di notte",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Dimorfoteca, margherita arbustiva",
+            "valore": "non indicata dalle fonti",
+            "fonti": []
+          }
+        ],
+        "fonti": [
+          2,
+          3,
+          5,
+          8,
+          9,
+          10,
+          13,
+          14,
+          15,
+          16,
+          18,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          34,
+          35,
+          45,
+          46,
+          47,
+          48
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "In vaso e nei cestini va bene un buon terriccio universale senza torba per una stagione; per piantagioni che durano di più si aggiunge terriccio a base di terra. Il vaso deve avere i fori di drenaggio. In piena terra quasi tutte vogliono un terreno che scoli bene; il nasturzio preferisce un terreno povero.",
+        "coseDaFare": [
+          "Usa terriccio universale senza torba per vasi e cestini di una stagione.",
+          "Per piante che resteranno più anni aggiungi terriccio a base di terra.",
+          "Controlla che vasi e cestini abbiano i fori di scolo.",
+          "Non concimare troppo la terra del nasturzio."
+        ],
+        "valori": [
+          {
+            "etichetta": "Vasi e cestini di una stagione",
+            "valore": "terriccio universale senza torba",
+            "fonti": [
+              5
+            ]
+          },
+          {
+            "etichetta": "Piantagioni più lunghe",
+            "valore": "aggiungi terriccio a base di terra (pesa di più)",
+            "fonti": [
+              5
+            ]
+          },
+          {
+            "etichetta": "Nasturzio",
+            "valore": "terreno povero; in quello ricco fa più foglie che fiori",
+            "fonti": [
+              12
+            ]
+          }
+        ],
+        "fonti": [
+          5,
+          10,
+          12
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "In piena terra le annuali di solito non hanno bisogno di concime. In vaso e nei cestini sì: un concime liquido ricco di potassio ogni due settimane, oppure un concime a lenta cessione mescolato al terriccio quando si pianta. Il nasturzio in terra ricca fa più foglie che fiori.",
+        "coseDaFare": [
+          "In vaso dai concime liquido ricco di potassio (come quello per pomodori) ogni due settimane.",
+          "In alternativa mescola un concime a lenta cessione al terriccio quando pianti.",
+          "Nei cestini appesi concima da aprile a settembre; quelli invernali non si concimano.",
+          "In piena terra di solito non serve concime; il girasole si giova di un concime ricco di potassio anche in terra."
+        ],
+        "valori": [
+          {
+            "etichetta": "In vaso",
+            "valore": "liquido ricco di potassio ogni 2 settimane, o lenta cessione all'impianto",
+            "fonti": [
+              1,
+              3,
+              11
+            ]
+          },
+          {
+            "etichetta": "Cestini appesi",
+            "valore": "liquido da aprile a settembre; niente in inverno",
+            "fonti": [
+              5
+            ]
+          },
+          {
+            "etichetta": "In piena terra",
+            "valore": "di solito non serve",
+            "fonti": [
+              1,
+              12
+            ]
+          },
+          {
+            "etichetta": "Calibrachoa",
+            "valore": "concime a lenta cessione nel terriccio più concime liquido diluito ogni poche settimane in fioritura",
+            "fonti": [
+              13
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          5,
+          11,
+          12,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Le annuali rustiche si seminano all'aperto in primavera o, dove l'inverno è mite, in autunno. Le annuali delicate si seminano al chiuso da gennaio a inizio aprile, oppure si comprano piantine, e si mettono fuori dopo le ultime gelate, dopo averle abituate all'aperto. Le biennali si seminano d'estate e si piantano in autunno o in primavera; i fiori d'inverno si piantano a settembre-ottobre.",
+        "coseDaFare": [
+          "Semina all'aperto le annuali rustiche in primavera.",
+          "Semina al chiuso le annuali delicate da gennaio a inizio aprile, oppure compra piantine.",
+          "Prima di piantarle fuori abitua le piantine all'aperto un poco alla volta.",
+          "Pianta con la zolla appena sotto il livello della terra, premi e annaffia.",
+          "Lascia tra le piante la distanza indicata sul pacchetto o sull'etichetta.",
+          "Pianta i fiori d'inverno (viole del pensiero, pratoline) a settembre-ottobre."
+        ],
+        "valori": [
+          {
+            "etichetta": "Semina al chiuso",
+            "valore": "da gennaio a inizio aprile",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Semina all'aperto",
+            "valore": "annuali rustiche in primavera, o in autunno dove l'inverno è mite",
+            "fonti": [
+              1,
+              2
+            ]
+          },
+          {
+            "etichetta": "Girasole",
+            "valore": "al chiuso da fine marzo, o all'aperto ad aprile-maggio",
+            "fonti": [
+              11
+            ]
+          },
+          {
+            "etichetta": "Biennali",
+            "valore": "semina d'estate; trapianto in autunno o in primavera",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Fiori d'inverno",
+            "valore": "si piantano a settembre-ottobre; cestini invernali da settembre a novembre",
+            "fonti": [
+              2,
+              5
+            ]
+          },
+          {
+            "etichetta": "Distanza",
+            "valore": "quella indicata sul pacchetto o sull'etichetta",
+            "fonti": [
+              2
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          5,
+          11
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Togliere i fiori appassiti allunga la fioritura; per alcune non serve. Le rampicanti annuali vogliono un sostegno. A fine stagione le annuali finiscono il loro ciclo; le perenni delicate si possono tenere, all'aperto dove l'inverno è mite o al riparo dove fa più freddo, oppure si rifanno da talea.",
+        "coseDaFare": [
+          "Togli spesso i fiori appassiti, anche con le dita (petunie, viole del pensiero).",
+          "Non serve farlo con lobelia e salvia da aiuola, alisso e calibrachoa.",
+          "Dai un sostegno (reti o fili) a ipomea, thunbergia, cobaea, pisello odoroso e nasturzi rampicanti; lega i girasoli alti a una canna robusta.",
+          "Tra metà estate e inizio autunno fai talee delle perenni delicate che vuoi conservare."
+        ],
+        "valori": [
+          {
+            "etichetta": "Talee",
+            "valore": "da metà estate a inizio autunno",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Senza bisogno di togliere i fiori",
+            "valore": "lobelia e salvia da aiuola, alisso, calibrachoa",
+            "fonti": [
+              4,
+              13
+            ]
+          },
+          {
+            "etichetta": "Si riseminano da sole",
+            "valore": "nasturzio, girasole; celosia, agerato, ipomea e thunbergia possono diventare infestanti",
+            "fonti": [
+              12,
+              16,
+              17,
+              33,
+              42,
+              43,
+              46
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          9,
+          11,
+          12,
+          13,
+          16,
+          17,
+          33,
+          42,
+          43,
+          46
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "Le annuali in genere hanno pochi problemi se il posto è adatto. Le piantine giovani temono lumache e chiocciole, e quelle seminate al chiuso la moria delle piantine. In vaso i guai più comuni vengono dall'acqua, troppa o troppo poca. Tra i parassiti ci sono afidi e oziorrinco; tra le malattie oidio, muffa grigia e, sull'impatiens comune, la peronospora.",
+        "coseDaFare": [
+          "Proteggi le piantine giovani da lumache e chiocciole.",
+          "Lascia spazio tra le piante e arieggia la serra per evitare oidio e muffa grigia.",
+          "Se un'impatiens perde in fretta foglie e fiori, toglila subito; in piena terra niente impatiens per almeno un anno, in vaso cambia il terriccio e disinfetta il vaso.",
+          "Controlla sotto le foglie del nasturzio le uova delle cavolaie."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          13
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Lumache e chiocciole",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "piantine giovani rosicchiate"
+          ],
+          "prevenzione": [
+            "proteggi le piantine nelle prime settimane"
+          ],
+          "fonti": [
+            1,
+            2,
+            5,
+            11
+          ]
+        },
+        {
+          "nome": "Moria delle piantine",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "piantine seminate che si afflosciano alla base e muoiono"
+          ],
+          "prevenzione": [
+            "non indicata dalle fonti"
+          ],
+          "fonti": [
+            1,
+            2
+          ]
+        },
+        {
+          "nome": "Troppa o troppo poca acqua in vaso",
+          "tipo": "cura",
+          "frequenza": "frequente",
+          "segni": [
+            "piante afflosciate con terriccio secco",
+            "radici marce con terriccio sempre bagnato"
+          ],
+          "prevenzione": [
+            "controlla il terriccio ogni giorno",
+            "vasi con fori di scolo"
+          ],
+          "fonti": [
+            5,
+            13
+          ]
+        },
+        {
+          "nome": "Afidi",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "piccoli insetti sui germogli"
+          ],
+          "prevenzione": [
+            "controlla i germogli; sul nasturzio togli le punte molto infestate"
+          ],
+          "fonti": [
+            2,
+            5,
+            12,
+            13
+          ]
+        },
+        {
+          "nome": "Oziorrinco",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "controlla le piante che hai tenuto in casa d'inverno"
+          ],
+          "fonti": [
+            2,
+            5
+          ]
+        },
+        {
+          "nome": "Oidio (mal bianco)",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "patina bianca sulle foglie"
+          ],
+          "prevenzione": [
+            "lascia spazio tra le piante"
+          ],
+          "fonti": [
+            2,
+            5,
+            9,
+            11
+          ]
+        },
+        {
+          "nome": "Muffa grigia in serra",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "muffa grigia sulle piante tenute in serra, per esempio i ciclamini"
+          ],
+          "prevenzione": [
+            "arieggia bene la serra o il riparo"
+          ],
+          "fonti": [
+            2
+          ]
+        },
+        {
+          "nome": "Peronospora dell'impatiens",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie che ingialliscono e cadono in fretta",
+            "patina bianca sotto le foglie",
+            "piante ridotte a fusti nudi"
+          ],
+          "prevenzione": [
+            "togli e butta subito le piante colpite, non nel compost",
+            "in piena terra niente impatiens per almeno un anno; in vaso terriccio nuovo e vaso disinfettato",
+            "varietà resistenti, impatiens della Nuova Guinea o begonie da aiuola"
+          ],
+          "fonti": [
+            7
+          ]
+        },
+        {
+          "nome": "Bruchi della cavolaia sul nasturzio",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "uova sotto le foglie",
+            "foglie mangiate e meno fiori"
+          ],
+          "prevenzione": [
+            "controlla spesso e togli uova e bruchi a mano"
+          ],
+          "fonti": [
+            12
+          ]
+        },
+        {
+          "nome": "Acari sulla calibrachoa",
+          "tipo": "parassita",
+          "frequenza": "occasionale",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "controlla spesso le piante"
+          ],
+          "fonti": [
+            13
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "A fine estate i fiori da balcone vanno buttati.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "Le annuali finiscono davvero il loro ciclo in una stagione. Le perenni delicate invece vivono più anni: spesso si buttano per comodità, ma si possono conservare riparandole dal gelo o facendo talee; dove l'inverno resta sopra il loro minimo possono passarlo all'aperto.",
+      "inPratica": "Controlla se la tua pianta è un'annuale o una perenne delicata, e il suo minimo nella sezione Temperatura.",
+      "fonti": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "mito": "Più concime dai, più fiori ottieni.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "In vaso un concime ricco di potassio aiuta la fioritura, ma in piena terra di solito non serve; il nasturzio in un terreno ricco fa più foglie che fiori.",
+      "inPratica": "Concima con regolarità solo vasi e cestini, con un concime ricco di potassio.",
+      "fonti": [
+        1,
+        12
+      ]
+    },
+    {
+      "mito": "I fiori appassiti vanno tolti a tutte le piante.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "A molte piante da balcone fa bene, ma lobelia e salvia da aiuola, alisso e calibrachoa fioriscono bene anche senza.",
+      "inPratica": "Togli i fiori appassiti a petunie, viole del pensiero e simili; lascia stare le altre.",
+      "fonti": [
+        4,
+        13
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Dipende dalla pianta. Ipomea, garofanini e garofano dei poeti sono tossici per gli animali (due fonti); begonia, coleus, pervinca del Madagascar, lobelia, pisello odoroso, portulaca e nasturzio lo sono secondo una fonte sola. Petunia, zinnia, celosia e gerbera non sono tossiche per gli animali (due fonti); la calendula non lo è per cani e gatti (due fonti). Per le persone una fonte sola segnala pervinca del Madagascar, lobelia, coleus, pisello odoroso, ipomea, tagete, garofanini e pratolina. Per le altre non abbiamo dati verificati: tieni bambini e animali lontani da semi e foglie.",
+    "fonti": [
+      11,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      27,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Petunia"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La petunia (anche la surfinia) non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          35,
+          49
+        ]
+      },
+      {
+        "taxa": [
+          "Calendula"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La calendula non è tossica per cani e gatti (due fonti); per i cavalli le fonti non ne parlano. Per le persone non abbiamo dati verificati: i petali si mangiano, ma usa solo fiori non trattati.",
+        "fonti": [
+          38,
+          50
+        ]
+      },
+      {
+        "taxa": [
+          "Zinnia"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La zinnia non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          39,
+          52
+        ]
+      },
+      {
+        "taxa": [
+          "Celosia"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La celosia non è tossica per cani, gatti e cavalli (due fonti; una parla della forma a pennacchio della stessa specie). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          16,
+          55
+        ]
+      },
+      {
+        "taxa": [
+          "Gerbera"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La gerbera non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          32,
+          59
+        ]
+      },
+      {
+        "taxa": [
+          "Ipomoea purpurea",
+          "Ipomoea tricolor"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "L'ipomea è tossica per cani, gatti e cavalli (due fonti): dà vomito e, se si mangiano molti semi, allucinazioni. Per le persone una fonte sola (NC State) avverte che soprattutto i semi possono dare allucinazioni, nausea, vomito e diarrea; non è ancora confermato da una seconda fonte. Tieni i semi lontani da bambini e animali e pota con i guanti.",
+        "fonti": [
+          42,
+          43,
+          58
+        ]
+      },
+      {
+        "taxa": [
+          "Dianthus chinensis",
+          "Dianthus barbatus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Garofanino cinese e garofano dei poeti sono tossici per cani, gatti e cavalli (due fonti: una su un'altra specie dello stesso genere, il garofano D. caryophyllus): lievi disturbi alla pancia e alla pelle. Per le persone una fonte sola (NC State) li segnala con gravità bassa: le foglie possono irritare per poco la pelle e dare vomito; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          27,
+          44,
+          62
+        ]
+      },
+      {
+        "taxa": [
+          "Begonia × semperflorens-cultorum",
+          "Begonia cucullata"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (ASPCA) indica le begonie tossiche per cani, gatti e cavalli, soprattutto le parti sotto terra: salivazione e vomito; non è ancora confermato da una seconda fonte. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          51
+        ]
+      },
+      {
+        "taxa": [
+          "Coleus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Per gli animali una fonte sola (ASPCA, su una specie vicina dello stesso genere) indica il coleus tossico per cani, gatti e cavalli: vomito, diarrea, abbattimento. Per le persone una fonte sola (NC State) avverte che le foglie possono irritare la pelle, con gravità bassa. Nessuno dei due è ancora confermato da una seconda fonte. Usa i guanti.",
+        "fonti": [
+          22,
+          56
+        ]
+      },
+      {
+        "taxa": [
+          "Catharanthus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State) avverte che la pervinca del Madagascar è velenosa per le persone se se ne mangia molta: vomito, diarrea, pressione bassa, allucinazioni, fino a convulsioni, coma e morte; la stessa fonte la segnala come un problema per cani, gatti e cavalli, senza dire i sintomi. Non è ancora confermato da una seconda fonte. Tienila lontana da bambini e animali.",
+        "fonti": [
+          18
+        ]
+      },
+      {
+        "taxa": [
+          "Lobelia erinus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Per le persone una fonte sola (NC State) avverte che la lobelia, mangiata in quantità, può dare nausea, vomito, diarrea e debolezza. Per gli animali una fonte sola (ASPCA, su un'altra lobelia) la indica tossica per cani, gatti e cavalli. Nessuno dei due è ancora confermato da una seconda fonte.",
+        "fonti": [
+          15,
+          63
+        ]
+      },
+      {
+        "taxa": [
+          "Lathyrus odoratus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Per le persone una fonte sola (NC State) avverte che i semi e i baccelli del pisello odoroso sono velenosi: non confonderli con i piselli dell'orto e non piantarli vicino. Per gli animali una fonte sola (ASPCA, su un pisello perenne dello stesso genere) lo indica tossico per i cavalli. Nessuno dei due è ancora confermato da una seconda fonte.",
+        "fonti": [
+          41,
+          57
+        ]
+      },
+      {
+        "taxa": [
+          "Tagetes"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) avverte che il succo del tagete, sulla pelle esposta al sole, può dare arrossamento, bruciore e vesciche, e che il profumo può irritare naso e occhi; non è ancora confermato da una seconda fonte. Usa i guanti. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          36,
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Bellis perennis"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) segnala la pratolina come moderatamente tossica per le persone se mangiata (stitichezza, diarrea, vomito, spossatezza), da evitare in gravidanza e allattamento, e irritante per la pelle; la stessa fonte dice che fiori e foglie giovani si mangiano in piccole quantità. Non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          45
+        ]
+      },
+      {
+        "taxa": [
+          "Portulaca grandiflora",
+          "Portulaca umbraticola"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (ASPCA, sulla porcellana, una portulaca dello stesso genere) la indica tossica per cani, gatti e cavalli; non è ancora confermato da una seconda fonte. Per le persone non abbiamo dati verificati: una fonte (NC State) dice che fiori e semi della portulaca da fiore si mangiano.",
+        "fonti": [
+          19,
+          60
+        ]
+      },
+      {
+        "taxa": [
+          "Tropaeolum majus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Le fonti non sono d'accordo: una fonte sola (NC State) segnala il nasturzio come un problema per cani, gatti e cavalli, mentre l'altra (ASPCA) lo dà come non tossico. Per prudenza tienilo lontano dagli animali. Per le persone non abbiamo dati verificati: foglie, fiori e semi si mangiano, ma usa solo piante non trattate.",
+        "fonti": [
+          31,
+          54
+        ]
+      },
+      {
+        "taxa": [
+          "Helianthus annuus"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per il girasole non abbiamo dati verificati: una fonte sola (ASPCA, su un altro girasole) lo dà come non tossico per gli animali, ma ne servono due. Per le persone i semi si mangiano. Le foglie ruvide possono irritare la pelle: usa i guanti.",
+        "fonti": [
+          11,
+          33,
+          53
+        ]
+      },
+      {
+        "taxa": [
+          "Viola × wittrockiana"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per la viola del pensiero non abbiamo dati verificati sulla tossicità. I fiori si mangiano, ma le piante dei vivai possono essere state trattate con antiparassitari: mangia solo fiori di piante che sai non trattate.",
+        "fonti": [
+          26
+        ]
+      },
+      {
+        "taxa": [
+          "Impatiens",
+          "Antirrhinum",
+          "Lobularia"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per impatiens, bocca di leone e alisso non abbiamo dati verificati: una fonte sola (NC State) li indica come non tossici per cani, gatti e cavalli, ma ne servono due. Per prudenza tienili lontani da bambini e animali.",
+        "fonti": [
+          20,
+          21,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Salvia splendens",
+          "Salvia farinacea",
+          "Salvia coccinea"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per le salvie da aiuola non abbiamo dati verificati: una fonte sola (ASPCA) dà la salvia coccinea come non tossica per gli animali, ma ne servono due. Per prudenza tienile lontane da bambini e animali.",
+        "fonti": [
+          61
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow annuals and biennials",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/annuals-biennials/growing-guide",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Before you get started, Planting, Ongoing care, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "Best bedding plants for colourful displays",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/garden-design/bedding-plants-displays",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Suitable plants for bedding, Growing and planting, Planting out, Problems"
+    },
+    {
+      "id": 3,
+      "titolo": "Begonias outdoors",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/begonias/outdoors",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Quick facts, Semperflorens begonias, Tuberous begonias, Problems"
+    },
+    {
+      "id": 4,
+      "titolo": "Deadheading plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?pID=129&cID=1106",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "When to deadhead, How to deadhead, Do I need to deadhead?"
+    },
+    {
+      "id": 5,
+      "titolo": "Hanging baskets",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/container-gardening/hanging-baskets",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "When to plant, Compost, Watering frequency, Feeding, Problems"
+    },
+    {
+      "id": 6,
+      "titolo": "Watering plants wisely",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/garden-jobs/watering",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Containers and hanging baskets, What time of day"
+    },
+    {
+      "id": 7,
+      "titolo": "Impatiens downy mildew",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/impatiens-downy-mildew",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 8,
+      "titolo": "Overwintering tender plants: lifting or mulching",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/overwintering-tender-plants-lifting-or-mulching",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "How to protect tender plants"
+    },
+    {
+      "id": 9,
+      "titolo": "How to grow verbena",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/verbena/growing-guide",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Choosing the right verbena, Watering, Overwintering, Problems"
+    },
+    {
+      "id": 10,
+      "titolo": "Calibrachoa Million Bells Series",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/197885/calibrachoa-million-bells-series/details",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Botanical details, Hardiness, How to grow"
+    },
+    {
+      "id": 11,
+      "titolo": "How to grow Helianthus (sunflowers)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/helianthus/growing-guide",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Annual sunflowers, Planting, Ongoing care, Problems"
+    },
+    {
+      "id": 12,
+      "titolo": "How to grow annual nasturtiums",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/nasturtiums/annual-nasturtiums/how-to-grow-annual-nasturtiums",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Planting, Ongoing care, Problems"
+    },
+    {
+      "id": 13,
+      "titolo": "Calibrachoa × hybrida",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/calibrachoa-x-hybrida/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 14,
+      "titolo": "Salvia splendens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/salvia-splendens/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 15,
+      "titolo": "Lobelia erinus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lobelia-erinus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 16,
+      "titolo": "Celosia argentea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/celosia-argentea/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 17,
+      "titolo": "Ageratum houstonianum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ageratum-houstonianum/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 18,
+      "titolo": "Catharanthus roseus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/catharanthus-roseus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 19,
+      "titolo": "Portulaca grandiflora",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 20,
+      "titolo": "Lobularia maritima",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lobularia-maritima/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 21,
+      "titolo": "Antirrhinum majus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/antirrhinum-majus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 22,
+      "titolo": "Coleus scutellarioides",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/coleus-scutellarioides/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 23,
+      "titolo": "Scaevola aemula",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/scaevola-aemula/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 24,
+      "titolo": "Verbena × hybrida",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/verbena-x-hybrida/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 25,
+      "titolo": "Gazania rigens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/gazania-rigens/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 26,
+      "titolo": "Viola × wittrockiana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/viola-x-wittrockiana/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Edibility"
+    },
+    {
+      "id": 27,
+      "titolo": "Dianthus chinensis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dianthus-chinensis/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 28,
+      "titolo": "Angelonia angustifolia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/angelonia-angustifolia/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 29,
+      "titolo": "Pentas lanceolata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pentas-lanceolata/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 30,
+      "titolo": "Chaenostoma cordatum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/chaenostoma-cordatum/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 31,
+      "titolo": "Tropaeolum majus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tropaeolum-majus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Problems, Edibility"
+    },
+    {
+      "id": 32,
+      "titolo": "Gerbera jamesonii",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/gerbera-jamesonii/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 33,
+      "titolo": "Helianthus annuus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Problems, Edibility"
+    },
+    {
+      "id": 34,
+      "titolo": "Impatiens walleriana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/impatiens-walleriana/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 35,
+      "titolo": "Petunia × hybrida",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/petunia-x-hybrida/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 36,
+      "titolo": "Tagetes erecta",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tagetes-erecta/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans"
+    },
+    {
+      "id": 37,
+      "titolo": "Tagetes patula",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tagetes-patula/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans, Edibility"
+    },
+    {
+      "id": 38,
+      "titolo": "Calendula officinalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/calendula-officinalis/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Tags, Edibility"
+    },
+    {
+      "id": 39,
+      "titolo": "Zinnia elegans",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/zinnia-elegans/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 40,
+      "titolo": "Cosmos bipinnatus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 41,
+      "titolo": "Lathyrus odoratus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lathyrus-odoratus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans"
+    },
+    {
+      "id": 42,
+      "titolo": "Ipomoea purpurea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ipomoea-purpurea/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans, Problems"
+    },
+    {
+      "id": 43,
+      "titolo": "Ipomoea tricolor",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ipomoea-tricolor/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans, Problems"
+    },
+    {
+      "id": 44,
+      "titolo": "Dianthus barbatus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dianthus-barbatus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans"
+    },
+    {
+      "id": 45,
+      "titolo": "Bellis perennis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/bellis-perennis/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans, Edibility"
+    },
+    {
+      "id": 46,
+      "titolo": "Thunbergia alata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/thunbergia-alata/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 47,
+      "titolo": "Cobaea scandens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cobaea-scandens/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 48,
+      "titolo": "Nicotiana alata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/nicotiana-alata/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 49,
+      "titolo": "Petunia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/petunia",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 50,
+      "titolo": "Pot Marigold",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/pot-marigold",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 51,
+      "titolo": "Begonia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/begonia",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 52,
+      "titolo": "Zinnia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/zinnia",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 53,
+      "titolo": "Sunflower",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sunflower",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 54,
+      "titolo": "Nasturtium",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/nasturtium",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 55,
+      "titolo": "Celosia Plumosa",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/celosia-plumosa",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 56,
+      "titolo": "Coleus",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/coleus",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 57,
+      "titolo": "Sweet Pea",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sweet-pea",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 58,
+      "titolo": "Morning Glory",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/morning-glory",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 59,
+      "titolo": "Gerber Daisy",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/gerber-daisy",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 60,
+      "titolo": "Moss Rose",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/moss-rose",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 61,
+      "titolo": "Scarlet Sage",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/scarlet-sage",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 62,
+      "titolo": "Carnation",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/carnation",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 63,
+      "titolo": "Lobelia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lobelia",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-01",
+    "verificaIndipendente": "2026-12-01",
+    "tabellaTossicita": "2026-12-01"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-01"
+}

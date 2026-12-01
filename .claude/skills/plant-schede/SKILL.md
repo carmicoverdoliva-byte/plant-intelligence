@@ -88,6 +88,9 @@ fonte).
      Per le piante che si mangiano (ortaggi e aromatiche) quella sezione spesso descrive sintomi degli animali (per la
      cipolla, l'anemia del cane): lì la decisione spetta all'utente (in attesa per cipolla, aglio, porro, prezzemolo,
      menta e lavanda).
+   - **Fonti su un'altra specie dello stesso genere** (decisione dell'utente del 2026-12-01): valgono per gli avvisi di
+     pericolo ("tossica", "tossica (una fonte)"), scrivendo sempre nella nota di quale specie parla la fonte (es. lobelia,
+     pisello odoroso, portulaca). Per dire **"non tossica"** invece non bastano (es. girasole: resta "non verificata").
    - Altrimenti "non verificata" con il consiglio prudente.
    Vale per i casi, per i valori generali delle schede del tipo e per il testo delle note di famiglia (dove la fonte
    è una sola, si dice).
