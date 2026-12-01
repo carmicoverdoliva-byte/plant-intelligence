@@ -55,6 +55,8 @@ const GENERI = {
   Euphorbia: "universale", Passiflora: "rampicanti", Smilax: "rampicanti", Capparis: "arbusti", Celtis: "alberi-ornamentali",
   // 2026-11-30: alberi di clima temperato tolti dai tropicali (decisione dell'utente)
   Liquidambar: "alberi-ornamentali", Styphnolobium: "alberi-ornamentali", Ailanthus: "alberi-ornamentali", Firmiana: "alberi-ornamentali", Toona: "alberi-ornamentali", Nyssa: "alberi-ornamentali",
+  // 2026-11-30: Bignonia (rustica) nei rampicanti; Rubus negli arbusti; Glycine (soia) nell'orto (decisione dell'utente)
+  Bignonia: "rampicanti", Rubus: "arbusti", Glycine: "ortaggi-aromatiche",
 };
 // Specie con un tipo diverso da quello del loro genere
 const SPECIE = {
@@ -65,6 +67,17 @@ const SPECIE = {
   "Allium schoenoprasum": "ortaggi-aromatiche", "Brassica oleracea": "ortaggi-aromatiche", "Laurus nobilis": "alberi-mediterranei",
   "Olea europaea": "alberi-mediterranei", "Pistacia vera": "alberi-frutto",
   "Rhaphiolepis bibas": "alberi-frutto",
+  // 2026-11-30: caprifogli rampicanti e ortensia rampicante nei rampicanti da esterno (decisione dell'utente)
+  "Lonicera periclymenum": "rampicanti",
+  "Lonicera caprifolium": "rampicanti",
+  "Lonicera japonica": "rampicanti",
+  "Lonicera × heckrottii": "rampicanti",
+  "Lonicera henryi": "rampicanti",
+  "Lonicera sempervirens": "rampicanti",
+  "Lonicera etrusca": "rampicanti",
+  "Lonicera implexa": "rampicanti",
+  "Hydrangea anomala": "rampicanti",
+  "Hydrangea petiolaris": "rampicanti",
 };
 
 const tropicale = (clima) => /tropical/.test(clima) && clima !== "subtropical";

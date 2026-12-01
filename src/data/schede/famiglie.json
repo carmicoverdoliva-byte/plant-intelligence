@@ -1011,11 +1011,14 @@
     "note": [
       {
         "tema": "tossicità",
-        "testo": "Dipende dalla pianta. L'oleandro è molto tossico per persone e animali: ogni parte può essere mortale se mangiata (tre fonti), anche secca (una fonte), e il fumo dei rami bruciati è dannoso (due fonti). Per altre piante della famiglia, come hoya, falso gelsomino e mandevilla, non abbiamo dati verificati.",
+        "testo": "Dipende dalla pianta. L'oleandro è molto tossico per persone e animali: ogni parte può essere mortale se mangiata (tre fonti), anche secca (una fonte), e il fumo dei rami bruciati è dannoso (due fonti). Per altre piante della famiglia: il falso gelsomino non è tossico per gli animali (due fonti), mentre per le persone una fonte lo classifica velenoso senza spiegare perché; il lattice della mandevilla può irritare la pelle (una fonte sola); per la hoya non abbiamo dati verificati.",
         "fonti": [
           1,
           2,
-          3
+          3,
+          4,
+          5,
+          6
         ]
       }
     ],
@@ -1046,6 +1049,33 @@
         "consultato": "2026-11-26",
         "livello": "A",
         "punto": "Warning"
+      },
+      {
+        "id": 4,
+        "titolo": "Star Jasmine",
+        "sito": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/star-jasmine",
+        "consultato": "2026-11-30",
+        "livello": "A",
+        "punto": "Toxicity"
+      },
+      {
+        "id": 5,
+        "titolo": "Trachelospermum jasminoides",
+        "sito": "NC State Extension Gardener Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/trachelospermum-jasminoides/",
+        "consultato": "2026-11-30",
+        "livello": "A",
+        "punto": "Tags, Whole Plant Traits"
+      },
+      {
+        "id": 6,
+        "titolo": "Mandevilla",
+        "sito": "UF/IFAS Gardening Solutions",
+        "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/mandevilla/",
+        "consultato": "2026-11-30",
+        "livello": "A",
+        "punto": "Planting and care"
       }
     ],
     "verifica": {
@@ -1053,7 +1083,7 @@
       "verificaIndipendente": "2026-11-26",
       "tabellaTossicita": "2026-11-27"
     },
-    "aggiornata": "2026-11-26"
+    "aggiornata": "2026-12-01"
   },
   {
     "famiglia": "Ericaceae",

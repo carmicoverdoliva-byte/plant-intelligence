@@ -402,6 +402,19 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       fonti); ginkgo "Tossica (una fonte)" per le persone; gli altri non verificati.
     - Decisioni dell'utente: tipo non diviso; Liquidambar, Styphnolobium, Ailanthus, Firmiana, Toona e Nyssa dai tropicali
       agli alberi ornamentali (Jacaranda, Brachychiton ed Erythrina restano tropicali).
+  - **Blocco rampicanti da esterno, scritto il 2026-11-30 (tabella della tossicità approvata il 2026-12-01):**
+    - Un solo tipo (decisione dell'utente), organizzato per modo di arrampicarsi: sostegni, messa a dimora, acqua,
+      potatura per gruppi (glicine due volte l'anno, clematidi gruppi 1-3, bignonia a fine inverno), danni a grondaie,
+      tegole e muri e piante che si diffondono (solo dove lo dicono le fonti A); eccezioni per glicine, gelsomino, falso
+      gelsomino, edera, vite americana, mandevilla, caprifoglio, passiflora, bignonia, clematide e ortensia rampicante.
+    - Indice (decisione dell'utente): caprifogli rampicanti e ortensia rampicante nei rampicanti come specie; Bignonia
+      dai rampicanti tropicali ai rampicanti; Rubus negli arbusti; Glycine (soia) negli ortaggi dell'orto.
+    - Fonti A: RHS, NC State Extension, UF/IFAS, ASPCA.
+    - Tossicità: glicine, clematide, edera e ortensia rampicante tossici per gli animali (due fonti); gelsomino e falso
+      gelsomino non tossici per gli animali (due fonti); per le persone "Tossica (una fonte)" glicine, clematide, edera,
+      ortensia rampicante, vite americana, bignonia, passiflora, caprifoglio giapponese e mandevilla (lattice, UF/IFAS).
+    - Nota di famiglia delle Apocinacee aggiornata (decisione dell'utente): falso gelsomino e mandevilla come nella scheda,
+      oleandro invariato.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

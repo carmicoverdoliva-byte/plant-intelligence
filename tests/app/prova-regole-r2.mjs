@@ -520,6 +520,28 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   ok(w("Ginkgo biloba", "Ginkgoaceae").persone === "tossica (una fonte)" && w("Quercus robur", "Fagaceae").animali === "non verificata", "Ginkgo: una fonte per le persone; gli alberi senza caso restano non verificati");
 }
 
+// Rampicanti da esterno (2026-11-30): indice sistemato (decisione dell'utente)
+ok(["Lonicera periclymenum", "Lonicera japonica", "Lonicera caprifolium", "Hydrangea anomala", "Hydrangea petiolaris", "Bignonia capreolata", "Wisteria sinensis", "Campsis radicans", "Clematis montana"].every((x) => tipoDi(x) === "rampicanti"), "Rampicanti: caprifogli rampicanti, ortensia rampicante e bignonia nei rampicanti da esterno");
+ok(tipoDi("Lonicera nitida") === "arbusti" && tipoDi("Hydrangea macrophylla") === "arbusti-acidofili" && tipoDi("Rubus idaeus") === "arbusti" && tipoDi("Glycine max") === "ortaggi-aromatiche", "Rampicanti: caprifogli da siepe e ortensie restano nei loro tipi; lampone negli arbusti, soia nell'orto");
+
+// Rampicanti da esterno (2026-11-30): scheda del tipo verificata
+{
+  const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
+  ok([["Wisteria sinensis","Fabaceae"],["Jasminum officinale","Oleaceae"],["Trachelospermum jasminoides","Apocynaceae"],["Hedera helix","Araliaceae"],["Parthenocissus tricuspidata","Vitaceae"],["Mandevilla sanderi","Apocynaceae"],["Lonicera periclymenum","Caprifoliaceae"],["Passiflora caerulea","Passifloraceae"],["Campsis radicans","Bignoniaceae"],["Clematis montana","Ranunculaceae"],["Hydrangea anomala","Hydrangeaceae"]].every(([s, f]) => sc(s, f) === "tipo/rampicanti"), "Rampicanti da esterno: le undici piante delle eccezioni hanno la scheda verificata");
+  ok(sc("Epipremnum aureum", "Araceae") === "tipo/rampicanti-tropicali", "Rampicanti: il pothos resta nei rampicanti tropicali");
+  const ra = t("rampicanti");
+  const w = (sp, fam) => tossicitaPerPianta(ra, sp, sp.split(" ")[0], fam);
+  ok(["Wisteria sinensis", "Clematis montana", "Hedera helix"].every((x) => w(x, "").animali === "tossica" && w(x, "").persone === "tossica (una fonte)"), "Glicine, clematide, edera: tossici per gli animali (due fonti), per le persone una fonte");
+  ok(w("Jasminum officinale", "Oleaceae").animali === "non tossica" && w("Trachelospermum jasminoides", "Apocynaceae").animali === "non tossica", "Gelsomino e falso gelsomino non tossici per gli animali (due fonti)");
+  ok(w("Parthenocissus quinquefolia", "Vitaceae").animali === "non verificata" && w("Parthenocissus tricuspidata", "Vitaceae").animali === "tossica (una fonte)", "Vite americana: casi per specie (prima la vite del Canada)");
+  ok(w("Lonicera japonica", "Caprifoliaceae").persone === "tossica (una fonte)" && w("Lonicera periclymenum", "Caprifoliaceae").persone === "non verificata", "Caprifoglio giapponese: una fonte per le persone; gli altri non verificati");
+  ok(w("Hydrangea anomala", "Hydrangeaceae").animali === "tossica" && /due fonti/.test(w("Hydrangea anomala", "Hydrangeaceae").nota), "Ortensia rampicante tossica per gli animali come le altre ortensie; la pelle con due fonti");
+  const md = w("Mandevilla sanderi", "Apocynaceae");
+  ok(md.persone === "tossica (una fonte)" && md.animali === "non verificata" && /una fonte sola/i.test(md.nota), "Mandevilla (2026-12-01): lattice che irrita la pelle, una fonte per le persone; animali non verificati");
+  const apo = scegliScheda("Mandevilla sanderi", "Mandevilla", "Apocynaceae").notaFamiglia?.note.find((n) => n.tema === "tossicità")?.testo ?? "";
+  ok(/falso gelsomino non è tossico per gli animali/.test(apo) && /mandevilla può irritare la pelle/.test(apo) && /oleandro è molto tossico/.test(apo), "Nota delle Apocinacee aggiornata (2026-12-01): falso gelsomino e mandevilla come nella scheda, oleandro invariato");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");

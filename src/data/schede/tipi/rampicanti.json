@@ -1,0 +1,1282 @@
+{
+  "id": "tipo/rampicanti",
+  "livello": "tipo",
+  "nome": "rampicanti da esterno",
+  "siApplicaA": "Rampicanti da giardino, pergola, muro e balcone di clima temperato: per esempio glicine, gelsomino, falso gelsomino, edera, vite americana, mandevilla, caprifoglio, passiflora, bignonia (Campsis e Bignonia), clematide e ortensia rampicante.",
+  "eccezioni": [
+    "Il glicine si pota due volte l'anno: a luglio-agosto accorcia i getti verdi dell'anno a 5-6 foglie, a gennaio-febbraio di nuovo a 2-3 gemme. È molto vigoroso (oltre 10 m) e vuole sostegni robusti; di solito fiorisce dopo 3-4 anni.",
+    "Le clematidi si potano in tre modi diversi. Gruppo 1 (fioriscono presto, sui rami dell'anno prima): niente potatura regolare, eventualmente subito dopo la fioritura. Gruppo 2 (grandi fiori a maggio-giugno): leggera a febbraio e dopo la prima fioritura. Gruppo 3 (fioriscono da fine giugno): a febbraio si tagliano tutti i fusti sopra la coppia di gemme più bassa. Se non sai il gruppo: fiorisce prima di giugno, non potarla; fiorisce dopo, potala a febbraio.",
+    "Le clematidi a grandi fiori si piantano 5-7,5 cm più in basso del livello del vaso; tutte vogliono le radici al fresco e in ombra e la chioma al sole.",
+    "Edera, vite americana e bignonia (Campsis) si arrampicano da sole sul muro, senza sostegni. Edera e vite americana vanno tenute lontane da grondaie, tegole e finestre e accorciate ogni anno.",
+    "La bignonia (Campsis) si pota a fine inverno accorciando i rami laterali a 2-3 gemme dai rami principali; diventa pesante e vuole un sostegno robusto alto almeno 4 m.",
+    "La mandevilla teme il freddo: fuori dalle zone senza gelo si tiene in vaso e d'inverno si porta al riparo, con poca acqua.",
+    "Il falso gelsomino vuole un posto caldo e riparato e nelle zone fredde va protetto d'inverno; sulla velocità di crescita le fonti non sono d'accordo (lenta per la RHS, rapida per NC State). Si pota poco, in primavera o dopo la fioritura.",
+    "I caprifogli che fioriscono presto si potano dopo la fioritura, accorciando di un terzo i rami fioriti; quelli a fioritura tardiva solo con una spuntatura in primavera. Preferiscono la mezz'ombra.",
+    "L'ortensia rampicante cresce bene anche su un muro a nord, all'inizio è lenta e fiorisce dopo 3-5 anni; si pota dopo la fioritura, d'estate.",
+    "Il gelsomino comune fiorisce sui rami vecchi e si pota dopo la fioritura; il gelsomino d'inverno (J. nudiflorum) ha rami lunghi e arcuati, che vanno guidati e legati a un sostegno."
+  ],
+  "riassunto": "Piante molto diverse, che si arrampicano in modi diversi: da sole con radichette o ventose (edera, vite americana, bignonia), avvolgendosi (glicine, caprifoglio, falso gelsomino, mandevilla), con viticci o piccioli (passiflora, clematide) o da legare. Il sostegno va messo prima di piantare e deve essere adatto alla forza della pianta. Si piantano in primavera o autunno, a 30-45 cm dal muro, si annaffiano con regolarità almeno per la prima stagione e si potano ogni anno nel periodo giusto per ciascuna. Le più vigorose vanno tenute lontane da grondaie, tegole e finestre.",
+  "coseDaFare": [
+    "Prima di piantare metti il sostegno giusto: fili tesi o graticcio per quelle che si avvolgono, niente per quelle che si attaccano da sole.",
+    "Pianta a 30-45 cm dal muro, con la pianta inclinata verso il sostegno.",
+    "Annaffia con regolarità almeno per la prima stagione, di più se la pianta è sotto una gronda o in vaso.",
+    "Pota ogni anno nel periodo giusto: dopo la fioritura le piante che fioriscono sui rami dell'anno prima, a fine inverno quelle che fioriscono sui rami nuovi.",
+    "Tieni le rampicanti vigorose lontane da grondaie, tegole e finestre accorciandole ogni anno."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "La maggior parte fiorisce meglio al sole o a mezz'ombra. Il glicine e la bignonia vogliono il sole pieno per fiorire; le clematidi vogliono la chioma al sole e le radici in ombra; il caprifoglio preferisce la mezz'ombra; edera, vite americana e ortensia rampicante crescono anche all'ombra, perfino su un muro a nord.",
+        "coseDaFare": [
+          "Per glicine e bignonia scegli il muro o la pergola più soleggiati.",
+          "Ombreggia la base delle clematidi con altre piante o con uno strato di ciottoli.",
+          "Su un muro a nord scegli edera, ortensia rampicante o vite americana."
+        ],
+        "valori": [
+          {
+            "etichetta": "Sole pieno",
+            "valore": "glicine, bignonia (Campsis), mandevilla; con poco sole fioriscono poco",
+            "fonti": [
+              7,
+              23,
+              24,
+              31,
+              32
+            ]
+          },
+          {
+            "etichetta": "Sole o mezz'ombra",
+            "valore": "clematide (radici in ombra), gelsomino, falso gelsomino, passiflora",
+            "fonti": [
+              12,
+              15,
+              25,
+              28,
+              29,
+              33
+            ]
+          },
+          {
+            "etichetta": "Mezz'ombra",
+            "valore": "caprifoglio: il sole forte di un muro a sud bruciacchia le foglie e favorisce l'oidio",
+            "fonti": [
+              35,
+              37
+            ]
+          },
+          {
+            "etichetta": "Anche ombra",
+            "valore": "edera, vite americana, ortensia rampicante (anche muri a nord o a est)",
+            "fonti": [
+              17,
+              18,
+              20,
+              21,
+              39
+            ]
+          }
+        ],
+        "fonti": [
+          7,
+          12,
+          15,
+          17,
+          18,
+          20,
+          21,
+          23,
+          24,
+          25,
+          28,
+          29,
+          31,
+          32,
+          33,
+          35,
+          37,
+          39
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "I rampicanti appena piantati vanno annaffiati con regolarità almeno per tutta la prima stagione, soprattutto con il caldo e il secco. Vicino a un muro o sotto una gronda la pioggia arriva poco, quindi serve più acqua d'estate. In vaso si annaffia quando la superficie del terriccio è asciutta. Le clematidi non sopportano che il terreno si secchi.",
+        "coseDaFare": [
+          "Annaffia le piante nuove con regolarità per almeno la prima stagione.",
+          "Bagna a fondo le clematidi, fino a circa 30 cm di profondità.",
+          "Al glicine dai acqua da luglio a settembre: con la siccità i boccioli dell'anno dopo cadono.",
+          "In vaso annaffia quando la superficie è asciutta; le clematidi in vaso quasi ogni giorno da aprile a ottobre.",
+          "Stendi 5-8 cm di pacciame alla base, senza toccare i fusti."
+        ],
+        "valori": [
+          {
+            "etichetta": "Piante nuove",
+            "valore": "regolarmente per almeno la prima stagione",
+            "fonti": [
+              1,
+              2
+            ]
+          },
+          {
+            "etichetta": "Clematide in piena terra",
+            "valore": "bagnare fino a circa 30 cm di profondità: almeno l'equivalente di 4 annaffiatoi per metro quadrato",
+            "fonti": [
+              12
+            ]
+          },
+          {
+            "etichetta": "Pacciame",
+            "valore": "5-8 cm, lontano dai fusti; si rinnova ogni anno",
+            "fonti": [
+              1,
+              2,
+              12
+            ]
+          },
+          {
+            "etichetta": "Reggono la siccità da adulti",
+            "valore": "bignonia (Campsis), gelsomino comune, falso gelsomino, vite americana",
+            "fonti": [
+              20,
+              23,
+              24,
+              25,
+              29
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          7,
+          9,
+          12,
+          20,
+          23,
+          24,
+          25,
+          29
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Glicine, clematidi, edera, vite americana, bignonia, caprifoglio e ortensia rampicante sono rustici. Il gelsomino comune e il falso gelsomino temono il freddo forte e nelle zone fredde vanno riparati. La mandevilla teme il gelo e d'inverno va tenuta al riparo. Le gelate di primavera possono far cadere i boccioli del glicine.",
+        "coseDaFare": [
+          "Nelle zone fredde pianta i rampicanti meno rustici in primavera.",
+          "D'inverno porta la mandevilla in vaso al riparo e tieni il terriccio quasi asciutto.",
+          "Nelle zone fredde metti il falso gelsomino in un posto caldo e riparato o in vaso da riparare."
+        ],
+        "valori": [
+          {
+            "etichetta": "Molto rustici (zone USDA 3-5)",
+            "valore": "clematide, edera, vite del Canada (P. quinquefolia), bignonia (Campsis), caprifoglio, glicine: minime fino a circa −29 °C e oltre",
+            "fonti": [
+              10,
+              15,
+              17,
+              21,
+              24,
+              36,
+              37,
+              38,
+              42
+            ]
+          },
+          {
+            "etichetta": "Vite americana (P. tricuspidata)",
+            "valore": "le fonti non sono d'accordo: RHS H5, minime tra −15 e −10 °C; NC State indica la zona USDA 4a ma anche una resistenza fino a circa −9 °C",
+            "fonti": [
+              20,
+              22
+            ]
+          },
+          {
+            "etichetta": "Passiflora (P. caerulea, zone USDA 6a-10b)",
+            "valore": "minime fino a circa −23 °C; nei climi freddi perde le foglie",
+            "fonti": [
+              33
+            ]
+          },
+          {
+            "etichetta": "Gelsomino comune (zone USDA 7b-10b)",
+            "valore": "minime fino a circa −15 °C; più a nord in vaso da riparare d'inverno",
+            "fonti": [
+              25
+            ]
+          },
+          {
+            "etichetta": "Falso gelsomino (zone USDA 8a-10b)",
+            "valore": "minime fino a circa −12 °C; nelle zone fredde va protetto",
+            "fonti": [
+              28,
+              29
+            ]
+          },
+          {
+            "etichetta": "Mandevilla (zone USDA 10a-11b)",
+            "valore": "teme il gelo; cresce meglio a circa 18-21 °C",
+            "fonti": [
+              31,
+              32
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          9,
+          10,
+          15,
+          17,
+          20,
+          21,
+          22,
+          24,
+          25,
+          28,
+          29,
+          31,
+          32,
+          33,
+          36,
+          37,
+          38,
+          42
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "La maggior parte vuole un terreno che scoli bene, arricchito di compost. Le clematidi preferiscono un terreno profondo, fertile e fresco, da neutro a leggermente calcareo; l'ortensia rampicante non ama i terreni calcarei o fradici; il falso gelsomino preferisce un terreno da neutro a calcareo.",
+        "coseDaFare": [
+          "Scava una buca 2-3 volte più larga del vaso e profonda come il vaso (più profonda per le clematidi a grandi fiori).",
+          "Mescola compost in tutta la zona di impianto.",
+          "Allarga le radici se sono strette, riempi, premi e annaffia bene, se puoi con acqua piovana.",
+          "Togli le legature del vivaio, allarga i fusti a ventaglio e legali al sostegno con spago naturale."
+        ],
+        "valori": [
+          {
+            "etichetta": "Distanza dal muro",
+            "valore": "30-45 cm (fino a 60 cm), di più sotto le gronde: così la pioggia arriva alle radici",
+            "fonti": [
+              1,
+              2,
+              3,
+              12
+            ]
+          },
+          {
+            "etichetta": "Buca",
+            "valore": "2-3 volte più larga del vaso, profonda come il vaso",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Clematidi",
+            "valore": "terreno profondo, fertile e fresco; pH da neutro a leggermente alcalino",
+            "fonti": [
+              12,
+              15
+            ]
+          },
+          {
+            "etichetta": "Ortensia rampicante",
+            "valore": "quasi tutti i terreni, ma non calcarei o fradici",
+            "fonti": [
+              39
+            ]
+          },
+          {
+            "etichetta": "Falso gelsomino",
+            "valore": "fertile e che scoli bene; meglio da neutro a calcareo",
+            "fonti": [
+              28
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          12,
+          15,
+          28,
+          39
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "In un terreno fertile i rampicanti di solito non hanno bisogno di concime regolare: basta il pacciame di compost ogni anno. In vaso invece vanno concimati durante la crescita. Per il glicine nei terreni sabbiosi serve potassio; per le clematidi un concime povero di azoto, perché troppo azoto fa crescere foglie invece di fiori.",
+        "coseDaFare": [
+          "In piena terra stendi compost ogni primavera invece del concime.",
+          "In vaso dai un concime liquido durante la primavera e l'estate.",
+          "Al glicine, nei terreni sabbiosi, dai potassio in primavera.",
+          "Non esagerare con l'azoto: più foglie e meno fiori."
+        ],
+        "valori": [
+          {
+            "etichetta": "Glicine su terreni sabbiosi",
+            "valore": "solfato di potassio in primavera, circa 20 g per metro quadrato",
+            "fonti": [
+              7
+            ]
+          },
+          {
+            "etichetta": "Clematidi",
+            "valore": "in piena terra di solito non serve; in vaso concime liquido da primavera a estate; povero di azoto",
+            "fonti": [
+              12,
+              15
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          7,
+          12,
+          15,
+          28,
+          38
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Tutti i rampicanti, tranne i più vigorosi, crescono bene anche in vasi grandi, con acqua e concime regolari. Il glicine vuole un contenitore di almeno 45 cm, come le clematidi. Mandevilla, falso gelsomino e gelsomino comune in vaso si possono riparare d'inverno.",
+        "coseDaFare": [
+          "Scegli vasi di almeno 45 cm di larghezza e profondità.",
+          "Per il glicine in vaso usa un terriccio con terra.",
+          "Mettici dentro o accanto un sostegno adatto prima di piantare."
+        ],
+        "valori": [
+          {
+            "etichetta": "Vaso",
+            "valore": "almeno 45 cm per glicine e clematidi",
+            "fonti": [
+              7,
+              12
+            ]
+          },
+          {
+            "etichetta": "Non adatti al vaso",
+            "valore": "i più vigorosi",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Da riparare d'inverno in vaso",
+            "valore": "mandevilla, falso gelsomino nelle zone fredde, gelsomino comune oltre la zona 7",
+            "fonti": [
+              25,
+              28,
+              29,
+              31,
+              32
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          7,
+          12,
+          25,
+          28,
+          29,
+          31,
+          32
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Il sostegno dipende da come si arrampica la pianta: fili tesi o graticcio staccati dal muro per quelle che si avvolgono o hanno viticci, niente per quelle che si attaccano da sole. Si pota ogni anno: dopo la fioritura le piante che fioriscono sui rami dell'anno prima, a fine inverno o inizio primavera quelle che fioriscono sui rami nuovi. Molti rampicanti cresciuti troppo si possono ringiovanire con una potatura forte.",
+        "coseDaFare": [
+          "Fissa fili o graticcio a circa 5 cm dal muro; fili distanti 30-45 cm, il più basso a 30 cm da terra.",
+          "Lega i nuovi getti man mano che crescono, soprattutto quelli che non si avvolgono.",
+          "Pota dopo la fioritura le piante che fioriscono in inverno, primavera o inizio estate; a fine inverno o inizio primavera quelle che fioriscono da metà estate in poi.",
+          "Ringiovanisci i rampicanti troppo cresciuti a fine inverno (sempreverdi a inizio primavera): molti ricrescono se tagliati a 30-60 cm da terra, ma fioriscono di nuovo solo dopo qualche anno.",
+          "Prima di potare controlla che non ci siano nidi."
+        ],
+        "valori": [
+          {
+            "etichetta": "Fili di sostegno",
+            "valore": "a circa 5 cm dal muro, distanti 30-45 cm, il più basso a 30 cm da terra",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Glicine",
+            "valore": "luglio-agosto a 5-6 foglie; gennaio-febbraio a 2-3 gemme",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Bignonia (Campsis)",
+            "valore": "fine inverno, rami laterali a 2-3 gemme; sostegno alto almeno 4 m",
+            "fonti": [
+              23,
+              24
+            ]
+          },
+          {
+            "etichetta": "Clematidi",
+            "valore": "gruppo 1 dopo la fioritura (se serve); gruppo 2 a febbraio e dopo la prima fioritura; gruppo 3 a febbraio, corte",
+            "fonti": [
+              13,
+              15
+            ]
+          },
+          {
+            "etichetta": "Ringiovanimento forte (a circa 30 cm)",
+            "valore": "clematide, edera, glicine, bignonia, vite",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Ringiovanimento meno forte (a circa 60 cm)",
+            "valore": "gelsomino, caprifoglio, vite americana",
+            "fonti": [
+              4,
+              35
+            ]
+          },
+          {
+            "etichetta": "Anni prima dei fiori",
+            "valore": "glicine 3-4 anni; ortensia rampicante 3-5 anni",
+            "fonti": [
+              7,
+              39
+            ]
+          }
+        ],
+        "fonti": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          13,
+          15,
+          23,
+          24,
+          35,
+          39
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "I problemi più comuni sono afidi, cocciniglie e oidio. Alcuni rampicanti hanno problemi tipici: l'appassimento delle clematidi, la mancata fioritura del glicine. Le rampicanti vigorose possono danneggiare grondaie e sollevare tegole; l'edera allarga le crepe già presenti nei muri vecchi e, se strappata, porta via pittura e malta; la vite americana rovina la pittura. Alcune si diffondono con polloni o semi e negli Stati Uniti (Carolina del Nord) sono considerate invasive: caprifoglio giapponese, glicine cinese, edera; la bignonia (Campsis) e la passiflora incarnata fanno molti polloni.",
+        "coseDaFare": [
+          "Accorcia ogni anno edera, vite americana e glicine vicino a grondaie, tegole e finestre.",
+          "Non far arrampicare edera e vite americana su muri con crepe, intonaco che si stacca o rivestimenti in legno.",
+          "Prima di togliere un'edera grande dal muro fai controllare l'edificio e prova su un pezzo piccolo.",
+          "Togli presto i polloni di bignonia e passiflora.",
+          "Non lasciare che caprifoglio giapponese e glicine cinese arrivino su alberi e siepi: nella Carolina del Nord sono considerati invasivi."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          5,
+          6,
+          9,
+          10,
+          12,
+          14,
+          17,
+          20,
+          21,
+          23,
+          24,
+          34,
+          35,
+          36,
+          42
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Danni a grondaie, tetti e muri",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "fusti nelle grondaie o sotto le tegole",
+            "radichette nelle crepe dei muri vecchi",
+            "pittura e malta che si staccano quando la pianta viene strappata via"
+          ],
+          "prevenzione": [
+            "accorcia ogni anno le rampicanti vigorose lontano da tetto, grondaie e finestre",
+            "evita edera e vite americana su muri rovinati o rivestimenti in legno",
+            "per impedire all'edera di attaccarsi: due mani di vernice antigraffiti trasparente, oppure lamiera di rame o zinco, o rete di rame"
+          ],
+          "fonti": [
+            1,
+            6,
+            8,
+            17,
+            20,
+            21
+          ]
+        },
+        {
+          "nome": "Piante che si diffondono troppo",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "polloni che spuntano lontano dalla pianta",
+            "piantine nate da seme",
+            "rampicanti che coprono alberi e siepi"
+          ],
+          "prevenzione": [
+            "togli presto i polloni",
+            "non lasciare che caprifoglio giapponese e glicine cinese coprano alberi e siepi",
+            "non lasciare salire la vite americana sugli alberi"
+          ],
+          "fonti": [
+            6,
+            10,
+            17,
+            20,
+            24,
+            34,
+            36,
+            42
+          ]
+        },
+        {
+          "nome": "Afidi e cocciniglie",
+          "tipo": "parassita",
+          "frequenza": "frequente",
+          "segni": [
+            "foglie arricciate e appiccicose (afidi)",
+            "scudetti sui rami, rami che seccano (cocciniglia del glicine)"
+          ],
+          "prevenzione": [
+            "controlla i getti giovani in primavera"
+          ],
+          "fonti": [
+            5,
+            9,
+            14,
+            35
+          ]
+        },
+        {
+          "nome": "Oidio (mal bianco)",
+          "tipo": "malattia",
+          "frequenza": "frequente",
+          "segni": [
+            "patina bianca sulle foglie"
+          ],
+          "prevenzione": [
+            "non far mancare l'acqua (clematidi)",
+            "pacciame di compost e mezz'ombra per il caprifoglio"
+          ],
+          "fonti": [
+            5,
+            12,
+            13,
+            35
+          ]
+        },
+        {
+          "nome": "Appassimento delle clematidi",
+          "tipo": "malattia",
+          "frequenza": "occasionale",
+          "segni": [
+            "fusti che appassiscono e anneriscono all'improvviso, soprattutto nelle clematidi a grandi fiori"
+          ],
+          "prevenzione": [
+            "pianta le clematidi a grandi fiori 5-7,5 cm più in basso",
+            "controlla anche lumache e siccità, che danno segni simili"
+          ],
+          "fonti": [
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "nome": "Glicine che non fiorisce",
+          "tipo": "cura",
+          "frequenza": "frequente",
+          "segni": [
+            "molte foglie e pochi o nessun fiore"
+          ],
+          "prevenzione": [
+            "pianta glicini innestati",
+            "pota a luglio-agosto e a gennaio-febbraio",
+            "sole pieno e acqua da luglio a settembre"
+          ],
+          "fonti": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "nome": "Lumache e chiocciole",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "germogli giovani delle clematidi rosicchiati"
+          ],
+          "prevenzione": [
+            "proteggi i germogli in primavera"
+          ],
+          "fonti": [
+            12,
+            14
+          ]
+        },
+        {
+          "nome": "Marciume delle radici e chiodini",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "rami che seccano",
+            "radici marce nei terreni bagnati"
+          ],
+          "prevenzione": [
+            "terreno che scoli bene"
+          ],
+          "fonti": [
+            5,
+            9,
+            14,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "L'edera distrugge sempre i muri.",
+      "verdetto": "esagerato",
+      "cosaDiconoLeFonti": "Le radichette dell'edera non entrano nei muri sani; il danno arriva soprattutto dove ci sono già crepe o malta che si stacca, sui tetti e nelle grondaie, e quando la si strappa via con forza. Una fonte segnala anche danni a superfici dipinte e malta debole.",
+      "inPratica": "Su un muro sano l'edera si può tenere, accorciandola ogni anno lontano da tetto e grondaie; sui muri vecchi o rovinati meglio evitarla.",
+      "fonti": [
+        6,
+        17
+      ]
+    },
+    {
+      "mito": "Il glicine che non fiorisce va potato di più d'inverno.",
+      "verdetto": "esagerato",
+      "cosaDiconoLeFonti": "Serve la potatura giusta, due volte l'anno (d'estate e d'inverno), non una potatura più forte: le potature pesanti o fatte a inizio estate disturbano la fioritura. Il glicine fiorisce poco anche per altri motivi: piante nate da seme, ombra, siccità da luglio a settembre, gelate in primavera, poco potassio.",
+      "inPratica": "Pota d'estate e d'inverno nei mesi giusti, dai acqua a fine estate e scegli piante innestate.",
+      "fonti": [
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Dipende dalla pianta. Glicine, clematide ed edera sono tossici per cani, gatti e cavalli (due fonti); per le persone una fonte sola segnala glicine, clematide, edera, vite americana, bignonia, mandevilla, passiflora, caprifoglio giapponese e ortensia. Gelsomino comune e falso gelsomino non sono tossici per gli animali (due fonti). Molti rampicanti irritano la pelle: pota con i guanti.",
+    "fonti": [
+      10,
+      11,
+      15,
+      16,
+      17,
+      19,
+      21,
+      22,
+      24,
+      25,
+      27,
+      29,
+      30,
+      33,
+      36,
+      39,
+      40,
+      41
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Wisteria"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Il glicine è tossico per cani, gatti e cavalli (due fonti): può dare vomito (a volte con sangue), diarrea e abbattimento. Per le persone una fonte sola (NC State) lo segnala come velenoso, con gravità bassa, in tutte le parti (anche semi, fiori e corteccia); non è ancora confermato da una seconda fonte. Tieni bambini e animali lontani da semi e baccelli.",
+        "fonti": [
+          10,
+          11
+        ]
+      },
+      {
+        "taxa": [
+          "Clematis"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La clematide è tossica per cani, gatti e cavalli (due fonti): dà salivazione, vomito e diarrea. Per le persone una fonte sola (NC State) la indica come molto velenosa se mangiata, ma il gusto amaro e il bruciore in bocca di solito fermano subito; la linfa può irritare la pelle. Non è ancora confermato da una seconda fonte. Pota con i guanti.",
+        "fonti": [
+          15,
+          16
+        ]
+      },
+      {
+        "taxa": [
+          "Hedera"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "L'edera è tossica per cani, gatti e cavalli (due fonti): le foglie più delle bacche, con vomito, dolore alla pancia, salivazione e diarrea. Per le persone: che irriti la pelle lo dicono due fonti (NC State, anche con vesciche; RHS); che foglie e bacche facciano male se mangiate lo dice una fonte sola (NC State), non ancora confermato da una seconda. Pota con guanti e maniche lunghe.",
+        "fonti": [
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "taxa": [
+          "Parthenocissus quinquefolia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) avverte che le bacche della vite del Canada sono molto pericolose per le persone se mangiate; non è ancora confermato da una seconda fonte. Tienile lontane dai bambini. Per gli animali non abbiamo dati verificati: per prudenza tienili lontani dalle bacche.",
+        "fonti": [
+          21
+        ]
+      },
+      {
+        "taxa": [
+          "Parthenocissus tricuspidata"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (RHS) indica la vite americana (P. tricuspidata) come dannosa se mangiata e irritante per la pelle, per le persone e per gli animali; non è ancora confermato da una seconda fonte. Tieni bambini e animali lontani dalle bacche e pota con i guanti.",
+        "fonti": [
+          22
+        ]
+      },
+      {
+        "taxa": [
+          "Parthenocissus"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per le altre viti americane non abbiamo dati verificati. Per due specie le fonti segnalano bacche pericolose se mangiate e foglie che irritano la pelle: per prudenza tieni bambini e animali lontani dalle bacche e pota con i guanti.",
+        "fonti": [
+          21,
+          22
+        ]
+      },
+      {
+        "taxa": [
+          "Campsis"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) avverte che la bignonia irrita la pelle (arrossamento e gonfiore per pochi minuti) ed è poco tossica se mangiata; non è ancora confermato da una seconda fonte. Pota con i guanti. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          24
+        ]
+      },
+      {
+        "taxa": [
+          "Passiflora"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State) avverte che foglie e fusti della passiflora, se mangiati, possono dare nausea forte, vomito, sonnolenza e battito irregolare, e la segnala come un pericolo per bambini, cani, gatti e cavalli; non è ancora confermato da una seconda fonte. I frutti maturi di alcune specie si mangiano; per prudenza non mangiare foglie e fusti.",
+        "fonti": [
+          33,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Lonicera japonica"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) avverte che le bacche del caprifoglio giapponese sono velenose per le persone, soprattutto se se ne mangiano molte, e lo segnala come un pericolo per i bambini; non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati: tienili lontani dalle bacche.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Lonicera"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per gli altri caprifogli non abbiamo dati verificati sulla tossicità. Le bacche del caprifoglio giapponese sono velenose secondo una fonte: per prudenza tienile lontane da bambini e animali.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Hydrangea anomala",
+          "Hydrangea petiolaris"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Le ortensie sono tossiche per cani, gatti e cavalli (due fonti, che parlano di altre ortensie: il giudizio vale per tutto il genere; nessuna nomina l'ortensia rampicante). Vomito, diarrea, abbattimento. Per le persone: che possa irritare la pelle o peggiorarne le allergie lo dicono due fonti (RHS per l'ortensia rampicante, NC State per l'ortensia comune); che tutte le parti, se mangiate, diano lievi disturbi allo stomaco lo dice per l'ortensia rampicante una fonte sola (RHS), non ancora confermato da una seconda. Usa i guanti.",
+        "fonti": [
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "taxa": [
+          "Jasminum"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Il gelsomino (Jasminum) non è tossico per cani, gatti e cavalli (due fonti). Attenzione: il \"gelsomino della Carolina\" (Gelsemium) è un'altra pianta. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "taxa": [
+          "Trachelospermum"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Il falso gelsomino non è tossico per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati: NC State lo classifica tra le piante velenose, senza spiegare per chi né perché. Per prudenza non mangiarlo e tienilo lontano dai bambini. I fusti hanno un lattice appiccicoso: pulisci gli attrezzi e lavati le mani dopo la potatura.",
+        "fonti": [
+          29,
+          30
+        ]
+      },
+      {
+        "taxa": [
+          "Mandevilla"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (UF/IFAS) avverte che il lattice bianco della mandevilla può irritare la pelle e forse è tossico se mangiato; non è ancora confermato da una seconda fonte. Pota con i guanti e lavati le mani. Per gli animali non abbiamo dati verificati: per prudenza tienila lontana da loro.",
+        "fonti": [
+          32
+        ]
+      },
+      {
+        "taxa": [
+          "Bignonia"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per la Bignonia capreolata non abbiamo dati verificati sulla tossicità: per prudenza tienila lontana da bambini e animali.",
+        "fonti": [
+          42
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow climbers and wall shrubs",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/climbers/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Before you get started, Planting, Ongoing care, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "How to plant a climber",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/climbers/how-to-plant-a-climber",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "How to plant a climber, Aftercare"
+    },
+    {
+      "id": 3,
+      "titolo": "Climbers: training and pruning on planting",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/climbers/pruning-training-on-planting",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Putting up supports, Training and pruning, Problems"
+    },
+    {
+      "id": 4,
+      "titolo": "Climbers: renovating overgrown plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/climbers/renovating-overgrown-plants",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "When to renovate, Drastic pruning, Gradual renovation"
+    },
+    {
+      "id": 5,
+      "titolo": "Climbers and wall shrubs: pruning established plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://rhs.org.uk/Advice/profile?PID=379",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "When to prune, Pruning groups 11-13, Problems"
+    },
+    {
+      "id": 6,
+      "titolo": "Ivy on buildings and fences",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/ivy-on-buildings",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "How invasive is ivy, Does ivy damage buildings, Removal"
+    },
+    {
+      "id": 7,
+      "titolo": "How to grow wisteria",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Before you get started, Planting, Ongoing care, Problems"
+    },
+    {
+      "id": 8,
+      "titolo": "Wisteria pruning guide",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/wisteria/pruning-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "When to prune, How to prune"
+    },
+    {
+      "id": 9,
+      "titolo": "Wisteria problems: FAQs",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/wisteria/frequently-asked-questions",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Quick facts, Flowers, Shoots"
+    },
+    {
+      "id": 10,
+      "titolo": "Wisteria sinensis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/wisteria-sinensis/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Problems"
+    },
+    {
+      "id": 11,
+      "titolo": "Wisteria",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/wisteria",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 12,
+      "titolo": "How to grow clematis",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/clematis/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Planting, Ongoing care, Problems"
+    },
+    {
+      "id": 13,
+      "titolo": "Clematis pruning guide",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/clematis/pruning-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Pruning groups 1, 2 and 3"
+    },
+    {
+      "id": 14,
+      "titolo": "Clematis problems: FAQs",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/clematis/frequently-asked-questions",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Wilting, Flowers"
+    },
+    {
+      "id": 15,
+      "titolo": "Clematis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/clematis/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 16,
+      "titolo": "Clematis",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/clematis",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 17,
+      "titolo": "Hedera helix",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hedera-helix/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 18,
+      "titolo": "How to grow Hedera (ivy)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?PID=1032",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Cultivation notes, Pruning and training, Problems"
+    },
+    {
+      "id": 19,
+      "titolo": "English Ivy",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/english-ivy",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 20,
+      "titolo": "Parthenocissus tricuspidata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/parthenocissus-tricuspidata/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions"
+    },
+    {
+      "id": 21,
+      "titolo": "Parthenocissus quinquefolia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 22,
+      "titolo": "Parthenocissus tricuspidata 'Veitchii'",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/93819/parthenocissus-tricuspidata-veitchii/details",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Hardiness, Pruning, Potentially harmful"
+    },
+    {
+      "id": 23,
+      "titolo": "How to grow campsis",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/campsis/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Planting, Ongoing care, Pruning and training, Problems"
+    },
+    {
+      "id": 24,
+      "titolo": "Campsis radicans",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 25,
+      "titolo": "Jasminum officinale",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/jasminum-officinale/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 26,
+      "titolo": "Jasminum nudiflorum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/jasminum-nudiflorum/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 27,
+      "titolo": "Jasmine",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/jasmine",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 28,
+      "titolo": "How to grow trachelospermum",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/trachelospermum/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Planting, Ongoing care, Pruning and training, Problems"
+    },
+    {
+      "id": 29,
+      "titolo": "Trachelospermum jasminoides",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/trachelospermum-jasminoides/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 30,
+      "titolo": "Star Jasmine",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/star-jasmine",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 31,
+      "titolo": "Mandevilla",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/mandevilla/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions"
+    },
+    {
+      "id": 32,
+      "titolo": "Mandevilla",
+      "sito": "UF/IFAS Gardening Solutions",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/mandevilla/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Planting and care"
+    },
+    {
+      "id": 33,
+      "titolo": "Passiflora caerulea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 34,
+      "titolo": "Passiflora incarnata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Insects and Diseases, Poisonous to Humans"
+    },
+    {
+      "id": 35,
+      "titolo": "How to grow climbing honeysuckle",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/honeysuckle/climbing/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Planting, Ongoing care, Pruning and training, Problems"
+    },
+    {
+      "id": 36,
+      "titolo": "Lonicera japonica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lonicera-japonica/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans, Problems"
+    },
+    {
+      "id": 37,
+      "titolo": "Lonicera periclymenum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lonicera-periclymenum/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions"
+    },
+    {
+      "id": 38,
+      "titolo": "Lonicera sempervirens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lonicera-sempervirens/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Insects and Diseases"
+    },
+    {
+      "id": 39,
+      "titolo": "How to grow climbing hydrangeas",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/hydrangea/climbing/growing-guide",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Quick facts, Planting, Pruning and training, Problems"
+    },
+    {
+      "id": 40,
+      "titolo": "Hydrangea",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hydrangea",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 41,
+      "titolo": "Hydrangea macrophylla (Bigleaf Hydrangea)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hydrangea-macrophylla/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Tags"
+    },
+    {
+      "id": 42,
+      "titolo": "Bignonia capreolata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/bignonia-capreolata/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-11-30",
+    "verificaIndipendente": "2026-11-30",
+    "tabellaTossicita": "2026-12-01"
+  },
+  "versione": 1,
+  "aggiornata": "2026-11-30"
+}
