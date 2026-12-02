@@ -1,0 +1,875 @@
+{
+  "id": "tipo/cactus",
+  "livello": "tipo",
+  "nome": "cactus",
+  "siApplicaA": "Tutte le piante della famiglia dei cactus, in tre gruppi con cure quasi opposte: 1) cactus del deserto, in vaso (Mammillaria, Echinocactus, Ferocactus, Gymnocalycium, Echinopsis, Astrophytum, Cereus, Parodia, Rebutia e simili); 2) opunzie, che si possono tenere all'aperto (Opuntia e simili); 3) cactus della foresta, che crescono sugli alberi nelle foreste tropicali (cactus di Natale e di Pasqua, Epiphyllum, Rhipsalis), con la pitaya come eccezione.",
+  "eccezioni": [
+    "I cactus della foresta (cactus di Natale e di Pasqua, Epiphyllum, Rhipsalis) non vanno trattati come quelli del deserto: vogliono luce filtrata, più acqua e più umidità. Il cactus di Natale e l'Epiphyllum non vanno tenuti sotto i 10 °C.",
+    "Il cactus di Natale forma i boccioli con un periodo più fresco (12-15 °C) e meno acqua da metà settembre, mentre le giornate si accorciano: tienilo lontano da luci accese la sera. Quando vedi i boccioli riportalo a 18-20 °C e annaffialo con regolarità.",
+    "La pitaya (Selenicereus, detta anche Hylocereus) è un cactus rampicante: vuole il sole pieno, un sostegno a cui arrampicarsi e regge bene la siccità. Il frutto si mangia.",
+    "Le opunzie hanno ciuffi di spine sottilissime (glochidi) che irritano la pelle: maneggiale sempre con i guanti. Di alcune si mangiano frutti e pale, dopo aver tolto le spine.",
+    "All'aperto il nemico principale dei cactus è l'umido d'inverno, più del freddo: nelle zone fredde e piovose proteggi le opunzie con il pluriball (i vasi con la iuta), non troppo stretto, dopo averle lasciate asciugare un po'.",
+    "L'Epiphyllum fiorisce meglio con le radici un po' strette nel vaso e dopo un inverno fresco (11-14 °C) e più asciutto."
+  ],
+  "riassunto": "I cactus del deserto vogliono il massimo della luce, un terriccio molto drenante con graniglia, acqua abbondante ma solo quando il terriccio è asciutto nella bella stagione, e un riposo invernale fresco e quasi senza acqua: è quello che li fa fiorire. I cactus della foresta, come il cactus di Natale, sono diversi: luce filtrata, più acqua e più umidità; cactus di Natale ed Epiphyllum mai sotto i 10 °C. Le opunzie si tengono anche all'aperto, al riparo dall'umido d'inverno.",
+  "coseDaFare": [
+    "Dai ai cactus del deserto il punto più luminoso della casa; d'estate possono stare fuori.",
+    "Annaffia a fondo solo quando la superficie del terriccio è asciutta, e non lasciare mai acqua nel sottovaso.",
+    "D'inverno (da novembre a inizio marzo) tieni i cactus del deserto al fresco, con notti a 8-10 °C, e quasi senza acqua.",
+    "Tieni i cactus della foresta alla luce filtrata, con il terriccio leggermente umido; il cactus di Natale e l'Epiphyllum mai sotto i 10 °C.",
+    "Maneggia i cactus con strisce di giornale piegate, un guanto da forno o guanti spessi."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "I cactus del deserto vogliono più luce possibile tutto l'anno, su un davanzale soleggiato, e d'estate possono stare all'aperto. I cactus della foresta vogliono luce viva ma filtrata, per esempio su una finestra a est o a ovest: il sole forte di mezzogiorno li brucia. La pitaya e le opunzie vogliono il sole pieno.",
+        "coseDaFare": [
+          "Metti i cactus del deserto sul davanzale più soleggiato.",
+          "Tieni cactus di Natale, Epiphyllum e Rhipsalis vicino a una finestra a est o a ovest, o dietro una tenda leggera.",
+          "Se un cactus del deserto cresce debole e deforme, ha poca luce: spostalo in un posto più luminoso."
+        ],
+        "valori": [
+          {
+            "etichetta": "Cactus del deserto",
+            "valore": "sole pieno o luce diretta tutto l'anno; un po' d'ombra nelle ore più calde",
+            "fonti": [
+              1,
+              11,
+              13
+            ]
+          },
+          {
+            "etichetta": "Gymnocalycium (soprattutto innestati)",
+            "valore": "luce viva ma non sole diretto forte, che li brucia",
+            "fonti": [
+              12
+            ]
+          },
+          {
+            "etichetta": "Cactus della foresta",
+            "valore": "luce viva ma filtrata; finestra a est o a ovest; niente sole forte di mezzogiorno",
+            "fonti": [
+              1,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "etichetta": "Pitaya, opunzie",
+            "valore": "sole pieno",
+            "fonti": [
+              2,
+              5,
+              10
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Nella bella stagione i cactus del deserto si annaffiano a fondo, ma solo quando la superficie del terriccio è asciutta; d'inverno, a riposo, quasi niente, solo per non farli raggrinzire. I cactus della foresta vogliono il terriccio leggermente umido nella bella stagione e non vanno mai lasciati seccare del tutto; amano anche un po' di umidità nell'aria. Troppa acqua è la causa più comune di marciume.",
+        "coseDaFare": [
+          "Da primavera a fine estate annaffia i cactus del deserto a fondo quando la superficie è asciutta; lascia scolare e non lasciare acqua nel sottovaso.",
+          "Da novembre a inizio marzo dai ai cactus del deserto pochissima acqua o nessuna, solo se raggrinziscono.",
+          "Usa acqua piovana a temperatura ambiente, se puoi: quella del rubinetto può lasciare macchie bianche.",
+          "Cactus di Natale: da aprile a settembre terriccio umido ma mai fradicio; nei due periodi di riposo (da metà settembre ai boccioli e da fine gennaio a fine marzo) lascia asciugare i primi centimetri.",
+          "Ai cactus della foresta spruzza le foglie e metti il vaso su un sottovaso con ghiaia bagnata, senza che tocchi l'acqua."
+        ],
+        "valori": [
+          {
+            "etichetta": "Cactus del deserto in crescita",
+            "valore": "acqua abbondante quando la superficie è asciutta",
+            "fonti": [
+              1,
+              11,
+              12
+            ]
+          },
+          {
+            "etichetta": "Cactus del deserto a riposo",
+            "valore": "da novembre a inizio marzo quasi niente acqua (per le Mammillaria nessuna)",
+            "fonti": [
+              1,
+              11
+            ]
+          },
+          {
+            "etichetta": "Cactus di Natale",
+            "valore": "umido da aprile a settembre; riposi da metà settembre ai boccioli e da fine gennaio a fine marzo, mai del tutto secco",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Epiphyllum",
+            "valore": "leggermente umido da metà primavera a fine estate; d'inverno appena umido, mai secco",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Pitaya",
+            "valore": "regge la siccità; acqua quando il terriccio è quasi asciutto",
+            "fonti": [
+              10
+            ]
+          },
+          {
+            "etichetta": "Opunzie",
+            "valore": "reggono molto bene la siccità; non sopportano il terreno bagnato",
+            "fonti": [
+              5
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          12
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quando il cactus di Natale vuole meno acqua",
+            "posizioni": [
+              {
+                "dice": "i cactus che fioriscono d'inverno vogliono acqua regolare d'inverno e un riposo d'estate",
+                "fonti": [
+                  1
+                ]
+              },
+              {
+                "dice": "terriccio umido da aprile a settembre; meno acqua da metà settembre ai boccioli e da fine gennaio a fine marzo",
+                "fonti": [
+                  3
+                ]
+              }
+            ],
+            "sceltaPrudente": "Segui la guida specifica: meno acqua in autunno fino ai boccioli e dopo la fioritura, mai terriccio del tutto secco."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "I cactus del deserto vogliono un inverno fresco e asciutto, con notti a 8-10 °C: aiuta la fioritura. Molti cactus da vaso non reggono il gelo. Il cactus di Natale e l'Epiphyllum vogliono 15-20 °C nella bella stagione e non vanno mai sotto i 10 °C. Alcune opunzie reggono anche il freddo forte, ma all'aperto soffrono soprattutto l'umido d'inverno.",
+        "coseDaFare": [
+          "D'inverno metti i cactus del deserto in una stanza fresca e luminosa, lontano dai termosifoni.",
+          "Non lasciare il cactus di Natale e l'Epiphyllum sotto i 10 °C.",
+          "Per il cactus di Natale crea un periodo più fresco (12-15 °C) da metà settembre fino ai boccioli.",
+          "Quando il cactus di Natale ha i boccioli evita gli sbalzi tra giorno caldo e notte fredda."
+        ],
+        "valori": [
+          {
+            "etichetta": "Riposo dei cactus del deserto",
+            "valore": "notti a 8-10 °C, da novembre a inizio marzo",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Mammillaria, Gymnocalycium",
+            "valore": "non reggono il gelo: d'inverno in casa; le Mammillaria a riposo a circa 7-13 °C",
+            "fonti": [
+              11,
+              12
+            ]
+          },
+          {
+            "etichetta": "Echinopsis (zona USDA 8b)",
+            "valore": "fino a circa −9 °C",
+            "fonti": [
+              13
+            ]
+          },
+          {
+            "etichetta": "Cactus di Natale",
+            "valore": "18-20 °C in crescita e in fioritura; 12-15 °C nei periodi di riposo; mai sotto i 10 °C",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Epiphyllum",
+            "valore": "sopra i 15 °C da primavera ad autunno; 11-14 °C d'inverno; la maggior parte muore sotto i 10 °C",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Cactus di Pasqua, Epiphyllum, pitaya (zona USDA 10a)",
+            "valore": "senza gelo (circa −1 °C)",
+            "fonti": [
+              7,
+              8,
+              10
+            ]
+          },
+          {
+            "etichetta": "Opunzia rustica (O. humifusa, zona USDA 4a)",
+            "valore": "fino a circa −34 °C, se il terreno scola bene",
+            "fonti": [
+              5
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto freddo serve per i boccioli del cactus di Natale",
+            "posizioni": [
+              {
+                "dice": "un periodo a 12-15 °C da metà settembre; mai sotto i 10 °C",
+                "fonti": [
+                  3
+                ]
+              },
+              {
+                "dice": "per forzare la fioritura, notti intorno ai 4 °C e almeno 13 ore di buio di fila",
+                "fonti": [
+                  6
+                ]
+              }
+            ],
+            "sceltaPrudente": "Tienilo a 12-15 °C in autunno, al buio la notte, senza scendere sotto i 10 °C."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Il terriccio deve scolare benissimo e non restare mai bagnato: terriccio per cactus senza torba, oppure terriccio a base di terra con circa un terzo di graniglia. I cactus della foresta vogliono un terriccio un po' più ricco, con foglie decomposte o terriccio universale. All'aperto vanno in un terreno povero e molto drenante.",
+        "coseDaFare": [
+          "Usa terriccio per cactus senza torba, oppure 2 parti di terriccio a base di terra e 1 di graniglia o sabbia grossa; copri la superficie con ghiaietto.",
+          "Per il cactus di Natale aggiungi al terriccio per cactus un po' di terriccio di foglie e graniglia.",
+          "All'aperto pianta le opunzie in un terreno sabbioso o sassoso, che scoli benissimo."
+        ],
+        "valori": [
+          {
+            "etichetta": "Cactus del deserto",
+            "valore": "terriccio per cactus, o terriccio a base di terra con fino al 30% di graniglia",
+            "fonti": [
+              1,
+              11,
+              13
+            ]
+          },
+          {
+            "etichetta": "Cactus della foresta",
+            "valore": "terriccio per cactus con terriccio di foglie o universale e graniglia",
+            "fonti": [
+              3,
+              4
+            ]
+          },
+          {
+            "etichetta": "All'aperto",
+            "valore": "terreno povero e molto drenante, sabbioso o sassoso",
+            "fonti": [
+              2,
+              5
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "Nella bella stagione i cactus del deserto si concimano una volta al mese con un concime liquido ricco di potassio o specifico per cactus. Il cactus di Natale vuole un concime per piante da casa da aprile a fine settembre. L'Epiphyllum vive in natura con pochi nutrienti: va concimato con moderazione.",
+        "coseDaFare": [
+          "Da aprile a settembre dai ai cactus del deserto un concime ricco di potassio o per cactus una volta al mese.",
+          "Al cactus di Natale dai un concime liquido per piante da casa da aprile a fine settembre.",
+          "Concima solo da aprile a settembre."
+        ],
+        "valori": [
+          {
+            "etichetta": "Cactus del deserto",
+            "valore": "una volta al mese da aprile a settembre, ricco di potassio o per cactus",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Cactus di Natale",
+            "valore": "concime per piante da casa da aprile a fine settembre",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Epiphyllum",
+            "valore": "concime per cactus ogni 2 settimane da inizio primavera ad autunno, a dose leggera",
+            "fonti": [
+              4
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          4
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "I cactus si rinvasano solo quando le radici riempiono il vaso, dopo qualche anno, in primavera, in un vaso appena più grande: troppa terra resta bagnata e fa marcire le radici. Il cactus di Natale e l'Epiphyllum fioriscono meglio in un vaso stretto. Le spine si evitano con strisce di giornale piegate o un guanto da forno.",
+        "coseDaFare": [
+          "Rinvasa in primavera, solo quando le radici riempiono il vaso, in un vaso appena più grande.",
+          "Prendi il cactus con una striscia di giornale piegata più volte o con un guanto da forno.",
+          "Usa guanti spessi con le opunzie e la pitaya.",
+          "Rinvasa il cactus di Natale ogni uno o due anni a fine marzo; l'Epiphyllum di rado, dopo la fioritura."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando",
+            "valore": "in primavera, quando le radici riempiono il vaso",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Cactus di Natale",
+            "valore": "ogni 1-2 anni a fine marzo, in un vaso appena più grande",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Epiphyllum",
+            "valore": "di rado; fiorisce meglio con le radici un po' strette",
+            "fonti": [
+              4
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          4,
+          5,
+          10
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Per far fiorire i cactus del deserto servono tanta luce tutto l'anno e un riposo invernale fresco e asciutto. Il cactus di Natale forma i boccioli con il fresco, meno acqua e le giornate corte; l'Epiphyllum con un inverno fresco e più asciutto e le radici un po' strette. D'estate i cactus del deserto possono stare fuori al sole, il cactus di Natale fuori all'ombra, al riparo da lumache.",
+        "coseDaFare": [
+          "Se un cactus non fiorisce, dagli più luce e un inverno più fresco e asciutto.",
+          "Compra il cactus di Natale con molti boccioli, non già tutto in fiore.",
+          "Dai alla pitaya un sostegno robusto a cui arrampicarsi.",
+          "D'estate puoi mettere il cactus di Natale fuori in un posto caldo ma all'ombra, e riportarlo dentro a fine estate."
+        ],
+        "valori": [
+          {
+            "etichetta": "Fioritura dei cactus del deserto",
+            "valore": "luce massima tutto l'anno e riposo invernale fresco e asciutto",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Boccioli del cactus di Natale",
+            "valore": "fresco, meno acqua e giornate che si accorciano; buio la notte (secondo una fonte almeno 13 ore di fila); niente luci accese la sera",
+            "fonti": [
+              3,
+              6
+            ]
+          },
+          {
+            "etichetta": "Fioritura dell'Epiphyllum",
+            "valore": "inverno a 11-14 °C più asciutto; radici un po' strette",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Pitaya",
+            "valore": "rampicante: vuole un sostegno",
+            "fonti": [
+              10
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          4,
+          6,
+          10
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutti i problemi vengono dall'acqua: troppa fa gonfiare e marcire, troppo poca fa raggrinzire. Il freddo lascia macchie sulla superficie, la poca luce fa piante deboli e deformi, il sole forte brucia i cactus della foresta. I parassiti più comuni sono cocciniglia farinosa, cocciniglie e ragnetto rosso. Il cactus di Natale perde i boccioli con gli sbalzi tra giorno e notte e con troppa acqua.",
+        "coseDaFare": [
+          "Se il cactus cresce stentato, fa bolle o marcisce, annaffi troppo: lascia asciugare il terriccio.",
+          "Controlla spesso le pieghe e le spine per la cocciniglia farinosa (batuffoli bianchi).",
+          "Quando il cactus di Natale ha i boccioli evita gli sbalzi tra giorno caldo e notte fredda e l'acqua in eccesso."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Marciume da troppa acqua",
+          "tipo": "cura",
+          "frequenza": "frequente",
+          "segni": [
+            "crescita stentata",
+            "bolle sulla superficie (edema)",
+            "marciume"
+          ],
+          "prevenzione": [
+            "acqua solo quando il terriccio è asciutto",
+            "terriccio molto drenante e vaso non troppo grande",
+            "quasi niente acqua d'inverno"
+          ],
+          "fonti": [
+            1,
+            2
+          ]
+        },
+        {
+          "nome": "Troppo poca acqua",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "fusti raggrinziti"
+          ],
+          "prevenzione": [
+            "nella bella stagione annaffia a fondo quando è asciutto"
+          ],
+          "fonti": [
+            1,
+            2
+          ]
+        },
+        {
+          "nome": "Poca luce",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "piante deboli e deformi"
+          ],
+          "prevenzione": [
+            "il punto più luminoso della casa"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Danni da freddo",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie e chiazze scolorite sulla superficie",
+            "parti che seccano"
+          ],
+          "prevenzione": [
+            "d'inverno al fresco ma senza gelo",
+            "all'aperto proteggi dall'umido e dal freddo"
+          ],
+          "fonti": [
+            1,
+            2
+          ]
+        },
+        {
+          "nome": "Crosta sughero (corky scab)",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "zone di superficie che diventano sugherose"
+          ],
+          "prevenzione": [
+            "evita aria troppo umida o luce troppo forte"
+          ],
+          "fonti": [
+            1,
+            2
+          ]
+        },
+        {
+          "nome": "Cocciniglia farinosa e cocciniglie",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "batuffoli bianchi cerosi o scudetti tra le spine e le pieghe"
+          ],
+          "prevenzione": [
+            "controlla spesso le piante"
+          ],
+          "fonti": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "nome": "Ragnetto rosso",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "zone bronzee sui fusti"
+          ],
+          "prevenzione": [
+            "controlla spesso le piante, soprattutto in casa e in serra"
+          ],
+          "fonti": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "nome": "Caduta dei boccioli del cactus di Natale",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "boccioli che cadono prima di aprirsi"
+          ],
+          "prevenzione": [
+            "evita gli sbalzi tra giorno caldo e notte fredda",
+            "non annaffiare troppo"
+          ],
+          "fonti": [
+            3
+          ]
+        },
+        {
+          "nome": "Bruciature del sole sui cactus della foresta",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "fusti scoloriti o con macchie marroni"
+          ],
+          "prevenzione": [
+            "luce filtrata, niente sole di mezzogiorno"
+          ],
+          "fonti": [
+            3,
+            4
+          ]
+        },
+        {
+          "nome": "Mancata fioritura",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "la pianta cresce ma non fa fiori"
+          ],
+          "prevenzione": [
+            "cactus del deserto: riposo fresco e asciutto e più luce",
+            "cactus di Natale: fresco e giornate corte in autunno",
+            "Epiphyllum: inverno fresco e vaso stretto"
+          ],
+          "fonti": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "I cactus vanno annaffiati pochissimo tutto l'anno.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "D'inverno, a riposo, i cactus del deserto vogliono quasi niente acqua. Ma nella bella stagione vanno annaffiati a fondo ogni volta che la superficie è asciutta, e i cactus della foresta vogliono più acqua di quelli del deserto.",
+      "inPratica": "Bella stagione: acqua abbondante quando è asciutto. Inverno: quasi niente. Cactus della foresta: più acqua, come spiegato nella sezione Acqua.",
+      "fonti": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "mito": "Il cactus di Natale vuole sole pieno e terra secca come gli altri cactus.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "Il cactus di Natale viene dalle foreste tropicali: vuole luce filtrata, più acqua e più umidità; il sole forte gli brucia i fusti.",
+      "inPratica": "Tienilo vicino a una finestra a est, con il terriccio leggermente umido nella bella stagione.",
+      "fonti": [
+        1,
+        3
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Per la maggior parte dei cactus non abbiamo dati verificati sulla tossicità: per prudenza tienili lontani da bambini e animali. Le spine e i ciuffi di spine sottili delle opunzie (glochidi) feriscono e irritano la pelle: usa i guanti. La pitaya non è tossica per gli animali (due fonti).",
+    "fonti": [
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      14,
+      15
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Selenicereus undatus",
+          "Hylocereus undatus"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La pitaya non è tossica per cani, gatti e cavalli (due fonti, sulla stessa specie con i due nomi, Selenicereus e Hylocereus). Per le persone non abbiamo dati verificati: il frutto si mangia; una fonte avverte di possibili allergie e di interazioni con farmaci per la pressione o la glicemia. Ha spine piccole: usa i guanti.",
+        "fonti": [
+          10,
+          15
+        ]
+      },
+      {
+        "taxa": [
+          "Schlumbergera"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per il cactus di Natale non abbiamo dati verificati: due fonti lo danno come non tossico per gli animali, ma parlano di due specie diverse (Schlumbergera truncata e S. bridgesii), e per dire \"non tossico\" servono due fonti sulla stessa specie. Per prudenza tienilo lontano da bambini e animali.",
+        "fonti": [
+          6,
+          14
+        ]
+      },
+      {
+        "taxa": [
+          "Opuntia"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per le opunzie non abbiamo dati verificati sulla tossicità: una fonte sola (NC State, sull'opunzia rustica) le dà come non tossiche per cani, gatti e cavalli, ma ne servono due. Per le persone frutti e pale di alcune opunzie si mangiano, dopo aver tolto i glochidi: la stessa fonte avverte che irritano la pelle. Usa sempre i guanti.",
+        "fonti": [
+          5
+        ]
+      },
+      {
+        "taxa": [
+          "Rhipsalidopsis",
+          "Hatiora",
+          "Rhipsalis",
+          "Mammillaria"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per cactus di Pasqua, Rhipsalis e Mammillaria non abbiamo dati verificati: una fonte sola li dà come non tossici, ma ne servono due. Per prudenza tienili lontani da bambini e animali; le spine delle Mammillaria pungono.",
+        "fonti": [
+          7,
+          9,
+          11
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow houseplant cacti and succulents",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/cacti-succulents/houseplants/growing-guide",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Before you get started, Ongoing care, Repotting, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "How to grow hardy cacti and succulents",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/cacti-succulents/hardy/growing-guide",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Quick facts, Location, Overwintering, Problems"
+    },
+    {
+      "id": 3,
+      "titolo": "How to grow Christmas cactus",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/christmas-cactus/how-to-grow",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Light, Temperature, Watering, Problems"
+    },
+    {
+      "id": 4,
+      "titolo": "How to grow epiphyllum cacti",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?PID=103",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Light, Temperature, Watering, Flowering, Problems"
+    },
+    {
+      "id": 5,
+      "titolo": "Opuntia humifusa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/opuntia-humifusa/",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Problems, Tags"
+    },
+    {
+      "id": 6,
+      "titolo": "Schlumbergera truncata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/schlumbergera-truncata/",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 7,
+      "titolo": "Rhipsalidopsis gaertneri",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hatiora-gaertneri/",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 8,
+      "titolo": "Epiphyllum oxypetalum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/epiphyllum-oxypetalum/",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 9,
+      "titolo": "Rhipsalis baccifera",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/rhipsalis-baccifera/",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 10,
+      "titolo": "Selenicereus undatus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Edibility, Tags"
+    },
+    {
+      "id": 11,
+      "titolo": "Mammillaria",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/mammillaria/",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions"
+    },
+    {
+      "id": 12,
+      "titolo": "Gymnocalycium mihanovichii",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 13,
+      "titolo": "Echinopsis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/echinopsis/",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 14,
+      "titolo": "Christmas Cactus",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/christmas-cactus",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 15,
+      "titolo": "Night Blooming Cereus",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/night-blooming-cereus",
+      "consultato": "2026-12-02",
+      "livello": "A",
+      "punto": "Toxicity"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-02",
+    "verificaIndipendente": "2026-12-02",
+    "tabellaTossicita": "2026-12-02"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-02"
+}

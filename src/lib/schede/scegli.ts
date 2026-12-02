@@ -19,6 +19,7 @@ import alberiOrnamentali from "@/data/schede/tipi/alberi-ornamentali.json";
 import rampicantiEsterno from "@/data/schede/tipi/rampicanti.json";
 import annuali from "@/data/schede/tipi/annuali.json";
 import bulbose from "@/data/schede/tipi/bulbose.json";
+import cactus from "@/data/schede/tipi/cactus.json";
 import { TIPI, type IdTipo } from "@/content/tipi-di-pianta";
 import type { NotaFamiglia, SchedaCura } from "./tipi";
 
@@ -41,11 +42,36 @@ const SCHEDE_TIPO: Partial<Record<IdTipo, SchedaCura>> = {
   rampicanti: rampicantiEsterno as SchedaCura,
   annuali: annuali as SchedaCura,
   bulbose: bulbose as SchedaCura,
+  cactus: cactus as SchedaCura,
 };
 const NOTE = new Map((famiglieDati as NotaFamiglia[]).map((n) => [n.famiglia, n]));
 const INDICE = indice as unknown as { specie: Record<string, string>; generi: Record<string, [string, string]> };
 
-export type BaseTipo = "manuale" | "famiglia" | "wcvp" | "famiglia-maggioranza" | "nessun-dato" | "genere-sconosciuto";
+export type BaseTipo = "manuale" | "famiglia" | "wcvp" | "famiglia-maggioranza" | "nessun-dato" | "genere-sconosciuto" | "per-famiglia";
+
+// Ricerca per famiglia quando il genere non è nell'indice (decisione dell'utente del 2026-12-02): SOLO un elenco chiuso di
+// famiglie in cui tutti i generi dell'indice hanno lo stesso tipo (controllato con WCVP). Le famiglie con generi sparsi in
+// più tipi (orchidee, aracee, gesneriacee, begonie, marante…) non ci sono: lì un genere sconosciuto resta "universale".
+// Le famiglie di felci che WCVP non usa (es. Dryopteridaceae, Nephrolepidaceae) ci sono perché sono felci per definizione.
+const FAMIGLIE_PER_TIPO: Record<string, IdTipo> = {
+  Cactaceae: "cactus",
+  Arecaceae: "palme",
+  Bromeliaceae: "bromelie",
+  Poaceae: "graminacee", Cyperaceae: "graminacee", Juncaceae: "graminacee",
+  Crassulaceae: "succulente", Aizoaceae: "succulente",
+  Pinaceae: "conifere", Cupressaceae: "conifere", Taxaceae: "conifere", Araucariaceae: "conifere", Podocarpaceae: "conifere",
+  Sciadopityaceae: "conifere", Cephalotaxaceae: "conifere",
+  Polypodiaceae: "felci", Pteridaceae: "felci", Aspleniaceae: "felci", Dennstaedtiaceae: "felci", Osmundaceae: "felci",
+  Cyatheaceae: "felci", Lindsaeaceae: "felci", Hymenophyllaceae: "felci", Gleicheniaceae: "felci", Schizaeaceae: "felci",
+  Marattiaceae: "felci", Ophioglossaceae: "felci", Equisetaceae: "felci", Psilotaceae: "felci", Hypodematiaceae: "felci",
+  Saccolomataceae: "felci", Matoniaceae: "felci", Dipteridaceae: "felci", Salviniaceae: "felci", Marsileaceae: "felci",
+  Nephrolepidaceae: "felci", Dryopteridaceae: "felci", Athyriaceae: "felci", Blechnaceae: "felci", Davalliaceae: "felci",
+  Dicksoniaceae: "felci", Thelypteridaceae: "felci", Woodsiaceae: "felci", Onocleaceae: "felci", Lygodiaceae: "felci",
+  Cystopteridaceae: "felci", Tectariaceae: "felci", Lomariopsidaceae: "felci", Cibotiaceae: "felci", Anemiaceae: "felci",
+  Nymphaeaceae: "acquatiche", Pontederiaceae: "acquatiche", Typhaceae: "acquatiche", Hydrocharitaceae: "acquatiche",
+  Potamogetonaceae: "acquatiche", Alismataceae: "acquatiche", Nelumbonaceae: "acquatiche", Cabombaceae: "acquatiche",
+  Ceratophyllaceae: "acquatiche",
+};
 
 export interface SceltaScheda {
   livello: "tipo";
@@ -70,6 +96,9 @@ export function scegliScheda(specie: string, genere: string, famiglia?: string):
   } else if (perGenere && perGenere[0] in TIPI) {
     tipo = perGenere[0] as IdTipo;
     base = perGenere[1] as BaseTipo;
+  } else if (famiglia && FAMIGLIE_PER_TIPO[famiglia]) {
+    tipo = FAMIGLIE_PER_TIPO[famiglia];
+    base = "per-famiglia";
   }
   return {
     livello: "tipo",

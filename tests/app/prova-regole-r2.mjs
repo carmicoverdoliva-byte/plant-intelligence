@@ -580,6 +580,27 @@ ok(tipoDi("Ceropegia woodii") === "succulente" && tipoDi("Iris germanica") !== "
   ok(/selvatiche/.test(ecc) && /informati sulle regole della tua regione/.test(ecc) && !/protett[ae] (per legge|dalla legge|in tutta)/.test(ecc), "Orchidee spontanee: avviso 'piante selvatiche', senza dire 'protette per legge' (nessuna fonte A)");
 }
 
+// Cactus (2026-12-02): nomi vecchi e ricerca per famiglia con un elenco chiuso (decisione dell'utente)
+ok(["Hylocereus undatus", "Trichocereus pachanoi", "Lobivia jajoiana", "Notocactus leninghausii", "Zygocactus truncatus"].every((x) => tipoDi(x) === "cactus"), "Cactus: i nomi vecchi (Hylocereus, Trichocereus, Lobivia, Notocactus, Zygocactus) sono nel tipo cactus");
+{
+  const fam = (genere, famiglia) => scegliScheda(genere + " ignota", genere, famiglia);
+  const c = fam("Cactusinventato", "Cactaceae"), pa = fam("Palmainventata", "Arecaceae"), fe = fam("Felceinventata", "Dryopteridaceae");
+  ok(c.tipo === "cactus" && c.base === "per-famiglia" && pa.tipo === "palme" && pa.base === "per-famiglia" && fe.tipo === "felci", "Genere sconosciuto: cactus, palme e felci scelti per famiglia, con la base 'per-famiglia'");
+  const or = fam("Orchideainventata", "Orchidaceae"), ar = fam("Araceainventata", "Araceae"), ge = fam("Gesneriainventata", "Gesneriaceae");
+  ok([or, ar, ge].every((x) => x.tipo === "universale" && x.base === "genere-sconosciuto"), "Famiglie con generi sparsi (orchidee, aracee, gesneriacee): il genere sconosciuto resta 'universale'");
+  ok(scegliScheda("Mammillaria elongata", "Mammillaria", "Cactaceae").base === "famiglia", "Un genere noto usa sempre l'indice, non la ricerca per famiglia");
+}
+
+// Cactus (2026-12-02): scheda del tipo verificata
+{
+  const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
+  ok([["Mammillaria elongata","Cactaceae"],["Schlumbergera truncata","Cactaceae"],["Opuntia ficus-indica","Cactaceae"],["Hylocereus undatus","Cactaceae"],["Epiphyllum oxypetalum","Cactaceae"],["Cactusinventato ignota","Cactaceae"]].every(([s, f]) => sc(s, f) === "tipo/cactus"), "Cactus: scheda verificata per mammillaria, cactus di Natale, fico d'India, pitaya (anche col nome vecchio), Epiphyllum e generi sconosciuti della famiglia");
+  const ca = t("cactus");
+  const w = (sp) => tossicitaPerPianta(ca, sp, sp.split(" ")[0], "Cactaceae");
+  ok(w("Hylocereus undatus").animali === "non tossica" && w("Selenicereus undatus").animali === "non tossica" && w("Schlumbergera truncata").animali === "non verificata" && w("Opuntia ficus-indica").persone === "non verificata", "Cactus: pitaya non tossica (due fonti, stessa specie); cactus di Natale non verificato (specie diverse, decisione dell'utente); opunzia commestibile non verificata");
+  ok(!/fico d.india/i.test(JSON.stringify(scegliScheda("Opuntia ficus-indica", "Opuntia", "Cactaceae").scheda)), "Cactus: niente di specifico sul fico d'India (nessuna fonte A leggibile)");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");

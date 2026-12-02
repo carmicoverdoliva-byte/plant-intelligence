@@ -35,6 +35,7 @@ const BASE: Record<SceltaScheda["base"], string> = {
   "famiglia-maggioranza": "il tipo deriva dalle piante più comuni della sua famiglia (dati WCVP, Kew)",
   "nessun-dato": "non abbiamo dati sul genere: consigli generali",
   "genere-sconosciuto": "genere non presente nei nostri dati: consigli generali",
+  "per-famiglia": "scelta per famiglia: il genere non è nei nostri dati, il tipo deriva dalla sua famiglia botanica",
 };
 
 const testoTossicita: Record<Tossicita, string> = {

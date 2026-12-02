@@ -443,6 +443,17 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       tossici per gli animali (due fonti); alstroemeria e Muscari armeniacum non tossici; per le persone "Tossica (una
       fonte)" dove c'è la sezione NC State, anche quando i sintomi sono quelli degli animali (regola del 2026-11-27).
     - Orchidee spontanee: avviso dell'utente, con la legge del Piemonte solo come esempio.
+  - **Blocco cactus, scritto il 2026-12-02 (tabella della tossicità approvata lo stesso giorno):**
+    - Scheda del tipo **cactus** in tre gruppi: cactus del deserto (riposo invernale fresco e asciutto per fiorire), opunzie
+      da esterno (umido d'inverno, glochidi), cactus della foresta (luce filtrata, più acqua, mai sotto 10 °C), con la
+      pitaya come eccezione. Niente di specifico sul fico d'India: nessuna fonte A leggibile.
+    - Indice: 21 nomi vecchi o sinonimi di cactus (Hylocereus, Trichocereus, Lobivia, Notocactus, Zygocactus…).
+    - Codice: ricerca per famiglia quando il genere non è nell'indice, solo con un elenco chiuso di famiglie a tipo unico
+      (controllate con WCVP); la scheda dice "scelta per famiglia". Elenco approvato e attivato il 2026-12-02.
+    - Tossicità: pitaya non tossica per gli animali (due fonti sulla stessa specie); cactus di Natale, opunzie e gli altri
+      "non verificata". San Pedro (Echinopsis pachanoi): nessuna fonte A ne parla, nessuna riga.
+    - Da ricordare per le graminacee: mais (Zea) e cereali dell'orto da valutare come eccezione verso gli ortaggi.
+    - Fonti A: RHS, NC State Extension, ASPCA.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

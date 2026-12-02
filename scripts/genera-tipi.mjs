@@ -177,6 +177,10 @@ for (const [genere, g] of generi) {
   indice[genere] = [tipo, base];
   conteggio[base] = (conteggio[base] ?? 0) + 1;
 }
+// Nomi vecchi o sinonimi ancora molto usati, che WCVP non ha tra i generi accettati (decisione dell'utente del 2026-12-02)
+const SINONIMI = { Hylocereus: "cactus", Trichocereus: "cactus", Lobivia: "cactus", Notocactus: "cactus", Sulcorebutia: "cactus", Zygocactus: "cactus", Chamaecereus: "cactus", Echinofossulocactus: "cactus", Neoporteria: "cactus", Hamatocactus: "cactus", Wilcoxia: "cactus", Heliocereus: "cactus", Nopalxochia: "cactus", Dolichothele: "cactus", Ancistrocactus: "cactus", Neochilenia: "cactus", Pilocereus: "cactus", Brasilicactus: "cactus", Eriocactus: "cactus", Wigginsia: "cactus", Seticereus: "cactus" };
+for (const [g, tipo] of Object.entries(SINONIMI)) if (!indice[g]) { indice[g] = [tipo, "manuale"]; conteggio.manuale = (conteggio.manuale ?? 0) + 1; }
+
 const uscita = {
   fonte: "WCVP — World Checklist of Vascular Plants, Royal Botanic Gardens, Kew (CC BY 4.0), versione del 2026-06-04",
   generato: new Date().toISOString().slice(0, 10),
