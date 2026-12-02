@@ -551,13 +551,33 @@ ok(tipoDi("Salvia officinalis") === "aromatiche-mediterranee" &&tipoDi("Begonia 
 {
   const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
   ok([["Petunia × atkinsiana","Solanaceae"],["Calibrachoa × hybrida","Solanaceae"],["Tagetes erecta","Asteraceae"],["Begonia cucullata","Begoniaceae"],["Viola × wittrockiana","Violaceae"],["Ipomoea tricolor","Convolvulaceae"],["Helianthus annuus","Asteraceae"]].every(([s, f]) => sc(s, f) === "tipo/annuali"), "Annuali e fiori da balcone: scheda verificata per petunia, calibrachoa, tagete, begonia da aiuola, viola, ipomea e girasole");
-  ok(sc("Pelargonium × hortorum", "Geraniaceae") === "tipo/arbusti-mediterranei" && sc("Begonia × tuberhybrida", "Begoniaceae") === null, "Annuali: il geranio resta negli arbusti mediterranei; le begonie a tubero nelle bulbose (in preparazione)");
+  ok(sc("Pelargonium × hortorum", "Geraniaceae") === "tipo/arbusti-mediterranei" && sc("Begonia × tuberhybrida", "Begoniaceae") === "tipo/bulbose", "Annuali: il geranio resta negli arbusti mediterranei; le begonie a tubero nelle bulbose");
   const an = t("annuali");
   const w = (sp, fam) => tossicitaPerPianta(an, sp, sp.split(" ")[0], fam);
   ok(["Petunia × atkinsiana", "Calendula officinalis", "Zinnia elegans", "Celosia argentea", "Gerbera jamesonii"].every((x) => w(x, "").animali === "non tossica"), "Petunia, calendula, zinnia, celosia e gerbera non tossiche per gli animali (due fonti)");
   ok(w("Ipomoea tricolor", "").animali === "tossica" && w("Dianthus chinensis", "").animali === "tossica" && w("Catharanthus roseus", "").persone === "tossica (una fonte)", "Ipomea e garofanini tossici per gli animali (due fonti); pervinca del Madagascar una fonte per le persone");
   ok(["Tropaeolum majus", "Helianthus annuus", "Calendula officinalis", "Viola × wittrockiana"].every((x) => w(x, "").persone === "non verificata"), "Piante che si mangiano (nasturzio, girasole, calendula, viola del pensiero): persone non verificata (decisione dell'utente)");
   ok(w("Cosmos bipinnatus", "").animali === "non verificata" && w("Begonia cucullata", "").animali === "tossica (una fonte)", "Cosmos senza dati: non verificata; begonia da aiuola una fonte per gli animali");
+}
+
+// Bulbose (2026-12-01): indice sistemato (decisione dell'utente)
+ok(["Anemone coronaria", "Anemone blanda", "Ranunculus asiaticus", "Iris reticulata", "Iris × hollandica", "Canna indica", "Sandersonia aurantiaca", "Dahlia pinnata", "Cyclamen persicum", "Begonia × tuberhybrida", "Ophrys apifera"].every((x) => tipoDi(x) === "bulbose"), "Bulbose: anemone, ranuncolo, iris da bulbo, canna, sandersonia, dalia, ciclamino, begonia a tubero e orchidee spontanee");
+ok(tipoDi("Ceropegia woodii") === "succulente" && tipoDi("Iris germanica") !== "bulbose" && tipoDi("Anemone hupehensis") !== "bulbose" && tipoDi("Ranunculus acris") !== "bulbose", "Bulbose: collana di cuori nelle succulente; iris barbato, anemone giapponese e ranuncolo dei prati restano dove sono");
+
+// Bulbose (2026-12-01): scheda del tipo verificata
+{
+  const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
+  ok([["Tulipa gesneriana","Liliaceae"],["Narcissus pseudonarcissus","Amaryllidaceae"],["Dahlia pinnata","Asteraceae"],["Cyclamen persicum","Primulaceae"],["Begonia × tuberhybrida","Begoniaceae"],["Lilium candidum","Liliaceae"],["Canna indica","Cannaceae"]].every(([s, f]) => sc(s, f) === "tipo/bulbose"), "Bulbose: scheda verificata per tulipano, narciso, dalia, ciclamino, begonia a tubero, giglio e canna");
+  ok(sc("Ceropegia woodii", "Apocynaceae") === "tipo/succulente", "Bulbose: la collana di cuori prende la scheda delle succulente");
+  const bu = t("bulbose");
+  const w = (sp, fam) => tossicitaPerPianta(bu, sp, sp.split(" ")[0], fam);
+  const gi = w("Lilium candidum", "Liliaceae"), em = w("Hemerocallis fulva", "Asphodelaceae");
+  ok(gi.animali === "tossica" && /GATTI/.test(gi.nota) && /polline/.test(gi.nota) && em.animali === "tossica" && /GATTI/.test(em.nota), "Gigli ed emerocallidi: tossici per i gatti (due fonti), avviso chiaro con il polline");
+  ok(!/acqua del vaso|scambiw* per (una |le )?cipoll|confondw* con (la |le )?cipoll/i.test(JSON.stringify(bu)), "Bulbose: niente avvisi senza fonte (acqua del vaso, bulbi scambiati per cipolle)");
+  ok(["Narcissus pseudonarcissus", "Tulipa gesneriana", "Colchicum autumnale", "Cyclamen persicum", "Amaryllis belladonna", "Dahlia pinnata"].every((x) => w(x, "").animali === "tossica") && w("Hippeastrum hybridum", "").animali === "tossica (una fonte)" && w("Muscari botryoides", "").animali === "non verificata", "Narciso, tulipano, colchico, ciclamino, amarillide belladonna e dalia tossici per gli animali (due fonti); amarillide da casa una fonte; altri muscari non verificati");
+  ok(w("Alstroemeria aurea", "").animali === "non tossica" && w("Muscari armeniacum", "").animali === "non tossica" && w("Canna indica", "").animali === "non verificata", "Alstroemeria e muscari non tossici (due fonti); canna non verificata (una fonte sola)");
+  const ecc = scegliScheda("Ophrys apifera", "Ophrys", "Orchidaceae").scheda.eccezioni.join(" ");
+  ok(/selvatiche/.test(ecc) && /informati sulle regole della tua regione/.test(ecc) && !/protett[ae] (per legge|dalla legge|in tutta)/.test(ecc), "Orchidee spontanee: avviso 'piante selvatiche', senza dire 'protette per legge' (nessuna fonte A)");
 }
 
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)

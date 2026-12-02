@@ -1,0 +1,1765 @@
+{
+  "id": "tipo/bulbose",
+  "livello": "tipo",
+  "nome": "bulbose",
+  "siApplicaA": "Piante che crescono da un bulbo, un cormo, un tubero o un rizoma, in cinque gruppi: 1) bulbi di primavera rustici, piantati in autunno (tulipano, narciso, giacinto, croco, muscari, bucaneve, campanellino, scilla, fritillaria, aglio ornamentale, iris da bulbo); 2) fiori di primavera meno rustici, piantati in autunno dove l'inverno è mite e in primavera dove è freddo (anemone, ranuncolo, fresia, ixia); 3) tuberi e rizomi d'estate delicati, piantati in primavera dopo le gelate (dalia, gladiolo, canna, begonia a tubero, calla, tuberosa, eucomis, gloriosa, sandersonia, alstroemeria, crocosmia); 4) bulbose rustiche d'estate e d'autunno, che restano in terra (giglio, emerocallide, ciclamini rustici, colchico, nerine); 5) bulbose da casa (ciclamino da fiorista, amarillide, gloxinia, giacinti forzati).",
+  "eccezioni": [
+    "Orchidee spontanee di terra (per esempio Ophrys, Serapias, Orchis, Dactylorhiza): Sono piante selvatiche: lasciale dove sono, non raccoglierle né trapiantarle. Per esempio in Piemonte la legge regionale (l.r. 32/1982) vieta di estirparne bulbi e radici: informati sulle regole della tua regione.",
+    "I tuberi e i rizomi d'estate delicati (gruppo 3) non vanno per forza tirati fuori d'inverno: nelle zone miti e su terreno leggero si possono lasciare in terra sotto uno spesso strato di pacciame; sui terreni pesanti e argillosi e dove fa più freddo si tirano fuori e si conservano senza gelo. I minimi sono nella sezione Temperatura.",
+    "Ciclamino da fiorista, amarillide e gloxinia sono piante da casa: dopo la fioritura hanno un periodo di riposo, con poca o niente acqua.",
+    "Togliere i fiori appassiti fa rifiorire dalie e ciclamini; sui bulbi veri (narciso, tulipano) non fa nascere altri fiori, ma lascia più energia al bulbo.",
+    "Il giglio vuole la chioma al sole e le radici al fresco: pacciama la base.",
+    "L'emerocallide si coltiva come una perenne: resta in terra e si divide ogni tanto. L'alstroemeria invece non ama essere divisa e ha radici fragili.",
+    "Le begonie a tubero si piantano poco profonde (2,5-7,5 cm) e d'inverno si conservano all'asciutto e senza gelo.",
+    "La dalia si mette fuori quando le temperature restano sopra i 5 °C; le varietà alte vogliono canne o pali robusti.",
+    "Il colchico somiglia al croco da zafferano: non confonderli, il colchico è molto velenoso."
+  ],
+  "riassunto": "Piante che crescono da organi sotterranei di riserva: bulbi, cormi, tuberi e rizomi. Quasi tutte vogliono sole e un terreno che scoli bene; i bulbi si piantano a una profondità pari a circa tre volte la loro altezza. Le bulbose di primavera si piantano in autunno e restano in terra; quelle d'estate delicate si piantano in primavera dopo le gelate e d'inverno si tirano fuori o, dove l'inverno è mite e il terreno leggero, si proteggono con il pacciame. Dopo la fioritura le foglie non vanno tagliate finché non ingialliscono.",
+  "coseDaFare": [
+    "Pianta i bulbi di primavera in autunno, a una profondità di circa tre volte la loro altezza.",
+    "Pianta i tuberi d'estate delicati in primavera, dopo le ultime gelate.",
+    "Annaffia mentre crescono e per circa sei settimane dopo la fioritura, poi riduci.",
+    "Non tagliare le foglie finché non sono gialle, circa sei settimane dopo la fioritura.",
+    "D'inverno tira fuori i tuberi delicati dove fa freddo o il terreno è pesante; nelle zone miti coprili con uno spesso pacciame."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "La maggior parte vuole un posto caldo e soleggiato; alcune reggono la mezz'ombra. I ciclamini rustici crescono a mezz'ombra, anche all'ombra secca; il ciclamino da fiorista vuole luce viva ma non sole diretto.",
+        "coseDaFare": [
+          "Pianta tulipani, gigli, gladioli, dalie e aglio ornamentale in pieno sole.",
+          "Per un angolo a mezz'ombra scegli ciclamini rustici, bucaneve, anemone blanda o fritillaria.",
+          "Tieni ciclamino da fiorista e gloxinia in casa con luce viva, lontano dal sole diretto."
+        ],
+        "valori": [
+          {
+            "etichetta": "Sole",
+            "valore": "la maggior parte, in un posto caldo; per esempio tulipano, aglio ornamentale, iris da bulbo, crocosmia",
+            "fonti": [
+              1,
+              18,
+              25,
+              30,
+              43
+            ]
+          },
+          {
+            "etichetta": "Sole o mezz'ombra",
+            "valore": "narciso, giacinto, croco, muscari, bucaneve, dalia, gladiolo, calla",
+            "fonti": [
+              19,
+              20,
+              21,
+              23,
+              24,
+              35,
+              36,
+              38
+            ]
+          },
+          {
+            "etichetta": "Mezz'ombra",
+            "valore": "ciclamini rustici, anemone blanda, fritillaria (luce filtrata)",
+            "fonti": [
+              3,
+              26,
+              29,
+              31
+            ]
+          },
+          {
+            "etichetta": "In casa",
+            "valore": "ciclamino da fiorista e gloxinia: luce viva, niente sole diretto",
+            "fonti": [
+              11,
+              28,
+              52
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          11,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          35,
+          36,
+          38,
+          43,
+          52
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Le bulbose vogliono acqua abbondante mentre crescono e per circa sei settimane dopo la fioritura, finché le foglie non seccano; poi entrano in riposo e quasi non vanno annaffiate; la fritillaria invece vuole terreno umido anche a riposo. Il ristagno fa marcire bulbi e tuberi. Il ciclamino da fiorista si annaffia dal sottovaso e soffre più per troppa acqua che per un po' di secco.",
+        "coseDaFare": [
+          "Annaffia regolarmente durante la crescita e per sei settimane dopo i fiori.",
+          "Quando le foglie seccano, riduci o smetti di annaffiare: la pianta è a riposo.",
+          "Annaffia il ciclamino da fiorista mettendo il vaso per cinque minuti in una ciotola con qualche centimetro d'acqua, senza bagnare il centro della pianta.",
+          "Non lasciare bulbi e tuberi nel terreno fradicio."
+        ],
+        "valori": [
+          {
+            "etichetta": "Durante la crescita",
+            "valore": "acqua abbondante, e per circa 6 settimane dopo la fioritura",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "A riposo",
+            "valore": "poca o niente acqua (ciclamini, nerine, amarillide, gloxinia)",
+            "fonti": [
+              11,
+              12,
+              28,
+              29,
+              44,
+              52
+            ]
+          },
+          {
+            "etichetta": "Ciclamino da fiorista",
+            "valore": "dal sottovaso per 5 minuti; meglio un po' di secco che troppa acqua",
+            "fonti": [
+              11
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          11,
+          12,
+          18,
+          26,
+          28,
+          29,
+          37,
+          44,
+          52
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "I bulbi di primavera, i gigli e i ciclamini rustici reggono bene il freddo e restano in terra. Le bulbose d'estate delicate temono il gelo: si piantano dopo le ultime gelate e d'inverno si proteggono. Dove il minimo della pianta non viene raggiunto e il terreno è leggero possono restare fuori sotto il pacciame; altrimenti si tirano fuori e si conservano al fresco ma senza gelo.",
+        "coseDaFare": [
+          "Confronta il minimo della pianta (qui sotto) con le minime del tuo inverno.",
+          "Nelle zone miti e su terreno leggero copri i tuberi lasciati in terra con 15-25 cm di pacciame.",
+          "Dove fa più freddo o il terreno è pesante tira fuori i tuberi dopo le prime gelate, asciugali e conservali senza gelo."
+        ],
+        "valori": [
+          {
+            "etichetta": "Molto rustici (zone USDA 3-4)",
+            "valore": "tulipano, narciso, giacinto, croco, muscari, bucaneve, fritillaria, aglio ornamentale, giglio: minime fino a circa −34 °C e oltre",
+            "fonti": [
+              16,
+              18,
+              19,
+              20,
+              21,
+              23,
+              24,
+              25,
+              26
+            ]
+          },
+          {
+            "etichetta": "Rustici (zone USDA 5-6)",
+            "valore": "ciclamino rustico, anemone blanda, iris olandese: fino a circa −23/−29 °C",
+            "fonti": [
+              29,
+              30,
+              31
+            ]
+          },
+          {
+            "etichetta": "Fino a circa −18 °C (zona USDA 7a)",
+            "valore": "gladiolo, eucomis, alstroemeria, anemone coronaria (con pacciame dove serve)",
+            "fonti": [
+              32,
+              36,
+              40,
+              42
+            ]
+          },
+          {
+            "etichetta": "Fino a circa −12 °C (zona USDA 8a)",
+            "valore": "calla, tuberosa, gloriosa, ixia",
+            "fonti": [
+              38,
+              39,
+              41,
+              45
+            ]
+          },
+          {
+            "etichetta": "Dalia",
+            "valore": "i tuberi si danneggiano sotto circa −4 °C; la stessa fonte indica la zona USDA 7a, ma non è chiara se in zona 7 vadano tirati fuori o pacciamati",
+            "fonti": [
+              35
+            ]
+          },
+          {
+            "etichetta": "Ranuncolo, crocosmia",
+            "valore": "si danneggiano sotto circa −2 °C",
+            "fonti": [
+              33,
+              43
+            ]
+          },
+          {
+            "etichetta": "Senza gelo",
+            "valore": "begonia a tubero, fresia, ciclamino da fiorista, canna (nelle zone fredde), sandersonia (RHS H2: minime tra 1 e 5 °C)",
+            "fonti": [
+              4,
+              13,
+              14,
+              28,
+              37
+            ]
+          },
+          {
+            "etichetta": "Pacciame per lasciarli in terra",
+            "valore": "20-25 cm in generale; 15 cm per dalia e canna; solo su terreno leggero e nelle zone miti",
+            "fonti": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "etichetta": "Conservazione",
+            "valore": "gladiolo, alstroemeria e crocosmia a 2-5 °C; dalia a 2-7 °C; begonia a tubero circa 7 °C; canna non sotto circa 4 °C; sandersonia a circa 13-17 °C, senza far seccare i tuberi (la fonte si contraddice sulla temperatura e sull'asciutto)",
+            "fonti": [
+              13,
+              35,
+              36,
+              42,
+              43,
+              51,
+              54
+            ]
+          },
+          {
+            "etichetta": "In casa",
+            "valore": "ciclamino da fiorista 10-15 °C; amarillide circa 21 °C per partire, 15-18 °C in fiore",
+            "fonti": [
+              11,
+              12
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          4,
+          11,
+          12,
+          13,
+          14,
+          16,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45,
+          51,
+          54
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutte vogliono un terreno che scoli bene: nel terreno bagnato bulbi e tuberi marciscono. Sui terreni pesanti e argillosi è meglio coltivarle in vaso. In vaso si usa un terriccio universale senza torba o un terriccio a base di terra.",
+        "coseDaFare": [
+          "Scegli un terreno che scoli bene; nei terreni pesanti usa i vasi.",
+          "Per l'amarillide in vaso usa terriccio a base di terra o universale senza torba.",
+          "Pianta le fritillarie un po' di lato, così l'acqua non si ferma nel bulbo."
+        ],
+        "valori": [
+          {
+            "etichetta": "Drenaggio",
+            "valore": "terreno che scoli bene; su argilla pesante meglio i vasi",
+            "fonti": [
+              1,
+              18,
+              19,
+              20,
+              26
+            ]
+          },
+          {
+            "etichetta": "Vasi di gigli in terracotta",
+            "valore": "5 cm di materiale drenante sul fondo",
+            "fonti": [
+              5
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          5,
+          12,
+          18,
+          19,
+          20,
+          26
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "Si usa un concime ricco di potassio, come quello liquido per pomodori: dai primi germogli fino a quando le foglie cominciano a seccare. Dalie e canne, che crescono molto, si concimano ogni due settimane in fioritura. I gigli sono golosi: si aggiunge un concime a lenta cessione quando si piantano.",
+        "coseDaFare": [
+          "Dai un concime liquido ricco di potassio da quando spuntano a quando le foglie ingialliscono.",
+          "A dalie e canne in vaso dai concime ricco di potassio ogni due settimane durante la fioritura.",
+          "Quando pianti i gigli mescola un concime a lenta cessione al terriccio."
+        ],
+        "valori": [
+          {
+            "etichetta": "Bulbose in generale",
+            "valore": "concime ricco di potassio dai germogli all'ingiallimento delle foglie",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Dalia in vaso",
+            "valore": "liquido ricco di potassio ogni 2 settimane, da inizio luglio a inizio settembre",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Canna in vaso",
+            "valore": "liquido ricco di potassio da metà estate",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Begonia a tubero",
+            "valore": "ricco di potassio ogni 2 settimane, da 4-6 settimane dopo l'ultimo rinvaso fino a settembre",
+            "fonti": [
+              13
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          4,
+          5,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "La regola generale è piantare i bulbi a una profondità pari a tre volte la loro altezza; i rizomi si piantano in superficie e alcuni tuberi poco profondi. Le bulbose di primavera si piantano in autunno, quelle d'estate delicate a inizio primavera, quelle d'autunno in estate. In vaso si possono mettere più vicine e meno profonde, ma l'anno dopo fioriscono meno.",
+        "coseDaFare": [
+          "Pianta i bulbi a una profondità pari a circa tre volte la loro altezza: troppo in superficie possono non fiorire.",
+          "Pianta i rizomi in superficie o appena sotto.",
+          "Pianta la begonia a tubero a 2,5-7,5 cm e i ciclamini rustici appena sotto la superficie; per la dalia vedi sotto (le fonti non sono d'accordo).",
+          "Pianta l'amarillide in vaso con due terzi del bulbo fuori dal terriccio.",
+          "In vaso puoi mettere i bulbi più vicini, ma l'anno dopo conviene sostituirli."
+        ],
+        "valori": [
+          {
+            "etichetta": "Profondità dei bulbi",
+            "valore": "circa 3 volte l'altezza del bulbo",
+            "fonti": [
+              1,
+              9,
+              18
+            ]
+          },
+          {
+            "etichetta": "Quando piantare",
+            "valore": "bulbi di primavera a settembre-ottobre (tulipani ottobre-novembre); bulbose d'estate delicate a inizio primavera; bulbose d'autunno entro fine estate",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Dalia",
+            "valore": "le fonti non sono d'accordo sulla profondità: 15-20 cm (RHS, guida alle bulbose), circa 7,5 cm (NC State), con la cima del tubero appena sotto la superficie (RHS, guida alla dalia); fuori da metà-fine aprile o dopo le ultime gelate",
+            "fonti": [
+              1,
+              2,
+              35
+            ]
+          },
+          {
+            "etichetta": "Ciclamini rustici",
+            "valore": "3-5 cm secondo la RHS, circa 2,5 cm secondo NC State; non più profondi o non fioriscono",
+            "fonti": [
+              3,
+              29
+            ]
+          },
+          {
+            "etichetta": "Gigli",
+            "valore": "a radici basali alla profondità dell'altezza del bulbo; quelli che fanno radici sul fusto a circa 2,5 volte",
+            "fonti": [
+              5
+            ]
+          },
+          {
+            "etichetta": "Canna",
+            "valore": "avvia in vaso a marzo-inizio aprile; metti a dimora a fine maggio o dopo le ultime gelate, a 10 cm di profondità e 75 cm di distanza",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Amarillide",
+            "valore": "da ottobre a gennaio; due terzi del bulbo fuori",
+            "fonti": [
+              12
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          12,
+          18,
+          29,
+          35
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Dopo la fioritura le foglie lavorano per il bulbo dell'anno dopo: non si tagliano né si legano finché non ingialliscono. I cespi troppo fitti fioriscono meno e si dividono ogni qualche anno. I tuberi delicati che si tirano fuori si asciugano e si conservano in un posto fresco, asciutto e senza gelo. Le bulbose da casa si fanno riposare e poi ripartire.",
+        "coseDaFare": [
+          "Taglia le foglie solo quando sono gialle e secche, circa sei settimane dopo i fiori; non annodarle.",
+          "Togli i fiori appassiti di dalie e ciclamini per farli rifiorire.",
+          "Dividi i cespi troppo fitti dopo la fioritura, ogni qualche anno.",
+          "Sostieni le dalie alte con canne o pali.",
+          "Tulipani: se vuoi, tirali fuori quando le foglie seccano, asciugali almeno un giorno e conservali in sacchetti di carta in un posto fresco e asciutto.",
+          "Amarillide: dopo la fioritura continua acqua e concime d'estate; da fine settembre tienila a circa 13 °C per 8-10 settimane con poca acqua, poi falla ripartire.",
+          "Ciclamino da fiorista: dopo i fiori annaffia e concima finché le foglie ingialliscono, poi riduci l'acqua per il riposo estivo; riparti quando spuntano foglie nuove.",
+          "Giacinti per Natale: compra bulbi \"preparati\", tienili al buio e al fresco (circa 9 °C) finché fanno radici, poi portali in casa."
+        ],
+        "valori": [
+          {
+            "etichetta": "Foglie dopo la fioritura",
+            "valore": "si tagliano dopo circa 6 settimane, quando sono gialle",
+            "fonti": [
+              1,
+              9
+            ]
+          },
+          {
+            "etichetta": "Amarillide a riposo",
+            "valore": "circa 13 °C per 8-10 settimane, poca acqua, niente concime",
+            "fonti": [
+              12
+            ]
+          },
+          {
+            "etichetta": "Giacinti forzati",
+            "valore": "buio e fresco, idealmente circa 9 °C, poi in casa quando i germogli sono alti 4-5 cm",
+            "fonti": [
+              10
+            ]
+          },
+          {
+            "etichetta": "Orchidee spontanee di terra",
+            "valore": "Sono piante selvatiche: lasciale dove sono, non raccoglierle né trapiantarle. Per esempio in Piemonte la legge regionale (l.r. 32/1982) vieta di estirparne bulbi e radici: informati sulle regole della tua regione.",
+            "fonti": [
+              15
+            ]
+          },
+          {
+            "etichetta": "Gloxinia a riposo",
+            "valore": "dopo la fioritura meno acqua, al buio a circa 16-18 °C",
+            "fonti": [
+              52
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          9,
+          10,
+          11,
+          12,
+          15,
+          52
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "I problemi più comuni sono i marciumi nei terreni bagnati, lumache e chiocciole sui germogli, topi e scoiattoli che scavano i bulbi, gli afidi e i virus. Ci sono poi problemi tipici: la criocera del giglio, il \"fuoco\" del tulipano, la mosca del narciso, l'oziorrinco e la muffa grigia del ciclamino in serra.",
+        "coseDaFare": [
+          "Scarta i bulbi molli, macchiati o con muffe prima di piantarli.",
+          "Butta le piante con foglie giallastre a chiazze: possono avere un virus.",
+          "Controlla i gigli da fine marzo: togli a mano gli insetti rossi della criocera.",
+          "Dove c'è stato il \"fuoco\" del tulipano, non piantare tulipani per almeno tre anni."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          3,
+          6,
+          7,
+          8,
+          16,
+          18,
+          35
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Marciume di bulbi e tuberi",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "bulbi molli o ammuffiti",
+            "piante che deperiscono nel terreno bagnato"
+          ],
+          "prevenzione": [
+            "terreno che scoli bene",
+            "scarta i bulbi rovinati prima di piantarli"
+          ],
+          "fonti": [
+            1,
+            16,
+            18,
+            19
+          ]
+        },
+        {
+          "nome": "Lumache e chiocciole",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "germogli, foglie giovani e fiori rosicchiati"
+          ],
+          "prevenzione": [
+            "proteggi i germogli in primavera"
+          ],
+          "fonti": [
+            1,
+            2
+          ]
+        },
+        {
+          "nome": "Topi e scoiattoli",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "bulbi e tuberi scavati e mangiati (croco, tulipano, ciclamino)"
+          ],
+          "prevenzione": [
+            "le nostre fonti non indicano rimedi specifici"
+          ],
+          "fonti": [
+            1,
+            3,
+            18,
+            21
+          ]
+        },
+        {
+          "nome": "Virus",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie con chiazze giallastre",
+            "fiori del tulipano striati"
+          ],
+          "prevenzione": [
+            "butta le piante colpite"
+          ],
+          "fonti": [
+            1,
+            16,
+            18
+          ]
+        },
+        {
+          "nome": "Criocera del giglio",
+          "tipo": "parassita",
+          "frequenza": "frequente",
+          "segni": [
+            "coleotteri rosso vivo di circa 8 mm",
+            "larve coperte dei loro escrementi neri",
+            "foglie mangiate dalla punta verso il fusto"
+          ],
+          "prevenzione": [
+            "da fine marzo controlla e togli a mano gli insetti",
+            "lascia lavorare uccelli, rane e coleotteri utili"
+          ],
+          "fonti": [
+            5,
+            6
+          ]
+        },
+        {
+          "nome": "\"Fuoco\" del tulipano",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie storte appena spuntano",
+            "macchie marroni come bruciature",
+            "muffa grigia con il tempo umido"
+          ],
+          "prevenzione": [
+            "scarta i bulbi con puntini neri o marciumi",
+            "pianta i bulbi distanziati, dove l'aria circola",
+            "niente tulipani per almeno 3 anni dove c'è stata la malattia"
+          ],
+          "fonti": [
+            7
+          ]
+        },
+        {
+          "nome": "Mosca del narciso",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "bulbi che fanno solo poche foglie sottili e nessun fiore",
+            "bulbo svuotato da una larva bianca"
+          ],
+          "prevenzione": [
+            "compra bulbi sodi da venditori seri",
+            "premi il terreno attorno alle piante dopo la fioritura",
+            "togli in primavera le piante colpite"
+          ],
+          "fonti": [
+            8,
+            48
+          ]
+        },
+        {
+          "nome": "Oziorrinco e ragnetto rosso dei ciclamini",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni dell'oziorrinco",
+            "foglie punteggiate (ragnetto rosso), soprattutto in serra o in casa"
+          ],
+          "prevenzione": [
+            "controlla i ciclamini tenuti in serra o in casa"
+          ],
+          "fonti": [
+            3,
+            28
+          ]
+        },
+        {
+          "nome": "Muffa grigia",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "muffa grigia su foglie e fiori (gigli, gladioli, ciclamini)"
+          ],
+          "prevenzione": [
+            "lascia spazio tra le piante perché l'aria circoli"
+          ],
+          "fonti": [
+            3,
+            5,
+            7,
+            16,
+            36
+          ]
+        },
+        {
+          "nome": "Bulbi che non fioriscono",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "solo foglie, nessun fiore"
+          ],
+          "prevenzione": [
+            "pianta alla profondità giusta (3 volte l'altezza del bulbo)",
+            "non tagliare le foglie verdi",
+            "dividi i cespi troppo fitti"
+          ],
+          "fonti": [
+            1,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "Dopo la fioritura le foglie dei bulbi si possono tagliare subito.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "Le foglie servono a ricaricare il bulbo per l'anno dopo: si tagliano solo quando sono gialle, circa sei settimane dopo la fioritura. Tagliarle prima, o annodarle, può far fiorire meno.",
+      "inPratica": "Aspetta che ingialliscano; nel frattempo continua ad annaffiare.",
+      "fonti": [
+        1,
+        9
+      ]
+    },
+    {
+      "mito": "Dalie e tuberi delicati vanno sempre tirati fuori d'inverno.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "Dove l'inverno è freddo o il terreno è pesante sì. Nelle zone miti e su terreno leggero si possono lasciare in terra sotto uno spesso pacciame, accettando qualche rischio.",
+      "inPratica": "Guarda il minimo della tua pianta e il tuo terreno: su argilla pesante tirali fuori.",
+      "fonti": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Molte bulbose sono velenose: tieni bulbi, tuberi, foglie e fiori lontano da bambini e animali. I gigli e le emerocallidi sono molto pericolosi per i gatti (due fonti). Narciso, tulipano, giacinto, colchico, ciclamino, amarillide, gladiolo, iris, calla e dalia sono tossici per gli animali (due fonti). Per le persone una fonte sola segnala molte di queste piante, in particolare colchico, gloriosa e scilla come molto pericolosi. Alstroemeria e muscari non sono tossici per gli animali (due fonti).",
+    "fonti": [
+      10,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      38,
+      41,
+      42,
+      46,
+      47,
+      49,
+      50,
+      53,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Lilium"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "I GIGLI SONO MOLTO PERICOLOSI PER I GATTI (due fonti): possono causare un danno ai reni che mette a rischio la vita. Per il giglio di Pasqua (L. longiflorum) una fonte descrive anche vomito, perdita di appetito e abbattimento, e dice che la morte è possibile. Ogni parte della pianta è pericolosa per il gatto: foglie, fusti, petali e anche il polline. Tieni i gigli lontani dai gatti o fuori casa. Per cani e cavalli le stesse fonti non li indicano come tossici. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          16,
+          55,
+          56,
+          57
+        ]
+      },
+      {
+        "taxa": [
+          "Hemerocallis"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "L'EMEROCALLIDE È MOLTO PERICOLOSA PER I GATTI (due fonti): può dare vomito, perdita di appetito, abbattimento e un danno ai reni che può essere mortale. Ogni parte della pianta, compreso il polline, è pericolosa per il gatto. Per i cani una fonte la indica non tossica. Per le persone non abbiamo dati verificati: una fonte dice che i fiori si mangiano.",
+        "fonti": [
+          17,
+          57
+        ]
+      },
+      {
+        "taxa": [
+          "Colchicum"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Il colchico è molto velenoso per cani, gatti e cavalli (due fonti): vomito con sangue, diarrea, shock e danni a più organi. Per le persone una fonte sola (NC State) lo indica come molto tossico e può essere mortale se mangiato; non è ancora confermato da una seconda fonte. Somiglia al croco da zafferano: non confonderli. Tienilo lontano da bambini e animali.",
+        "fonti": [
+          22,
+          61
+        ]
+      },
+      {
+        "taxa": [
+          "Gloriosa"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State) indica la gloriosa come molto tossica per le persone, anche per i bambini, e un pericolo per cani, gatti e cavalli: intorpidimento della bocca, vomito con sangue, difficoltà a respirare, convulsioni, danni a più organi. Irrita anche la pelle. Non è ancora confermato da una seconda fonte. Usa i guanti e tienila lontana da bambini e animali.",
+        "fonti": [
+          41
+        ]
+      },
+      {
+        "taxa": [
+          "Scilla"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) indica la scilla come molto tossica per le persone, mortale se mangiata, e irritante per la pelle; non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati: tienila lontana da loro.",
+        "fonti": [
+          27
+        ]
+      },
+      {
+        "taxa": [
+          "Narcissus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Il narciso è tossico per cani, gatti e cavalli (due fonti), soprattutto il bulbo: vomito, salivazione, diarrea; in grandi quantità convulsioni, pressione bassa e problemi al cuore. Per le persone una fonte sola (NC State) lo indica tossico, con gravità media, e irritante per la pelle; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          19,
+          59
+        ]
+      },
+      {
+        "taxa": [
+          "Tulipa"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Il tulipano è tossico per cani, gatti e cavalli (due fonti), soprattutto il bulbo: vomito, abbattimento, diarrea, salivazione. Per le persone una fonte sola (NC State) lo indica poco tossico se mangiato e irritante per la pelle (formicolio, arrossamento, vesciche); non è ancora confermato da una seconda fonte. Usa i guanti.",
+        "fonti": [
+          18,
+          58
+        ]
+      },
+      {
+        "taxa": [
+          "Hyacinthus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Il giacinto è tossico per cani, gatti e cavalli (due fonti): vomito forte, diarrea, abbattimento, tremori. Per le persone una fonte sola (NC State) lo indica tossico se mangiato in quantità, soprattutto il bulbo; che i bulbi irritino la pelle lo dicono due fonti (NC State e RHS): usa i guanti.",
+        "fonti": [
+          10,
+          20,
+          60
+        ]
+      },
+      {
+        "taxa": [
+          "Cyclamen"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Il ciclamino è tossico per cani, gatti e cavalli (due fonti), soprattutto il tubero: salivazione, vomito, diarrea; in grandi quantità problemi al cuore, convulsioni e morte. Per le persone una fonte sola (NC State) lo indica tossico, anche per i bambini, e irritante per la pelle; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          28,
+          29,
+          62
+        ]
+      },
+      {
+        "taxa": [
+          "Hippeastrum"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State) indica l'amarillide da casa (Hippeastrum) tossica per le persone, soprattutto il bulbo, con gravità media, e un problema per cani, gatti e cavalli; non è ancora confermato da una seconda fonte. Tienila lontana da bambini e animali.",
+        "fonti": [
+          53
+        ]
+      },
+      {
+        "taxa": [
+          "Amaryllis"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "L'amarillide belladonna (Amaryllis) è tossica per cani, gatti e cavalli (due fonti): vomito, abbattimento, diarrea, dolore alla pancia, salivazione, tremori; secondo una fonte è più pericolosa per gli animali. Per le persone una fonte sola (NC State) la indica poco tossica; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          49,
+          63
+        ]
+      },
+      {
+        "taxa": [
+          "Gladiolus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Il gladiolo è tossico per cani, gatti e cavalli (due fonti), soprattutto il cormo: salivazione, vomito, abbattimento, diarrea. Per le persone una fonte sola (NC State) lo indica poco tossico; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          36,
+          64
+        ]
+      },
+      {
+        "taxa": [
+          "Iris"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Gli iris sono tossici per cani, gatti e cavalli (due fonti): salivazione, vomito, abbattimento, diarrea. Per le persone una fonte sola (NC State) li indica poco tossici e irritanti per la pelle; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          30,
+          34,
+          65
+        ]
+      },
+      {
+        "taxa": [
+          "Zantedeschia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La calla è tossica per cani e gatti (due fonti): irritazione e bruciore di bocca, lingua e labbra, salivazione, vomito, difficoltà a deglutire. Per le persone una fonte sola (NC State) la indica tossica, con gravità media, e irritante per la pelle; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          38,
+          66
+        ]
+      },
+      {
+        "taxa": [
+          "Dahlia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La dalia è tossica per cani, gatti e cavalli (due fonti): lievi disturbi alla pancia e alla pelle. Per le persone una fonte sola (NC State) avverte che toccare spesso tuberi e foglie può irritare la pelle; non è ancora confermato da una seconda fonte. Usa i guanti.",
+        "fonti": [
+          35,
+          72
+        ]
+      },
+      {
+        "taxa": [
+          "Allium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "L'aglio ornamentale è tossico per cani e gatti (due fonti: una sull'aglio gigante, una sulla cipolla, dello stesso genere): vomito e anemia. Per le persone una fonte sola (NC State, sull'aglio gigante) lo indica poco tossico se mangiato; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          25,
+          70
+        ]
+      },
+      {
+        "taxa": [
+          "Ranunculus asiaticus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State) indica il ranuncolo da fiore poco tossico per le persone, irritante per la pelle, e un problema per cani, gatti e cavalli; non è ancora confermato da una seconda fonte. Usa i guanti.",
+        "fonti": [
+          33
+        ]
+      },
+      {
+        "taxa": [
+          "Anemone coronaria",
+          "Anemone blanda"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) avverte che l'anemone irrita (per l'anemone coronaria anche come pericolo per i bambini) la pelle e la bocca e, mangiato in quantità, dà vomito e diarrea; non è ancora confermato da una seconda fonte. Usa i guanti. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          31,
+          32
+        ]
+      },
+      {
+        "taxa": [
+          "Galanthus",
+          "Zephyranthes",
+          "Ornithogalum"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) indica bucaneve, zefirante e latte di gallina come tossici per le persone se mangiati, soprattutto i bulbi (nausea, vomito, diarrea), e che il latte di gallina può irritare la pelle; non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati: tienili lontani da loro.",
+        "fonti": [
+          23,
+          47,
+          50
+        ]
+      },
+      {
+        "taxa": [
+          "Oxalis"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State, sull'Oxalis triangularis) la indica poco tossica, con effetti seri solo in grandi quantità, e un problema per cani, gatti e cavalli; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          46
+        ]
+      },
+      {
+        "taxa": [
+          "Begonia × tuberhybrida",
+          "Begonia boliviensis"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (ASPCA) indica le begonie tossiche per cani, gatti e cavalli, soprattutto le parti sotto terra: salivazione e vomito; non è ancora confermato da una seconda fonte. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          71
+        ]
+      },
+      {
+        "taxa": [
+          "Alstroemeria"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non tossica",
+        "nota": "L'alstroemeria non è tossica per cani, gatti e cavalli (due fonti). Per le persone una fonte sola (NC State) avverte che la linfa può irritare molto la pelle e gli occhi; non è ancora confermato da una seconda fonte. Usa i guanti.",
+        "fonti": [
+          42,
+          67
+        ]
+      },
+      {
+        "taxa": [
+          "Muscari armeniacum"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Il muscari non è tossico per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          24,
+          69
+        ]
+      },
+      {
+        "taxa": [
+          "Canna"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per la canna non abbiamo dati verificati: una fonte sola (ASPCA) la dà come non tossica per gli animali, ma ne servono due.",
+        "fonti": [
+          68
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow bulbs",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/bulbs/growing-guide",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "What are bulbs, When to plant, How to plant, Ongoing care, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "How to grow dahlias",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/dahlia/growing-guide",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "When to plant, How to overwinter, Feeding, Support"
+    },
+    {
+      "id": 3,
+      "titolo": "Hardy cyclamen",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/cyclamen/growing-guide",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Quick facts, Cultivation notes, Problems"
+    },
+    {
+      "id": 4,
+      "titolo": "How to grow canna",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/canna/growing-guide",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Quick facts, Overwintering, Planting"
+    },
+    {
+      "id": 5,
+      "titolo": "Lilies in containers",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/container-gardening/lilies",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Planting, Problems"
+    },
+    {
+      "id": 6,
+      "titolo": "Lily beetle",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/biodiversity/lily-beetle",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Symptoms, Management"
+    },
+    {
+      "id": 7,
+      "titolo": "Tulip fire",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/tulip-fire",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 8,
+      "titolo": "Narcissus bulb fly",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/biodiversity/narcissus-bulb-fly",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Symptoms, Management"
+    },
+    {
+      "id": 9,
+      "titolo": "How to grow daffodils",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/daffodils/growing-guide",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Planting, Pruning and training, Caring for older plants"
+    },
+    {
+      "id": 10,
+      "titolo": "Bulbs for Christmas flowering",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/bulbs/christmas-flowering",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "When to plant, How to grow, Bringing bulbs into flower"
+    },
+    {
+      "id": 11,
+      "titolo": "Christmas-flowering houseplants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/houseplants/christmas-flowering",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Suitable plants (cyclamen)"
+    },
+    {
+      "id": 12,
+      "titolo": "How to grow hippeastrum",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/hippeastrum/growing-guide",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Planting, Aftercare, Problems"
+    },
+    {
+      "id": 13,
+      "titolo": "Begonias outdoors",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/begonias/outdoors",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Tuberous begonias, Overwintering"
+    },
+    {
+      "id": 14,
+      "titolo": "Sandersonia aurantiaca",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/79277/sandersonia-aurantiaca/details",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Botanical details, Hardiness, How to grow"
+    },
+    {
+      "id": 15,
+      "titolo": "Guida alla raccolta flora in Piemonte: normativa e procedure",
+      "sito": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/node/1737",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Raccolta della flora spontanea, specie a protezione assoluta"
+    },
+    {
+      "id": 16,
+      "titolo": "Lilium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lilium/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 17,
+      "titolo": "Hemerocallis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hemerocallis/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 18,
+      "titolo": "Tulipa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tulipa/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 19,
+      "titolo": "Narcissus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/narcissus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 20,
+      "titolo": "Hyacinthus orientalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 21,
+      "titolo": "Crocus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/crocus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 22,
+      "titolo": "Colchicum autumnale",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/colchicum-autumnale/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 23,
+      "titolo": "Galanthus nivalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/galanthus-nivalis/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 24,
+      "titolo": "Muscari armeniacum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/muscari-armeniacum/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 25,
+      "titolo": "Allium giganteum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/allium-giganteum/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 26,
+      "titolo": "Fritillaria meleagris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/fritillaria-meleagris/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 27,
+      "titolo": "Scilla siberica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/scilla-siberica/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 28,
+      "titolo": "Cyclamen persicum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cyclamen-persicum/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 29,
+      "titolo": "Cyclamen hederifolium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cyclamen-hederifolium/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 30,
+      "titolo": "Iris × hollandica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/iris-x-hollandica/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 31,
+      "titolo": "Anemone blanda",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/anemone-blanda/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 32,
+      "titolo": "Anemone coronaria",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/anemone-coronaria/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 33,
+      "titolo": "Ranunculus asiaticus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ranunculus-asiaticus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 34,
+      "titolo": "Iris reticulata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/iris-reticulata/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 35,
+      "titolo": "Dahlia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dahlia/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 36,
+      "titolo": "Gladiolus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/gladiolus/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 37,
+      "titolo": "Freesia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/freesia/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 38,
+      "titolo": "Zantedeschia aethiopica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/zantedeschia-aethiopica/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 39,
+      "titolo": "Agave amica (Polianthes tuberosa)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/polianthes-tuberosa/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 40,
+      "titolo": "Eucomis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/eucomis/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 41,
+      "titolo": "Gloriosa superba",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/gloriosa-superba/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 42,
+      "titolo": "Alstroemeria",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/alstroemeria/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 43,
+      "titolo": "Crocosmia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/crocosmia/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 44,
+      "titolo": "Nerine bowdenii",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/nerine-bowdenii/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 45,
+      "titolo": "Ixia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ixia/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 46,
+      "titolo": "Oxalis triangularis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/oxalis-triangularis/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 47,
+      "titolo": "Ornithogalum umbellatum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ornithogalum-umbellatum/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 48,
+      "titolo": "Leucojum aestivum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/leucojum-aestivum/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 49,
+      "titolo": "Amaryllis belladonna",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/amaryllis-belladonna/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 50,
+      "titolo": "Zephyranthes",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/zephyranthes/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 51,
+      "titolo": "Canna",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/canna/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 52,
+      "titolo": "Sinningia speciosa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/sinningia-speciosa/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 53,
+      "titolo": "Hippeastrum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hippeastrum/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 54,
+      "titolo": "Sandersonia aurantiaca",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/sandersonia-aurantiaca/",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 55,
+      "titolo": "Lily",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lily",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 56,
+      "titolo": "Easter Lily",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/easter-lily",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 57,
+      "titolo": "These harmful feline hazards could be in your home",
+      "sito": "ASPCA",
+      "url": "https://www.aspca.org/news/these-harmful-feline-hazards-could-be-your-home",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Lilies"
+    },
+    {
+      "id": 58,
+      "titolo": "Tulip",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/tulip",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 59,
+      "titolo": "Daffodil",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/daffodil",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 60,
+      "titolo": "Hyacinth",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hyacinth",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 61,
+      "titolo": "Autumn Crocus",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/autumn-crocus",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 62,
+      "titolo": "Cyclamen",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cyclamen",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 63,
+      "titolo": "Amaryllis",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/amaryllis",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 64,
+      "titolo": "Gladiola",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/gladiola",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 65,
+      "titolo": "Iris",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/iris",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 66,
+      "titolo": "Calla Lily",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/calla-lily",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 67,
+      "titolo": "Peruvian Lily",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/peruvian-lily",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 68,
+      "titolo": "Canna Lily",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/canna-lily",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 69,
+      "titolo": "Grape Hyacinth",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/grape-hyacinth",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 70,
+      "titolo": "Onion",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/onion",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 71,
+      "titolo": "Begonia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/begonia",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 72,
+      "titolo": "Dahlia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dahlia",
+      "consultato": "2026-12-01",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-01",
+    "verificaIndipendente": "2026-12-01",
+    "tabellaTossicita": "2026-12-02"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-01"
+}

@@ -59,6 +59,8 @@ const GENERI = {
   Bignonia: "rampicanti", Rubus: "arbusti", Glycine: "ortaggi-aromatiche",
   // 2026-12-01: piante da balcone e da aiuola nelle annuali (decisione dell'utente)
   Calibrachoa: "annuali", Celosia: "annuali", Ageratum: "annuali", Catharanthus: "annuali", Lobularia: "annuali", Antirrhinum: "annuali", Coleus: "annuali", Chaenostoma: "annuali", Angelonia: "annuali", Pentas: "annuali", Gazania: "annuali", Gerbera: "annuali", Osteospermum: "annuali", Argyranthemum: "annuali",
+  // 2026-12-01: canna e sandersonia (tuberi e rizomi delicati) nelle bulbose (decisione dell'utente)
+  Canna: "bulbose", Sandersonia: "bulbose",
 };
 // Specie con un tipo diverso da quello del loro genere
 const SPECIE = {
@@ -105,6 +107,14 @@ const SPECIE = {
   "Lathyrus odoratus": "annuali",
   "Begonia × tuberhybrida": "bulbose",
   "Begonia boliviensis": "bulbose",
+  // 2026-12-01: bulbose (decisione dell'utente): anemone, ranuncolo e iris da bulbo; collana di cuori nelle succulente
+  "Anemone coronaria": "bulbose",
+  "Anemone blanda": "bulbose",
+  "Ranunculus asiaticus": "bulbose",
+  "Iris reticulata": "bulbose",
+  "Iris × hollandica": "bulbose",
+  "Iris xiphium": "bulbose",
+  "Ceropegia woodii": "succulente",
 };
 
 const tropicale = (clima) => /tropical/.test(clima) && clima !== "subtropical";

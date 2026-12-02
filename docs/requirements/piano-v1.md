@@ -430,6 +430,19 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       piante che si mangiano (nasturzio, girasole, calendula, viola del pensiero) "non verificata" per le persone.
     - Regola dell'utente: fonti su un'altra specie dello stesso genere valgono per gli avvisi di pericolo (dichiarate
       nella nota), non per dire "non tossica".
+  - **Blocco bulbose, scritto il 2026-12-01 (tabella della tossicità approvata il 2026-12-02):**
+    - Scheda del tipo **bulbose** in cinque gruppi (bulbi di primavera rustici, fiori di primavera meno rustici, tuberi
+      d'estate delicati, bulbose rustiche d'estate e d'autunno, bulbose da casa); inverno senza l'obbligo di tirarle
+      fuori, con le minime delle fonti A e il pacciame RHS per le zone miti e i terreni leggeri.
+    - Indice (decisione dell'utente): anemone, ranuncolo e iris da bulbo nelle bulbose come specie; canna e sandersonia
+      nelle bulbose; collana di cuori (Ceropegia woodii) nelle succulente; orchidee spontanee di terra nelle bulbose con
+      l'avviso "piante selvatiche, lasciale dove sono" (nessuna fonte A per dire che sono protette per legge).
+    - Fonti A: RHS, NC State Extension, ASPCA, Regione Piemonte.
+    - Tossicità: gigli ed emerocallidi molto pericolosi per i gatti (due fonti, ogni parte compreso il polline); colchico,
+      narciso, tulipano, giacinto, ciclamino, gladiolo, iris, calla, dalia, amarillide belladonna e aglio ornamentale
+      tossici per gli animali (due fonti); alstroemeria e Muscari armeniacum non tossici; per le persone "Tossica (una
+      fonte)" dove c'è la sezione NC State, anche quando i sintomi sono quelli degli animali (regola del 2026-11-27).
+    - Orchidee spontanee: avviso dell'utente, con la legge del Piemonte solo come esempio.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)
