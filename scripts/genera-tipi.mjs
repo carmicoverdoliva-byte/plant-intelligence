@@ -61,6 +61,8 @@ const GENERI = {
   Calibrachoa: "annuali", Celosia: "annuali", Ageratum: "annuali", Catharanthus: "annuali", Lobularia: "annuali", Antirrhinum: "annuali", Coleus: "annuali", Chaenostoma: "annuali", Angelonia: "annuali", Pentas: "annuali", Gazania: "annuali", Gerbera: "annuali", Osteospermum: "annuali", Argyranthemum: "annuali",
   // 2026-12-01: canna e sandersonia (tuberi e rizomi delicati) nelle bulbose (decisione dell'utente)
   Canna: "bulbose", Sandersonia: "bulbose",
+  // 2026-12-14: palma del Madagascar nelle succulente (RHS: arbusto succulento), decisione dell'utente
+  Pachypodium: "succulente",
 };
 // Specie con un tipo diverso da quello del loro genere
 const SPECIE = {

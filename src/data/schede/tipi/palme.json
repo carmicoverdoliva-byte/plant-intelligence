@@ -1,0 +1,818 @@
+{
+  "id": "tipo/palme",
+  "livello": "tipo",
+  "nome": "palme",
+  "siApplicaA": "Le palme vere (famiglia delle Arecaceae), in due gruppi: 1) palme da appartamento: kenzia (Howea), palmetta (Chamaedorea), areca (Dypsis), Rhapis, palma nana da datteri (Phoenix roebelenii); 2) palme da esterno: palma nana (Chamaerops), palma cinese (Trachycarpus), palma delle Canarie (Phoenix canariensis), Washingtonia, Butia, Jubaea, Brahea, Sabal, Trithrinax. Palma delle Canarie e Washingtonia si coltivano anche in vaso e in casa.",
+  "eccezioni": [
+    "Non sono palme, anche se spesso si chiamano così, e hanno la loro scheda: cicas (palma del sago), yucca, beaucarnea, dracena e tronchetto della felicità, cordyline, palma del Madagascar (Pachypodium), palma del viaggiatore (Ravenala).",
+    "ATTENZIONE: la cicas (Cycas), che si vende come \"palma\", è molto tossica per gli animali (due fonti) e per le persone (una fonte sola, NC State): mangiarne qualunque parte, soprattutto i semi, può causare danni gravi al fegato e la morte.",
+    "Una palma ha un solo punto di crescita, in cima: se muore, per il gelo o per un danno, la palma non ricaccia dal basso come altre piante. Non si pota come gli altri alberi: si tolgono solo le foglie vecchie secche, senza tagliarle a filo del tronco.",
+    "Le palme del genere Phoenix e la palma nana hanno spine robuste sui piccioli delle foglie: lavora con i guanti.",
+    "Punteruolo rosso: secondo il servizio fitosanitario della Regione Toscana (pagina del 2018), questo insetto colpisce soprattutto la palma delle Canarie, in particolare lungo le coste, e in Toscana ne ha fatte morire migliaia; consiglia di controllare spesso le palme, trattarle dove possibile e abbattere presto quelle colpite e non più recuperabili, tritando finemente i resti. Se hai dubbi su una palma, chiedi al servizio fitosanitario della tua regione."
+  ],
+  "riassunto": "Le palme da appartamento vogliono luce viva ma filtrata, terriccio che d'estate non si secca mai e d'inverno notti sopra i 10-16 °C, a seconda della specie. Le palme da esterno vogliono sole, un posto riparato dal vento e un terreno che scoli bene; le più rustiche (palma cinese, palma nana) reggono gelate di −12/−15 °C, altre molto meno. Una palma ha un solo punto di crescita: non si pota, si tolgono solo le foglie secche.",
+  "coseDaFare": [
+    "Tieni le palme da casa alla luce viva ma non al sole diretto dietro il vetro.",
+    "D'estate non lasciare mai seccare il terriccio delle palme in vaso; d'inverno lascia asciugare un po' la superficie.",
+    "Scegli la palma da esterno guardando la minima d'inverno della tua zona (sezione Temperatura).",
+    "Proteggi d'inverno le palme giovani e quelle in vaso.",
+    "Non tagliare mai la cima: togli solo le foglie secche, senza tagliarle a filo del tronco."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Le palme da appartamento preferiscono una luce viva ma filtrata: il sole diretto dietro il vetro brucia la maggior parte delle foglie. Kenzia, palmetta e Rhapis reggono anche poca luce. Le palme da esterno vogliono il sole, in un posto riparato dal vento.",
+        "coseDaFare": [
+          "In casa metti le palme vicino a una finestra luminosa, con una tenda leggera se batte il sole; d'inverno spostale nel punto più luminoso.",
+          "Per un angolo poco luminoso scegli kenzia, palmetta o Rhapis.",
+          "Fuori pianta le palme al sole, al riparo dai venti forti: poche palme sopportano i posti ventosi."
+        ],
+        "valori": [
+          {
+            "etichetta": "Palme da casa",
+            "valore": "luce viva ma filtrata; niente sole diretto dietro il vetro",
+            "fonti": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "etichetta": "Reggono poca luce",
+            "valore": "kenzia, palmetta, Rhapis",
+            "fonti": [
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "etichetta": "Palme da esterno",
+            "valore": "sole, posto riparato dal vento (la Washingtonia robusta regge il vento); palma cinese anche mezz'ombra",
+            "fonti": [
+              1,
+              7,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "In vaso le palme vogliono un terriccio che d'estate non si secchi mai, senza però lasciarle con l'acqua nel sottovaso; d'inverno si lascia asciugare un po' la superficie. Troppa acqua fa marcire le radici e annerire le punte; troppo poca, o l'aria secca del riscaldamento, fa seccare le punte delle foglie. Le palme da esterno adulte reggono la siccità, ma non il terreno fradicio.",
+        "coseDaFare": [
+          "D'estate annaffia le palme in vaso prima che il terriccio si secchi, senza lasciare acqua nel sottovaso.",
+          "D'inverno lascia asciugare un po' la superficie prima di annaffiare.",
+          "Con il riscaldamento acceso spruzza le foglie o metti il vaso su un sottovaso con ghiaia bagnata, senza che tocchi l'acqua.",
+          "Le palme da esterno appena piantate annaffiale come gli altri alberi nuovi; da adulte reggono la siccità."
+        ],
+        "valori": [
+          {
+            "etichetta": "In vaso, d'estate",
+            "valore": "terriccio mai secco, niente acqua ferma nel sottovaso",
+            "fonti": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "etichetta": "In vaso, d'inverno",
+            "valore": "superficie un po' asciutta tra un'annaffiatura e l'altra",
+            "fonti": [
+              2,
+              6
+            ]
+          },
+          {
+            "etichetta": "Palmetta",
+            "valore": "lascia asciugare un po' tra un'annaffiatura e l'altra; soffre il troppo bagnato",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Palme da esterno adulte",
+            "valore": "reggono la siccità; non il terreno fradicio",
+            "fonti": [
+              7,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Le palme da appartamento vogliono d'inverno notti sopra i 10-13 °C, e la kenzia e la palmetta sopra i 16 °C; vanno tenute lontano da termosifoni e correnti d'aria. Fuori, la resistenza al freddo cambia molto da palma a palma: le gelate lunghe e i venti freddi danneggiano le foglie e possono uccidere il punto di crescita. Le palme giovani sono più delicate delle adulte.",
+        "coseDaFare": [
+          "Scegli la palma da esterno in base alla minima d'inverno della tua zona.",
+          "Tieni in vaso e al riparo le palme giovani, finché non hanno radici forti in un vaso di almeno 5 litri.",
+          "D'inverno, dove fa freddo, avvolgi i vasi con pluriball o iuta per proteggere le radici e tieni al riparo le palme giovani.",
+          "In casa tienile lontano da termosifoni e correnti d'aria."
+        ],
+        "valori": [
+          {
+            "etichetta": "Palma cinese (Trachycarpus)",
+            "valore": "circa −15 °C, anche meno se riparata (zona USDA 7a)",
+            "fonti": [
+              1,
+              10
+            ]
+          },
+          {
+            "etichetta": "Jubaea",
+            "valore": "circa −14 °C",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Palma nana (Chamaerops), Trithrinax, Sabal minor",
+            "valore": "circa −12 °C",
+            "fonti": [
+              1,
+              9
+            ]
+          },
+          {
+            "etichetta": "Butia",
+            "valore": "circa −10 °C",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Palma delle Canarie, Brahea armata",
+            "valore": "circa −8 °C",
+            "fonti": [
+              1,
+              7
+            ]
+          },
+          {
+            "etichetta": "Washingtonia",
+            "valore": "W. filifera circa −5 °C; W. robusta zona USDA 9a (circa −7 °C)",
+            "fonti": [
+              1,
+              11
+            ]
+          },
+          {
+            "etichetta": "Palme da casa, minime d'inverno di notte",
+            "valore": "10-13 °C in generale; kenzia, palmetta e Cocos 16 °C; areca 13 °C; Rhapis 12-15 °C",
+            "fonti": [
+              2
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          7,
+          9,
+          10,
+          11
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto freddo regge la kenzia",
+            "posizioni": [
+              {
+                "dice": "notti d'inverno sopra i 16 °C per kenzia, palmetta e Cocos",
+                "fonti": [
+                  2
+                ]
+              },
+              {
+                "dice": "la stessa pagina dice anche che la kenzia regge temperature più fresche e aria più secca",
+                "fonti": [
+                  2
+                ]
+              }
+            ],
+            "sceltaPrudente": "Tieni la kenzia sopra i 16 °C se puoi; regge per poco qualche grado in meno."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Le palme vogliono un terreno che scoli bene. Fuori, su un terreno argilloso che d'inverno resta bagnato, si piantano su un rialzo. In vaso si usa terriccio a base di terra senza torba o un buon terriccio universale, a cui si può aggiungere sabbia grossa.",
+        "coseDaFare": [
+          "Fuori, su argilla pesante, pianta la palma al centro di un rialzo alto circa 25 cm.",
+          "In vaso usa terriccio a base di terra senza torba o terriccio universale per piante da casa.",
+          "Per le palme da esterno in vaso usa un terriccio a base di terra più pesante (tipo John Innes n. 3)."
+        ],
+        "valori": [
+          {
+            "etichetta": "Fuori, su argilla",
+            "valore": "rialzo di circa 25 cm",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Palme da casa",
+            "valore": "terriccio a base di terra o universale senza torba; si può aggiungere sabbia grossa",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Palme da esterno in vaso",
+            "valore": "terriccio a base di terra senza torba (tipo John Innes n. 3)",
+            "fonti": [
+              1
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          10,
+          11
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "Le palme da casa si concimano ogni due settimane da aprile a metà settembre con un concime liquido generico, ma non nelle 6-8 settimane dopo un rinvaso. Le palme da esterno si concimano come gli altri alberi. Il problema più comune della kenzia è la carenza di potassio.",
+        "coseDaFare": [
+          "Dai alle palme da casa un concime liquido ogni due settimane da aprile a metà settembre.",
+          "Dopo un rinvaso aspetta 6-8 settimane prima di concimare.",
+          "Se le punte delle foglie più vecchie della kenzia seccano e muoiono, può mancare potassio."
+        ],
+        "valori": [
+          {
+            "etichetta": "Palme da casa",
+            "valore": "ogni 2 settimane da aprile a metà settembre; niente nelle 6-8 settimane dopo il rinvaso",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Kenzia",
+            "valore": "la carenza di potassio è il problema principale",
+            "fonti": [
+              3
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Le palme da casa si rinvasano ogni due anni, all'inizio della primavera, quando le radici riempiono il vaso, fino a un vaso di 20-30 cm; dopo, ogni anno si cambiano solo 5 cm di terriccio in superficie. Le palme da esterno si piantano a metà primavera, dopo averle fatte crescere in vaso finché le radici sono forti.",
+        "coseDaFare": [
+          "Rinvasa ogni due anni a inizio primavera, quando le radici riempiono il vaso.",
+          "Quando il vaso è di 20-30 cm, smetti di rinvasare e cambia ogni anno 5 cm di terriccio in superficie.",
+          "Pianta fuori le palme a metà primavera."
+        ],
+        "valori": [
+          {
+            "etichetta": "Rinvaso",
+            "valore": "ogni 2 anni a inizio primavera, fino a vasi di 20-30 cm",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Messa a dimora",
+            "valore": "a metà primavera, dopo almeno un vaso di 5 litri ben radicato",
+            "fonti": [
+              1
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Le palme non si potano come gli altri alberi: hanno un solo punto di crescita. Si tolgono solo le foglie vecchie e secche, tagliandole e non strappandole, senza arrivare a filo del tronco. Le punte marroni si rifilano lasciando un bordino secco, senza tagliare il verde.",
+        "coseDaFare": [
+          "Togli le foglie secche tagliandole, non strappandole, e senza tagliare a filo del tronco.",
+          "Rifila le punte marroni lasciando un bordino secco, senza tagliare la parte verde.",
+          "Non tagliare mai la cima della palma."
+        ],
+        "valori": [
+          {
+            "etichetta": "Potatura",
+            "valore": "solo foglie vecchie secche; mai la cima",
+            "fonti": [
+              1,
+              2
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "In casa i problemi più comuni sono cocciniglie, cocciniglia farinosa e ragnetto rosso, e le punte marroni da poca acqua o aria secca. Le macchie marroni vengono da troppa acqua o da un freddo improvviso. Fuori i danni maggiori vengono dal gelo, che può uccidere il punto di crescita. La palma delle Canarie può essere attaccata dal punteruolo rosso.",
+        "coseDaFare": [
+          "Controlla spesso sotto le foglie per cocciniglie, cocciniglia farinosa e ragnetto rosso.",
+          "Se in primavera una palma gelata non riparte dalla cima entro fine estate, probabilmente va sostituita.",
+          "Controlla spesso le palme delle Canarie; per dubbi sul punteruolo rosso chiedi al servizio fitosanitario della tua regione."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          19
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Punte marroni",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "punte delle foglie secche e marroni"
+          ],
+          "prevenzione": [
+            "non lasciare seccare il terriccio",
+            "aria meno secca: spruzzi o sottovaso con ghiaia bagnata",
+            "niente correnti d'aria"
+          ],
+          "fonti": [
+            2
+          ]
+        },
+        {
+          "nome": "Macchie marroni e foglie che imbruniscono",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie marroni sulle foglie",
+            "foglie intere che diventano marroni (radici marce)"
+          ],
+          "prevenzione": [
+            "meno acqua",
+            "niente freddo improvviso"
+          ],
+          "fonti": [
+            2
+          ]
+        },
+        {
+          "nome": "Cocciniglie e cocciniglia farinosa",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "scudetti o batuffoli bianchi su foglie e fusti"
+          ],
+          "prevenzione": [
+            "controlla spesso le foglie"
+          ],
+          "fonti": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "nome": "Ragnetto rosso",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "controlla spesso le foglie, soprattutto con aria secca"
+          ],
+          "fonti": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "nome": "Carenza di potassio della kenzia",
+          "tipo": "cura",
+          "frequenza": "frequente",
+          "segni": [
+            "punte delle foglie più vecchie che seccano e muoiono"
+          ],
+          "prevenzione": [
+            "concime regolare da aprile a metà settembre"
+          ],
+          "fonti": [
+            2,
+            3
+          ]
+        },
+        {
+          "nome": "Danni da gelo",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie bruciate dal freddo",
+            "la cima non riparte in primavera"
+          ],
+          "prevenzione": [
+            "scegli una palma adatta alla tua zona",
+            "proteggi le giovani e quelle in vaso"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Marciume delle radici",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie che imbruniscono",
+            "radici marce"
+          ],
+          "prevenzione": [
+            "terreno e vaso che scolino bene",
+            "niente acqua ferma"
+          ],
+          "fonti": [
+            2,
+            8,
+            9
+          ]
+        },
+        {
+          "nome": "Punteruolo rosso",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "la nostra fonte non descrive i segni"
+          ],
+          "prevenzione": [
+            "controlla spesso le palme delle Canarie",
+            "secondo il servizio fitosanitario della Regione Toscana: trattare dove possibile, abbattere presto le palme colpite non recuperabili e tritare i resti",
+            "per dubbi chiedi al servizio fitosanitario della tua regione"
+          ],
+          "fonti": [
+            19
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "La cicas è una palma.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "La cicas sembra una palma ma non lo è: fa coni invece di fiori ed è molto tossica per persone e animali.",
+      "inPratica": "Segui la scheda della cicas e tienila lontana da bambini e animali.",
+      "fonti": [
+        12,
+        18
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Molte palme da appartamento non sono tossiche per cani e gatti (due fonti): kenzia, palmetta, areca, Rhapis e palma cinese. Per le altre non abbiamo dati verificati. Attenzione: la cicas, che spesso si chiama \"palma\", non è una palma ed è molto tossica per gli animali (due fonti) e per le persone (una fonte sola).",
+    "fonti": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Howea"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La kenzia non è tossica per cani e gatti (due fonti); per i cavalli lo dice una fonte sola. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          3,
+          15
+        ]
+      },
+      {
+        "taxa": [
+          "Chamaedorea elegans"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non tossica",
+        "nota": "La palmetta non è tossica per cani e gatti (due fonti). Per le persone una fonte sola (NC State) avverte che il succo dei frutti può irritare la pelle, con gravità bassa; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          4,
+          14
+        ]
+      },
+      {
+        "taxa": [
+          "Dypsis lutescens"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non tossica",
+        "nota": "L'areca non è tossica per cani, gatti e cavalli (due fonti). Per le persone una fonte sola (NC State) avverte che il \"cuore\" della palma (le foglie giovani al centro) contiene sostanze che liberano cianuro: non va mangiato, dà nausea e vomito; gravità bassa. Non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          5,
+          13
+        ]
+      },
+      {
+        "taxa": [
+          "Rhapis excelsa"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La Rhapis non è tossica per cani e gatti (due fonti; una la chiama con il nome vecchio Rhapis flabelliformis). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          6,
+          16
+        ]
+      },
+      {
+        "taxa": [
+          "Trachycarpus fortunei"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La palma cinese non è tossica per cani e gatti (due fonti); per i cavalli lo dice una fonte sola. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          10,
+          17
+        ]
+      },
+      {
+        "taxa": [
+          "Phoenix"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per palma delle Canarie e palma nana da datteri non abbiamo dati verificati: una fonte sola (NC State) le dà come non tossiche per gli animali, ma ne servono due. Hanno spine robuste sui piccioli: attenzione a bambini e animali.",
+        "fonti": [
+          7,
+          8
+        ]
+      },
+      {
+        "taxa": [
+          "Chamaerops"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per la palma nana non abbiamo dati sulla tossicità. Ha spine robuste sui piccioli: attenzione a bambini e animali.",
+        "fonti": []
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "Palms: hardy",
+      "sito": "Royal Horticultural Society",
+      "url": "https://rhs.org.uk/advice/profile?PID=609",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Quick facts, Cultivation, Pruning, Problems, Hardy palms"
+    },
+    {
+      "id": 2,
+      "titolo": "Palms indoors",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/trees/indoor-palms",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Temperature, Light, Watering, Compost, Feeding, Problems"
+    },
+    {
+      "id": 3,
+      "titolo": "Howea forsteriana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/howea-forsteriana/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Tags"
+    },
+    {
+      "id": 4,
+      "titolo": "Chamaedorea elegans",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/chamaedorea-elegans/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 5,
+      "titolo": "Dypsis lutescens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dypsis-lutescens/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 6,
+      "titolo": "Rhapis excelsa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/rhapis-excelsa/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Tags"
+    },
+    {
+      "id": 7,
+      "titolo": "Phoenix canariensis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/phoenix-canariensis/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Tags"
+    },
+    {
+      "id": 8,
+      "titolo": "Phoenix roebelenii",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/phoenix-roebelenii/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Tags"
+    },
+    {
+      "id": 9,
+      "titolo": "Chamaerops humilis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/chamaerops-humilis/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Tags"
+    },
+    {
+      "id": 10,
+      "titolo": "Trachycarpus fortunei",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/trachycarpus-fortunei/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Tags"
+    },
+    {
+      "id": 11,
+      "titolo": "Washingtonia robusta",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/washingtonia-robusta/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Insects and Diseases, Tags"
+    },
+    {
+      "id": 12,
+      "titolo": "Cycas revoluta",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cycas-revoluta/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans"
+    },
+    {
+      "id": 13,
+      "titolo": "Areca Palm",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/areca-palm",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 14,
+      "titolo": "Parlor Palm",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/parlor-palm",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 15,
+      "titolo": "Kentia Palm",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/kentia-palm",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 16,
+      "titolo": "Lady Palm",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lady-palm",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 17,
+      "titolo": "Windmill Palm",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/windmill-palm",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 18,
+      "titolo": "Sago Palm",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 19,
+      "titolo": "Fine della lotta obbligatoria al punteruolo rosso della palma",
+      "sito": "Regione Toscana, Servizio fitosanitario regionale",
+      "url": "https://www.regione.toscana.it/it/-/fine-della-lotta-obbligatoria-al-punteruolo-rosso-della-palma-rhyncophorus-ferrugineus-",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Pagina aggiornata al 31/10/2018"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-14",
+    "verificaIndipendente": "2026-12-14",
+    "tabellaTossicita": "2026-12-14"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-14"
+}

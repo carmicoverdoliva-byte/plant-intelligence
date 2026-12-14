@@ -20,6 +20,7 @@ import rampicantiEsterno from "@/data/schede/tipi/rampicanti.json";
 import annuali from "@/data/schede/tipi/annuali.json";
 import bulbose from "@/data/schede/tipi/bulbose.json";
 import cactus from "@/data/schede/tipi/cactus.json";
+import palme from "@/data/schede/tipi/palme.json";
 import { TIPI, type IdTipo } from "@/content/tipi-di-pianta";
 import type { NotaFamiglia, SchedaCura } from "./tipi";
 
@@ -43,6 +44,7 @@ const SCHEDE_TIPO: Partial<Record<IdTipo, SchedaCura>> = {
   annuali: annuali as SchedaCura,
   bulbose: bulbose as SchedaCura,
   cactus: cactus as SchedaCura,
+  palme: palme as SchedaCura,
 };
 const NOTE = new Map((famiglieDati as NotaFamiglia[]).map((n) => [n.famiglia, n]));
 const INDICE = indice as unknown as { specie: Record<string, string>; generi: Record<string, [string, string]> };

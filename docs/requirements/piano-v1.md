@@ -453,6 +453,16 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     - Tossicità: pitaya non tossica per gli animali (due fonti sulla stessa specie); cactus di Natale, opunzie e gli altri
       "non verificata". San Pedro (Echinopsis pachanoi): nessuna fonte A ne parla, nessuna riga.
     - Da ricordare per le graminacee: mais (Zea) e cereali dell'orto da valutare come eccezione verso gli ortaggi.
+  - **Blocco palme, scritto il 2026-12-14 (tabella della tossicità approvata lo stesso giorno):**
+    - Scheda del tipo **palme** in due gruppi (da appartamento e da esterno): minime RHS per ogni palma, un solo punto di
+      crescita (niente potatura, solo foglie secche), spine dei Phoenix e della palma nana. False palme (cicas, yucca,
+      beaucarnea, dracena, cordyline, palma del Madagascar, palma del viaggiatore) con il rimando alla loro scheda e
+      l'avviso che la cicas è molto tossica. Punteruolo rosso solo come indicazione del servizio fitosanitario della Regione
+      Toscana (2018), senza dire che la lotta è obbligatoria.
+    - Indice: Pachypodium (palma del Madagascar) dagli arbusti alle succulente (fonte RHS, decisione dell'utente).
+    - Fonti A: RHS, NC State Extension, ASPCA, Regione Toscana.
+    - Tossicità: kenzia, palmetta, areca, Rhapis e palma cinese non tossiche per cani e gatti (due fonti); palmetta e areca
+      "Tossica (una fonte)" per le persone (regola del 27/11, gravità bassa); Phoenix, palma nana e le altre "non verificata".
     - Fonti A: RHS, NC State Extension, ASPCA.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.

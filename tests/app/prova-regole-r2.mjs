@@ -601,6 +601,21 @@ ok(["Hylocereus undatus", "Trichocereus pachanoi", "Lobivia jajoiana", "Notocact
   ok(!/fico d.india/i.test(JSON.stringify(scegliScheda("Opuntia ficus-indica", "Opuntia", "Cactaceae").scheda)), "Cactus: niente di specifico sul fico d'India (nessuna fonte A leggibile)");
 }
 
+// Palme (2026-12-14): le false palme restano nei loro tipi; palma del Madagascar nelle succulente (decisione dell'utente)
+ok(tipoDi("Pachypodium lamerei") === "succulente" && tipoDi("Cycas revoluta") === "alberi-arbusti-tropicali" && tipoDi("Beaucarnea recurvata") === "succulente" && tipoDi("Dracaena marginata") === "foglia-tropicale" && tipoDi("Howea forsteriana") === "palme" && tipoDi("Trachycarpus fortunei") === "palme", "Palme: le vere palme nelle palme; cicas, beaucarnea e dracena nei loro tipi; palma del Madagascar nelle succulente");
+
+// Palme (2026-12-14): scheda del tipo verificata
+{
+  const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
+  ok([["Howea forsteriana","Arecaceae"],["Chamaedorea elegans","Arecaceae"],["Dypsis lutescens","Arecaceae"],["Trachycarpus fortunei","Arecaceae"],["Phoenix canariensis","Arecaceae"],["Neodypsis decaryi","Arecaceae"]].every(([s, f]) => sc(s, f) === "tipo/palme"), "Palme: scheda verificata per kenzia, palmetta, areca, palma cinese, palma delle Canarie e un nome vecchio (per famiglia)");
+  ok(sc("Cycas revoluta", "Cycadaceae") === "tipo/alberi-arbusti-tropicali" && sc("Pachypodium lamerei", "Apocynaceae") === "tipo/succulente", "Palme: la cicas resta nelle tropicali, la palma del Madagascar prende la scheda delle succulente");
+  const pa = t("palme");
+  const w = (sp) => tossicitaPerPianta(pa, sp, sp.split(" ")[0], "Arecaceae");
+  ok(["Howea forsteriana", "Chamaedorea elegans", "Dypsis lutescens", "Rhapis excelsa", "Trachycarpus fortunei"].every((x) => w(x).animali === "non tossica") && w("Phoenix canariensis").animali === "non verificata" && w("Washingtonia robusta").animali === "non verificata", "Palme: kenzia, palmetta, areca, Rhapis e palma cinese non tossiche (due fonti); Phoenix e Washingtonia non verificate");
+  const ecc = scegliScheda("Phoenix canariensis", "Phoenix", "Arecaceae").scheda.eccezioni.join(" ");
+  ok(/Regione Toscana/.test(ecc) && /servizio fitosanitario della tua regione/.test(ecc) && !/obbligatori/i.test(ecc) && /cicas/i.test(ecc), "Palme: punteruolo rosso come indicazione della Regione Toscana, senza 'obbligatoria'; avviso sulla cicas");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");
