@@ -1,0 +1,780 @@
+{
+  "id": "tipo/bromelie",
+  "livello": "tipo",
+  "nome": "bromelie e tillandsie",
+  "siApplicaA": "Le bromelie da appartamento, in tre gruppi: 1) bromelie con la coppa centrale (una \"vaschetta\" al centro della rosetta di foglie): guzmania, vriesea, aechmea, neoregelia; 2) bromelie senza coppa che vivono nel terriccio: cryptanthus, billbergia, con l'ananas come eccezione; 3) le tillandsie o \"piante d'aria\", che vivono senza terra, come eccezione.",
+  "eccezioni": [
+    "Le tillandsie (\"piante d'aria\") non stanno nella terra: si fissano su corteccia, legno, sassi o conchiglie. Vanno immerse in acqua e poi fatte asciugare bene a testa in giù, con molta aria che circola; non vanno mai tenute sotto i 12 °C.",
+    "Ananas: si coltiva in casa come le bromelie senza coppa. Si può far nascere dal ciuffo del frutto, tagliato circa 2,5 cm sotto le foglie e lasciato asciugare una settimana; per fiorire ci vogliono almeno 24 mesi e una pianta con almeno 25 foglie. Fa un solo frutto e poi la pianta deperisce. Va portato in casa prima che si scenda sotto i 10 °C. Le foglie hanno spine: usa i guanti.",
+    "La pianta madre fiorisce una volta sola: dopo la fioritura fa i polloni e poi, piano piano, muore. È normale: si tengono i polloni."
+  ],
+  "riassunto": "Le bromelie vogliono luce viva ma non il sole forte, caldo (d'inverno almeno 10 °C) e aria umida. Quelle con la coppa centrale si annaffiano tenendo la coppa piena d'acqua, meglio piovana, e il terriccio mai fradicio; quelle senza coppa con il terriccio umido ma mai bagnato. Fioriscono una volta sola: poi la pianta madre fa i polloni e muore, e si continua con i polloni.",
+  "coseDaFare": [
+    "Mettile alla luce viva, riparate dal sole forte d'estate.",
+    "Tieni piena d'acqua la coppa centrale, meglio con acqua piovana, e rinnovala ogni mese o due.",
+    "Non lasciare il terriccio fradicio e non mettere mai concime solido nella coppa.",
+    "Dopo la fioritura stacca i polloni quando sono grandi circa un terzo della pianta madre.",
+    "Le tillandsie immergile in acqua e falle asciugare bene a testa in giù."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Le bromelie vogliono luce viva, ma riparata dal sole forte d'estate, che brucia le foglie; alcune reggono più sole di altre, e le neoregelie prendono colori più belli con più luce. Le tillandsie vogliono luce viva ma diffusa: il sole diretto va filtrato da una tenda leggera.",
+        "coseDaFare": [
+          "Mettile vicino a una finestra luminosa, dietro una tenda leggera se batte il sole.",
+          "Se le foglie si scoloriscono o diventano marroni, spostale un po' più lontano dal sole."
+        ],
+        "valori": [
+          {
+            "etichetta": "Bromelie con la coppa",
+            "valore": "luce viva indiretta o mezz'ombra; niente sole forte d'estate",
+            "fonti": [
+              1,
+              3,
+              4,
+              5,
+              12
+            ]
+          },
+          {
+            "etichetta": "Neoregelia",
+            "valore": "più luce per foglie più colorate",
+            "fonti": [
+              6
+            ]
+          },
+          {
+            "etichetta": "Tillandsie",
+            "valore": "luce viva ma diffusa (finestra a est, sud od ovest); sole diretto solo filtrato da una tenda leggera",
+            "fonti": [
+              2,
+              13
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          12,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Nelle bromelie con la coppa centrale la coppa va tenuta piena d'acqua e rinnovata ogni tanto, perché non ristagni; il terriccio non deve mai restare fradicio, e d'inverno va tenuto più asciutto. Quelle senza coppa vogliono il terriccio umido ma mai bagnato, senza acqua nel sottovaso. Le tillandsie si immergono in acqua e poi si fanno asciugare bene: spruzzarle soltanto di solito non basta. Le bromelie amano l'aria umida.",
+        "coseDaFare": [
+          "Tieni la coppa piena d'acqua; ogni mese o due svuotala e riempila di nuovo.",
+          "Usa acqua piovana quando puoi, soprattutto per la coppa e per le tillandsie.",
+          "Non lasciare mai la pianta con l'acqua nel sottovaso.",
+          "Per l'umidità usa un sottovaso con ghiaia bagnata e tieni le piante vicine.",
+          "Immergi le tillandsie, poi scrollale e mettile a testa in giù ad asciugare."
+        ],
+        "valori": [
+          {
+            "etichetta": "Coppa centrale",
+            "valore": "sempre piena; svuotata e riempita di nuovo ogni mese o due (una volta al mese per l'aechmea)",
+            "fonti": [
+              1,
+              5
+            ]
+          },
+          {
+            "etichetta": "Coppa con acqua dura",
+            "valore": "da sciacquare ogni settimana",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Terriccio (con la coppa)",
+            "valore": "mai fradicio; più asciutto d'inverno",
+            "fonti": [
+              1,
+              6,
+              12
+            ]
+          },
+          {
+            "etichetta": "Senza coppa (ananas, billbergia, cryptanthus)",
+            "valore": "umido ma mai bagnato; niente acqua nel sottovaso",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Umidità dell'aria",
+            "valore": "50-75%",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Tillandsie",
+            "valore": "immersione, poi asciugatura completa a testa in giù",
+            "fonti": [
+              2,
+              13
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          12,
+          13,
+          14
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto far asciugare il terriccio delle bromelie con la coppa",
+            "posizioni": [
+              {
+                "dice": "terriccio umido ma non fradicio d'estate, più asciutto d'inverno",
+                "fonti": [
+                  1
+                ]
+              },
+              {
+                "dice": "lasciare asciugare il terriccio tra un'annaffiatura e l'altra (del tutto, per la neoregelia)",
+                "fonti": [
+                  6,
+                  12
+                ]
+              }
+            ],
+            "sceltaPrudente": "Tieni piena la coppa e lascia asciugare la superficie del terriccio prima di bagnarlo di nuovo: la troppa acqua è il problema più comune."
+          },
+          {
+            "tema": "Quanto spesso bagnare le tillandsie, e se basta spruzzarle",
+            "posizioni": [
+              {
+                "dice": "immergerle in acqua piovana 2-3 volte a settimana da primavera ad autunno; spruzzarle soltanto non basta",
+                "fonti": [
+                  2
+                ]
+              },
+              {
+                "dice": "spruzzarle soltanto non basta",
+                "fonti": [
+                  14
+                ]
+              },
+              {
+                "dice": "una volta a settimana, spruzzandole bene oppure immergendole per 20-30 minuti",
+                "fonti": [
+                  13
+                ]
+              },
+              {
+                "dice": "almeno una volta a settimana, immergendole in un secchio o sotto la doccia",
+                "fonti": [
+                  7
+                ]
+              }
+            ],
+            "sceltaPrudente": "Immergile in acqua, più spesso con il caldo e l'aria secca, e falle sempre asciugare del tutto a testa in giù prima di rimetterle a posto."
+          },
+          {
+            "tema": "Acqua del rubinetto o piovana",
+            "posizioni": [
+              {
+                "dice": "meglio acqua piovana o distillata; per le tillandsie evitare il rubinetto, soprattutto se l'acqua è dura",
+                "fonti": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "dice": "l'acqua del rubinetto di solito va bene, ma non quella addolcita; per la coppa è meglio la piovana",
+                "fonti": [
+                  14
+                ]
+              }
+            ],
+            "sceltaPrudente": "Usa acqua piovana quando puoi, soprattutto per la coppa e per le tillandsie; mai acqua addolcita."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Le bromelie stanno in casa tutto l'anno o almeno d'inverno (fuori d'estate solo quando le notti restano sopra i 10 °C): d'inverno non devono scendere sotto i 10 °C e vanno tenute lontano da termosifoni e correnti d'aria. D'estate il caldo, intorno ai 21 °C, le aiuta a fiorire; quando sono in fiore, un posto più fresco fa durare di più i fiori. Le tillandsie non vanno tenute sotto i 12 °C.",
+        "coseDaFare": [
+          "D'inverno tienile sopra i 10 °C, lontano da termosifoni e spifferi.",
+          "Quando sono in fiore, un posto un po' più fresco fa durare di più la fioritura.",
+          "Non bagnare le tillandsie se la temperatura scende verso i 12 °C."
+        ],
+        "valori": [
+          {
+            "etichetta": "Minimo d'inverno",
+            "valore": "10 °C",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Fuori d'estate",
+            "valore": "solo con notti sopra i 10 °C",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Per fiorire",
+            "valore": "circa 21 °C d'estate; in fiore, circa 12 °C fa durare di più i fiori",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Neoregelia",
+            "valore": "circa 10-32 °C",
+            "fonti": [
+              6
+            ]
+          },
+          {
+            "etichetta": "Giorno e notte",
+            "valore": "di giorno circa 21-32 °C, di notte circa 10-18 °C",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Tillandsie",
+            "valore": "mai sotto i 12 °C; fino a 30 °C solo con aria umida",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Ananas",
+            "valore": "circa 20-30 °C; in casa prima che si scenda sotto i 10 °C",
+            "fonti": [
+              8
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          6,
+          8,
+          12,
+          14
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Le bromelie vogliono un terriccio molto drenante, che non resti mai fradicio: per esempio corteccia fine o terriccio per orchidee, graniglia e fibra di cocco in parti uguali. Si usa un vaso piccolo. Le tillandsie non vogliono terra: si fissano su un supporto che non trattenga l'acqua.",
+        "coseDaFare": [
+          "Usa terriccio per orchidee o un miscuglio molto drenante, mai la terra del giardino.",
+          "Scegli un vaso piccolo, da 7,5 a 12,5 cm.",
+          "Fissa le tillandsie su corteccia, legno, sassi o conchiglie."
+        ],
+        "valori": [
+          {
+            "etichetta": "Miscuglio",
+            "valore": "corteccia fine o terriccio per orchidee, graniglia e fibra di cocco in parti uguali",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Vaso",
+            "valore": "piccolo: 7,5-12,5 cm",
+            "fonti": [
+              1,
+              14
+            ]
+          },
+          {
+            "etichetta": "Tillandsie",
+            "valore": "niente terra; supporto che non trattenga l'acqua",
+            "fonti": [
+              2,
+              13
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          12,
+          13,
+          14
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "Molte bromelie hanno bisogno di poco concime, o di nessuno. In quelle con la coppa si versa nella coppa un concime liquido a metà dose una volta al mese in primavera ed estate, mai concime solido. Quelle che vivono nel terriccio, come l'ananas, si concimano al terriccio ogni 2-4 settimane da primavera ad autunno. Troppo concime fa perdere il colore.",
+        "coseDaFare": [
+          "Concima poco: concime liquido diluito, una volta al mese in primavera ed estate.",
+          "Non mettere mai concime solido nella coppa.",
+          "Alle tillandsie puoi dare ogni tanto un concime per orchidee molto diluito nell'acqua dell'immersione."
+        ],
+        "valori": [
+          {
+            "etichetta": "Con la coppa",
+            "valore": "concime liquido a metà dose nella coppa, una volta al mese in primavera ed estate",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Nel terriccio (ananas, cryptanthus)",
+            "valore": "concime liquido a metà dose ogni 2-4 settimane da primavera ad autunno",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Dose",
+            "valore": "molto diluita: da un quarto a un ottavo della dose",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Tillandsie",
+            "valore": "concime per orchidee o per bromelie molto diluito, una volta al mese",
+            "fonti": [
+              2,
+              13
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          12,
+          13,
+          14
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Le bromelie fioriscono una volta sola: dopo la fioritura fanno i polloni alla base e la pianta madre, piano piano, muore. I polloni si staccano quando sono grandi circa un terzo della madre e si mettono in un vasetto piccolo, al caldo e all'ombra luminosa finché fanno radici. Si rinvasa d'estate, solo se serve.",
+        "coseDaFare": [
+          "Stacca i polloni con un coltello affilato quando sono grandi circa un terzo della pianta madre.",
+          "Mettili in un vasetto piccolo, al caldo e senza sole diretto, con il terriccio appena umido finché fanno radici.",
+          "Se c'è un solo pollone, puoi togliere la vecchia rosetta e lasciarlo crescere al suo posto."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando staccare i polloni",
+            "valore": "quando sono grandi circa un terzo della madre (RHS: ad aprile-maggio)",
+            "fonti": [
+              1,
+              2,
+              6,
+              14
+            ]
+          },
+          {
+            "etichetta": "Aechmea",
+            "valore": "polloni alti almeno circa 15 cm",
+            "fonti": [
+              5
+            ]
+          },
+          {
+            "etichetta": "Pianta madre",
+            "valore": "muore dopo la fioritura, dopo aver fatto i polloni",
+            "fonti": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              12,
+              14
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          12,
+          14
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Le bromelie possono metterci anni a fiorire: le piante comprate in fiore di solito non hanno ancora polloni. Per aiutarle a fiorire si può chiudere la pianta in un sacchetto trasparente con frutta matura (mele o banane), che libera una sostanza che fa partire la fioritura. Le tillandsie vogliono molto ricambio d'aria.",
+        "coseDaFare": [
+          "Per farla fiorire, chiudi la pianta in un sacchetto trasparente con una mela o una banana matura per qualche giorno.",
+          "Continua ad annaffiare la pianta in fiore: spesso dopo fa i polloni.",
+          "Tieni le tillandsie in un posto dove l'aria circola."
+        ],
+        "valori": [
+          {
+            "etichetta": "Dal pollone al fiore",
+            "valore": "di solito qualche anno (3-5 per aechmea e vriesea)",
+            "fonti": [
+              1,
+              4,
+              5
+            ]
+          },
+          {
+            "etichetta": "Frutta matura per farla fiorire",
+            "valore": "la fioritura parte dopo circa 6-14 settimane",
+            "fonti": [
+              12
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          4,
+          5,
+          12,
+          13
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto tempo tenere la pianta nel sacchetto con la frutta matura",
+            "posizioni": [
+              {
+                "dice": "fino a due settimane, con alcune mele o banane mature",
+                "fonti": [
+                  1
+                ]
+              },
+              {
+                "dice": "due o tre giorni, con una mela matura",
+                "fonti": [
+                  12
+                ]
+              }
+            ],
+            "sceltaPrudente": "Comincia con pochi giorni (2-3) e controlla la pianta."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "Il problema più comune è la troppa acqua, che fa marcire le radici e seccare le punte delle foglie. Il sole forte scotta le foglie. Tra gli insetti, i più comuni sono cocciniglie e cocciniglie cotonose. Le tillandsie marciscono al centro se l'aria non circola e si disidratano se non hanno abbastanza acqua.",
+        "coseDaFare": [
+          "Usa un terriccio drenante e non lasciarlo fradicio.",
+          "Controlla spesso la pianta per vedere se ci sono cocciniglie.",
+          "Fai asciugare bene le tillandsie dopo ogni bagno."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          2,
+          12,
+          13
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Troppa acqua",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "punte delle foglie marroni",
+            "radici marce"
+          ],
+          "prevenzione": [
+            "terriccio drenante",
+            "niente acqua nel sottovaso"
+          ],
+          "fonti": [
+            1,
+            12
+          ]
+        },
+        {
+          "nome": "Scottature",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie scolorite o marroni"
+          ],
+          "prevenzione": [
+            "riparala dal sole forte"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Cocciniglie e cocciniglie cotonose",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "controlla spesso la pianta e intervieni presto"
+          ],
+          "fonti": [
+            1,
+            12
+          ]
+        },
+        {
+          "nome": "Marciume al centro delle tillandsie",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "il centro della pianta marcisce e diventa marrone o nero"
+          ],
+          "prevenzione": [
+            "falle asciugare bene a testa in giù",
+            "aria che circola"
+          ],
+          "fonti": [
+            2,
+            13
+          ]
+        },
+        {
+          "nome": "Tillandsie disidratate",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie che si arrotolano",
+            "colore spento",
+            "punte marroni"
+          ],
+          "prevenzione": [
+            "immergile più spesso con il caldo e l'aria secca"
+          ],
+          "fonti": [
+            2,
+            13
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Per la maggior parte delle bromelie non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali.",
+    "fonti": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Neoregelia"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Le neoregelie non sono tossiche per cani e gatti (due fonti); per i cavalli lo dice una fonte sola. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          6,
+          10
+        ]
+      },
+      {
+        "taxa": [
+          "Cryptanthus bivittatus"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La \"stella della terra\" (Cryptanthus bivittatus) non è tossica per cani e gatti (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          9,
+          11
+        ]
+      },
+      {
+        "taxa": [
+          "Guzmania",
+          "Aechmea fasciata"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per guzmania e aechmea non abbiamo dati verificati: una fonte sola le dà come non tossiche per gli animali, ma ne servono due. Per prudenza tienile lontane da bambini e animali.",
+        "fonti": [
+          3,
+          5
+        ]
+      },
+      {
+        "taxa": [
+          "Ananas"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per l'ananas non abbiamo dati verificati sulla tossicità. Una fonte (NC State) segnala che il succo può irritare la pelle e gli occhi, che il frutto può irritare bocca, labbra e lingua, e che mangiarne molto crudo irrita la gola ed è lassativo; le foglie hanno spine che possono ferire. Usa i guanti e tieni la pianta lontana da bambini e animali.",
+        "fonti": [
+          8
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow bromeliads",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/bromeliads/growing-guide",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Light, Temperature, Watering, Compost, Feeding, Flowering, Propagation, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "Air plants care guide",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/houseplants/air-plants",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Light, Watering, Temperature, Feeding, Flowering, Problems"
+    },
+    {
+      "id": 3,
+      "titolo": "Guzmania lingulata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/guzmania-lingulata/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 4,
+      "titolo": "Lutheria splendens (Vriesea splendens)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/vriesea-splendens/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 5,
+      "titolo": "Aechmea fasciata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/aechmea-fasciata/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 6,
+      "titolo": "Neoregelia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/neoregelia/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 7,
+      "titolo": "Tillandsia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tillandsia/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 8,
+      "titolo": "Ananas comosus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ananas-comosus/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Cultural Conditions, Propagation, Poisonous to Humans"
+    },
+    {
+      "id": 9,
+      "titolo": "Cryptanthus bivittatus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cryptanthus-bivittatus/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 10,
+      "titolo": "Blushing Bromeliad (Neoregelia spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/blushing-bromeliad",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 11,
+      "titolo": "Earth Star (Cryptanthus)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/earth-star",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 12,
+      "titolo": "Bromeliads (HGIC 1501)",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/bromeliads/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Light, Watering, Fertilizing, Flowering, Propagation, Problems"
+    },
+    {
+      "id": 13,
+      "titolo": "Air Plants (HGIC 1515)",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/air-plants/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Light, Watering, Fertilizing, Flowering"
+    },
+    {
+      "id": 14,
+      "titolo": "Bromeliads",
+      "sito": "University of Wisconsin–Madison, Division of Extension",
+      "url": "https://hort.extension.wisc.edu/articles/bromeliads/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Light, Temperature, Humidity, Water, Potting, Fertilizing, Propagation"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-14"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-14"
+}

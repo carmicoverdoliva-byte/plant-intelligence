@@ -484,6 +484,14 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       solo come causa possibile (RHS), con il rinvio al servizio fitosanitario regionale.
     - Indice: nomi del cipresso di Leyland (Cuprocyparis, Cupressocyparis, Hesperotropsis) nelle conifere.
     - Fonti A: RHS, NC State Extension, ASPCA, Regione Piemonte, Regione Toscana.
+  - **Blocco bromelie, 2026-12-14 (tabella della tossicità uguale alla proposta: approvata dall'utente in anticipo):**
+    - Scheda del tipo **bromelie** in tre gruppi: con la coppa centrale (coppa piena, meglio acqua piovana, minimo
+      10 °C), senza coppa (con l'ananas come eccezione: dal ciuffo del frutto, almeno 24 mesi per fiorire), tillandsie
+      come eccezione (niente terra, immersione e asciugatura, mai sotto 12 °C). Pianta madre che muore dopo la
+      fioritura e polloni a un terzo della madre. Tre disaccordi dichiarati (frutta matura, acqua alle tillandsie,
+      acqua del rubinetto).
+    - Indice: nomi vecchi Pseudananas, Ursulaea, Streptocalyx nelle bromelie.
+    - Fonti A: RHS, NC State Extension, ASPCA, Clemson HGIC, University of Wisconsin Extension.
     - Fonti A: RHS, NC State Extension, ASPCA.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.

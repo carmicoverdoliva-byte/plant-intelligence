@@ -654,6 +654,20 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   ok(/6 dicembre 2021/.test(ecc) && /Piemonte/.test(ecc) && /informati presso il tuo Comune o il servizio fitosanitario della tua regione/i.test(ecc) && /cani/.test(ecc) && /3 giugno 2021/.test(ecc) && /segnala al servizio fitosanitario della tua regione/.test(ecc) && /cancro del cipresso/i.test(ecc) && !/Wildlife|legge inglese|lotta obbligatoria nazionale è in vigore/.test(JSON.stringify(co) + ecc), "Conifere: processionaria (abrogazione 2021, esempio del Piemonte, cani), cocciniglia con la data, cancro con il rinvio; niente legge inglese sui nidi");
 }
 
+// Bromelie (2026-12-14): scheda del tipo verificata (decisioni dell'utente)
+{
+  const sc = (sp, g, fam) => scegliScheda(sp, g, fam).scheda?.id ?? null;
+  ok([["Guzmania lingulata","Guzmania","Bromeliaceae"],["Vriesea splendens","Vriesea","Bromeliaceae"],["Tillandsia ionantha","Tillandsia","Bromeliaceae"],["Ananas comosus","Ananas","Bromeliaceae"],["Pseudananas sagenarius","Pseudananas",""],["Ursulaea macvaughii","Ursulaea",""],["Streptocalyx poeppigii","Streptocalyx",""],["Bromeliainventata ignota","Bromeliainventata","Bromeliaceae"]].every(([s, g, f]) => sc(s, g, f) === "tipo/bromelie"), "Bromelie: scheda verificata per guzmania, vriesea, tillandsia, ananas, nomi vecchi e generi sconosciuti della famiglia");
+  const br = t("bromelie");
+  const w = (sp) => tossicitaPerPianta(br, sp, sp.split(" ")[0], "Bromeliaceae");
+  ok(w("Neoregelia carolinae").animali === "non tossica" && w("Cryptanthus bivittatus").animali === "non tossica" && w("Cryptanthus zonatus").animali === "non verificata" && w("Guzmania lingulata").animali === "non verificata" && w("Tillandsia ionantha").animali === "non verificata", "Bromelie: neoregelia e Cryptanthus bivittatus non tossiche per gli animali (due fonti); guzmania e tillandsia non verificate");
+  const an = w("Ananas comosus");
+  ok(an.persone === "non verificata" && an.animali === "non verificata" && /spine/.test(an.nota) && /bocca/.test(an.nota), "Ananas: non verificata (pianta commestibile), con la nota su spine e irritazione di pelle e bocca");
+  const sch = scegliScheda("Guzmania lingulata", "Guzmania", "Bromeliaceae").scheda;
+  const dis = Object.values(sch.sezioni).flatMap((z) => z.lineeGuida.disaccordi ?? []);
+  ok(dis.length >= 3 && dis.every((d) => d.sceltaPrudente) && ["frutta", "tillandsie", "rubinetto"].every((x) => dis.some((d) => d.tema.toLowerCase().includes(x))) && /muore/.test(sch.eccezioni.join(" ")) && /12 °C/.test(sch.eccezioni.join(" ")), "Bromelie: i disaccordi (frutta matura, acqua alle tillandsie, rubinetto e altri) dichiarati con la via prudente; pianta madre che muore dopo la fioritura; tillandsie mai sotto i 12 °C");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");
