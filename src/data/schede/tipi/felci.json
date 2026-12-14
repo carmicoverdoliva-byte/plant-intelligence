@@ -1,0 +1,696 @@
+{
+  "id": "tipo/felci",
+  "livello": "tipo",
+  "nome": "felci",
+  "siApplicaA": "Le felci, in tre gruppi: 1) felci da appartamento, che non reggono sotto i 10 °C: felce di Boston (Nephrolepis), nido d'uccello (Asplenium nidus), capelvenere da casa, Pteris, Pellaea, Davallia; con le felci epifite come il corno d'alce (Platycerium) come eccezione; 2) felci da giardino rustiche: Dryopteris, Polystichum, felce florida (Osmunda), felce penna di struzzo (Matteuccia), lingua cervina, capelvenere comune; 3) felci arboree (Dicksonia), come eccezione.",
+  "eccezioni": [
+    "Il corno d'alce (Platycerium) e le altre felci epifite vogliono più caldo delle altre felci da casa (sopra i 16 °C), aria molto umida e acqua solo quando il terriccio comincia a seccare.",
+    "Le felci arboree (Dicksonia) non reggono sotto i −5 °C: d'estate si bagna il tronco, d'inverno si protegge la cima con paglia e con le fronde piegate sopra; quelle in vaso si spostano al riparo.",
+    "Felci spontanee nei boschi e nei prati: sono piante selvatiche: ti consigliamo di lasciarle dove sono, senza raccoglierle né sradicarle. Per esempio in Friuli Venezia Giulia tutta la flora spontanea è protetta e si raccolgono solo piccole quantità, senza estirpare radici e rizomi: informati sulle regole della tua regione.",
+    "La \"felce\" asparago e la cicas non sono felci: sono trattate in altre schede.",
+    "Felce aquilina (Pteridium): i germogli non vanno mangiati, né dalle persone né dagli animali; non raccoglierla a fine estate e in autunno, soprattutto con il tempo secco, per non respirare molte spore."
+  ],
+  "riassunto": "Quasi tutte le felci vengono dai boschi: vogliono ombra leggera, un terreno ricco di sostanza organica, fresco ma non fradicio, e acqua alle radici, non sulle fronde. Le felci da giardino sono rustiche e si curano poco: compost in primavera e fronde secche tolte prima che spuntino le nuove. Le felci da appartamento non reggono sotto i 10 °C e vogliono luce indiretta, terriccio sempre umido e aria umida.",
+  "coseDaFare": [
+    "Metti le felci a mezz'ombra o all'ombra leggera; in casa alla luce indiretta, mai al sole diretto.",
+    "Tieni il terreno fresco ma non fradicio, e annaffia alle radici, non sulle fronde.",
+    "In primavera togli le fronde secche o rovinate prima che si aprano quelle nuove.",
+    "Ogni primavera stendi un po' di compost attorno alle felci in giardino.",
+    "Tieni le felci da casa sopra i 10 °C, lontano dalle correnti fredde; il corno d'alce anche lontano dai termosifoni."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Le felci da giardino amano l'ombra leggera o la luce filtrata degli alberi; reggono un po' di sole solo se il terreno resta umido. Le felci da casa vogliono luce indiretta e soffrono il sole diretto. Il corno d'alce vuole luce viva ma indiretta.",
+        "coseDaFare": [
+          "In giardino scegli un posto a mezz'ombra o sotto gli alberi.",
+          "In casa tienile vicino a una finestra luminosa, ma non al sole diretto; per il corno d'alce una finestra a est o a ovest, o dietro una tenda leggera."
+        ],
+        "valori": [
+          {
+            "etichetta": "Felci da giardino",
+            "valore": "ombra leggera o luce filtrata; un po' di sole solo con terreno umido",
+            "fonti": [
+              1,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "etichetta": "Felci da casa",
+            "valore": "luce indiretta; niente sole diretto",
+            "fonti": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "etichetta": "Corno d'alce",
+            "valore": "luce viva indiretta (finestra a est o a ovest)",
+            "fonti": [
+              3
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Le felci appena piantate vanno annaffiate con regolarità almeno per il primo anno; dopo, in giardino, solo nelle siccità lunghe. L'acqua va data alle radici, non sulle fronde o al centro della pianta. In vaso e in casa il terriccio deve restare umido ma non fradicio, con meno acqua d'inverno; il corno d'alce si annaffia quando il terriccio comincia a seccare. L'aria secca fa seccare le punte delle fronde.",
+        "coseDaFare": [
+          "Annaffia le felci nuove con regolarità per il primo anno.",
+          "Bagna il terreno alle radici, non le fronde e il centro della pianta.",
+          "In casa tieni il terriccio umido ma non fradicio; d'inverno annaffia meno.",
+          "Per le felci da casa, e soprattutto il corno d'alce, aumenta l'umidità dell'aria: sottovaso con ghiaia bagnata, piante vicine, spruzzi o il bagno."
+        ],
+        "valori": [
+          {
+            "etichetta": "Felci nuove",
+            "valore": "acqua regolare almeno per il primo anno",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Felci da casa",
+            "valore": "terriccio sempre umido, mai fradicio; meno d'inverno",
+            "fonti": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "etichetta": "Corno d'alce",
+            "valore": "acqua quando il terriccio comincia a seccare, meglio piovana o filtrata",
+            "fonti": [
+              3,
+              9
+            ]
+          },
+          {
+            "etichetta": "Felce florida",
+            "valore": "regge anche il terreno spesso bagnato",
+            "fonti": [
+              12
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          9,
+          12,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutte le felci da giardino sono rustiche e restano fuori tutto l'anno; alcune, meno rustiche, vogliono un posto riparato. Le felci da appartamento non reggono sotto i 10 °C, il corno d'alce e le altre epifite vogliono stare sopra i 16 °C. Le felci arboree reggono fino a circa −5 °C, e di più man mano che il tronco cresce.",
+        "coseDaFare": [
+          "Controlla sull'etichetta se la felce è rustica prima di lasciarla fuori d'inverno.",
+          "Tieni le felci da casa sopra i 10 °C, il corno d'alce sopra i 16 °C.",
+          "Proteggi la cima delle felci arboree d'inverno."
+        ],
+        "valori": [
+          {
+            "etichetta": "Felci da giardino molto rustiche (zone USDA 3-4)",
+            "valore": "Polystichum, felce florida, felce penna di struzzo, Dryopteris: minime fino a circa −34 °C e oltre",
+            "fonti": [
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "etichetta": "Capelvenere comune (zona USDA 6a)",
+            "valore": "fino a circa −23 °C",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Felci da casa",
+            "valore": "non sotto i 10 °C",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Corno d'alce e felci epifite",
+            "valore": "16-30 °C",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Felci arboree (Dicksonia)",
+            "valore": "non sotto circa −5 °C",
+            "fonti": [
+              4
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto freddo regge il corno d'alce",
+            "posizioni": [
+              {
+                "dice": "va tenuto sopra i 16 °C",
+                "fonti": [
+                  3
+                ]
+              },
+              {
+                "dice": "è indicato fino alla zona USDA 9a (circa −7 °C)",
+                "fonti": [
+                  9
+                ]
+              }
+            ],
+            "sceltaPrudente": "Tienilo in casa sopra i 16 °C."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Le felci vogliono un terreno ricco di sostanza organica, fresco ma che non resti fradicio. Molte preferiscono un terreno da neutro a calcareo, alcune lo vogliono acido. In vaso si usa un miscuglio di terriccio universale senza torba, terriccio a base di terra e graniglia; per il corno d'alce un terriccio molto drenante per piante acidofile.",
+        "coseDaFare": [
+          "In giardino aggiungi compost o terriccio di foglie al terreno.",
+          "In vaso usa 3 parti di terriccio universale senza torba, 1 di terriccio a base di terra e 1 di graniglia.",
+          "Per il corno d'alce usa un terriccio drenante per acidofile e un vaso non troppo grande."
+        ],
+        "valori": [
+          {
+            "etichetta": "In vaso",
+            "valore": "3 parti di universale senza torba, 1 di terriccio a base di terra, 1 di graniglia",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "pH",
+            "valore": "per lo più da neutro a calcareo; alcune vogliono terreno acido",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Corno d'alce",
+            "valore": "terriccio drenante per acidofile",
+            "fonti": [
+              3
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "In giardino basta uno strato di compost o letame maturo ogni primavera. Le felci in vaso si concimano con un concime generico nella bella stagione; il corno d'alce con un concime per orchidee diluito da aprile a ottobre.",
+        "coseDaFare": [
+          "In giardino stendi compost o letame maturo ogni primavera.",
+          "In vaso usa un concime generico durante la crescita.",
+          "Al corno d'alce dai un concime per orchidee diluito da aprile a ottobre."
+        ],
+        "valori": [
+          {
+            "etichetta": "In giardino",
+            "valore": "compost o letame maturo ogni primavera",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Corno d'alce",
+            "valore": "concime per orchidee diluito, da aprile a ottobre",
+            "fonti": [
+              3
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Le felci si piantano in primavera o in autunno. Il modo più facile per moltiplicarle è dividere i cespi; alcune fanno piccole piantine sulle fronde. Il corno d'alce si rinvasa in primavera, solo quando le radici sono strette.",
+        "coseDaFare": [
+          "Pianta le felci in primavera o in autunno.",
+          "Per moltiplicarle dividi i cespi.",
+          "Rinvasa il corno d'alce in primavera, in un vaso appena più grande."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando piantare",
+            "valore": "primavera o autunno",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Moltiplicazione",
+            "valore": "divisione dei cespi (la più facile); spore; piantine sulle fronde in alcune felci",
+            "fonti": [
+              1
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Le felci chiedono poco lavoro. Le fronde secche o rovinate si tolgono in primavera, prima che si aprano quelle nuove; le felci che perdono le fronde d'inverno si tagliano prima della ripresa. Alcune sono sempreverdi.",
+        "coseDaFare": [
+          "In primavera taglia le fronde secche prima che si aprano le nuove.",
+          "Non bagnare le fronde e il centro della pianta.",
+          "Bagna il tronco delle felci arboree d'estate e anche negli inverni secchi."
+        ],
+        "valori": [
+          {
+            "etichetta": "Fronde secche",
+            "valore": "si tolgono in primavera, prima delle nuove",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Felci arboree",
+            "valore": "tronco bagnato d'estate; cima protetta d'inverno",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Felci spontanee",
+            "valore": "Sono piante selvatiche: ti consigliamo di lasciarle dove sono, senza raccoglierle né sradicarle. Per esempio in Friuli Venezia Giulia tutta la flora spontanea è protetta e si raccolgono solo piccole quantità, senza estirpare radici e rizomi: informati sulle regole della tua regione.",
+            "fonti": [
+              18
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          18
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "I problemi più comuni sono le punte secche con l'aria o il terreno troppo asciutti, il marciume nel terreno fradicio o con le piante troppo fitte, le lumache sulle fronde giovani e l'oziorrinco nei vasi.",
+        "coseDaFare": [
+          "Se le punte delle fronde seccano, aumenta l'umidità e non far seccare il terriccio.",
+          "Proteggi le fronde giovani dalle lumache.",
+          "Non lasciare il terreno fradicio."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          2,
+          3
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Punte delle fronde secche",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "punte delle fronde marroni e secche"
+          ],
+          "prevenzione": [
+            "non far seccare il terreno",
+            "aria più umida per le felci da casa"
+          ],
+          "fonti": [
+            1,
+            3
+          ]
+        },
+        {
+          "nome": "Marciume",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "la pianta marcisce nel terreno fradicio o troppo fitto"
+          ],
+          "prevenzione": [
+            "terreno che non resti fradicio",
+            "non piantarle troppo fitte"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Lumache e chiocciole",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "fronde giovani rosicchiate"
+          ],
+          "prevenzione": [
+            "proteggi le fronde nuove in primavera"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Oziorrinco",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "controlla le felci in vaso"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Troppa acqua sul corno d'alce",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie che diventano marroni"
+          ],
+          "prevenzione": [
+            "annaffia solo quando il terriccio comincia a seccare"
+          ],
+          "fonti": [
+            3
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Per la maggior parte delle felci non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali. La felce di Boston non è tossica per cani e gatti (due fonti). La felce aquilina è pericolosa: non va mangiata né dalle persone né dagli animali.",
+    "fonti": [
+      5,
+      6,
+      9,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Nephrolepis exaltata"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La felce di Boston non è tossica per cani e gatti (due fonti); per i cavalli lo dice una fonte sola. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          6,
+          14
+        ]
+      },
+      {
+        "taxa": [
+          "Pteridium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La felce aquilina è pericolosa per gli animali (due fonti): per i cavalli è tossica perché causa una carenza di vitamina B1, con debolezza, dimagrimento, tremori e anche la morte; un'altra fonte sconsiglia di farne mangiare i germogli agli animali, per le sostanze cancerogene della pianta. Per le persone una fonte sola (RHS) sconsiglia di mangiare i germogli, per le stesse sostanze, e di raccoglierla a fine estate e in autunno, soprattutto con il tempo secco, per non respirare molte spore; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          5,
+          15
+        ]
+      },
+      {
+        "taxa": [
+          "Matteuccia",
+          "Onoclea struthiopteris"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per la felce penna di struzzo non abbiamo dati verificati sulla tossicità. I germogli si mangiano solo cotti, mai crudi (due fonti: NC State e Università del Maine): crudi o poco cotti hanno fatto star male molte persone, con diarrea, nausea, vomito, crampi alla pancia e mal di testa. L'Università del Maine consiglia di bollirli 15 minuti o di cuocerli al vapore 10-12 minuti, e sconsiglia di farli solo saltare in padella. Per gli animali non abbiamo dati.",
+        "fonti": [
+          13,
+          19
+        ]
+      },
+      {
+        "taxa": [
+          "Nephrolepis biserrata",
+          "Platycerium",
+          "Polystichum",
+          "Davallia"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per queste felci non abbiamo dati verificati: una fonte sola le dà come non tossiche per gli animali, ma ne servono due. Per prudenza tienile lontane da bambini e animali.",
+        "fonti": [
+          9,
+          11,
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow ferns",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/ferns/growing-guide",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Before you get started, Planting, Ongoing care, Propagating, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "Tender ferns (houseplants)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/ferns/tender-ferns-houseplants",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Quick facts, Suitable plants"
+    },
+    {
+      "id": 3,
+      "titolo": "How to grow epiphytic ferns",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/epiphytic-ferns/how-to-grow-epiphytic-ferns",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Quick facts, Light, Temperature, Watering, Feeding"
+    },
+    {
+      "id": 4,
+      "titolo": "How to grow tree ferns",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/ferns/tree-ferns/growing-guide",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Watering, Winter protection, Hardiness"
+    },
+    {
+      "id": 5,
+      "titolo": "Bracken",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/weeds/bracken",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Health risks"
+    },
+    {
+      "id": 6,
+      "titolo": "Nephrolepis exaltata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/nephrolepis-exaltata/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 7,
+      "titolo": "Asplenium nidus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/asplenium-nidus/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 8,
+      "titolo": "Adiantum capillus-veneris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/adiantum-capillus-veneris/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 9,
+      "titolo": "Platycerium bifurcatum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/platycerium-bifurcatum/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 10,
+      "titolo": "Dryopteris filix-mas",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 11,
+      "titolo": "Polystichum acrostichoides",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 12,
+      "titolo": "Osmunda regalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 13,
+      "titolo": "Onoclea struthiopteris (Matteuccia struthiopteris)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/matteuccia-struthiopteris/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Edibility"
+    },
+    {
+      "id": 14,
+      "titolo": "Boston Fern",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/boston-fern",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 15,
+      "titolo": "Bracken Fern",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/bracken-fern",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 16,
+      "titolo": "Sword Fern",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sword-fern",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 17,
+      "titolo": "Rabbit's Foot Fern",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/rabbits-foot-fern",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 18,
+      "titolo": "Tutela della flora",
+      "sito": "Regione Autonoma Friuli Venezia Giulia",
+      "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/tutela-ambiente-gestione-risorse-naturali/FOGLIA50/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Tutela della flora spontanea, raccolta"
+    },
+    {
+      "id": 19,
+      "titolo": "Bulletin #4198, Facts on Fiddleheads",
+      "sito": "University of Maine Cooperative Extension",
+      "url": "https://extension.umaine.edu/publications/4198e/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Safety, Cooking fiddleheads"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-14"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-14"
+}

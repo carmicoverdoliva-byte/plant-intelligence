@@ -412,10 +412,11 @@
     "animali": "varia",
     "nota": "Dipende dalla pianta. Albero di giada (Crassula) e kalanchoe sono tossici per cani e gatti; la kalanchoe può dare anche problemi al cuore. Per le persone una fonte sola indica la kalanchoe pericolosa anche per i bambini: non è ancora confermato da una seconda fonte. Per le altre succulente non abbiamo dati verificati: tienile lontane da bambini e animali.",
     "fonti": [
-      7,
       4,
       5,
-      8
+      7,
+      8,
+      9
     ],
     "casi": [
       {
@@ -440,6 +441,17 @@
         "fonti": [
           5,
           8
+        ]
+      },
+      {
+        "taxa": [
+          "Pachypodium"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per la palma del Madagascar (Pachypodium) non abbiamo dati verificati sulla tossicità: per prudenza tienila lontana da bambini e animali. Ha fusti spessi e spinosi: maneggiala con i guanti.",
+        "fonti": [
+          9
         ]
       }
     ],
@@ -541,6 +553,15 @@
       "consultato": "2026-11-18",
       "livello": "A",
       "punto": "tossica per cani e gatti"
+    },
+    {
+      "id": 9,
+      "titolo": "Pachypodium lamerei",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/78365/pachypodium-lamerei/details",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Hardiness, How to grow"
     }
   ],
   "verifica": {
@@ -548,5 +569,5 @@
     "verificaIndipendente": "2026-11-18"
   },
   "versione": 4,
-  "aggiornata": "2026-11-26"
+  "aggiornata": "2026-12-14"
 }

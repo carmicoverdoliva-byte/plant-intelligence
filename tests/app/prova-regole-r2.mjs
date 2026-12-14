@@ -616,6 +616,28 @@ ok(tipoDi("Pachypodium lamerei") === "succulente" && tipoDi("Cycas revoluta") ==
   ok(/Regione Toscana/.test(ecc) && /servizio fitosanitario della tua regione/.test(ecc) && !/obbligatori/i.test(ecc) && /cicas/i.test(ecc), "Palme: punteruolo rosso come indicazione della Regione Toscana, senza 'obbligatoria'; avviso sulla cicas");
 }
 
+// Succulente (2026-12-14): caso della palma del Madagascar (decisione dell'utente)
+{ const pm = tossicitaPerPianta(t("succulente"), "Pachypodium lamerei", "Pachypodium", "Apocynaceae");
+  ok(pm.persone === "non verificata" && pm.animali === "non verificata" && /spinosi/.test(pm.nota), "Palma del Madagascar: non verificata, con l'avviso sulle spine (fonte RHS)"); }
+
+// Felci (2026-12-14): nomi vecchi e "felce" asparago (decisione dell'utente)
+ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum", "Phyllitis scolopendrium", "Nephrolepis exaltata"].every((x) => tipoDi(x) === "felci") && tipoDi("Asparagus setaceus") === "foglia-tropicale" && tipoDi("Asparagus densiflorus") === "foglia-tropicale" && tipoDi("Asparagus officinalis") !== "foglia-tropicale", "Felci: nomi vecchi nelle felci; 'felce' asparago nelle tropicali da foglia, l'asparago dell'orto no");
+{ const fa = tossicitaPerPianta(t("foglia-tropicale"), "Asparagus setaceus", "Asparagus", "Asparagaceae");
+  ok(fa.persone === "tossica (una fonte)" && fa.animali === "tossica" && /un.altra|due specie/.test(fa.nota), "'Felce' asparago: tossica per gli animali (due fonti, specie dichiarate), una fonte per le persone"); }
+
+// Felci (2026-12-14): scheda del tipo verificata
+{
+  const sc = (sp, fam) => scegliScheda(sp, sp.split(" ")[0], fam).scheda?.id ?? null;
+  ok([["Nephrolepis exaltata","Nephrolepidaceae"],["Asplenium nidus","Aspleniaceae"],["Platycerium bifurcatum","Polypodiaceae"],["Dryopteris filix-mas","Dryopteridaceae"],["Matteuccia struthiopteris","Onocleaceae"],["Felceinventata ignota","Dryopteridaceae"]].every(([s, f]) => sc(s, f) === "tipo/felci"), "Felci: scheda verificata per felce di Boston, nido d'uccello, corno d'alce, Dryopteris, Matteuccia e generi sconosciuti della famiglia");
+  const fe = t("felci");
+  const w = (sp) => tossicitaPerPianta(fe, sp, sp.split(" ")[0], "");
+  ok(w("Nephrolepis exaltata").animali === "non tossica" && w("Nephrolepis biserrata").animali === "non verificata" && w("Pteridium aquilinum").animali === "tossica" && w("Pteridium aquilinum").persone === "tossica (una fonte)", "Felci: felce di Boston non tossica (due fonti); altre Nephrolepis non verificate; felce aquilina tossica per gli animali, una fonte per le persone");
+  const mt = w("Matteuccia struthiopteris");
+  ok(mt.persone === "non verificata" && /solo cotti, mai crudi/.test(mt.nota) && /Università del Maine/.test(mt.nota), "Matteuccia: germogli solo cotti, mai crudi (seconda fonte A: Università del Maine), persone non verificata (pianta commestibile)");
+  const ecc = scegliScheda("Osmunda regalis", "Osmunda", "Osmundaceae").scheda.eccezioni.join(" ");
+  ok(/Friuli Venezia Giulia/.test(ecc) && /informati sulle regole della tua regione/.test(ecc) && !/Lazio|Valle d.Aosta|in tutta Italia/.test(ecc), "Felci spontanee: solo l'esempio letto (Friuli Venezia Giulia), con 'informati sulle regole della tua regione'");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");

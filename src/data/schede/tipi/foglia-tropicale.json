@@ -6,7 +6,8 @@
   "eccezioni": [
     "La luce che serve cambia molto da pianta a pianta: il filodendro a foglia a cuore sopporta poca luce, altre ne vogliono molta. Se conosci la specie, guarda la sua scheda quando sarà pronta.",
     "Le piante grasse e i cactus hanno schede a parte.",
-    "Il Caladium in autunno perde le foglie e va a riposo: togli i tuberi dalla terra, lasciali asciugare e conservali all'asciutto, al caldo, fino alla primavera."
+    "Il Caladium in autunno perde le foglie e va a riposo: togli i tuberi dalla terra, lasciali asciugare e conservali all'asciutto, al caldo, fino alla primavera.",
+    "La \"felce\" asparago (Asparagus setaceus, A. densiflorus) non è una felce: secondo le indicazioni sull'Asparagus setaceus vuole luce viva ma indiretta, niente sole diretto, acqua regolare da primavera ad autunno e poca d'inverno. Le sue bacche sono velenose."
   ],
   "riassunto": "Luce viva ma non sole diretto d'estate, acqua solo quando la superficie del terriccio è asciutta, niente freddo sotto i 10-13 °C, concime leggero da marzo a ottobre e un travaso ogni due o tre anni.",
   "coseDaFare": [
@@ -470,7 +471,9 @@
       7,
       9,
       10,
-      12
+      12,
+      13,
+      14
     ],
     "frasi": [
       {
@@ -515,6 +518,19 @@
         "nota": "La Colocasia è un'aracea: una fonte sola la indica tossica per persone, bambini, cani e gatti, con gravità media, se mangiata cruda. Dà bruciore e gonfiore della bocca, molta saliva, vomito e fatica a deglutire.",
         "fonti": [
           12
+        ]
+      },
+      {
+        "taxa": [
+          "Asparagus setaceus",
+          "Asparagus densiflorus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La \"felce\" asparago è tossica per cani e gatti (due fonti: NC State sull'Asparagus setaceus, ASPCA sull'Asparagus densiflorus 'Sprengeri', due specie dello stesso genere): le bacche, se mangiate, danno vomito, dolore alla pancia e diarrea, e toccarla spesso può irritare la pelle. Per le persone una fonte sola (NC State) avverte che le bacche danno gli stessi disturbi e la linfa irrita la pelle, con gravità media; non è ancora confermato da una seconda fonte. Tieni le bacche lontane da bambini e animali e usa i guanti.",
+        "fonti": [
+          13,
+          14
         ]
       }
     ]
@@ -626,6 +642,24 @@
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Poisonous to Humans, Landscape Problems"
+    },
+    {
+      "id": 13,
+      "titolo": "Asparagus setaceus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/asparagus-setaceus/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 14,
+      "titolo": "Asparagus Fern",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
     }
   ],
   "verifica": {
@@ -633,5 +667,5 @@
     "verificaIndipendente": "2026-11-18"
   },
   "versione": 3,
-  "aggiornata": "2026-11-26"
+  "aggiornata": "2026-12-14"
 }

@@ -117,6 +117,8 @@ const SPECIE = {
   "Iris × hollandica": "bulbose",
   "Iris xiphium": "bulbose",
   "Ceropegia woodii": "succulente",
+  // 2026-12-14: "felce" asparago (non è una felce) nelle piante tropicali da foglia, decisione dell'utente
+  "Asparagus setaceus": "foglia-tropicale", "Asparagus densiflorus": "foglia-tropicale",
 };
 
 const tropicale = (clima) => /tropical/.test(clima) && clima !== "subtropical";
@@ -180,7 +182,7 @@ for (const [genere, g] of generi) {
   conteggio[base] = (conteggio[base] ?? 0) + 1;
 }
 // Nomi vecchi o sinonimi ancora molto usati, che WCVP non ha tra i generi accettati (decisione dell'utente del 2026-12-02)
-const SINONIMI = { Hylocereus: "cactus", Trichocereus: "cactus", Lobivia: "cactus", Notocactus: "cactus", Sulcorebutia: "cactus", Zygocactus: "cactus", Chamaecereus: "cactus", Echinofossulocactus: "cactus", Neoporteria: "cactus", Hamatocactus: "cactus", Wilcoxia: "cactus", Heliocereus: "cactus", Nopalxochia: "cactus", Dolichothele: "cactus", Ancistrocactus: "cactus", Neochilenia: "cactus", Pilocereus: "cactus", Brasilicactus: "cactus", Eriocactus: "cactus", Wigginsia: "cactus", Seticereus: "cactus" };
+const SINONIMI = { Hylocereus: "cactus", Trichocereus: "cactus", Lobivia: "cactus", Notocactus: "cactus", Sulcorebutia: "cactus", Zygocactus: "cactus", Chamaecereus: "cactus", Echinofossulocactus: "cactus", Neoporteria: "cactus", Hamatocactus: "cactus", Wilcoxia: "cactus", Heliocereus: "cactus", Nopalxochia: "cactus", Dolichothele: "cactus", Ancistrocactus: "cactus", Neochilenia: "cactus", Pilocereus: "cactus", Brasilicactus: "cactus", Eriocactus: "cactus", Wigginsia: "cactus", Seticereus: "cactus", Pellaea: "felci", Matteuccia: "felci", Ceterach: "felci", Phyllitis: "felci" };
 for (const [g, tipo] of Object.entries(SINONIMI)) if (!indice[g]) { indice[g] = [tipo, "manuale"]; conteggio.manuale = (conteggio.manuale ?? 0) + 1; }
 
 const uscita = {

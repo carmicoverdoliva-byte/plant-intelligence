@@ -463,6 +463,18 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     - Fonti A: RHS, NC State Extension, ASPCA, Regione Toscana.
     - Tossicità: kenzia, palmetta, areca, Rhapis e palma cinese non tossiche per cani e gatti (due fonti); palmetta e areca
       "Tossica (una fonte)" per le persone (regola del 27/11, gravità bassa); Phoenix, palma nana e le altre "non verificata".
+  - **Blocco felci, 2026-12-14 (tabella della tossicità approvata dall'utente):**
+    - Scheda del tipo **felci** in tre gruppi: da appartamento (mai sotto 10 °C, con le epifite come il corno d'alce sopra
+      16 °C), da giardino rustiche (ombra leggera, terreno fresco, fronde secche tolte in primavera), felci arboree come
+      eccezione (minima −5 °C). Felci spontanee: solo l'esempio del Friuli Venezia Giulia (pagina letta), con "informati
+      sulle regole della tua regione". Lazio e Valle d'Aosta non citati (testi non leggibili).
+    - Indice: nomi vecchi Pellaea, Matteuccia, Ceterach, Phyllitis nelle felci; "felce" asparago (Asparagus setaceus,
+      A. densiflorus) nelle piante tropicali da foglia, con il suo caso di tossicità in quella scheda.
+    - Succulente: caso Pachypodium (palma del Madagascar) "non verificata" con l'avviso sulle spine (RHS).
+    - Da fare al push: spostare le chiavi delle schede di specie salvate di succulente e piante tropicali da foglia
+      (nuove fonti nelle schede del tipo).
+    - Fonti A: RHS, NC State Extension, ASPCA, Regione Friuli Venezia Giulia, Università del Maine
+      (germogli di Matteuccia: solo cotti, mai crudi).
     - Fonti A: RHS, NC State Extension, ASPCA.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
