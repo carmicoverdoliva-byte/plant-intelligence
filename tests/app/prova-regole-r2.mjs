@@ -638,6 +638,22 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   ok(/Friuli Venezia Giulia/.test(ecc) && /informati sulle regole della tua regione/.test(ecc) && !/Lazio|Valle d.Aosta|in tutta Italia/.test(ecc), "Felci spontanee: solo l'esempio letto (Friuli Venezia Giulia), con 'informati sulle regole della tua regione'");
 }
 
+// Conifere (2026-12-14): scheda del tipo verificata (decisioni dell'utente)
+{
+  const sc = (sp, g, fam) => scegliScheda(sp, g, fam).scheda?.id ?? null;
+  ok([["Pinus pinea","Pinus","Pinaceae"],["Cupressus sempervirens","Cupressus","Cupressaceae"],["Taxus baccata","Taxus","Taxaceae"],["Araucaria heterophylla","Araucaria","Araucariaceae"],["Cuprocyparis leylandii","Cuprocyparis",""],["Hesperotropsis leylandii","Hesperotropsis",""],["Coniferainventata ignota","Coniferainventata","Pinaceae"]].every(([s, g, f]) => sc(s, g, f) === "tipo/conifere") && sc("Ginkgo biloba", "Ginkgo", "Ginkgoaceae") !== "tipo/conifere", "Conifere: scheda verificata per pino, cipresso, tasso, araucaria, nomi del cipresso di Leyland e generi sconosciuti della famiglia; il ginkgo no");
+  const co = t("conifere");
+  const w = (sp) => tossicitaPerPianta(co, sp, sp.split(" ")[0], "");
+  const ta = w("Taxus baccata");
+  ok(ta.persone === "tossica" && ta.animali === "tossica" && /Non mangiare le bacche/.test(ta.nota) && !/si può mangiare|commestibil/.test(ta.nota), "Tasso: tossico per persone e animali, 'non mangiare le bacche', mai 'la polpa si può mangiare'");
+  ok(w("Araucaria heterophylla").animali === "non tossica" && w("Araucaria araucana").animali === "non verificata", "Araucaria da appartamento non tossica per gli animali (due fonti); le altre araucarie non verificate");
+  const gi = w("Juniperus communis"), pi = w("Pinus pinea");
+  ok(gi.persone === "tossica (una fonte)" && /virginiana/.test(gi.nota) && /bassa/.test(gi.nota) && pi.animali === "tossica (una fonte)" && /cavalli/.test(pi.nota) && /ponderosa/.test(pi.nota) && pi.persone === "non verificata", "Ginepro: una fonte per le persone (J. virginiana, gravità bassa); pini: una fonte per gli animali (cavalli, P. ponderosa)");
+  ok(/irrita/.test(tossicitaPerPianta(co, "Cupressus × leylandii", "Cupressus", "Cupressaceae").nota) && w("Thuja plicata").persone === "non verificata", "Cipresso di Leyland: avviso sulla pelle; tuia non verificata");
+  const ecc = scegliScheda("Pinus pinea", "Pinus", "Pinaceae").scheda.eccezioni.join(" ");
+  ok(/6 dicembre 2021/.test(ecc) && /Piemonte/.test(ecc) && /informati presso il tuo Comune o il servizio fitosanitario della tua regione/i.test(ecc) && /cani/.test(ecc) && /3 giugno 2021/.test(ecc) && /segnala al servizio fitosanitario della tua regione/.test(ecc) && /cancro del cipresso/i.test(ecc) && !/Wildlife|legge inglese|lotta obbligatoria nazionale è in vigore/.test(JSON.stringify(co) + ecc), "Conifere: processionaria (abrogazione 2021, esempio del Piemonte, cani), cocciniglia con la data, cancro con il rinvio; niente legge inglese sui nidi");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");

@@ -1,0 +1,878 @@
+{
+  "id": "tipo/conifere",
+  "livello": "tipo",
+  "nome": "conifere",
+  "siApplicaA": "Le conifere, in quattro gruppi: 1) conifere da giardino e alberi: pini (anche il pino domestico), cipressi, cedri, abeti, pecci, larici; 2) conifere da siepe: cipresso di Leyland, tuia, cipresso di Lawson e tasso (con il tasso come eccezione); 3) conifere nane e in vaso, con l'albero di Natale in vaso come eccezione; 4) l'araucaria da appartamento (Araucaria heterophylla), come eccezione.",
+  "eccezioni": [
+    "Il tasso (Taxus) è l'unica conifera che ributta dal legno vecchio: una siepe troppo cresciuta si può ridurre in tre anni, tagliando a metà primavera. Sta in quasi tutti i terreni, anche all'ombra fitta, ma soffre i ristagni d'acqua: sui terreni bagnati va piantato su un rialzo. È molto velenoso: usa i guanti per i rami tagliati.",
+    "Albero di Natale in vaso: portalo in casa il più tardi possibile e tienilo dentro non più di 12 giorni, in una stanza fresca e lontano dai termosifoni. Dopo le feste mettilo in giardino, oppure in un vaso un po' più grande ogni anno; in vaso spesso vive solo pochi anni. Quello tagliato si tiene sempre in acqua e dura circa quattro settimane.",
+    "Araucaria da appartamento (Araucaria heterophylla): non regge il gelo, quindi dove gela si tiene al riparo; d'estate può stare fuori in un posto riparato. Non si pota, perché perde la forma.",
+    "Processionaria del pino: i bruchi hanno peli urticanti che irritano pelle, occhi e vie respiratorie di persone e animali. Stai lontano dai nidi sulla chioma dei pini e dalle file di bruchi, tieni lontani i cani e non toccare i nidi: falli togliere da personale protetto. Dopo un contatto fai subito una doccia, lava i vestiti e sciacqua con acqua occhi e bocca; se compaiono irritazioni, difficoltà a respirare o asma, vai subito dal medico. La lotta obbligatoria nazionale non c'è più: il decreto del 2007 è stato abrogato dal Decreto ministeriale del 6 dicembre 2021. Per esempio in Piemonte chi ha piante infestate deve intervenire da solo e avvisare il Sindaco quando c'è un rischio per la salute di persone o animali; i nidi si tolgono d'inverno, circa da dicembre a fine gennaio, con tuta, guanti, occhiali e maschera. Informati presso il tuo Comune o il servizio fitosanitario della tua regione.",
+    "Cocciniglia tartaruga del pino (Toumeyella parvicornis): secondo la Regione Toscana (pagine consultate il 14 dicembre 2026; la notizia è aggiornata al 23 settembre 2026), contro questo insetto, che colpisce le pinete, c'è un decreto nazionale di misure fitosanitarie d'emergenza del 3 giugno 2021, e in Toscana un piano regionale di contenimento. Se pensi che il tuo pino sia colpito, segnala al servizio fitosanitario della tua regione.",
+    "Cancro del cipresso (Seiridium cardinale): è una delle cause possibili di rami che seccano e diventano marroni sul cipresso di Leyland e sulla tuia gigante, soprattutto negli alberi grandi. Se lo sospetti, rivolgiti al servizio fitosanitario della tua regione.",
+    "Il ginkgo e la cicas non sono conifere: sono trattati in altre schede."
+  ],
+  "riassunto": "Quasi tutte le conifere vogliono il sole e un terreno che non resti fradicio. Dopo i primi due anni di acqua regolare, in giardino se la cavano quasi da sole, tranne con le siccità lunghe. Si potano poco e solo da aprile alla fine di agosto, mai nel legno vecchio e spoglio: quasi tutte non ributtano da lì, tranne il tasso.",
+  "coseDaFare": [
+    "Pianta le conifere al sole, in un terreno che non resti fradicio.",
+    "Annaffiale con regolarità per i primi due anni; dopo, solo con le siccità lunghe.",
+    "Pota solo da aprile alla fine di agosto, e non tagliare mai nel legno vecchio senza aghi.",
+    "Prima di potare una siepe, controlla che non ci siano nidi.",
+    "Stai lontano dai nidi di processionaria e tieni lontani i cani."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutte le conifere preferiscono un posto aperto e soleggiato, anche se ce ne sono per quasi ogni posizione. Il tasso sta bene anche all'ombra fitta. L'araucaria vuole sole o mezz'ombra; l'albero di Natale in vaso, in casa, una stanza fresca.",
+        "coseDaFare": [
+          "Scegli un posto al sole per pini, cipressi, cedri e abeti.",
+          "All'ombra metti piuttosto un tasso."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quasi tutte le conifere",
+            "valore": "posto aperto e soleggiato",
+            "fonti": [
+              1,
+              9,
+              10,
+              12,
+              13
+            ]
+          },
+          {
+            "etichetta": "Tasso",
+            "valore": "anche ombra fitta; le varietà dorate meglio a mezz'ombra",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Araucaria",
+            "valore": "sole o mezz'ombra",
+            "fonti": [
+              7
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          6,
+          7,
+          9,
+          10,
+          12,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Le conifere appena piantate vanno annaffiate con regolarità per i primi due anni; dopo, in giardino, solo con le siccità lunghe o le ondate di caldo. Pino domestico e cipresso, una volta cresciuti, reggono bene la siccità. In vaso l'acqua serve sempre, anche negli inverni secchi. Il terreno fradicio fa danni, soprattutto al tasso.",
+        "coseDaFare": [
+          "Annaffia con regolarità per i primi due anni.",
+          "Le conifere in vaso annaffiale anche d'inverno, se non piove.",
+          "All'araucaria dai molta acqua da marzo a settembre e tieni il terriccio appena umido d'inverno.",
+          "Non lasciare il terreno fradicio."
+        ],
+        "valori": [
+          {
+            "etichetta": "Conifere nuove",
+            "valore": "acqua regolare per i primi due anni",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Pino domestico e cipresso adulti",
+            "valore": "reggono la siccità",
+            "fonti": [
+              9,
+              10
+            ]
+          },
+          {
+            "etichetta": "Araucaria",
+            "valore": "molta acqua da marzo a settembre, poca d'inverno",
+            "fonti": [
+              7,
+              14
+            ]
+          },
+          {
+            "etichetta": "Tasso",
+            "valore": "soffre i ristagni: le radici marciscono",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Albero di Natale tagliato",
+            "valore": "sempre in acqua, da controllare ogni giorno",
+            "fonti": [
+              6
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          6,
+          7,
+          9,
+          10,
+          14
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Le conifere da giardino reggono bene il freddo, alcune moltissimo. Abete rosso e abete di Nordmann però soffrono le estati calde e secche. L'araucaria non regge il gelo.",
+        "coseDaFare": [
+          "Al caldo e nelle pianure con estati secche scegli piuttosto pini e cipressi mediterranei che abeti.",
+          "Tieni l'araucaria al riparo dal gelo."
+        ],
+        "valori": [
+          {
+            "etichetta": "Abete rosso (zona USDA 2a)",
+            "valore": "fino a circa −45 °C; soffre le estati calde e secche",
+            "fonti": [
+              12
+            ]
+          },
+          {
+            "etichetta": "Abete di Nordmann (zona USDA 4a)",
+            "valore": "fino a circa −34 °C; soffre le estati calde e secche",
+            "fonti": [
+              11
+            ]
+          },
+          {
+            "etichetta": "Tuia gigante (zona USDA 5a)",
+            "valore": "fino a circa −29 °C",
+            "fonti": [
+              23
+            ]
+          },
+          {
+            "etichetta": "Tasso, cipresso di Leyland (zona USDA 6a)",
+            "valore": "fino a circa −23 °C",
+            "fonti": [
+              8,
+              18
+            ]
+          },
+          {
+            "etichetta": "Pino domestico, cipresso comune, cedro dell'Himalaya (zona USDA 7a)",
+            "valore": "fino a circa −18 °C",
+            "fonti": [
+              9,
+              10,
+              13
+            ]
+          },
+          {
+            "etichetta": "Araucaria",
+            "valore": "non regge il gelo",
+            "fonti": [
+              7
+            ]
+          }
+        ],
+        "fonti": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          18,
+          23
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto freddo regge l'araucaria",
+            "posizioni": [
+              {
+                "dice": "regge il freddo leggero ma non il gelo (H2): dove gela va tenuta al riparo",
+                "fonti": [
+                  7
+                ]
+              },
+              {
+                "dice": "è indicata fino alla zona USDA 9a (circa −7 °C)",
+                "fonti": [
+                  14
+                ]
+              }
+            ],
+            "sceltaPrudente": "Tienila al riparo dal gelo."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Le conifere non chiedono un terreno particolare. Nei terreni pesanti o sabbiosi conviene mescolare sostanza organica in un'area ampia. Il tasso cresce quasi ovunque, anche nei terreni calcarei, ma non in quelli che restano bagnati. Per l'albero di Natale in vaso si usa un terriccio a base di terra, senza torba.",
+        "coseDaFare": [
+          "Nei terreni pesanti o sabbiosi aggiungi compost in un'area ampia attorno alla buca.",
+          "Sui terreni bagnati pianta il tasso su un rialzo; per una siepe, un rialzo alto almeno 15 cm e largo circa 1 m."
+        ],
+        "valori": [
+          {
+            "etichetta": "Terreno",
+            "valore": "nessuna esigenza particolare; sostanza organica nei terreni pesanti o sabbiosi",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Tasso su terreno bagnato",
+            "valore": "rialzo alto almeno 15 cm e largo circa 1 m",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Araucaria",
+            "valore": "terriccio umido ma ben drenato",
+            "fonti": [
+              7
+            ]
+          },
+          {
+            "etichetta": "Albero di Natale in vaso",
+            "valore": "terriccio a base di terra, senza torba",
+            "fonti": [
+              6
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          6,
+          7
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "In giardino di solito basta uno strato di pacciame ogni anno; se crescono poco, un concime granulare generico a fine inverno. In vaso si usa un concime liquido dall'inizio della primavera alla fine dell'estate. L'araucaria si concima ogni due settimane nella bella stagione, mai d'inverno.",
+        "coseDaFare": [
+          "Ogni anno stendi pacciame alla base.",
+          "Se crescono poco, dai un concime generico a fine inverno.",
+          "Alle conifere in vaso dai un concime liquido da inizio primavera a fine estate."
+        ],
+        "valori": [
+          {
+            "etichetta": "In giardino",
+            "valore": "pacciame ogni anno; concime generico a fine inverno se crescono poco",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Siepi",
+            "valore": "concime generico a fine inverno",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Pacciame contro le macchie marroni",
+            "valore": "circa 8 cm di materiale organico maturo",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "In vaso",
+            "valore": "concime liquido da inizio primavera a fine estate",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Araucaria",
+            "valore": "concime bilanciato ogni due settimane nella bella stagione; niente d'inverno",
+            "fonti": [
+              7
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          7
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Il momento migliore per piantare le conifere è tra fine ottobre e inizio novembre, oppure a marzo; quelle in vaso si possono piantare tutto l'anno, evitando il caldo secco. Le conifere in vaso si rinvasano in un vaso più grande ogni 2-3 anni.",
+        "coseDaFare": [
+          "Pianta tra fine ottobre e inizio novembre, oppure a marzo.",
+          "Rinvasa le conifere in vaso ogni 2-3 anni."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando piantare",
+            "valore": "fine ottobre-inizio novembre, oppure marzo",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Tasso",
+            "valore": "da fine ottobre a metà dicembre, oppure a marzo",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Rinvaso",
+            "valore": "ogni 2-3 anni",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Albero di Natale in vaso",
+            "valore": "un vaso più grande ogni anno, fino a circa 45 cm",
+            "fonti": [
+              6
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          6
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Le conifere isolate si potano pochissimo. Le siepi si potano da aprile alla fine di agosto, fino a tre volte nella stagione: in altri periodi è più facile che compaiano parti marroni. Quasi tutte non ributtano dal legno vecchio senza aghi; fanno eccezione il tasso e, meno sicura, la tuia. Il cipresso di Leyland si abbassa al massimo di un terzo per volta.",
+        "coseDaFare": [
+          "Pota le siepi di conifere da aprile alla fine di agosto, al massimo tre volte.",
+          "Non tagliare mai nel legno vecchio senza aghi, tranne nel tasso.",
+          "Dai alla siepe la forma di una \"A\", più larga in basso, così la base non si spoglia.",
+          "Abbassa il cipresso di Leyland al massimo di un terzo per volta, meglio a inizio aprile.",
+          "Prima di potare una siepe, controlla che non ci siano nidi.",
+          "Non potare l'araucaria."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando potare",
+            "valore": "da aprile alla fine di agosto",
+            "fonti": [
+              1,
+              3
+            ]
+          },
+          {
+            "etichetta": "Legno vecchio",
+            "valore": "quasi tutte non ributtano; sì il tasso, meno sicura la tuia",
+            "fonti": [
+              1,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "etichetta": "Siepe di tasso",
+            "valore": "una volta l'anno, in estate o a inizio autunno",
+            "fonti": [
+              4
+            ]
+          },
+          {
+            "etichetta": "Cipresso di Leyland",
+            "valore": "fino a tre tagli; abbassare al massimo di un terzo per volta",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Nidi",
+            "valore": "controlla che non ci siano nidi prima di potare le siepi",
+            "fonti": [
+              4,
+              5
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "Il problema più visto sono le parti che diventano marroni, soprattutto su cipresso di Leyland, cipresso di Lawson e tuia gigante: le cause possono essere l'afide del cipresso, la siccità, il gelo, i ristagni, il vento freddo, le potature sbagliate o malattie come il cancro del cipresso. Altri problemi: cocciniglie, chiodino e marciumi delle radici. Sui pini c'è la processionaria, con peli urticanti.",
+        "coseDaFare": [
+          "Non potare in autunno né con il caldo secco, per evitare le parti marroni.",
+          "Togli le erbacce e le altre piante nei 30 cm attorno alla siepe.",
+          "Se un albero intero diventa marrone, controlla le radici e i ristagni.",
+          "Stai lontano dai nidi di processionaria e tieni lontani i cani."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          2,
+          3,
+          21,
+          22,
+          24
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Parti marroni",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie marroni da pochi centimetri a qualche metro, soprattutto d'estate"
+          ],
+          "prevenzione": [
+            "pota da aprile ad agosto, non in autunno né col caldo secco",
+            "mai nel legno vecchio",
+            "pacciame alla base"
+          ],
+          "fonti": [
+            1,
+            2
+          ]
+        },
+        {
+          "nome": "Afide del cipresso",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "parti marroni, soprattutto alla base della siepe, in tarda primavera ed estate",
+            "pelli vuote degli insetti",
+            "fumaggine nera"
+          ],
+          "prevenzione": [
+            "controlla le siepi di cipresso di Leyland e di Lawson"
+          ],
+          "fonti": [
+            2,
+            3
+          ]
+        },
+        {
+          "nome": "Cancro del cipresso",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "rami che seccano e diventano marroni, soprattutto negli alberi grandi"
+          ],
+          "prevenzione": [
+            "rivolgiti al servizio fitosanitario della tua regione"
+          ],
+          "fonti": [
+            2
+          ]
+        },
+        {
+          "nome": "Cocciniglie",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "controlla i rami"
+          ],
+          "fonti": [
+            1,
+            2
+          ]
+        },
+        {
+          "nome": "Chiodino e marciumi delle radici",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "l'albero intero diventa marrone o muore"
+          ],
+          "prevenzione": [
+            "evita i ristagni",
+            "controlla le radici"
+          ],
+          "fonti": [
+            1,
+            2
+          ]
+        },
+        {
+          "nome": "Processionaria del pino",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "nidi sulla chioma dei pini",
+            "bruchi in fila"
+          ],
+          "prevenzione": [
+            "fai togliere i nidi d'inverno, con protezioni",
+            "informati presso il tuo Comune o il servizio fitosanitario della tua regione"
+          ],
+          "fonti": [
+            21
+          ]
+        },
+        {
+          "nome": "Cocciniglia tartaruga del pino",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "segnala al servizio fitosanitario della tua regione"
+          ],
+          "fonti": [
+            22,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Per la maggior parte delle conifere non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali. Il tasso invece è molto velenoso. Attenzione anche ai peli urticanti dei bruchi della processionaria sui pini.",
+    "fonti": [
+      3,
+      4,
+      8,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Taxus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il tasso è molto velenoso per persone e animali, in quasi tutte le parti: foglie, rami, corteccia, legno e semi (fonti concordi: RHS, NC State, ASPCA). La polpa rossa del frutto non lo è, ma il seme che contiene sì. Non mangiare le bacche e tienile lontane da bambini e animali. Può dare vomito, vertigini, battito irregolare e, nei casi gravi, arresto del cuore e del respiro; negli animali anche morte improvvisa. Usa i guanti per maneggiare i rami tagliati e non lasciarli dove pascolano animali.",
+        "fonti": [
+          4,
+          8,
+          19
+        ]
+      },
+      {
+        "taxa": [
+          "Araucaria heterophylla"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "L'araucaria da appartamento non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          14,
+          20
+        ]
+      },
+      {
+        "taxa": [
+          "Podocarpus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State, sul Podocarpus macrophyllus) segnala che i semi sono velenosi per le persone, con gravità bassa (nausea, vomito e diarrea), e indica la pianta come un problema per cani, gatti e cavalli (nei cavalli coliche). Non è ancora confermato da una seconda fonte. Tieni i frutti lontani da bambini e animali.",
+        "fonti": [
+          15
+        ]
+      },
+      {
+        "taxa": [
+          "Juniperus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State, sul Juniperus virginiana, un'altra specie dello stesso genere) segnala una tossicità bassa per le persone: mangiarne molto può dare diarrea. Non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          16
+        ]
+      },
+      {
+        "taxa": [
+          "Pinus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (NC State, sul Pinus ponderosa, un'altra specie dello stesso genere) segnala un problema per i cavalli; la stessa fonte la indica come non tossica per cani e gatti. Non è ancora confermato da una seconda fonte. Per le persone non abbiamo dati verificati. Attenzione ai peli urticanti dei bruchi della processionaria.",
+        "fonti": [
+          17
+        ]
+      },
+      {
+        "taxa": [
+          "Cupressus × leylandii",
+          "Cuprocyparis",
+          "Cupressocyparis",
+          "Hesperotropsis"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per il cipresso di Leyland non abbiamo dati verificati sulla tossicità. Le foglie possono irritare la pelle (due fonti): usa i guanti quando lo poti.",
+        "fonti": [
+          3,
+          18
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow conifers",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/conifers/growing-guide",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Planting, Watering, Feeding, Pruning, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "Conifers: brown patches",
+      "sito": "Royal Horticultural Society",
+      "url": "https://rhs.org.uk/advice/Profile?pid=132",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Symptoms, Causes, Control"
+    },
+    {
+      "id": 3,
+      "titolo": "Leyland cypress: pruning",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/leylandii/pruning-guide",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "When to prune, How to prune, Problems"
+    },
+    {
+      "id": 4,
+      "titolo": "How to grow yew",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/yew/growing-guide",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Where to grow, Planting, Pruning, Toxicity"
+    },
+    {
+      "id": 5,
+      "titolo": "How to grow hedges",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/hedges/growing-guide",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Trimming, Nesting birds"
+    },
+    {
+      "id": 6,
+      "titolo": "Christmas trees: types and care",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/trees/christmas-trees",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Cut trees, Pot-grown trees, After Christmas"
+    },
+    {
+      "id": 7,
+      "titolo": "Araucaria heterophylla",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/1461/araucaria-heterophylla/details",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Hardiness, Position, How to grow"
+    },
+    {
+      "id": 8,
+      "titolo": "Taxus baccata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/taxus-baccata/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 9,
+      "titolo": "Pinus pinea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pinus-pinea/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Cultural Conditions, Edibility"
+    },
+    {
+      "id": 10,
+      "titolo": "Cupressus sempervirens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cupressus-sempervirens/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 11,
+      "titolo": "Abies nordmanniana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 12,
+      "titolo": "Picea abies",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/picea-abies/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 13,
+      "titolo": "Cedrus deodara",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cedrus-deodara/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 14,
+      "titolo": "Araucaria heterophylla",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/araucaria-heterophylla/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Cultural Conditions, Tags"
+    },
+    {
+      "id": 15,
+      "titolo": "Podocarpus macrophyllus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/podocarpus-macrophyllus/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Fruit, Poisonous to Humans"
+    },
+    {
+      "id": 16,
+      "titolo": "Juniperus virginiana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 17,
+      "titolo": "Pinus ponderosa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pinus-ponderosa/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Problems, Tags"
+    },
+    {
+      "id": 18,
+      "titolo": "x Hesperotropsis leylandii (cipresso di Leyland)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/x-hesperotropsis-leylandii/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Problems"
+    },
+    {
+      "id": 19,
+      "titolo": "Yew",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/yew",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 20,
+      "titolo": "Norfolk Island Pine",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/norfolk-island-pine",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 21,
+      "titolo": "Processionaria del pino (Thaumetopoea pityocampa)",
+      "sito": "Regione Piemonte, Servizio fitosanitario",
+      "url": "https://www.regione.piemonte.it/web/temi/agricoltura/servizi-fitosanitari-pan/processionaria-pino-thaumetopoea-pityocampa",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Normativa, Cosa fare, Rischi per la salute"
+    },
+    {
+      "id": 22,
+      "titolo": "Cocciniglia tartaruga: avviata la sperimentazione della lotta biologica",
+      "sito": "Regione Toscana",
+      "url": "https://www.regione.toscana.it/-/cocciniglia-tartaruga-avviata-la-sperimentazione-della-lotta-biologica-con-l-insetto-antagonista",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Notizia aggiornata al 23 settembre 2026; Normativa"
+    },
+    {
+      "id": 23,
+      "titolo": "Thuja plicata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/thuja-plicata/",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Description, Cultural Conditions, Tags"
+    },
+    {
+      "id": 24,
+      "titolo": "Normativa organismi nocivi",
+      "sito": "Regione Toscana, Servizio fitosanitario regionale",
+      "url": "https://www.regione.toscana.it/speciali/servizio-fitosanitario-regionale/normativa/normativa_organismi_nocivi",
+      "consultato": "2026-12-14",
+      "livello": "A",
+      "punto": "Cocciniglia tartaruga del pino: normativa nazionale e regionale"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-14"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-14"
+}

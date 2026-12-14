@@ -475,6 +475,15 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       (nuove fonti nelle schede del tipo).
     - Fonti A: RHS, NC State Extension, ASPCA, Regione Friuli Venezia Giulia, Università del Maine
       (germogli di Matteuccia: solo cotti, mai crudi).
+  - **Blocco conifere, 2026-12-14 (tabella della tossicità approvata dall'utente):**
+    - Scheda del tipo **conifere** in quattro gruppi: da giardino (sole, acqua i primi due anni, potatura da aprile ad
+      agosto mai nel legno vecchio), da siepe (Leyland, tuia, Lawson; tasso come eccezione: ributta dal legno vecchio,
+      soffre i ristagni), nane e in vaso (albero di Natale in casa non più di 12 giorni), araucaria da appartamento.
+    - Processionaria: lotta obbligatoria nazionale abrogata (DM 6 dicembre 2021), esempio della Regione Piemonte,
+      avviso sui peli urticanti; cocciniglia tartaruga come notizia datata della Regione Toscana; cancro del cipresso
+      solo come causa possibile (RHS), con il rinvio al servizio fitosanitario regionale.
+    - Indice: nomi del cipresso di Leyland (Cuprocyparis, Cupressocyparis, Hesperotropsis) nelle conifere.
+    - Fonti A: RHS, NC State Extension, ASPCA, Regione Piemonte, Regione Toscana.
     - Fonti A: RHS, NC State Extension, ASPCA.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
