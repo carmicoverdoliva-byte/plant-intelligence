@@ -683,7 +683,7 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   const sch = scegliScheda("Miscanthus sinensis", "Miscanthus", "Poaceae").scheda;
   const dis = Object.values(sch.sezioni).flatMap((z) => z.lineeGuida.disaccordi ?? []);
   const ecc = sch.eccezioni.join(" ");
-  ok(dis.length === 5 && dis.every((d) => d.sceltaPrudente) && /Cenchrus setaceus/.test(ecc) && /Cortaderia jubata/.test(ecc) && /tua regione/.test(ecc) && /in natura/.test(ecc) && /cereali da granella/.test(sch.siApplicaA), "Graminacee: cinque disaccordi con la via prudente (anche la rusticità della pampas); specie vietate dall'UE; regole della tua regione; cereali da granella non coperti");
+  ok(dis.length === 5 && dis.every((d) => d.sceltaPrudente) && /Cenchrus setaceus/.test(ecc) && /non si possono tenere, coltivare/.test(ecc) && /Cortaderia jubata/.test(ecc) && /tua regione/.test(ecc) && /in natura/.test(ecc) && /cereali da granella/.test(sch.siApplicaA), "Graminacee: cinque disaccordi con la via prudente (anche la rusticità della pampas); specie vietate dall'UE; regole della tua regione; cereali da granella non coperti");
 }
 
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)

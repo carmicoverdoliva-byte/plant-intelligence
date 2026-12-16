@@ -10,7 +10,7 @@
     "Papiro e cipero ombrello (Cyperus): vogliono i piedi nell'acqua, con il sottovaso sempre pieno o in acqua bassa. Non reggono il gelo: d'inverno vanno in casa, il papiro al fresco (circa 15-18 °C) e alla luce. Il cipero ombrello vuole mezz'ombra: il sole forte brucia le foglie. Anche i giunchi (Juncus) amano il terreno bagnato.",
     "Semina spontanea: alcune erbe si riseminano moltissimo, per esempio la Stipa tenuissima, la Carex pendula e la sonaglina (Briza). Taglia le spighe prima che facciano i semi.",
     "Forasacchi: quando le erbe seccano, le spighe secche di orzo selvatico (Hordeum) e di altre erbe simili si infilano nel naso, nelle orecchie, negli occhi e tra le dita dei cani e possono spostarsi dentro il corpo. Dopo le passeggiate nei prati controlla il cane, soprattutto tra le dita; se starnutisce spesso o scuote la testa, portalo dal veterinario.",
-    "Specie vietate in tutta l'Unione europea (Regolamento UE 1143/2014): l'erba della fontana Cenchrus setaceus (chiamata anche Pennisetum setaceum) e la pampas a fiori rosa (Cortaderia jubata) non si possono coltivare, vendere, regalare, scambiare, trasportare, far riprodurre né liberare nell'ambiente. Se il cartellino dice Pennisetum setaceum o Cenchrus setaceus, è una di queste. La pampas a fiori rosa somiglia molto alla pampas comune: ha pennacchi rosa-viola ben più alti delle foglie, mentre quelli della pampas comune sono argentati; le due si distinguono con difficoltà, quindi il riconoscimento da foto non basta a escludere la specie vietata.",
+    "Specie vietate in tutta l'Unione europea (Regolamento UE 1143/2014): l'erba della fontana Cenchrus setaceus (chiamata anche Pennisetum setaceum) e la pampas a fiori rosa (Cortaderia jubata) non si possono tenere, coltivare, vendere, regalare, scambiare, trasportare, far riprodurre né liberare nell'ambiente. Se il cartellino dice Pennisetum setaceum o Cenchrus setaceus, è una di queste. La pampas a fiori rosa somiglia molto alla pampas comune: ha pennacchi rosa-viola ben più alti delle foglie, mentre quelli della pampas comune sono argentati; le due si distinguono con difficoltà, quindi il riconoscimento da foto non basta a escludere la specie vietata.",
     "Specie invasive in Italia: per l'ultimo aggiornamento dell'elenco delle piante esotiche d'Italia (2024) la pampas comune (Cortaderia selloana), la canna comune (Arundo donax) e il cipero ombrello più comune (Cyperus alternifolius subsp. flabelliformis) si diffondono in natura; ti consigliamo di non piantarle, e se hai la pampas taglia i pennacchi prima che facciano i semi. Alcune Regioni hanno regole proprie: per esempio la Lombardia mette tutti i bambù nella sua lista nera (vietato introdurli o liberarli negli ambienti naturali) e il Piemonte mette il miscanto (Miscanthus sinensis) tra le specie da eliminare e chiede di evitare l'uso di canna comune, bambù e ciperi esotici. Informati sulle regole della tua regione e non buttare mai rizomi, sfalci o piante in natura."
   ],
   "riassunto": "Le erbe ornamentali vogliono quasi tutte sole e terreno ben drenato e non troppo ricco; una volta ambientate reggono bene il secco e vogliono poco o niente concime. Il lavoro più importante è la pulizia di fine inverno: le erbe che seccano si tagliano basse, le sempreverdi si pettinano. I bambù vogliono più acqua e, se \"corrono\", vanno contenuti. Carici e giunchi stanno bene anche in mezz'ombra e in terreno umido.",
@@ -610,12 +610,13 @@
           },
           {
             "etichetta": "Specie vietate in tutta l'UE",
-            "valore": "erba della fontana Cenchrus setaceus (Pennisetum setaceum) dal 2017 e pampas a fiori rosa Cortaderia jubata dal 2019: non si coltivano, vendono, regalano, scambiano, trasportano, fanno riprodurre né liberano",
+            "valore": "erba della fontana Cenchrus setaceus (Pennisetum setaceum) dal 2017 e pampas a fiori rosa Cortaderia jubata dal 2019: non si tengono, coltivano, vendono, regalano, scambiano, trasportano, fanno riprodurre né liberano",
             "fonti": [
               35,
               36,
               37,
-              38
+              38,
+              45
             ]
           },
           {
@@ -660,7 +661,8 @@
           39,
           40,
           41,
-          42
+          42,
+          45
         ],
         "disaccordi": [
           {
@@ -1337,6 +1339,15 @@
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Poisonous to Humans, Tags"
+    },
+    {
+      "id": 45,
+      "titolo": "Regolamento (UE) n. 1143/2014 sulle specie esotiche invasive",
+      "sito": "EUR-Lex, Gazzetta ufficiale dell'Unione europea",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj/ita",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Art. 7 (Restrizioni), par. 1; art. 31 (riguarda solo gli animali da compagnia)"
     }
   ],
   "verifica": {
