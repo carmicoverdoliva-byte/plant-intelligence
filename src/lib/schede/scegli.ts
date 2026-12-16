@@ -85,6 +85,8 @@ const FAMIGLIE_PER_TIPO: Record<string, IdTipo> = {
   Ceratophyllaceae: "acquatiche",
   // 2026-12-16: felci d'acqua nelle acquatiche (decisione dell'utente)
   Salviniaceae: "acquatiche", Marsileaceae: "acquatiche",
+  // 2026-12-16: restionacee nelle graminacee (decisione dell'utente)
+  Restionaceae: "graminacee",
 };
 
 export interface SceltaScheda {

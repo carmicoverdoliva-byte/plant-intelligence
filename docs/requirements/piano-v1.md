@@ -538,6 +538,19 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       persone non verificata, con la riga antiveleni.
     - Bulbose: la calla (*Zantedeschia aethiopica*) è invasiva in Italia (Galasso et al. 2024): meglio non piantarla
       vicino a fossi e stagni naturali.
+  - **Erbacee perenni, blocco 1 (indice), 2026-12-16 (decisioni dell'utente):**
+    - Nelle piante tropicali da foglia: violetta africana (Streptocarpus, nome vecchio Saintpaulia), Primulina, Petrocosmea,
+      aspidistra e clivia. Casi di tossicità nuovi: violetta africana e streptocarpi, aspidistra (animali non tossica, due
+      fonti: ASPCA e NC State); genere Dracaena, compresa la sansevieria (persone tossica, una fonte NC State sul bambù della
+      fortuna; animali tossica, ASPCA e NC State).
+    - Nelle erbacee perenni: acanto, Heliopsis, Helenium, Coreopsis, Oenothera (con la gaura), Lamium, Persicaria, lobelia,
+      sassifraga, aubrezia, Cerastium, Soleirolia, garofani, aconito, orchidee di terra da giardino (Bletilla, Cypripedium,
+      Pleione); nomi vecchi Gaura, Lychnis, Centranthus, Pratia; specie papavero orientale, salvie perenni, tradescanzie ed
+      euforbie da giardino. Restano nelle annuali Lobelia erinus, Coreopsis tinctoria, Dianthus chinensis e D. barbatus.
+    - Altri spostamenti: Nolina, Hesperaloe, Hesperoyucca, Beschorneria nelle succulente; pungitopo negli arbusti
+      mediterranei; borragine nelle annuali; restionacee nelle graminacee (anche nella ricerca per famiglia, con una riga
+      nella frase iniziale della scheda); 85 generi di piante parassite, senza clorofilla e orchidee selvatiche di terra
+      nella scheda universale. Asparago e rabarbaro restano nelle perenni.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

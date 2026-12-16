@@ -473,7 +473,14 @@
       10,
       12,
       13,
-      14
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
     ],
     "frasi": [
       {
@@ -531,6 +538,45 @@
         "fonti": [
           13,
           14
+        ]
+      },
+      {
+        "taxa": [
+          "Streptocarpus",
+          "Saintpaulia"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La violetta africana e gli streptocarpi non sono tossici per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati: per prudenza non mangiarne le parti.",
+        "fonti": [
+          15,
+          16,
+          17
+        ]
+      },
+      {
+        "taxa": [
+          "Aspidistra"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "L'aspidistra non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati: per prudenza non mangiarne le parti.",
+        "fonti": [
+          18,
+          19
+        ]
+      },
+      {
+        "taxa": [
+          "Dracaena",
+          "Sansevieria"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Le dracene (anche la sansevieria, che oggi è classificata tra le dracene) sono tossiche per cani e gatti (due fonti: una per tutte le dracene, l'altra per il bambù della fortuna, Dracaena sanderiana): vomito, a volte con sangue, abbattimento, perdita dell'appetito e salivazione; nei gatti le pupille si dilatano. Per le persone una fonte sola (NC State, sul bambù della fortuna) dice di non mangiarla e che la linfa può irritare la pelle; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          20,
+          21
         ]
       }
     ]
@@ -660,6 +706,69 @@
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 15,
+      "titolo": "African Violet (Saintpaulia spp.)",
+      "sito": "ASPCA",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/african-violet",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 16,
+      "titolo": "Cape Primrose (Streptocarpus spp.)",
+      "sito": "ASPCA",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cape-primrose",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 17,
+      "titolo": "Streptocarpus ionanthus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/streptocarpus-ionanthus/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 18,
+      "titolo": "Cast Iron Plant (Aspidistra elatior)",
+      "sito": "ASPCA",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cast-iron-plant",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 19,
+      "titolo": "Aspidistra elatior",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/aspidistra-elatior/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 20,
+      "titolo": "Dracaena (Dracaena spp.)",
+      "sito": "ASPCA",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dracaena",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    },
+    {
+      "id": 21,
+      "titolo": "Dracaena sanderiana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poison Severity, Poison Symptoms, Tags"
     }
   ],
   "verifica": {

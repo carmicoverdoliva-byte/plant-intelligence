@@ -315,8 +315,8 @@ try {
   ok(s.ok && s.tipo === "alberi-ornamentali" && s.scheda?.id === "tipo/alberi-ornamentali", "Scheda: leccio → scheda verificata degli alberi ornamentali (dal 2026-11-30)");
   s = await scheda("specie=Pinus%20pinea&genere=Pinus&famiglia=Pinaceae");
   ok(s.ok && s.tipo === "conifere" && s.scheda?.id === "tipo/conifere", "Scheda: pino domestico → scheda verificata delle conifere (dal 2026-12-14)");
-  s = await scheda("specie=Aspidistra%20elatior&genere=Aspidistra&famiglia=Asparagaceae");
-  ok(s.ok && s.tipo === "erbacee-perenni" && s.scheda === null, "Scheda: aspidistra → tipo \"erbacee-perenni\", scheda dichiarata in preparazione (mai inventata)");
+  s = await scheda("specie=Hosta%20plantaginea&genere=Hosta&famiglia=Asparagaceae");
+  ok(s.ok && s.tipo === "erbacee-perenni" && s.scheda === null, "Scheda: hosta → tipo \"erbacee-perenni\", scheda dichiarata in preparazione (mai inventata)");
   s = await scheda("specie=Solanum%20lycopersicum&genere=Solanum&famiglia=Solanaceae");
   ok(s.tipo === "ortaggi-aromatiche" && s.base === "manuale", "Scheda: pomodoro → ortaggi (eccezione per specie)");
   s = await scheda("specie=Planta%20ignota&genere=Planta");
