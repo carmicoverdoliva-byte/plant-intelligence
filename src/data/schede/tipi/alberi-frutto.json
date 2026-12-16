@@ -58,28 +58,26 @@
             "fonti": [
               43,
               45,
-              48,
-              50,
-              51,
-              59,
-              60,
-              65,
-              66,
-              69
+              49,
+              57,
+              58,
+              63,
+              64,
+              66
             ]
           },
           {
             "etichetta": "Feijoa, giuggiolo, gelso",
             "valore": "sole pieno o mezz'ombra leggera; più frutti al sole",
             "fonti": [
+              51,
+              52,
               53,
               54,
               55,
-              56,
-              57,
-              70,
-              71,
-              72
+              67,
+              68,
+              69
             ]
           }
         ],
@@ -96,22 +94,20 @@
           35,
           43,
           45,
-          48,
-          50,
+          49,
           51,
+          52,
           53,
           54,
           55,
-          56,
           57,
-          59,
-          60,
-          65,
+          58,
+          63,
+          64,
           66,
-          69,
-          70,
-          71,
-          72
+          67,
+          68,
+          69
         ]
       },
       "pollice": []
@@ -165,29 +161,28 @@
             "fonti": [
               46,
               47,
-              48,
-              49
+              48
             ]
           },
           {
             "etichetta": "Giuggiolo, gelso, pistacchio adulti",
             "valore": "reggono bene la siccità; più frutti con un po' d'acqua",
             "fonti": [
-              57,
-              58,
+              55,
+              56,
+              65,
+              66,
               68,
-              69,
-              71,
-              72
+              69
             ]
           },
           {
             "etichetta": "Feijoa",
             "valore": "acqua regolare per avere buoni frutti; con siccità lunga perde frutti e foglie",
             "fonti": [
-              53,
-              54,
-              55
+              51,
+              52,
+              53
             ]
           }
         ],
@@ -207,17 +202,16 @@
           46,
           47,
           48,
-          49,
+          51,
+          52,
           53,
-          54,
           55,
-          57,
-          58,
+          56,
+          65,
+          66,
+          67,
           68,
-          69,
-          70,
-          71,
-          72
+          69
         ]
       },
       "pollice": []
@@ -297,63 +291,62 @@
             "valore": "sotto circa −11/−12 °C si danneggia o secca fino a terra",
             "fonti": [
               46,
-              49
+              48
             ]
           },
           {
             "etichetta": "Kaki (zone USDA 7a-10b)",
             "valore": "non regge sotto circa −12 °C; fiorisce a metà primavera e così evita molte gelate tardive",
             "fonti": [
-              50,
-              51
+              49
             ]
           },
           {
             "etichetta": "Feijoa (zone USDA 8a-10b)",
             "valore": "la pianta regge circa −9/−11 °C; i frutti si rovinano sotto circa −2 °C",
             "fonti": [
-              53,
-              54,
-              55
+              51,
+              52,
+              53
             ]
           },
           {
             "etichetta": "Giuggiolo (zone USDA 6a-9b)",
             "valore": "fiorisce tardi e di solito evita le gelate di primavera; vuole estati calde",
             "fonti": [
-              56,
-              58
+              54,
+              56
             ]
           },
           {
             "etichetta": "Noce (RHS H6; zone USDA 3a-7b)",
             "valore": "minime tra −20 e −15 °C (RHS); le gelate di primavera rovinano germogli e fiori",
             "fonti": [
-              59,
-              60,
-              61
+              57,
+              58,
+              59
             ]
           },
           {
             "etichetta": "Castagno (RHS H6; zone USDA 5a-7b)",
             "valore": "minime tra −20 e −15 °C (RHS)",
             "fonti": [
-              65,
-              66
+              63,
+              64
             ]
           },
           {
             "etichetta": "Pistacchio",
             "valore": "sotto circa −12 °C può morire, soprattutto da giovane; ha bisogno di circa 1.000 ore d'inverno sotto i 7 °C",
             "fonti": [
-              68
+              65
             ]
           },
           {
             "etichetta": "Gelso bianco (zone USDA 4a-8b)",
             "valore": "molto rustico",
             "fonti": [
-              71
+              68
             ]
           }
         ],
@@ -378,21 +371,20 @@
           43,
           44,
           46,
+          48,
           49,
-          50,
           51,
+          52,
           53,
           54,
-          55,
           56,
+          57,
           58,
           59,
-          60,
-          61,
+          63,
+          64,
           65,
-          66,
-          68,
-          71
+          68
         ]
       },
       "pollice": []
@@ -441,68 +433,67 @@
             "fonti": [
               46,
               47,
-              49
+              48
             ]
           },
           {
             "etichetta": "Kaki",
             "valore": "profondo e che scoli bene; ideale pH 6-6,5, ma si adatta a molti terreni",
             "fonti": [
-              50,
-              51,
-              52
+              49,
+              50
             ]
           },
           {
             "etichetta": "Feijoa",
             "valore": "ricco e leggermente acido; sui terreni sabbiosi le fonti non sono d'accordo (Morton: cresce poco; NC State: li tollera)",
             "fonti": [
-              53,
-              54,
-              55
+              51,
+              52,
+              53
             ]
           },
           {
             "etichetta": "Giuggiolo",
             "valore": "si adatta a terreni poveri e calcarei; sopra pH 7,8 può mostrare carenze",
             "fonti": [
-              56,
-              58
+              54,
+              56
             ]
           },
           {
             "etichetta": "Noce",
             "valore": "fertile, fresco, che scoli bene; preferisce il calcareo ma si adatta",
             "fonti": [
-              59,
-              60,
-              61
+              57,
+              58,
+              59
             ]
           },
           {
             "etichetta": "Castagno",
             "valore": "che scoli bene, acido o neutro; bene anche sabbioso",
             "fonti": [
-              65,
-              66,
-              67
+              63,
+              64,
+              71
             ]
           },
           {
             "etichetta": "Pistacchio",
             "valore": "profondo e molto drenante, niente ristagni; regge calcare e sale",
             "fonti": [
-              68,
-              69
+              65,
+              66
             ]
           },
           {
             "etichetta": "Gelso",
             "valore": "profondo, fresco ma che scoli bene; si adatta a molti terreni",
             "fonti": [
-              70,
-              71,
-              72
+              67,
+              68,
+              69
             ]
           }
         ],
@@ -522,26 +513,25 @@
           45,
           46,
           47,
+          48,
           49,
           50,
           51,
           52,
           53,
           54,
-          55,
           56,
+          57,
           58,
           59,
-          60,
-          61,
+          63,
+          64,
           65,
           66,
           67,
           68,
           69,
-          70,
-          71,
-          72
+          71
         ]
       },
       "pollice": []
@@ -577,8 +567,8 @@
             "etichetta": "Kaki, feijoa",
             "valore": "poco azoto: al kaki troppo fa cadere i frutti, alla feijoa fa crescere solo foglie",
             "fonti": [
-              52,
-              55
+              50,
+              53
             ]
           },
           {
@@ -586,22 +576,22 @@
             "valore": "di solito non serve se c'è il pacciame",
             "fonti": [
               43,
-              70,
-              72
+              67,
+              69
             ]
           },
           {
             "etichetta": "Pistacchio",
             "valore": "niente azoto nell'anno d'impianto; mai dopo giugno",
             "fonti": [
-              68
+              65
             ]
           },
           {
             "etichetta": "Giuggiolo",
             "valore": "azoto una volta a inizio primavera; nei primi due anni in tre piccole dosi, ad aprile, maggio e giugno",
             "fonti": [
-              58
+              56
             ]
           }
         ],
@@ -619,12 +609,12 @@
           27,
           29,
           43,
-          52,
-          55,
-          58,
-          68,
-          70,
-          72
+          50,
+          53,
+          56,
+          65,
+          67,
+          69
         ]
       },
       "pollice": []
@@ -674,7 +664,7 @@
             "etichetta": "Gelso in vaso",
             "valore": "almeno 50 cm di larghezza e profondità; rinvaso ogni pochi anni in primavera",
             "fonti": [
-              70
+              67
             ]
           },
           {
@@ -682,18 +672,17 @@
             "valore": "possibile; il melograno passa l'inverno al chiuso nei climi freddi",
             "fonti": [
               46,
-              48,
-              53
+              51
             ]
           },
           {
             "etichetta": "Noce, castagno, pistacchio",
             "valore": "alberi grandi, non indicati dalle fonti per il vaso; noce e pistacchio con radice profonda",
             "fonti": [
+              57,
               59,
-              61,
-              66,
-              68
+              64,
+              65
             ]
           }
         ],
@@ -706,13 +695,12 @@
           12,
           43,
           46,
-          48,
-          53,
+          51,
+          57,
           59,
-          61,
-          66,
-          68,
-          70
+          64,
+          65,
+          67
         ]
       },
       "pollice": []
@@ -834,8 +822,7 @@
               43,
               44,
               45,
-              50,
-              51
+              49
             ]
           },
           {
@@ -844,45 +831,44 @@
             "fonti": [
               47,
               48,
-              49,
+              51,
               53,
-              55,
-              59,
-              70
+              57,
+              67
             ]
           },
           {
             "etichetta": "Serve un secondo albero",
             "valore": "castagno; feijoe come 'Superba'; il pistacchio vuole una pianta maschio, circa una ogni 8-10 femmine",
             "fonti": [
+              51,
               53,
-              55,
-              67,
-              68
+              65,
+              71
             ]
           },
           {
             "etichetta": "Anni prima dei frutti",
             "valore": "feijoa innestata 2-4; melograno 2-3; kaki 3-6; noce innestato circa 4; pistacchio 4-5 dall'innesto; gelso nero circa 8",
             "fonti": [
+              48,
               49,
               50,
               52,
-              54,
-              55,
+              53,
+              57,
               59,
-              61,
-              68,
-              70
+              65,
+              67
             ]
           },
           {
             "etichetta": "Anni alterni",
             "valore": "kaki e pistacchio tendono ad alternare un anno carico e uno scarso",
             "fonti": [
+              49,
               50,
-              52,
-              68
+              65
             ]
           }
         ],
@@ -937,14 +923,14 @@
               {
                 "dice": "il gelso nero è autofertile: ne basta uno",
                 "fonti": [
-                  70
+                  67
                 ]
               },
               {
                 "dice": "alcuni gelsi hanno piante maschili e femminili separate e fa i frutti solo la femmina",
                 "fonti": [
-                  71,
-                  72
+                  68,
+                  69
                 ]
               }
             ],
@@ -980,14 +966,12 @@
           55,
           56,
           57,
-          58,
           59,
-          61,
+          65,
           67,
           68,
-          70,
-          71,
-          72
+          69,
+          71
         ]
       },
       "pollice": []
@@ -1028,19 +1012,16 @@
           49,
           50,
           51,
-          52,
-          53,
+          56,
+          57,
           58,
           59,
-          60,
           61,
           63,
+          64,
           65,
-          66,
           67,
-          68,
-          70,
-          71
+          68
         ],
         "disaccordi": [
           {
@@ -1220,7 +1201,7 @@
           "fonti": [
             20,
             28,
-            59
+            57
           ]
         },
         {
@@ -1298,9 +1279,8 @@
             43,
             44,
             46,
-            50,
-            51,
-            53
+            49,
+            51
           ]
         },
         {
@@ -1318,8 +1298,7 @@
           "fonti": [
             46,
             47,
-            48,
-            49
+            48
           ]
         },
         {
@@ -1335,7 +1314,7 @@
           ],
           "fonti": [
             47,
-            49
+            48
           ]
         },
         {
@@ -1365,8 +1344,8 @@
             "un'altra varietà vicina migliora l'allegagione"
           ],
           "fonti": [
-            50,
-            52
+            49,
+            50
           ]
         },
         {
@@ -1382,9 +1361,9 @@
             "varietà resistenti"
           ],
           "fonti": [
-            59,
-            60,
-            61
+            57,
+            58,
+            59
           ]
         },
         {
@@ -1400,7 +1379,7 @@
             "un telo sotto l'albero a luglio e agosto"
           ],
           "fonti": [
-            63
+            61
           ]
         },
         {
@@ -1415,9 +1394,8 @@
             "in Europa il cancro è meno aggressivo che in America"
           ],
           "fonti": [
-            65,
-            66,
-            67
+            63,
+            64
           ]
         },
         {
@@ -1432,7 +1410,7 @@
             "portainnesti resistenti"
           ],
           "fonti": [
-            68
+            65
           ]
         },
         {
@@ -1448,8 +1426,8 @@
             "pota solo a riposo e togli i rami secchi"
           ],
           "fonti": [
-            70,
-            71
+            67,
+            68
           ]
         }
       ]
@@ -1469,7 +1447,7 @@
         10,
         18,
         19,
-        59
+        57
       ]
     },
     {
@@ -1496,10 +1474,10 @@
         11,
         43,
         47,
-        50,
+        49,
+        65,
         67,
-        68,
-        70
+        71
       ]
     }
   ],
@@ -1519,10 +1497,10 @@
       41,
       42,
       44,
+      60,
       62,
-      64,
-      71,
-      73
+      68,
+      70
     ],
     "casi": [
       {
@@ -1607,8 +1585,8 @@
         "animali": "tossica",
         "nota": "Il noce nero è tossico per cani e cavalli (due fonti), non per i gatti. Nei cani le noci e i malli ammuffiti possono dare tremori e convulsioni; i trucioli del legno danno problemi di equilibrio; nei cavalli laminite e coliche. Raccogli le noci cadute. Per le persone non abbiamo dati verificati: le noci si mangiano.",
         "fonti": [
-          62,
-          64
+          60,
+          62
         ]
       },
       {
@@ -1619,9 +1597,9 @@
         "animali": "non verificata",
         "nota": "Per il noce comune non abbiamo dati verificati sulla tossicità. Il noce nero, un suo parente, è tossico per cani e cavalli (due fonti), soprattutto con le noci e i malli ammuffiti: per prudenza raccogli le noci cadute e non lasciarle ai cani. Le noci si mangiano.",
         "fonti": [
-          61,
-          62,
-          64
+          59,
+          60,
+          62
         ]
       },
       {
@@ -1632,9 +1610,9 @@
         "animali": "non tossica",
         "nota": "Il gelso non è tossico per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati: i frutti maturi si mangiano. Una fonte sola (NC State) avverte che i frutti acerbi e il lattice bianco di foglie e germogli, se mangiati, possono dare mal di pancia e allucinazioni, con gravità bassa; un'altra (UF/IFAS) dice che il lattice può irritare la pelle. Non far mangiare ai bambini i frutti acerbi.",
         "fonti": [
-          71,
-          72,
-          73
+          68,
+          69,
+          70
         ]
       },
       {
@@ -1645,7 +1623,7 @@
         "animali": "non verificata",
         "nota": "Per il melograno non abbiamo dati verificati sulla tossicità per gli animali: per prudenza non dare loro foglie e bucce. Per le persone i frutti si mangiano; una fonte avverte che corteccia e radici contengono sostanze che, in dosi alte, danno vomito e disturbi alla vista: non usarle come rimedio fai da te.",
         "fonti": [
-          49
+          48
         ]
       },
       {
@@ -1656,7 +1634,7 @@
         "animali": "non verificata",
         "nota": "Per il kaki non abbiamo dati verificati sulla tossicità. I frutti si mangiano ben maturi: una fonte consiglia di non mangiare quelli astringenti finché non sono morbidi. Per prudenza non dare agli animali foglie e frutti.",
         "fonti": [
-          52
+          50
         ]
       },
       {
@@ -2100,15 +2078,6 @@
     },
     {
       "id": 48,
-      "titolo": "Punica granatum 'Wonderful'",
-      "sito": "Missouri Botanical Garden Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=253038",
-      "consultato": "2026-11-30",
-      "livello": "A",
-      "punto": "Culture, Problems"
-    },
-    {
-      "id": 49,
       "titolo": "Pomegranate (J. Morton, Fruits of Warm Climates, 1987)",
       "sito": "Purdue University, NewCROP",
       "url": "https://www.hort.purdue.edu/newcrop/morton/pomegranate.html",
@@ -2117,7 +2086,7 @@
       "punto": "Climate, Soil, Pollination, Culture, Harvesting and Yield, Pests and Diseases, Toxicity"
     },
     {
-      "id": 50,
+      "id": 49,
       "titolo": "Diospyros kaki",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/",
@@ -2126,16 +2095,7 @@
       "punto": "Description, Cultural Conditions, Insects and Diseases"
     },
     {
-      "id": 51,
-      "titolo": "Diospyros kaki 'Fuyu'",
-      "sito": "Missouri Botanical Garden Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=d401",
-      "consultato": "2026-11-30",
-      "livello": "A",
-      "punto": "Culture, Noteworthy Characteristics, Problems"
-    },
-    {
-      "id": 52,
+      "id": 50,
       "titolo": "Japanese Persimmon (J. Morton, Fruits of Warm Climates, 1987)",
       "sito": "Purdue University, NewCROP",
       "url": "https://www.hort.purdue.edu/newcrop/morton/japanese_persimmon.html",
@@ -2144,7 +2104,7 @@
       "punto": "Pollination, Climate, Soil, Culture, Cropping and Yield, Curing, Pests and Diseases"
     },
     {
-      "id": 53,
+      "id": 51,
       "titolo": "Acca sellowiana",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/acca-sellowiana/",
@@ -2153,7 +2113,7 @@
       "punto": "Description, Cultural Conditions, Cultivars"
     },
     {
-      "id": 54,
+      "id": 52,
       "titolo": "Pineapple Guava",
       "sito": "UF/IFAS Gardening Solutions",
       "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/pineapple-guava/",
@@ -2162,7 +2122,7 @@
       "punto": "Characteristics, Planting and Care"
     },
     {
-      "id": 55,
+      "id": 53,
       "titolo": "Feijoa (J. Morton, Fruits of Warm Climates, 1987)",
       "sito": "Purdue University, NewCROP",
       "url": "https://www.hort.purdue.edu/newcrop/morton/feijoa.html",
@@ -2171,7 +2131,7 @@
       "punto": "Climate, Soil, Pollination, Culture, Propagation, Season and Yield, Pests and Diseases"
     },
     {
-      "id": 56,
+      "id": 54,
       "titolo": "Ziziphus jujuba",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/",
@@ -2180,7 +2140,7 @@
       "punto": "Description, Cultural Conditions"
     },
     {
-      "id": 57,
+      "id": 55,
       "titolo": "Jujube",
       "sito": "UF/IFAS Gardening Solutions",
       "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/jujube/",
@@ -2189,7 +2149,7 @@
       "punto": "Jujube"
     },
     {
-      "id": 58,
+      "id": 56,
       "titolo": "Jujube (fact sheet)",
       "sito": "Texas A&M AgriLife Extension, Aggie Horticulture",
       "url": "https://aggie-horticulture.tamu.edu/fruit-nut/fact-sheets/jujube/",
@@ -2198,7 +2158,7 @@
       "punto": "Soils, Climate, Pests, Root sprouting, Fertilization"
     },
     {
-      "id": 59,
+      "id": 57,
       "titolo": "Walnuts",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/nuts/walnuts",
@@ -2207,7 +2167,7 @@
       "punto": "Quick facts, Cultivation, Pruning and training, Harvesting, Problems"
     },
     {
-      "id": 60,
+      "id": 58,
       "titolo": "Juglans regia (F)",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/plants/9504/juglans-regia-f/details",
@@ -2216,7 +2176,7 @@
       "punto": "Hardiness, Growing conditions, Pests, Diseases"
     },
     {
-      "id": 61,
+      "id": 59,
       "titolo": "Juglans regia",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/juglans-regia/",
@@ -2225,7 +2185,7 @@
       "punto": "Description, Cultural Conditions, Insects and Diseases"
     },
     {
-      "id": 62,
+      "id": 60,
       "titolo": "Juglans nigra",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/juglans-nigra/",
@@ -2234,7 +2194,7 @@
       "punto": "Description, Landscape (Problems)"
     },
     {
-      "id": 63,
+      "id": 61,
       "titolo": "Walnut husk fly",
       "sito": "UC Statewide IPM Program",
       "url": "https://ipm.ucanr.edu/home-and-landscape/walnut-husk-fly/",
@@ -2243,7 +2203,7 @@
       "punto": "Identification, Damage, Management"
     },
     {
-      "id": 64,
+      "id": 62,
       "titolo": "Black Walnut",
       "sito": "ASPCA Animal Poison Control",
       "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/black-walnut",
@@ -2252,7 +2212,7 @@
       "punto": "Toxicity, Clinical Signs"
     },
     {
-      "id": 65,
+      "id": 63,
       "titolo": "Castanea sativa",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/plants/3191/castanea-sativa/details",
@@ -2261,7 +2221,7 @@
       "punto": "Hardiness, Growing conditions, Pests, Diseases"
     },
     {
-      "id": 66,
+      "id": 64,
       "titolo": "Castanea sativa",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/castanea-sativa/",
@@ -2270,16 +2230,7 @@
       "punto": "Description, Cultural Conditions, Insects and Diseases"
     },
     {
-      "id": 67,
-      "titolo": "Castanea sativa",
-      "sito": "Missouri Botanical Garden Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280759",
-      "consultato": "2026-11-30",
-      "livello": "A",
-      "punto": "Culture, Noteworthy Characteristics, Problems"
-    },
-    {
-      "id": 68,
+      "id": 65,
       "titolo": "Growing Pistachios in New Mexico (Circular 532)",
       "sito": "New Mexico State University",
       "url": "https://pubs.nmsu.edu/_circulars/CR532/index.html",
@@ -2288,7 +2239,7 @@
       "punto": "Climate, Soil and Water Requirements, Pollination, Tree Nutrition, Training and Pruning, Harvest, Diseases, Insects"
     },
     {
-      "id": 69,
+      "id": 66,
       "titolo": "Pistachio",
       "sito": "Utah State University Extension, Tree Browser",
       "url": "https://extension.usu.edu/treebrowser/catalog/pistachio",
@@ -2297,7 +2248,7 @@
       "punto": "Description, Characteristics, Landscape Use"
     },
     {
-      "id": 70,
+      "id": 67,
       "titolo": "How to grow mulberries",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own",
@@ -2306,7 +2257,7 @@
       "punto": "Getting Started, Planting, Plant Care, Pruning And Training, Harvesting, Problem Solving"
     },
     {
-      "id": 71,
+      "id": 68,
       "titolo": "Morus alba",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/morus-alba/",
@@ -2315,7 +2266,7 @@
       "punto": "Description, Cultural Conditions, Poisonous to Humans, Tags"
     },
     {
-      "id": 72,
+      "id": 69,
       "titolo": "Mulberry",
       "sito": "UF/IFAS Gardening Solutions",
       "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/mulberry/",
@@ -2324,13 +2275,22 @@
       "punto": "Characteristics, Planting and Care"
     },
     {
-      "id": 73,
+      "id": 70,
       "titolo": "Mulberry Tree",
       "sito": "ASPCA Animal Poison Control",
       "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/mulberry-tree",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity"
+    },
+    {
+      "id": 71,
+      "titolo": "Planting and Caring for Chestnut Trees",
+      "sito": "The Connecticut Agricultural Experiment Station",
+      "url": "https://portal.ct.gov/-/media/caes/documents/publications/fact_sheets/plant_pathology_and_ecology/plantingandcaringforchestnuttreespdf.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Pagina 1 (impollinazione incrociata, terreno)"
     }
   ],
   "verifica": {

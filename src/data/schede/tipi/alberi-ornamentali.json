@@ -42,9 +42,8 @@
               24,
               26,
               27,
-              34,
-              36,
-              37
+              33,
+              35
             ]
           },
           {
@@ -81,9 +80,8 @@
           26,
           27,
           31,
-          34,
-          36,
-          37
+          33,
+          35
         ]
       },
       "pollice": []
@@ -155,9 +153,7 @@
               26,
               30,
               32,
-              33,
-              36,
-              37
+              35
             ]
           }
         ],
@@ -171,9 +167,7 @@
           26,
           30,
           32,
-          33,
-          36,
-          37
+          35
         ]
       },
       "pollice": []
@@ -194,7 +188,7 @@
               20,
               21,
               22,
-              36
+              35
             ]
           },
           {
@@ -206,8 +200,7 @@
               24,
               30,
               31,
-              32,
-              33
+              32
             ]
           },
           {
@@ -221,7 +214,7 @@
             "etichetta": "Melia (zone USDA 7a-10b)",
             "valore": "minime fino a circa −18 °C",
             "fonti": [
-              34
+              33
             ]
           },
           {
@@ -253,8 +246,7 @@
           31,
           32,
           33,
-          34,
-          36
+          35
         ]
       },
       "pollice": []
@@ -294,7 +286,7 @@
               21,
               26,
               32,
-              36
+              35
             ]
           },
           {
@@ -306,7 +298,7 @@
               24,
               30,
               31,
-              36
+              35
             ]
           }
         ],
@@ -323,7 +315,7 @@
           30,
           31,
           32,
-          36
+          35
         ]
       },
       "pollice": []
@@ -515,8 +507,7 @@
           24,
           26,
           27,
-          32,
-          33
+          32
         ]
       },
       "pollice": [],
@@ -655,8 +646,7 @@
             "non piantare l'albizia dove la malattia è già presente"
           ],
           "fonti": [
-            32,
-            33
+            32
           ]
         },
         {
@@ -765,9 +755,9 @@
       26,
       29,
       32,
+      33,
       34,
-      35,
-      36
+      35
     ],
     "casi": [
       {
@@ -778,8 +768,8 @@
         "animali": "tossica",
         "nota": "La melia è tossica per cani, gatti e cavalli (due fonti): i frutti maturi sono la parte più pericolosa, ma lo sono anche corteccia, foglie e fiori. Può dare vomito, diarrea, salivazione, debolezza e convulsioni. Per le persone una fonte sola (NC State) la segnala come velenosa, soprattutto i frutti e solo se se ne mangiano molti, e la indica come un pericolo per i bambini; non è ancora confermato da una seconda fonte. Raccogli i frutti caduti.",
         "fonti": [
-          34,
-          35
+          33,
+          34
         ]
       },
       {
@@ -854,7 +844,7 @@
         "animali": "non verificata",
         "nota": "Per le persone una fonte sola (NC State) avverte che la polpa dei semi del ginkgo irrita la pelle e, se mangiata, irrita bocca e gola e dà mal di pancia, nausea e diarrea; la gravità è bassa e serve mangiarne molta. Non è ancora confermato da una seconda fonte. Usa i guanti se raccogli i semi e scegli alberi maschi. Per gli animali non abbiamo dati verificati.",
         "fonti": [
-          36
+          35
         ]
       },
       {
@@ -1161,15 +1151,6 @@
     },
     {
       "id": 33,
-      "titolo": "Albizia julibrissin",
-      "sito": "Missouri Botanical Garden Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280416",
-      "consultato": "2026-11-30",
-      "livello": "A",
-      "punto": "Culture, Noteworthy Characteristics, Problems"
-    },
-    {
-      "id": 34,
       "titolo": "Melia azedarach",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/melia-azedarach/",
@@ -1178,7 +1159,7 @@
       "punto": "Description, Cultural Conditions, Poisonous to Humans"
     },
     {
-      "id": 35,
+      "id": 34,
       "titolo": "Chinaberry Tree",
       "sito": "ASPCA Animal Poison Control",
       "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/chinaberry-tree",
@@ -1187,22 +1168,13 @@
       "punto": "Toxicity, Clinical Signs"
     },
     {
-      "id": 36,
+      "id": 35,
       "titolo": "Ginkgo biloba",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Description, Cultural Conditions, Poisonous to Humans"
-    },
-    {
-      "id": 37,
-      "titolo": "Ginkgo biloba",
-      "sito": "Missouri Botanical Garden Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280988",
-      "consultato": "2026-11-30",
-      "livello": "A",
-      "punto": "Culture, Noteworthy Characteristics, Problems"
     }
   ],
   "verifica": {

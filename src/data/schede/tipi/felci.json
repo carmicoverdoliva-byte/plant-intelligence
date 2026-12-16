@@ -445,7 +445,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Per la maggior parte delle felci non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali. La felce di Boston non è tossica per cani e gatti (due fonti). La felce aquilina è pericolosa: non va mangiata né dalle persone né dagli animali.",
+    "nota": "Per la maggior parte delle felci non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali. La felce di Boston non è tossica per cani e gatti (due fonti). La felce aquilina è pericolosa: non va mangiata né dalle persone né dagli animali. L'equiseto è tossico per gli animali, soprattutto per i cavalli (tre fonti).",
     "fonti": [
       5,
       6,
@@ -456,7 +456,10 @@
       15,
       16,
       17,
-      19
+      19,
+      20,
+      21,
+      22
     ],
     "casi": [
       {
@@ -511,6 +514,19 @@
           11,
           16,
           17
+        ]
+      },
+      {
+        "taxa": [
+          "Equisetum"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "L'equiseto è tossico per gli animali, soprattutto per i cavalli (tre fonti): contiene una sostanza che distrugge la vitamina B1. Se lo mangiano per giorni o settimane, anche secco nel fieno, causa debolezza, dimagrimento, tremori e nei casi gravi la morte. Per le persone non abbiamo dati verificati: tienilo lontano dai bambini.",
+        "fonti": [
+          20,
+          21,
+          22
         ]
       }
     ]
@@ -686,6 +702,33 @@
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Safety, Cooking fiddleheads"
+    },
+    {
+      "id": 20,
+      "titolo": "Field Horsetail (Equisetum arvense)",
+      "sito": "ASPCA",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/field-horsetail",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    },
+    {
+      "id": 21,
+      "titolo": "Common Horsetail",
+      "sito": "Cornell Botanic Gardens (Cornell University)",
+      "url": "https://cornellbotanicgardens.org/plant/common-horsetail/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous"
+    },
+    {
+      "id": 22,
+      "titolo": "Equisetum arvense",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/equisetum-arvense/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Description, Poison Symptoms, Poison Toxic Principle"
     }
   ],
   "verifica": {

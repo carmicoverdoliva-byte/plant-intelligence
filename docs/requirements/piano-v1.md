@@ -528,6 +528,16 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       Agriculture, nidirect, ISPRA, regolamenti UE, Regione Lombardia, Regione Piemonte, Galasso et al. 2024.
       Il Missouri Botanical Garden si tratta come Gardenia (lo legge solo l'utente): le sue 10 fonti rimaste si
       sostituiscono in un passo a parte.
+  - **Fonti del Missouri Botanical Garden tolte, 2026-12-16:** le 10 fonti rimaste (graminacee 5, alberi da frutto 3,
+    alberi ornamentali 2) sono state sostituite con altre fonti A già lette (NC State, RHS, University of Florida, Morton)
+    o con fonti nuove (NC State per miscanto, hakonechloa, pennisetum e stipa; Connecticut Agricultural Experiment
+    Station per il castagno, che ha bisogno di un secondo albero). Tolta la riga sulla cocciniglia del miscanto, che
+    nessun'altra fonte A leggibile descrive. Pampas: il limite prudente passa da −12 °C a −15 °C (RHS), con il
+    disaccordo NC State (fino a −23 °C). Hakonechloa: regge anche l'ombra (NC State). Nessun cambiamento di tossicità.
+    - Felci: equiseto (*Equisetum*) tossico per gli animali, soprattutto i cavalli (ASPCA, Cornell, NC State),
+      persone non verificata, con la riga antiveleni.
+    - Bulbose: la calla (*Zantedeschia aethiopica*) è invasiva in Italia (Galasso et al. 2024): meglio non piantarla
+      vicino a fossi e stagni naturali.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

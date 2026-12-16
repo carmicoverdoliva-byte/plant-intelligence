@@ -521,6 +521,13 @@
             "fonti": [
               52
             ]
+          },
+          {
+            "etichetta": "Calla (Zantedeschia aethiopica)",
+            "valore": "invasiva in Italia secondo lo studio del 2024 (Galasso et al.): ti consigliamo di non piantarla vicino a fossi e stagni naturali",
+            "fonti": [
+              73
+            ]
           }
         ],
         "fonti": [
@@ -531,7 +538,8 @@
           11,
           12,
           15,
-          52
+          52,
+          73
         ]
       },
       "pollice": []
@@ -1753,6 +1761,15 @@
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 73,
+      "titolo": "A second update to the checklist of the vascular flora alien to Italy (Galasso et al. 2024, Plant Biosystems 158: 297-340)",
+      "sito": "Università Mediterranea di Reggio Calabria, archivio IRIS",
+      "url": "https://iris.unirc.it/retrieve/handle/20.500.12318/149937/428170/Checklist_Aliene_2024%20PostPrint.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Elenco delle specie: Araceae (Zantedeschia aethiopica, INV)"
     }
   ],
   "verifica": {

@@ -37,23 +37,21 @@
             "fonti": [
               1,
               5,
-              6,
-              7,
-              9
+              7
             ]
           },
           {
             "etichetta": "Festuca blu",
             "valore": "sole pieno: al sole le foglie hanno un colore più bello che all'ombra",
             "fonti": [
-              8
+              6
             ]
           },
           {
             "etichetta": "Hakonechloa",
-            "valore": "mezz'ombra: il sole pieno brucia le foglie, l'ombra fitta spegne i colori",
+            "valore": "mezz'ombra o ombra; al riparo dal sole pieno i colori restano più vivi; col caldo e poca acqua le foglie si bruciano",
             "fonti": [
-              12
+              40
             ]
           },
           {
@@ -62,14 +60,14 @@
             "fonti": [
               4,
               5,
-              15
+              10
             ]
           },
           {
             "etichetta": "Bambù",
             "valore": "posto soleggiato e riparato",
             "fonti": [
-              13
+              8
             ]
           }
         ],
@@ -80,10 +78,8 @@
           6,
           7,
           8,
-          9,
-          12,
-          13,
-          15
+          10,
+          40
         ]
       },
       "pollice": []
@@ -110,57 +106,53 @@
             "valore": "acqua solo nei periodi lunghi di caldo e secco (vedi il disaccordo)",
             "fonti": [
               1,
-              5,
-              7,
-              11
+              5
             ]
           },
           {
             "etichetta": "Stipa tenuissima",
-            "valore": "terreno da asciutto a medio; nel bagnato marcisce",
+            "valore": "terreno ben drenato, regge anche l'asciutto; nel terreno troppo bagnato le radici marciscono",
             "fonti": [
-              10
+              42
             ]
           },
           {
             "etichetta": "Bambù",
             "valore": "in piena terra nei periodi secchi; in vaso abbondante, e d'inverno mai secco",
             "fonti": [
-              13
+              8
             ]
           },
           {
             "etichetta": "Carici",
             "valore": "terreno sempre fresco; male nel secco",
             "fonti": [
-              15
+              10
             ]
           },
           {
             "etichetta": "Prato già fatto",
             "valore": "non si annaffia nemmeno se ingiallisce con la siccità; si annaffia solo il prato appena seminato o posato a zolle",
             "fonti": [
-              16
+              11
             ]
           },
           {
             "etichetta": "Carici di palude",
             "valore": "nel fango o in meno di 5 cm d'acqua (Carex elata, C. pendula, C. pseudocyperus)",
             "fonti": [
-              43
+              38
             ]
           }
         ],
         "fonti": [
           1,
           5,
-          7,
+          8,
           10,
           11,
-          13,
-          15,
-          16,
-          43
+          38,
+          42
         ],
         "disaccordi": [
           {
@@ -187,7 +179,7 @@
     },
     "temperatura": {
       "lineeGuida": {
-        "riassunto": "Quasi tutte le erbe ornamentali reggono bene il freddo italiano; la pampas regge meno delle altre. Le parti secche lasciate in piedi d'inverno proteggono la base della pianta.",
+        "riassunto": "Quasi tutte le erbe ornamentali reggono bene il freddo italiano; la pampas e la Stipa tenuissima reggono meno delle altre. Le parti secche lasciate in piedi d'inverno proteggono la base della pianta.",
         "coseDaFare": [
           "Lascia in piedi d'inverno le erbe che seccano: proteggono la base."
         ],
@@ -196,60 +188,60 @@
             "etichetta": "Miscanto, hakonechloa (zona USDA 5)",
             "valore": "fino a circa −29 °C",
             "fonti": [
-              6,
-              12
+              39,
+              40
             ]
           },
           {
             "etichetta": "Erba della fontana Pennisetum alopecuroides (zona USDA 6)",
             "valore": "fino a circa −23 °C",
             "fonti": [
-              7
+              41
             ]
           },
           {
             "etichetta": "Stipa tenuissima (zona USDA 7)",
             "valore": "fino a circa −18 °C",
             "fonti": [
-              10
+              42
             ]
           },
           {
             "etichetta": "Erba della pampas",
-            "valore": "fino a circa −12 °C (zona USDA 8) oppure fino a −15/−20 °C (vedi il disaccordo)",
+            "valore": "fino a −15/−20 °C secondo la RHS; NC State la dà fino alla zona USDA 6, circa −23 °C (vedi il disaccordo)",
             "fonti": [
-              11,
-              18
+              17,
+              13
             ]
           }
         ],
         "fonti": [
           1,
-          6,
-          7,
-          10,
-          11,
-          12,
-          18
+          13,
+          17,
+          39,
+          40,
+          41,
+          42
         ],
         "disaccordi": [
           {
             "tema": "Quanto freddo regge l'erba della pampas",
             "posizioni": [
               {
-                "dice": "fino a circa −12 °C (zona USDA 8)",
+                "dice": "fino a circa −23 °C (zona USDA 6)",
                 "fonti": [
-                  11
+                  17
                 ]
               },
               {
                 "dice": "fino a −15/−20 °C (classe di rusticità H6)",
                 "fonti": [
-                  18
+                  13
                 ]
               }
             ],
-            "sceltaPrudente": "Considera −12 °C come limite: dove gli inverni sono più freddi scegli un posto riparato."
+            "sceltaPrudente": "Considera −15 °C come limite: dove gli inverni sono più freddi scegli un posto riparato."
           }
         ]
       },
@@ -270,8 +262,8 @@
             "fonti": [
               1,
               5,
-              8,
-              9
+              6,
+              7
             ]
           },
           {
@@ -285,14 +277,14 @@
             "etichetta": "Hakonechloa",
             "valore": "terra ricca, fresca ma ben drenata",
             "fonti": [
-              12
+              40
             ]
           },
           {
             "etichetta": "Bambù",
             "valore": "terra fresca e fertile, mai fradicia né troppo secca",
             "fonti": [
-              13
+              8
             ]
           },
           {
@@ -300,18 +292,18 @@
             "valore": "terreno sempre fresco o umido; alcune vogliono terra acida",
             "fonti": [
               5,
-              15
+              10
             ]
           }
         ],
         "fonti": [
           1,
           5,
+          6,
+          7,
           8,
-          9,
-          12,
-          13,
-          15
+          10,
+          40
         ]
       },
       "pollice": []
@@ -345,14 +337,14 @@
             "etichetta": "Bambù in piena terra",
             "valore": "concime granulare in primavera, solo su terreni poveri o leggeri",
             "fonti": [
-              13
+              8
             ]
           },
           {
             "etichetta": "Bambù in vaso",
             "valore": "concime liquido da marzo a ottobre",
             "fonti": [
-              13
+              8
             ]
           }
         ],
@@ -360,7 +352,7 @@
           1,
           2,
           5,
-          13
+          8
         ]
       },
       "pollice": []
@@ -412,8 +404,8 @@
             "etichetta": "Bambù in vaso",
             "valore": "vaso largo e profondo almeno 45 cm; rinvaso o divisione ogni pochi anni",
             "fonti": [
-              13,
-              14
+              8,
+              9
             ]
           }
         ],
@@ -421,8 +413,8 @@
           1,
           3,
           5,
-          13,
-          14
+          8,
+          9
         ],
         "disaccordi": [
           {
@@ -497,9 +489,7 @@
             "fonti": [
               1,
               2,
-              5,
-              6,
-              7
+              5
             ]
           },
           {
@@ -537,65 +527,64 @@
             "valore": "taglio deciso ogni anno a inizio primavera, con guanti spessi e occhiali; non bruciarla",
             "fonti": [
               2,
-              11,
-              18
+              13
             ]
           },
           {
             "etichetta": "Barriera per i bambù \"che corrono\"",
             "valore": "profonda almeno 60 cm (meglio 1,2 m), alta almeno 7,5 cm sopra il terreno, giunti sovrapposti di almeno 30 cm",
             "fonti": [
-              13,
-              14
+              8,
+              9
             ]
           },
           {
             "etichetta": "Trincea al posto della barriera",
             "valore": "profonda circa 30 cm, a 30-50 cm dal cespo; si tagliano i rizomi almeno una volta l'anno",
             "fonti": [
-              14
+              9
             ]
           },
           {
             "etichetta": "Prato",
             "valore": "si taglia togliendo al massimo un terzo dell'altezza: circa 4 cm in primavera e autunno, circa 2,5 cm d'estate, più alto o niente taglio con la siccità",
             "fonti": [
-              16,
-              17
+              11,
+              12
             ]
           },
           {
             "etichetta": "Specie vietate in tutta l'UE",
             "valore": "erba della fontana Cenchrus setaceus (Pennisetum setaceum) dal 2017 e pampas a fiori rosa Cortaderia jubata dal 2019: non si tengono, coltivano, vendono, regalano, scambiano, trasportano, fanno riprodurre né liberano",
             "fonti": [
-              32,
-              33,
-              34,
-              35,
-              42
+              27,
+              28,
+              29,
+              30,
+              37
             ]
           },
           {
             "etichetta": "Pampas a fiori rosa o pampas comune",
             "valore": "si distinguono con difficoltà: la prima ha pennacchi rosa-viola ben più alti delle foglie, la seconda pennacchi argentati",
             "fonti": [
-              36
+              31
             ]
           },
           {
             "etichetta": "Pampas comune, canna comune, cipero ombrello",
             "valore": "invasive in Italia secondo l'elenco delle piante esotiche del 2024 (il cipero ombrello nella sottospecie flabelliformis, la più comune): meglio non piantarle",
             "fonti": [
-              37
+              32
             ]
           },
           {
             "etichetta": "Regole regionali (esempi)",
             "valore": "Lombardia: tutti i bambù nella lista nera (vietato introdurli o liberarli negli ambienti naturali); Piemonte: miscanto (Miscanthus sinensis) tra le specie da eliminare, e da evitare canna comune, bambù e ciperi esotici. Informati sulle regole della tua regione",
             "fonti": [
-              35,
-              38,
-              39
+              30,
+              33,
+              34
             ]
           }
         ],
@@ -603,22 +592,19 @@
           1,
           2,
           5,
-          6,
-          7,
-          11,
+          8,
+          9,
+          12,
           13,
-          14,
-          17,
-          18,
+          27,
+          28,
+          29,
+          30,
+          31,
           32,
           33,
           34,
-          35,
-          36,
-          37,
-          38,
-          39,
-          42
+          37
         ],
         "disaccordi": [
           {
@@ -646,7 +632,7 @@
     },
     "problemi": {
       "lineeGuida": {
-        "riassunto": "I problemi più comuni sono la ruggine sulle foglie e i pochi fiori, di solito per poca luce o troppo concime. Il miscanto può avere una cocciniglia sua. Il bambù può avere ruggine, marciume delle radici e afidi, e perde le foglie se gli manca l'acqua. La stipa marcisce nel terreno bagnato.",
+        "riassunto": "I problemi più comuni sono la ruggine sulle foglie e i pochi fiori, di solito per poca luce o troppo concime. Il bambù può avere ruggine, marciume delle radici e afidi, e perde le foglie se gli manca l'acqua. La stipa marcisce nel terreno bagnato.",
         "coseDaFare": [
           "Se compare la ruggine, dividi il cespo e fai circolare più aria.",
           "Se fiorisce poco, dagli più sole e meno concime.",
@@ -655,9 +641,8 @@
         "valori": [],
         "fonti": [
           1,
-          6,
-          10,
-          13
+          8,
+          42
         ]
       },
       "pollice": [],
@@ -675,8 +660,7 @@
           ],
           "fonti": [
             1,
-            6,
-            13
+            8
           ]
         },
         {
@@ -695,32 +679,18 @@
           ]
         },
         {
-          "nome": "Cocciniglia del miscanto",
-          "tipo": "parassita",
-          "frequenza": "non indicata",
-          "segni": [
-            "le nostre fonti non descrivono i segni"
-          ],
-          "prevenzione": [
-            "controlla spesso la pianta e intervieni presto"
-          ],
-          "fonti": [
-            6
-          ]
-        },
-        {
-          "nome": "Marciume della base (stipa)",
+          "nome": "Marciume delle radici (stipa)",
           "tipo": "malattia",
           "frequenza": "non indicata",
           "segni": [
-            "la base del cespo marcisce"
+            "le nostre fonti non descrivono i segni"
           ],
           "prevenzione": [
             "terreno ben drenato",
             "niente ristagni"
           ],
           "fonti": [
-            10
+            42
           ]
         },
         {
@@ -735,7 +705,7 @@
             "acqua regolare, soprattutto in vaso"
           ],
           "fonti": [
-            13
+            8
           ]
         },
         {
@@ -749,7 +719,7 @@
             "terra che non resti fradicia"
           ],
           "fonti": [
-            13
+            8
           ]
         },
         {
@@ -763,7 +733,7 @@
             "controlla spesso la pianta e intervieni presto"
           ],
           "fonti": [
-            13
+            8
           ]
         }
       ]
@@ -776,7 +746,7 @@
       "cosaDiconoLeFonti": "La RHS dice che la fioritura del bambù è rara e che non è vero che la pianta muoia sempre; però è vero che di solito non si riprende del tutto. Se fiorisce una sola canna, la si taglia. Se fiorisce tutto il cespo, si continua ad annaffiare e concimare, e la primavera dopo si taglia tutto a terra, con un concime ricco di azoto.",
       "inPratica": "Non buttarlo subito: taglia le canne fiorite e aiuta la pianta con acqua e concime.",
       "fonti": [
-        13
+        8
       ]
     },
     {
@@ -785,8 +755,8 @@
       "cosaDiconoLeFonti": "Il bambù della fortuna (lucky bamboo) è una dracena, Dracaena sanderiana, e il bambù sacro è la Nandina domestica, un arbusto: nessuno dei due è un vero bambù. A differenza del bambù dorato, sono tossici per cani, gatti e bambini: la dracena in modo lieve, la nandina in modo grave.",
       "inPratica": "Per la loro cura e la loro tossicità guarda le schede delle piante tropicali da foglia (dracena) e degli arbusti (nandina).",
       "fonti": [
-        40,
-        41
+        35,
+        36
       ]
     }
   ],
@@ -796,6 +766,11 @@
     "animali": "non verificata",
     "nota": "Per la maggior parte delle graminacee, dei bambù e delle carici non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali. Attenzione ai forasacchi, le spighe secche che possono ferire i cani.",
     "fonti": [
+      13,
+      14,
+      15,
+      16,
+      17,
       18,
       19,
       20,
@@ -804,12 +779,7 @@
       23,
       24,
       25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31
+      26
     ],
     "casi": [
       {
@@ -820,10 +790,10 @@
         "animali": "non tossica",
         "nota": "Il bambù dorato non è tossico per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati: i germogli dei bambù si mangiano, ma solo cotti, mai crudi, perché da crudi contengono sostanze che liberano cianuro (due agenzie per la sicurezza alimentare). Per gli altri bambù non abbiamo dati verificati.",
         "fonti": [
-          19,
-          21,
-          30,
-          31
+          14,
+          16,
+          25,
+          26
         ]
       },
       {
@@ -840,8 +810,8 @@
         "animali": "non verificata",
         "nota": "Per questo bambù non abbiamo dati verificati sulla tossicità: per prudenza tienilo lontano da bambini e animali. I germogli dei bambù si mangiano solo cotti, mai crudi, perché da crudi contengono sostanze che liberano cianuro (due agenzie per la sicurezza alimentare).",
         "fonti": [
-          30,
-          31
+          25,
+          26
         ]
       },
       {
@@ -852,9 +822,9 @@
         "animali": "non tossica",
         "nota": "L'erba della pampas non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati sulla tossicità, ma le foglie sono molto taglienti: maneggiala con guanti spessi e occhiali.",
         "fonti": [
-          18,
-          20,
-          22
+          13,
+          15,
+          17
         ]
       },
       {
@@ -865,10 +835,10 @@
         "animali": "tossica",
         "nota": "Una fonte sola (NC State, sul sorgo comune Sorghum bicolor) segnala che la pianta giovane è velenosa per le persone, con gravità bassa (diarrea, capogiri, mal di testa); non è ancora confermato da una seconda fonte. Il chicco maturo, lavorato, è un alimento. Per gli animali le fonti concordano: soprattutto le piante giovani, gelate o appassite per la siccità possono avvelenare cavalli e bestiame (anche la sorghetta, Sorghum halepense). Per cani e gatti le fonti non concordano: una lo indica come non tossico, un'altra dice che la sorghetta può far male a tutti gli animali.",
         "fonti": [
-          23,
-          24,
-          25,
-          26
+          18,
+          19,
+          20,
+          21
         ]
       },
       {
@@ -881,8 +851,8 @@
         "animali": "tossica (una fonte)",
         "nota": "Una fonte sola (Purdue University) segnala che la festuca da prato può far ammalare cavalli e bovini al pascolo, per colpa di un fungo che vive dentro la pianta (zoppia, problemi nelle cavalle gravide); non è ancora confermato da una seconda fonte. Le fonti parlano solo di cavalli e bovini (e forse di altri ruminanti) e non della festuca blu da giardino. Per le persone non abbiamo dati verificati.",
         "fonti": [
-          27,
-          28
+          22,
+          23
         ]
       },
       {
@@ -893,8 +863,8 @@
         "animali": "non verificata",
         "nota": "Non abbiamo dati verificati sulla tossicità, ma le spighe secche (i forasacchi) possono infilarsi nel naso, nelle orecchie, negli occhi e tra le dita dei cani e spostarsi dentro il corpo (due fonti). Controlla il cane dopo i prati e portalo dal veterinario se starnutisce spesso o scuote la testa.",
         "fonti": [
-          28,
-          29
+          23,
+          24
         ]
       }
     ]
@@ -952,24 +922,6 @@
     },
     {
       "id": 6,
-      "titolo": "Miscanthus sinensis 'Zebrinus'",
-      "sito": "Missouri Botanical Garden, Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=u940",
-      "consultato": "2026-12-16",
-      "livello": "A",
-      "punto": "Culture, Problems, Noteworthy Characteristics"
-    },
-    {
-      "id": 7,
-      "titolo": "Pennisetum alopecuroides",
-      "sito": "Missouri Botanical Garden, Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e500",
-      "consultato": "2026-12-16",
-      "livello": "A",
-      "punto": "Culture, Problems, Noteworthy Characteristics"
-    },
-    {
-      "id": 8,
       "titolo": "Festuca",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/plants/festuca",
@@ -978,7 +930,7 @@
       "punto": "Growing guide"
     },
     {
-      "id": 9,
+      "id": 7,
       "titolo": "Stipa",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/plants/stipa",
@@ -987,34 +939,7 @@
       "punto": "Growing guide"
     },
     {
-      "id": 10,
-      "titolo": "Nassella tenuissima",
-      "sito": "Missouri Botanical Garden, Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285344",
-      "consultato": "2026-12-16",
-      "livello": "A",
-      "punto": "Culture, Problems, Noteworthy Characteristics"
-    },
-    {
-      "id": 11,
-      "titolo": "Cortaderia selloana",
-      "sito": "Missouri Botanical Garden, Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285194",
-      "consultato": "2026-12-16",
-      "livello": "A",
-      "punto": "Culture, Problems, Noteworthy Characteristics"
-    },
-    {
-      "id": 12,
-      "titolo": "Hakonechloa macra",
-      "sito": "Missouri Botanical Garden, Plant Finder",
-      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285349",
-      "consultato": "2026-12-16",
-      "livello": "A",
-      "punto": "Culture, Problems, Noteworthy Characteristics"
-    },
-    {
-      "id": 13,
+      "id": 8,
       "titolo": "How to grow bamboo",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/plants/types/grasses/bamboo/growing-guide",
@@ -1023,7 +948,7 @@
       "punto": "Choosing, Planting, Watering, Feeding, Containing, Containers, Flowering, Problems"
     },
     {
-      "id": 14,
+      "id": 9,
       "titolo": "Bamboo control in gardens",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/plants/types/grasses/bamboo-control",
@@ -1032,7 +957,7 @@
       "punto": "Barriers, Trenching, Containers"
     },
     {
-      "id": 15,
+      "id": 10,
       "titolo": "Carex",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/plants/carex",
@@ -1041,7 +966,7 @@
       "punto": "Growing guide"
     },
     {
-      "id": 16,
+      "id": 11,
       "titolo": "Lawn care for drought conditions",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/lawns/drought-care",
@@ -1050,7 +975,7 @@
       "punto": "Watering, Mowing, Autumn renovation"
     },
     {
-      "id": 17,
+      "id": 12,
       "titolo": "How to mow a lawn",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/lawns/how-to-mow-a-lawn",
@@ -1059,7 +984,7 @@
       "punto": "Mowing height, How often"
     },
     {
-      "id": 18,
+      "id": 13,
       "titolo": "Cortaderia selloana",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/plants/4431/cortaderia-selloana/details",
@@ -1068,7 +993,7 @@
       "punto": "How to care"
     },
     {
-      "id": 19,
+      "id": 14,
       "titolo": "Bamboo (Phyllostachys aurea)",
       "sito": "ASPCA Animal Poison Control",
       "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/bamboo",
@@ -1077,7 +1002,7 @@
       "punto": "Toxicity"
     },
     {
-      "id": 20,
+      "id": 15,
       "titolo": "Pampas Grass (Cortaderia selloana)",
       "sito": "ASPCA Animal Poison Control",
       "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/pampas-grass",
@@ -1086,7 +1011,7 @@
       "punto": "Toxicity"
     },
     {
-      "id": 21,
+      "id": 16,
       "titolo": "Phyllostachys aurea",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/phyllostachys-aurea/",
@@ -1095,16 +1020,16 @@
       "punto": "Edibility, Tags"
     },
     {
-      "id": 22,
+      "id": 17,
       "titolo": "Cortaderia selloana",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/cortaderia-selloana/",
       "consultato": "2026-12-16",
       "livello": "A",
-      "punto": "Leaf, Problems, Tags"
+      "punto": "Leaf, Problems, Tags, USDA Plant Hardiness Zone"
     },
     {
-      "id": 23,
+      "id": 18,
       "titolo": "Sorghum bicolor",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/sorghum-bicolor/",
@@ -1113,7 +1038,7 @@
       "punto": "Poisonous to Humans, Tags"
     },
     {
-      "id": 24,
+      "id": 19,
       "titolo": "Sorghum halepense",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/sorghum-halepense/",
@@ -1122,7 +1047,7 @@
       "punto": "Poisonous to Humans, Tags"
     },
     {
-      "id": 25,
+      "id": 20,
       "titolo": "Sudan Grass (Sorghum vulgare var. sudanense)",
       "sito": "ASPCA Animal Poison Control",
       "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sudan-grass",
@@ -1131,7 +1056,7 @@
       "punto": "Toxicity"
     },
     {
-      "id": 26,
+      "id": 21,
       "titolo": "Johnsongrass (toxic plants)",
       "sito": "Purdue University, Small Integrated Pasture Animal Center (SIPAC)",
       "url": "https://ag.purdue.edu/department/arge/PACs/sipac/toxic-plants/johnsongrass.html",
@@ -1140,7 +1065,7 @@
       "punto": "Toxicity, Signs"
     },
     {
-      "id": 27,
+      "id": 22,
       "titolo": "Tall fescue (toxic plants)",
       "sito": "Purdue University, Small Integrated Pasture Animal Center (SIPAC)",
       "url": "https://ag.purdue.edu/department/arge/PACs/sipac/toxic-plants/tall-fescue.html",
@@ -1149,7 +1074,7 @@
       "punto": "Toxicity, Signs"
     },
     {
-      "id": 28,
+      "id": 23,
       "titolo": "Indiana Plants Poisonous to Livestock and Pets (WS-9)",
       "sito": "Purdue University Extension",
       "url": "https://ag.purdue.edu/btny/purdueweedscience/wp-content/uploads/2021/01/WS-9.pdf",
@@ -1158,7 +1083,7 @@
       "punto": "Foxtail barley, Tall fescue, Johnsongrass"
     },
     {
-      "id": 29,
+      "id": 24,
       "titolo": "Foxtails pose autumn threat to dogs",
       "sito": "University of California, Davis",
       "url": "https://www.ucdavis.edu/news/foxtails-pose-autumn-threat-dogs",
@@ -1167,7 +1092,7 @@
       "punto": "intero articolo"
     },
     {
-      "id": 30,
+      "id": 25,
       "titolo": "Cassava and bamboo shoots",
       "sito": "Food Standards Australia New Zealand (FSANZ)",
       "url": "https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava",
@@ -1176,7 +1101,7 @@
       "punto": "Bamboo shoots"
     },
     {
-      "id": 31,
+      "id": 26,
       "titolo": "Natural Toxins in Food Plants (Risk Assessment Studies Report No. 27)",
       "sito": "Centre for Food Safety, Hong Kong",
       "url": "https://cfs.gov.hk/english/programme/programme_rafs/programme_rafs_fc_01_17_report.html",
@@ -1185,7 +1110,7 @@
       "punto": "Cyanogenic glycosides, bamboo shoots"
     },
     {
-      "id": 32,
+      "id": 27,
       "titolo": "Regolamento di esecuzione (UE) 2017/1263 (seconda lista unionale)",
       "sito": "ISPRA, portale delle specie esotiche invasive",
       "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2017_1263_seconda_lista_unionale.pdf",
@@ -1194,7 +1119,7 @@
       "punto": "Allegato: Pennisetum setaceum"
     },
     {
-      "id": 33,
+      "id": 28,
       "titolo": "Regolamento di esecuzione (UE) 2019/1262 (terza lista unionale)",
       "sito": "ISPRA, portale delle specie esotiche invasive",
       "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2019_1262_terza_lista_unionale.pdf",
@@ -1203,7 +1128,7 @@
       "punto": "Allegato: Cortaderia jubata, Ehrharta calycina"
     },
     {
-      "id": 34,
+      "id": 29,
       "titolo": "Regolamento di esecuzione (UE) 2025/1422 (quinta lista unionale)",
       "sito": "ISPRA, portale delle specie esotiche invasive",
       "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2025_1422_quinta_lista_unionale.pdf",
@@ -1212,7 +1137,7 @@
       "punto": "Allegato: Cenchrus setaceus (Pennisetum setaceum)"
     },
     {
-      "id": 35,
+      "id": 30,
       "titolo": "Gli obblighi in breve (aggiornamento 2022)",
       "sito": "Regione Lombardia",
       "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/quadro-normativo-specie-aliene-invasive/allegati/gli-obblighi-in-breve-aggiornamento-2022.pdf",
@@ -1221,7 +1146,7 @@
       "punto": "Restrizioni (art. 7 del Regolamento UE 1143/2014); liste nere regionali"
     },
     {
-      "id": 36,
+      "id": 31,
       "titolo": "Cortaderia jubata (scheda della specie)",
       "sito": "ISPRA, portale delle specie esotiche invasive",
       "url": "https://specieinvasive.isprambiente.it/images/schede-specie/Cortaderia_jubata-Cortaderia_a_fiori_rosa.pdf",
@@ -1230,7 +1155,7 @@
       "punto": "Descrizione, differenze da C. selloana"
     },
     {
-      "id": 37,
+      "id": 32,
       "titolo": "A second update to the checklist of the vascular flora alien to Italy (Galasso et al. 2024, Plant Biosystems 158: 297-340)",
       "sito": "Università Mediterranea di Reggio Calabria, archivio IRIS",
       "url": "https://iris.unirc.it/retrieve/handle/20.500.12318/149937/428170/Checklist_Aliene_2024%20PostPrint.pdf",
@@ -1239,7 +1164,7 @@
       "punto": "Elenco delle specie: Poaceae"
     },
     {
-      "id": 38,
+      "id": 33,
       "titolo": "Allegato B: elenchi delle specie vegetali esotiche invasive (aggiornamento 2024)",
       "sito": "Regione Piemonte",
       "url": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2024-09/Allegato%20B_elenchi%20specie%20vegetali%20invasive_aggiornamento%202024.pdf",
@@ -1248,7 +1173,7 @@
       "punto": "Management List"
     },
     {
-      "id": 39,
+      "id": 34,
       "titolo": "DGR 2658/2019: aggiornamento delle liste nere delle specie alloctone",
       "sito": "Regione Lombardia",
       "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/quadro-normativo-specie-aliene-invasive/allegati/dgr-2658-2019-aggiornamento-delle-liste-nere-delle-specie-alloctone.pdf",
@@ -1257,7 +1182,7 @@
       "punto": "Lista nera delle specie vegetali: Bambù"
     },
     {
-      "id": 40,
+      "id": 35,
       "titolo": "Dracaena sanderiana",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/",
@@ -1266,7 +1191,7 @@
       "punto": "Tags, Poisonous to Humans"
     },
     {
-      "id": 41,
+      "id": 36,
       "titolo": "Nandina domestica",
       "sito": "NC State Extension Gardener Plant Toolbox",
       "url": "https://plants.ces.ncsu.edu/plants/nandina-domestica/",
@@ -1275,7 +1200,7 @@
       "punto": "Poisonous to Humans, Tags"
     },
     {
-      "id": 42,
+      "id": 37,
       "titolo": "Regolamento (UE) n. 1143/2014 sulle specie esotiche invasive",
       "sito": "EUR-Lex, Gazzetta ufficiale dell'Unione europea",
       "url": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj/ita",
@@ -1284,13 +1209,49 @@
       "punto": "Art. 7 (Restrizioni), par. 1; art. 31 (riguarda solo gli animali da compagnia)"
     },
     {
-      "id": 43,
+      "id": 38,
       "titolo": "Choosing pond plants",
       "sito": "Royal Horticultural Society",
       "url": "https://www.rhs.org.uk/ponds/pond-plants",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Marginal plants: very shallow water (Carex elata, C. pendula, C. pseudocyperus)"
+    },
+    {
+      "id": 39,
+      "titolo": "Miscanthus sinensis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/miscanthus-sinensis/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "USDA Plant Hardiness Zone"
+    },
+    {
+      "id": 40,
+      "titolo": "Hakonechloa macra",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Description, Insects Diseases and Other Plant Problems, USDA Plant Hardiness Zone"
+    },
+    {
+      "id": 41,
+      "titolo": "Cenchrus alopecuroides (Pennisetum alopecuroides)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cenchrus-alopecuroides/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "USDA Plant Hardiness Zone"
+    },
+    {
+      "id": 42,
+      "titolo": "Nassella tenuissima",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/nassella-tenuissima/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Insects Diseases and Other Plant Problems, Soil Drainage, USDA Plant Hardiness Zone"
     }
   ]
 }

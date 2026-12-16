@@ -29,7 +29,7 @@ mano. **Nessun sito dà un permesso esplicito per usare il feed in un'app.** Per
 4. **Missouri Botanical Garden** (decisione dell'utente del 2026-12-16): vale la stessa regola di Gardenia. Il
    `robots.txt` del sito principale (missouribotanicalgarden.org) mette ClaudeBot tra i programmi esclusi da tutto il
    sito; il Plant Finder (plantfinder.mobot.org) non ha un `robots.txt` suo, ma è dello stesso ente. Le sue pagine
-   le legge solo l'utente; le fonti già usate nelle schede si sostituiscono con altre fonti A.
+   le legge solo l'utente. Le fonti già usate nelle schede sono state tutte sostituite o tolte il 2026-12-16.
    Per lo stesso motivo non usiamo Kew, Oregon State e Iowa State, che bloccano i programmi di Anthropic.
 
 ## Cosa usiamo e perché

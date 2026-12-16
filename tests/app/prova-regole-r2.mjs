@@ -705,6 +705,21 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   ok(/Carici di palude/.test(gm.eccezioni.join(" ")) && /acquatiche e palustri/.test(gm.siApplicaA) && !gm.fonti.some((x) => /mobot/.test(x.url) && /Juncus|Cyperus/.test(x.titolo)), "Graminacee: restano i carici, con i carici di palude e il rimando alle acquatiche");
 }
 
+// Missouri Botanical Garden come Gardenia (2026-12-16): nessuna sua fonte; equiseto nelle felci; calla invasiva
+{
+  const tipi = readdirSync(new URL("../../src/data/schede/tipi/", import.meta.url)).filter((f) => f.endsWith(".json"));
+  const conMbg = tipi.filter((f) => /mobot\.org|missouribotanicalgarden\.org/.test(readFileSync(new URL(`../../src/data/schede/tipi/${f}`, import.meta.url), "utf8")));
+  ok(conMbg.length === 0, "Nessuna scheda del tipo usa il Missouri Botanical Garden come fonte" + (conMbg.length ? " — " + conMbg.join(", ") : ""));
+  const gr = scegliScheda("Cortaderia selloana", "Cortaderia", "Poaceae").scheda;
+  const temp = gr.sezioni.temperatura.lineeGuida;
+  ok(/−15 °C come limite/.test(temp.disaccordi[0].sceltaPrudente) && !JSON.stringify(gr).includes("Cocciniglia del miscanto"), "Graminacee: pampas con limite prudente −15 °C (RHS); tolta la cocciniglia del miscanto (nessuna altra fonte A)");
+  const eq = scegliScheda("Equisetum arvense", "Equisetum", "Equisetaceae");
+  const te = tossicitaPerPianta(t("felci"), "Equisetum arvense", "Equisetum", "Equisetaceae");
+  ok(eq.scheda?.id === "tipo/felci" && te.animali === "tossica" && te.persone === "non verificata" && /cavalli/.test(te.nota), "Equiseto: nelle felci, tossico per gli animali (cavalli, tre fonti), persone non verificata, con la riga antiveleni");
+  const bu = scegliScheda("Zantedeschia aethiopica", "Zantedeschia", "Araceae").scheda;
+  ok(bu.id === "tipo/bulbose" && bu.sezioni.coltivarla.lineeGuida.valori.some((v) => /invasiva in Italia secondo lo studio del 2024 \(Galasso et al\.\): ti consigliamo di non piantarla vicino a fossi e stagni naturali/.test(v.valore)), "Calla: riga 'invasiva in Italia' con lo studio del 2024");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");
