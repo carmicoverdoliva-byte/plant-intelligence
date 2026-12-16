@@ -24,6 +24,7 @@ import palme from "@/data/schede/tipi/palme.json";
 import felci from "@/data/schede/tipi/felci.json";
 import conifere from "@/data/schede/tipi/conifere.json";
 import bromelie from "@/data/schede/tipi/bromelie.json";
+import graminacee from "@/data/schede/tipi/graminacee.json";
 import { TIPI, type IdTipo } from "@/content/tipi-di-pianta";
 import type { NotaFamiglia, SchedaCura } from "./tipi";
 
@@ -51,6 +52,7 @@ const SCHEDE_TIPO: Partial<Record<IdTipo, SchedaCura>> = {
   felci: felci as SchedaCura,
   conifere: conifere as SchedaCura,
   bromelie: bromelie as SchedaCura,
+  graminacee: graminacee as SchedaCura,
 };
 const NOTE = new Map((famiglieDati as NotaFamiglia[]).map((n) => [n.famiglia, n]));
 const INDICE = indice as unknown as { specie: Record<string, string>; generi: Record<string, [string, string]> };

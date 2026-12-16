@@ -6,7 +6,9 @@
   "eccezioni": [
     "Rosmarino, salvia, timo, origano e lavanda vogliono poca acqua e niente concime: hanno la scheda \"aromatiche mediterranee\".",
     "La cipolla non va più annaffiata quando i bulbi si sono ingrossati.",
-    "La menta si allarga molto con le radici: in aiuola va contenuta in un vaso senza fondo."
+    "La menta si allarga molto con le radici: in aiuola va contenuta in un vaso senza fondo.",
+    "Mais dolce (Zea): si semina quando la terra supera i 10 °C (18 °C per le varietà extra-dolci), oppure prima al chiuso, a 18-21 °C, per trapiantarlo dopo le gelate. Si pianta a blocchi di più file, a circa 34-45 cm, e non in una fila sola, perché il polline lo porta il vento. Le varietà extra-dolci vanno tenute lontane dagli altri mais. Vuole acqua nei periodi secchi, soprattutto quando fiorisce e quando si ingrossano le pannocchie. Si raccoglie quando le \"barbe\" diventano marroni e un chicco schiacciato con l'unghia dà un succo lattiginoso.",
+    "Citronella o lemongrass (Cymbopogon): non regge il gelo. Cresce bene sopra i 13 °C e va portata in casa, alla luce, prima che le notti scendano sotto i 7 °C. D'estate sta fuori, al sole e al riparo, con acqua regolare; d'inverno poca acqua. In vaso dai un concime liquido ogni 2-3 settimane dalla primavera a fine estate. Le foglie tagliano: per accorciarla usa i guanti."
   ],
   "riassunto": "Vogliono molto sole, terreno ricco di sostanza organica e acqua regolare: il terriccio non deve mai seccarsi del tutto né restare zuppo. Gli ortaggi da frutto (pomodoro, peperone, zucchina) temono il freddo e in vaso vanno concimati quando fanno i frutti. In vaso seccano in fretta: d'estate controlla ogni giorno.",
   "coseDaFare": [
@@ -594,7 +596,9 @@
       26,
       27,
       28,
-      32
+      32,
+      37,
+      38
     ],
     "casi": [
       {
@@ -707,6 +711,18 @@
         "nota": "Per cani e gatti abbiamo una sola fonte, che la indica come non tossica: non è ancora verificato con una seconda fonte.",
         "fonti": [
           31
+        ]
+      },
+      {
+        "taxa": [
+          "Cymbopogon"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "La citronella (le fonti parlano del Cymbopogon citratus) è tossica per cani, gatti e cavalli (due fonti): nei cani e nei gatti può dare mal di pancia, nei cavalli respiro difficile, debolezza e, raramente, la morte. Per le persone non abbiamo dati verificati: è una pianta che si mangia (le foglie servono a insaporire). Tienila lontana dagli animali.",
+        "fonti": [
+          37,
+          38
         ]
       }
     ],
@@ -1040,6 +1056,60 @@
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 33,
+      "titolo": "How to grow sweetcorn",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/vegetables/sweetcorn/grow-your-own",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Sowing, Planting out, Watering, Harvesting"
+    },
+    {
+      "id": 34,
+      "titolo": "Sweet Corn (HGIC 1314)",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/sweet-corn/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Planting, Fertilizing, Watering, Harvesting"
+    },
+    {
+      "id": 35,
+      "titolo": "How to grow lemongrass",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/herbs/lemongrass/grow-your-own",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Position, Watering, Feeding, Cutting back"
+    },
+    {
+      "id": 36,
+      "titolo": "Lemongrass, Cymbopogon spp.",
+      "sito": "University of Wisconsin–Madison, Division of Extension",
+      "url": "https://hort.extension.wisc.edu/articles/lemongrass/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Cultivation"
+    },
+    {
+      "id": 37,
+      "titolo": "Lemon Grass (Cymbopogon citratus)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lemon-grass",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 38,
+      "titolo": "Cymbopogon citratus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cymbopogon-citratus/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Edibility, Tags"
     }
   ],
   "verifica": {
@@ -1048,5 +1118,5 @@
     "tabellaTossicita": "2026-11-26"
   },
   "versione": 2,
-  "aggiornata": "2026-11-26"
+  "aggiornata": "2026-12-16"
 }

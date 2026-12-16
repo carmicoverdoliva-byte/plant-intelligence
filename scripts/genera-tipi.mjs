@@ -63,6 +63,8 @@ const GENERI = {
   Canna: "bulbose", Sandersonia: "bulbose",
   // 2026-12-14: palma del Madagascar nelle succulente (RHS: arbusto succulento), decisione dell'utente
   Pachypodium: "succulente",
+  // 2026-12-16: mais e citronella nell'orto (decisione dell'utente)
+  Zea: "ortaggi-aromatiche", Cymbopogon: "ortaggi-aromatiche",
 };
 // Specie con un tipo diverso da quello del loro genere
 const SPECIE = {
@@ -182,7 +184,7 @@ for (const [genere, g] of generi) {
   conteggio[base] = (conteggio[base] ?? 0) + 1;
 }
 // Nomi vecchi o sinonimi ancora molto usati, che WCVP non ha tra i generi accettati (decisione dell'utente del 2026-12-02)
-const SINONIMI = { Hylocereus: "cactus", Trichocereus: "cactus", Lobivia: "cactus", Notocactus: "cactus", Sulcorebutia: "cactus", Zygocactus: "cactus", Chamaecereus: "cactus", Echinofossulocactus: "cactus", Neoporteria: "cactus", Hamatocactus: "cactus", Wilcoxia: "cactus", Heliocereus: "cactus", Nopalxochia: "cactus", Dolichothele: "cactus", Ancistrocactus: "cactus", Neochilenia: "cactus", Pilocereus: "cactus", Brasilicactus: "cactus", Eriocactus: "cactus", Wigginsia: "cactus", Seticereus: "cactus", Pellaea: "felci", Matteuccia: "felci", Ceterach: "felci", Phyllitis: "felci", Cuprocyparis: "conifere", Cupressocyparis: "conifere", Hesperotropsis: "conifere", Pseudananas: "bromelie", Ursulaea: "bromelie", Streptocalyx: "bromelie" };
+const SINONIMI = { Hylocereus: "cactus", Trichocereus: "cactus", Lobivia: "cactus", Notocactus: "cactus", Sulcorebutia: "cactus", Zygocactus: "cactus", Chamaecereus: "cactus", Echinofossulocactus: "cactus", Neoporteria: "cactus", Hamatocactus: "cactus", Wilcoxia: "cactus", Heliocereus: "cactus", Nopalxochia: "cactus", Dolichothele: "cactus", Ancistrocactus: "cactus", Neochilenia: "cactus", Pilocereus: "cactus", Brasilicactus: "cactus", Eriocactus: "cactus", Wigginsia: "cactus", Seticereus: "cactus", Pellaea: "felci", Matteuccia: "felci", Ceterach: "felci", Phyllitis: "felci", Cuprocyparis: "conifere", Cupressocyparis: "conifere", Hesperotropsis: "conifere", Pseudananas: "bromelie", Ursulaea: "bromelie", Streptocalyx: "bromelie", Pennisetum: "graminacee", Uncinia: "graminacee", Rhynchelytrum: "graminacee", Vetiveria: "graminacee", Sinarundinaria: "graminacee", Ammophila: "graminacee", Spartina: "graminacee" };
 for (const [g, tipo] of Object.entries(SINONIMI)) if (!indice[g]) { indice[g] = [tipo, "manuale"]; conteggio.manuale = (conteggio.manuale ?? 0) + 1; }
 
 const uscita = {

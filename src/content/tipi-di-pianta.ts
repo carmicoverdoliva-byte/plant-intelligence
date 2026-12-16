@@ -53,7 +53,7 @@ export const TIPI: Record<IdTipo, { nome: string; dove: "casa" | "esterno" | "en
   "erbacee-perenni": { nome: "erbacee perenni", dove: "esterno" },
   annuali: { nome: "annuali e fiori da balcone", dove: "esterno" },
   bulbose: { nome: "bulbose", dove: "entrambi" },
-  graminacee: { nome: "graminacee e bambù", dove: "esterno" },
+  graminacee: { nome: "graminacee, bambù e carici", dove: "esterno" },
   acquatiche: { nome: "piante acquatiche e palustri", dove: "esterno" },
   "ortaggi-aromatiche": { nome: "ortaggi e aromatiche dell'orto", dove: "esterno" },
   "aromatiche-mediterranee": { nome: "aromatiche mediterranee", dove: "esterno" },

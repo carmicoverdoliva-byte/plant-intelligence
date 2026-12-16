@@ -668,6 +668,24 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   ok(dis.length >= 3 && dis.every((d) => d.sceltaPrudente) && ["frutta", "tillandsie", "rubinetto"].every((x) => dis.some((d) => d.tema.toLowerCase().includes(x))) && /muore/.test(sch.eccezioni.join(" ")) && /12 °C/.test(sch.eccezioni.join(" ")), "Bromelie: i disaccordi (frutta matura, acqua alle tillandsie, rubinetto e altri) dichiarati con la via prudente; pianta madre che muore dopo la fioritura; tillandsie mai sotto i 12 °C");
 }
 
+// Graminacee (2026-12-16): scheda del tipo verificata; mais e citronella nell'orto (decisioni dell'utente)
+{
+  const sc = (sp, g, fam) => scegliScheda(sp, g, fam).scheda?.id ?? null;
+  ok([["Miscanthus sinensis","Miscanthus","Poaceae"],["Phyllostachys aurea","Phyllostachys","Poaceae"],["Carex morrowii","Carex","Cyperaceae"],["Juncus effusus","Juncus","Juncaceae"],["Cyperus alternifolius","Cyperus","Cyperaceae"],["Pennisetum alopecuroides","Pennisetum",""],["Uncinia rubra","Uncinia",""],["Rhynchelytrum repens","Rhynchelytrum",""],["Vetiveria zizanioides","Vetiveria",""],["Sinarundinaria nitida","Sinarundinaria",""],["Ammophila arenaria","Ammophila",""],["Spartina alterniflora","Spartina",""],["Triticum aestivum","Triticum","Poaceae"],["Erbainventata ignota","Erbainventata","Poaceae"]].every(([s, g, f]) => sc(s, g, f) === "tipo/graminacee"), "Graminacee: scheda verificata per erbe, bambù, carici, giunchi, ciperi, nomi vecchi, cereali e generi sconosciuti della famiglia");
+  ok(sc("Zea mays", "Zea", "Poaceae") === "tipo/ortaggi-aromatiche" && sc("Cymbopogon citratus", "Cymbopogon", "Poaceae") === "tipo/ortaggi-aromatiche", "Mais e citronella: scheda degli ortaggi e aromatiche dell'orto");
+  const or = t("ortaggi-aromatiche"), orE = scegliScheda("Zea mays", "Zea", "Poaceae").scheda.eccezioni.join(" ");
+  const ci = tossicitaPerPianta(or, "Cymbopogon citratus", "Cymbopogon", "Poaceae");
+  ok(ci.animali === "tossica" && ci.persone === "non verificata" && /Mais dolce/.test(orE) && /Citronella/.test(orE), "Ortaggi: citronella tossica per gli animali (due fonti), non verificata per le persone; righe di mais e citronella nelle eccezioni");
+  const gr = t("graminacee");
+  const w = (sp) => tossicitaPerPianta(gr, sp, sp.split(" ")[0], "Poaceae");
+  ok(w("Phyllostachys aurea").animali === "non tossica" && /mai crudi/.test(w("Phyllostachys aurea").nota) && w("Phyllostachys nigra").animali === "non verificata" && /mai crudi/.test(w("Fargesia murielae").nota) && w("Cortaderia selloana").animali === "non tossica" && /taglienti/.test(w("Cortaderia selloana").nota), "Graminacee: bambù dorato e pampas non tossici per gli animali (due fonti); germogli solo cotti; pampas tagliente");
+  ok(w("Sorghum bicolor").persone === "tossica (una fonte)" && w("Sorghum halepense").animali === "tossica" && w("Festuca arundinacea").animali === "tossica (una fonte)" && w("Lolium arundinaceum").animali === "tossica (una fonte)" && w("Festuca glauca").animali === "non verificata" && w("Carex morrowii").animali === "non verificata" && /forasacchi/.test(w("Hordeum murinum").nota), "Graminacee: sorgo, festuca da prato (solo la specie, non la festuca blu), carici non verificate, forasacchi");
+  const sch = scegliScheda("Miscanthus sinensis", "Miscanthus", "Poaceae").scheda;
+  const dis = Object.values(sch.sezioni).flatMap((z) => z.lineeGuida.disaccordi ?? []);
+  const ecc = sch.eccezioni.join(" ");
+  ok(dis.length === 5 && dis.every((d) => d.sceltaPrudente) && /Cenchrus setaceus/.test(ecc) && /Cortaderia jubata/.test(ecc) && /tua regione/.test(ecc) && /in natura/.test(ecc) && /cereali da granella/.test(sch.siApplicaA), "Graminacee: cinque disaccordi con la via prudente (anche la rusticità della pampas); specie vietate dall'UE; regole della tua regione; cereali da granella non coperti");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");

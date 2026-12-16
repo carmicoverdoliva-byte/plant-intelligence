@@ -1,0 +1,1347 @@
+{
+  "id": "tipo/graminacee",
+  "livello": "tipo",
+  "nome": "graminacee, bambù e carici",
+  "siApplicaA": "Le graminacee da giardino e da vaso e le piante simili, in tre gruppi: 1) erbe ornamentali come miscanto, erba della fontana (Pennisetum), festuca, stipa, erba della pampas e hakonechloa; 2) bambù, \"che corrono\" o \"a cespo\"; 3) carici e giunchi, con il papiro e il cipero ombrello come eccezione per chi vive con i piedi nell'acqua. Il prato è un'eccezione a parte. La scheda non copre la coltivazione dei cereali da granella (grano, orzo, avena, riso).",
+  "eccezioni": [
+    "Prato: si cura in modo diverso dalle erbe ornamentali. Taglialo togliendo ogni volta al massimo un terzo dell'altezza: circa 4 cm in primavera e autunno, un po' più basso d'estate (circa 2,5 cm), e lascialo più alto o non tagliarlo con la siccità. Un prato già fatto non si annaffia nemmeno se ingiallisce: di solito le radici sopravvivono e torna verde con la pioggia. Si annaffia solo il prato appena seminato o posato a zolle. Le riparazioni (arieggiare, riseminare) si fanno in autunno.",
+    "Erba della pampas (Cortaderia): ha le foglie molto taglienti. Si taglia ogni anno a inizio primavera con guanti spessi e occhiali, e non va mai bruciata, perché si rovina la base. Pensa bene a dove piantarla.",
+    "Bambù \"che corrono\" (Phyllostachys, Sasa, Sasaella, Pleioblastus, Pseudosasa, Arundinaria): possono allargarsi moltissimo con le radici. Se non hai molto spazio scegli un bambù \"a cespo\" (Fargesia, Bambusa, Chusquea, Shibataea, Thamnocalamus), che resta più raccolto, anche se in buone condizioni si allarga anche lui. Per contenerli serve una barriera antiradice profonda almeno 60 cm (meglio 1,2 m), che sporga dal terreno almeno 7,5 cm, oppure un vaso grande.",
+    "Papiro e cipero ombrello (Cyperus): vogliono i piedi nell'acqua, con il sottovaso sempre pieno o in acqua bassa. Non reggono il gelo: d'inverno vanno in casa, il papiro al fresco (circa 15-18 °C) e alla luce. Il cipero ombrello vuole mezz'ombra: il sole forte brucia le foglie. Anche i giunchi (Juncus) amano il terreno bagnato.",
+    "Semina spontanea: alcune erbe si riseminano moltissimo, per esempio la Stipa tenuissima, la Carex pendula e la sonaglina (Briza). Taglia le spighe prima che facciano i semi.",
+    "Forasacchi: quando le erbe seccano, le spighe secche di orzo selvatico (Hordeum) e di altre erbe simili si infilano nel naso, nelle orecchie, negli occhi e tra le dita dei cani e possono spostarsi dentro il corpo. Dopo le passeggiate nei prati controlla il cane, soprattutto tra le dita; se starnutisce spesso o scuote la testa, portalo dal veterinario.",
+    "Specie vietate in tutta l'Unione europea (Regolamento UE 1143/2014): l'erba della fontana Cenchrus setaceus (chiamata anche Pennisetum setaceum) e la pampas a fiori rosa (Cortaderia jubata) non si possono coltivare, vendere, regalare, scambiare, trasportare, far riprodurre né liberare nell'ambiente. Se il cartellino dice Pennisetum setaceum o Cenchrus setaceus, è una di queste. La pampas a fiori rosa somiglia molto alla pampas comune: ha pennacchi rosa-viola ben più alti delle foglie, mentre quelli della pampas comune sono argentati; le due si distinguono con difficoltà, quindi il riconoscimento da foto non basta a escludere la specie vietata.",
+    "Specie invasive in Italia: per l'ultimo aggiornamento dell'elenco delle piante esotiche d'Italia (2024) la pampas comune (Cortaderia selloana), la canna comune (Arundo donax) e il cipero ombrello più comune (Cyperus alternifolius subsp. flabelliformis) si diffondono in natura; ti consigliamo di non piantarle, e se hai la pampas taglia i pennacchi prima che facciano i semi. Alcune Regioni hanno regole proprie: per esempio la Lombardia mette tutti i bambù nella sua lista nera (vietato introdurli o liberarli negli ambienti naturali) e il Piemonte mette il miscanto (Miscanthus sinensis) tra le specie da eliminare e chiede di evitare l'uso di canna comune, bambù e ciperi esotici. Informati sulle regole della tua regione e non buttare mai rizomi, sfalci o piante in natura."
+  ],
+  "riassunto": "Le erbe ornamentali vogliono quasi tutte sole e terreno ben drenato e non troppo ricco; una volta ambientate reggono bene il secco e vogliono poco o niente concime. Il lavoro più importante è la pulizia di fine inverno: le erbe che seccano si tagliano basse, le sempreverdi si pettinano. I bambù vogliono più acqua e, se \"corrono\", vanno contenuti. Carici e giunchi stanno bene anche in mezz'ombra e in terreno umido.",
+  "coseDaFare": [
+    "Mettile al sole (in mezz'ombra carici e hakonechloa) in un terreno che non resti fradicio.",
+    "Annaffiale con regolarità il primo anno; dopo, in piena terra, solo nei periodi lunghi di secco.",
+    "Lasciale in piedi d'inverno e tagliale basse a fine inverno, prima dei germogli nuovi; le sempreverdi pettinale con i guanti.",
+    "Non concimarle in piena terra: troppo concime dà foglie molli e pochi fiori.",
+    "Se pianti un bambù \"che corre\", mettilo in un vaso grande o dentro una barriera antiradice."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutte le erbe ornamentali vogliono il sole pieno: all'ombra si piegano e fioriscono poco. Fanno eccezione l'hakonechloa, che vuole mezz'ombra, e le carici, che reggono il sole o l'ombra leggera ma non l'ombra fitta. Il bambù vuole un posto soleggiato e riparato dal vento. Il cipero ombrello vuole mezz'ombra, il papiro sole o mezz'ombra.",
+        "coseDaFare": [
+          "Metti le erbe ornamentali nel punto più soleggiato.",
+          "Metti hakonechloa e carici in mezz'ombra.",
+          "Ripara il bambù dal vento."
+        ],
+        "valori": [
+          {
+            "etichetta": "Erbe ornamentali",
+            "valore": "sole pieno; all'ombra steli che si piegano e pochi fiori",
+            "fonti": [
+              1,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          {
+            "etichetta": "Festuca blu",
+            "valore": "sole pieno: al sole le foglie hanno un colore più bello che all'ombra",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Hakonechloa",
+            "valore": "mezz'ombra: il sole pieno brucia le foglie, l'ombra fitta spegne i colori",
+            "fonti": [
+              12
+            ]
+          },
+          {
+            "etichetta": "Carici",
+            "valore": "sole o ombra leggera; male all'ombra fitta",
+            "fonti": [
+              4,
+              5,
+              15
+            ]
+          },
+          {
+            "etichetta": "Bambù",
+            "valore": "posto soleggiato e riparato",
+            "fonti": [
+              13
+            ]
+          },
+          {
+            "etichetta": "Papiro e cipero ombrello",
+            "valore": "papiro sole o mezz'ombra; cipero ombrello mezz'ombra o ombra",
+            "fonti": [
+              17,
+              18
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          15,
+          17,
+          18
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Le erbe appena piantate vanno annaffiate con regolarità almeno per la prima stagione. Dopo, in piena terra, reggono bene il secco. In vaso si asciugano in fretta e d'estate vanno annaffiate spesso. Il bambù vuole più acqua: se resta senz'acqua perde le foglie. Carici, giunchi e ciperi amano il terreno umido o bagnato, mentre la Stipa tenuissima marcisce se il terreno resta bagnato.",
+        "coseDaFare": [
+          "Annaffia con regolarità il primo anno dopo la piantagione.",
+          "Poi bagna le erbe in piena terra solo nei periodi caldi e secchi.",
+          "In vaso controlla spesso il terriccio d'estate.",
+          "Al bambù in vaso dai acqua in abbondanza, e d'inverno non lasciar seccare il terriccio."
+        ],
+        "valori": [
+          {
+            "etichetta": "Primo anno",
+            "valore": "acqua regolare almeno per la prima stagione",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Erbe già ambientate, in piena terra",
+            "valore": "acqua solo nei periodi lunghi di caldo e secco (vedi il disaccordo)",
+            "fonti": [
+              1,
+              5,
+              7,
+              11
+            ]
+          },
+          {
+            "etichetta": "Stipa tenuissima",
+            "valore": "terreno da asciutto a medio; nel bagnato marcisce",
+            "fonti": [
+              10
+            ]
+          },
+          {
+            "etichetta": "Bambù",
+            "valore": "in piena terra nei periodi secchi; in vaso abbondante, e d'inverno mai secco",
+            "fonti": [
+              13
+            ]
+          },
+          {
+            "etichetta": "Carici",
+            "valore": "terreno sempre fresco; male nel secco",
+            "fonti": [
+              15
+            ]
+          },
+          {
+            "etichetta": "Giunchi e cipero ombrello",
+            "valore": "terreno bagnato o fino a circa 10 cm d'acqua",
+            "fonti": [
+              16,
+              18
+            ]
+          },
+          {
+            "etichetta": "Prato già fatto",
+            "valore": "non si annaffia nemmeno se ingiallisce con la siccità; si annaffia solo il prato appena seminato o posato a zolle",
+            "fonti": [
+              19
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          5,
+          7,
+          10,
+          11,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanta acqua dare alle erbe ornamentali già ambientate",
+            "posizioni": [
+              {
+                "dice": "in piena terra reggono bene il secco: acqua solo nei periodi lunghi di caldo e secco",
+                "fonti": [
+                  1
+                ]
+              },
+              {
+                "dice": "circa 2,5 cm d'acqua a settimana tra pioggia e irrigazione (nel clima caldo del sud degli Stati Uniti)",
+                "fonti": [
+                  5
+                ]
+              }
+            ],
+            "sceltaPrudente": "Bagna nei periodi caldi e secchi, controllando il terreno: se è asciutto in profondità, annaffia bene; se è ancora umido, aspetta."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutte le erbe ornamentali reggono bene il freddo italiano; la pampas regge meno delle altre. Le parti secche lasciate in piedi d'inverno proteggono la base della pianta. Papiro e cipero ombrello invece non reggono il gelo e d'inverno vanno in casa.",
+        "coseDaFare": [
+          "Lascia in piedi d'inverno le erbe che seccano: proteggono la base.",
+          "Porta in casa papiro e cipero ombrello prima del primo gelo."
+        ],
+        "valori": [
+          {
+            "etichetta": "Giunco comune (zona USDA 4)",
+            "valore": "fino a circa −34 °C",
+            "fonti": [
+              16
+            ]
+          },
+          {
+            "etichetta": "Miscanto, hakonechloa (zona USDA 5)",
+            "valore": "fino a circa −29 °C",
+            "fonti": [
+              6,
+              12
+            ]
+          },
+          {
+            "etichetta": "Erba della fontana Pennisetum alopecuroides (zona USDA 6)",
+            "valore": "fino a circa −23 °C",
+            "fonti": [
+              7
+            ]
+          },
+          {
+            "etichetta": "Stipa tenuissima (zona USDA 7)",
+            "valore": "fino a circa −18 °C",
+            "fonti": [
+              10
+            ]
+          },
+          {
+            "etichetta": "Erba della pampas",
+            "valore": "fino a circa −12 °C (zona USDA 8) oppure fino a −15/−20 °C (vedi il disaccordo)",
+            "fonti": [
+              11,
+              21
+            ]
+          },
+          {
+            "etichetta": "Cipero ombrello",
+            "valore": "il gelo rovina le foglie e le radici muoiono sotto circa −9 °C: d'inverno in casa",
+            "fonti": [
+              18
+            ]
+          },
+          {
+            "etichetta": "Papiro",
+            "valore": "non regge il gelo: d'inverno in casa, al fresco (circa 15-18 °C) e alla luce",
+            "fonti": [
+              17
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          6,
+          7,
+          10,
+          11,
+          12,
+          16,
+          17,
+          18,
+          21
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto freddo regge l'erba della pampas",
+            "posizioni": [
+              {
+                "dice": "fino a circa −12 °C (zona USDA 8)",
+                "fonti": [
+                  11
+                ]
+              },
+              {
+                "dice": "fino a −15/−20 °C (classe di rusticità H6)",
+                "fonti": [
+                  21
+                ]
+              }
+            ],
+            "sceltaPrudente": "Considera −12 °C come limite: dove gli inverni sono più freddi scegli un posto riparato."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Le erbe ornamentali vogliono un terreno ben drenato e non troppo ricco: molte non amano la terra arricchita; la festuca vive meno in terreni pesanti, umidi o troppo fertili, e anche la stipa non li ama. L'hakonechloa invece vuole terra ricca e fresca. Il bambù vuole terra fresca e fertile ma mai fradicia. Carici, giunchi e ciperi stanno anche in terra bagnata.",
+        "coseDaFare": [
+          "Pianta le erbe ornamentali in terra ben drenata, senza arricchirla troppo.",
+          "In vaso usa un terriccio a base di terra, con un po' di terriccio universale.",
+          "Per il bambù usa terra fresca e fertile, che però non resti fradicia."
+        ],
+        "valori": [
+          {
+            "etichetta": "Erbe ornamentali",
+            "valore": "terreno ben drenato, mediamente fertile o povero",
+            "fonti": [
+              1,
+              5,
+              8,
+              9
+            ]
+          },
+          {
+            "etichetta": "In vaso",
+            "valore": "terriccio a base di terra, circa 4 parti, con 1 parte di terriccio universale; vasi grandi",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Hakonechloa",
+            "valore": "terra ricca, fresca ma ben drenata",
+            "fonti": [
+              12
+            ]
+          },
+          {
+            "etichetta": "Bambù",
+            "valore": "terra fresca e fertile, mai fradicia né troppo secca",
+            "fonti": [
+              13
+            ]
+          },
+          {
+            "etichetta": "Carici, giunchi, ciperi",
+            "valore": "terreno umido o bagnato; alcune carici vogliono terra acida",
+            "fonti": [
+              5,
+              15,
+              16,
+              17,
+              18
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          5,
+          8,
+          9,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "In piena terra le erbe ornamentali di solito non hanno bisogno di concime: troppo concime dà molte foglie, pochi fiori e steli che si piegano o si ammalano. In vaso un concime liquido nella bella stagione basta. Il bambù si concima in primavera solo nei terreni poveri, e in vaso con un concime liquido.",
+        "coseDaFare": [
+          "Non concimare le erbe ornamentali in piena terra, se il terreno non è molto povero.",
+          "In vaso dai un concime liquido da marzo a ottobre.",
+          "Lascia a terra le foglie cadute del bambù: la pianta riusa le sostanze che contengono."
+        ],
+        "valori": [
+          {
+            "etichetta": "Erbe in piena terra",
+            "valore": "di solito niente concime, salvo terreni molto poveri",
+            "fonti": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "etichetta": "Erbe in vaso",
+            "valore": "concime liquido da marzo a ottobre",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Bambù in piena terra",
+            "valore": "concime granulare in primavera, solo su terreni poveri o leggeri",
+            "fonti": [
+              13
+            ]
+          },
+          {
+            "etichetta": "Bambù in vaso",
+            "valore": "concime liquido da marzo a ottobre",
+            "fonti": [
+              13
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          5,
+          13
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Quando il cespo diventa troppo fitto o si svuota al centro, si divide. Le erbe di stagione fresca (festuca, stipa, carici, calamagrostis, hakonechloa) si dividono più spesso, a fine inverno; quelle di stagione calda (miscanto, erba della fontana, pampas, canna) più di rado, a tarda primavera, quando hanno ripreso a crescere. Il bambù in vaso si rinvasa o si divide ogni pochi anni.",
+        "coseDaFare": [
+          "Dividi il cespo quando è troppo fitto o vuoto al centro, con due forche o una vanga.",
+          "Ripianta subito le parti più grandi, larghe almeno una dozzina di centimetri.",
+          "Prima di dividere la pampas tagliane le foglie e metti i guanti.",
+          "Rinvasa o dividi il bambù in vaso ogni pochi anni."
+        ],
+        "valori": [
+          {
+            "etichetta": "Erbe di stagione fresca",
+            "valore": "divisione a fine inverno o inizio primavera (vedi il disaccordo)",
+            "fonti": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "etichetta": "Erbe di stagione calda",
+            "valore": "divisione a tarda primavera (maggio), di rado",
+            "fonti": [
+              1,
+              3
+            ]
+          },
+          {
+            "etichetta": "Ogni quanto",
+            "valore": "ogni 3-5 anni (vedi il disaccordo)",
+            "fonti": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "etichetta": "Parti da ripiantare subito",
+            "valore": "larghe più di circa 12,5 cm",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Bambù in vaso",
+            "valore": "vaso largo e profondo almeno 45 cm; rinvaso o divisione ogni pochi anni",
+            "fonti": [
+              13,
+              14
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          5,
+          13,
+          14
+        ],
+        "disaccordi": [
+          {
+            "tema": "Ogni quanto dividere i cespi",
+            "posizioni": [
+              {
+                "dice": "circa ogni 5 anni, quando sono troppo fitti",
+                "fonti": [
+                  1
+                ]
+              },
+              {
+                "dice": "le erbe di stagione fresca forse ogni 3 anni, quelle di stagione calda di rado",
+                "fonti": [
+                  3
+                ]
+              },
+              {
+                "dice": "ogni 3-4 anni",
+                "fonti": [
+                  5
+                ]
+              }
+            ],
+            "sceltaPrudente": "Dividi quando il centro del cespo si svuota o la pianta fiorisce meno: di solito dopo 3-5 anni."
+          },
+          {
+            "tema": "Quando dividere le erbe di stagione fresca",
+            "posizioni": [
+              {
+                "dice": "a fine inverno o inizio primavera",
+                "fonti": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "dice": "a inizio autunno",
+                "fonti": [
+                  5
+                ]
+              }
+            ],
+            "sceltaPrudente": "Dividile a fine inverno, così la pianta appena divisa non affronta subito il freddo."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Le erbe di stagione fresca si piantano in autunno, quelle di stagione calda a tarda primavera. Le erbe che seccano d'inverno si lasciano in piedi fino a fine inverno e poi si tagliano basse, prima dei germogli nuovi; le sempreverdi non si tagliano, ma si pettinano per togliere il secco. Nel bambù si tolgono ogni primavera le canne deboli o secche. La pampas si taglia ogni anno con guanti e occhiali.",
+        "coseDaFare": [
+          "Pianta in autunno festuca, stipa e carici; a tarda primavera miscanto ed erba della fontana.",
+          "A fine inverno taglia basse le erbe che seccano, prima che spuntino i germogli nuovi.",
+          "Pettina con le mani (e con i guanti) le sempreverdi come festuca e carici, senza togliere le foglie verdi.",
+          "In primavera togli alla base le canne deboli o secche del bambù.",
+          "Se un bambù \"che corre\" non ha una barriera, taglia ogni anno i rizomi che escono dal suo spazio."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando piantare",
+            "valore": "erbe di stagione fresca in autunno; di stagione calda a tarda primavera",
+            "fonti": [
+              1,
+              5
+            ]
+          },
+          {
+            "etichetta": "Erbe che seccano d'inverno",
+            "valore": "taglio basso a fine inverno o inizio primavera, prima dei germogli nuovi (vedi il disaccordo)",
+            "fonti": [
+              1,
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "etichetta": "Miscanto",
+            "valore": "da metà marzo ad aprile",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Pennisetum orientale",
+            "valore": "si aspetta fino a fine aprile: gli steli vecchi proteggono la base",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Sempreverdi (festuca, carici, Luzula)",
+            "valore": "solo pulizia del secco a mano o con un rastrello; mai togliere le foglie verdi",
+            "fonti": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "etichetta": "Stipa tenuissima",
+            "valore": "pettinata se c'è poco secco, tagliata se ce n'è molto",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Erba della pampas",
+            "valore": "taglio deciso ogni anno a inizio primavera, con guanti spessi e occhiali; non bruciarla",
+            "fonti": [
+              2,
+              11,
+              21
+            ]
+          },
+          {
+            "etichetta": "Barriera per i bambù \"che corrono\"",
+            "valore": "profonda almeno 60 cm (meglio 1,2 m), alta almeno 7,5 cm sopra il terreno, giunti sovrapposti di almeno 30 cm",
+            "fonti": [
+              13,
+              14
+            ]
+          },
+          {
+            "etichetta": "Trincea al posto della barriera",
+            "valore": "profonda circa 30 cm, a 30-50 cm dal cespo; si tagliano i rizomi almeno una volta l'anno",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Prato",
+            "valore": "si taglia togliendo al massimo un terzo dell'altezza: circa 4 cm in primavera e autunno, circa 2,5 cm d'estate, più alto o niente taglio con la siccità",
+            "fonti": [
+              19,
+              20
+            ]
+          },
+          {
+            "etichetta": "Specie vietate in tutta l'UE",
+            "valore": "erba della fontana Cenchrus setaceus (Pennisetum setaceum) dal 2017 e pampas a fiori rosa Cortaderia jubata dal 2019: non si coltivano, vendono, regalano, scambiano, trasportano, fanno riprodurre né liberano",
+            "fonti": [
+              35,
+              36,
+              37,
+              38
+            ]
+          },
+          {
+            "etichetta": "Pampas a fiori rosa o pampas comune",
+            "valore": "si distinguono con difficoltà: la prima ha pennacchi rosa-viola ben più alti delle foglie, la seconda pennacchi argentati",
+            "fonti": [
+              39
+            ]
+          },
+          {
+            "etichetta": "Pampas comune, canna comune, cipero ombrello",
+            "valore": "invasive in Italia secondo l'elenco delle piante esotiche del 2024 (il cipero ombrello nella sottospecie flabelliformis, la più comune): meglio non piantarle",
+            "fonti": [
+              40
+            ]
+          },
+          {
+            "etichetta": "Regole regionali (esempi)",
+            "valore": "Lombardia: tutti i bambù nella lista nera (vietato introdurli o liberarli negli ambienti naturali); Piemonte: miscanto (Miscanthus sinensis) tra le specie da eliminare, e da evitare canna comune, bambù e ciperi esotici. Informati sulle regole della tua regione",
+            "fonti": [
+              38,
+              41,
+              42
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          11,
+          13,
+          14,
+          20,
+          21,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto basso tagliare le erbe che seccano d'inverno",
+            "posizioni": [
+              {
+                "dice": "il più vicino possibile alla base",
+                "fonti": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "dice": "qualche centimetro sopra il terreno",
+                "fonti": [
+                  5
+                ]
+              }
+            ],
+            "sceltaPrudente": "Taglia lasciando qualche centimetro, così non rovini i germogli nuovi alla base."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "I problemi più comuni sono la ruggine sulle foglie e i pochi fiori, di solito per poca luce o troppo concime. Il miscanto può avere una cocciniglia sua. Il bambù può avere ruggine, marciume delle radici e afidi, e perde le foglie se gli manca l'acqua. La stipa marcisce nel terreno bagnato.",
+        "coseDaFare": [
+          "Se compare la ruggine, dividi il cespo e fai circolare più aria.",
+          "Se fiorisce poco, dagli più sole e meno concime.",
+          "Non far mancare l'acqua al bambù in vaso."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          6,
+          10,
+          13
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Ruggine",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie color ruggine sulle foglie"
+          ],
+          "prevenzione": [
+            "dividi i cespi troppo fitti",
+            "fai circolare l'aria"
+          ],
+          "fonti": [
+            1,
+            6,
+            13
+          ]
+        },
+        {
+          "nome": "Pochi fiori",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "molte foglie e poche spighe"
+          ],
+          "prevenzione": [
+            "più sole",
+            "meno concime"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Cocciniglia del miscanto",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "controlla spesso la pianta e intervieni presto"
+          ],
+          "fonti": [
+            6
+          ]
+        },
+        {
+          "nome": "Marciume della base (stipa)",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "la base del cespo marcisce"
+          ],
+          "prevenzione": [
+            "terreno ben drenato",
+            "niente ristagni"
+          ],
+          "fonti": [
+            10
+          ]
+        },
+        {
+          "nome": "Bambù senz'acqua",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "perde le foglie",
+            "canne che seccano"
+          ],
+          "prevenzione": [
+            "acqua regolare, soprattutto in vaso"
+          ],
+          "fonti": [
+            13
+          ]
+        },
+        {
+          "nome": "Marciume delle radici del bambù",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "terra che non resti fradicia"
+          ],
+          "fonti": [
+            13
+          ]
+        },
+        {
+          "nome": "Afidi del bambù",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "controlla spesso la pianta e intervieni presto"
+          ],
+          "fonti": [
+            13
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "Il bambù muore sempre dopo la fioritura.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "La RHS dice che la fioritura del bambù è rara e che non è vero che la pianta muoia sempre; però è vero che di solito non si riprende del tutto. Se fiorisce una sola canna, la si taglia. Se fiorisce tutto il cespo, si continua ad annaffiare e concimare, e la primavera dopo si taglia tutto a terra, con un concime ricco di azoto.",
+      "inPratica": "Non buttarlo subito: taglia le canne fiorite e aiuta la pianta con acqua e concime.",
+      "fonti": [
+        13
+      ]
+    },
+    {
+      "mito": "Il bambù della fortuna e il bambù sacro sono bambù.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "Il bambù della fortuna (lucky bamboo) è una dracena, Dracaena sanderiana, e il bambù sacro è la Nandina domestica, un arbusto: nessuno dei due è un vero bambù. A differenza del bambù dorato, sono tossici per cani, gatti e bambini: la dracena in modo lieve, la nandina in modo grave.",
+      "inPratica": "Per la loro cura e la loro tossicità guarda le schede delle piante tropicali da foglia (dracena) e degli arbusti (nandina).",
+      "fonti": [
+        43,
+        44
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Per la maggior parte delle graminacee, dei bambù e delle carici non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali. Attenzione ai forasacchi, le spighe secche che possono ferire i cani.",
+    "fonti": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Phyllostachys aurea"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Il bambù dorato non è tossico per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati: i germogli dei bambù si mangiano, ma solo cotti, mai crudi, perché da crudi contengono sostanze che liberano cianuro (due agenzie per la sicurezza alimentare). Per gli altri bambù non abbiamo dati verificati.",
+        "fonti": [
+          22,
+          24,
+          33,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Phyllostachys",
+          "Bambusa",
+          "Fargesia",
+          "Sasa",
+          "Pleioblastus",
+          "Pseudosasa",
+          "Dendrocalamus"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Per questo bambù non abbiamo dati verificati sulla tossicità: per prudenza tienilo lontano da bambini e animali. I germogli dei bambù si mangiano solo cotti, mai crudi, perché da crudi contengono sostanze che liberano cianuro (due agenzie per la sicurezza alimentare).",
+        "fonti": [
+          33,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Cortaderia selloana"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "L'erba della pampas non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati sulla tossicità, ma le foglie sono molto taglienti: maneggiala con guanti spessi e occhiali.",
+        "fonti": [
+          21,
+          23,
+          25
+        ]
+      },
+      {
+        "taxa": [
+          "Sorghum"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Una fonte sola (NC State, sul sorgo comune Sorghum bicolor) segnala che la pianta giovane è velenosa per le persone, con gravità bassa (diarrea, capogiri, mal di testa); non è ancora confermato da una seconda fonte. Il chicco maturo, lavorato, è un alimento. Per gli animali le fonti concordano: soprattutto le piante giovani, gelate o appassite per la siccità possono avvelenare cavalli e bestiame (anche la sorghetta, Sorghum halepense). Per cani e gatti le fonti non concordano: una lo indica come non tossico, un'altra dice che la sorghetta può far male a tutti gli animali.",
+        "fonti": [
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "taxa": [
+          "Festuca arundinacea",
+          "Lolium arundinaceum",
+          "Schedonorus arundinaceus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (Purdue University) segnala che la festuca da prato può far ammalare cavalli e bovini al pascolo, per colpa di un fungo che vive dentro la pianta (zoppia, problemi nelle cavalle gravide); non è ancora confermato da una seconda fonte. Le fonti parlano solo di cavalli e bovini (e forse di altri ruminanti) e non della festuca blu da giardino. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          30,
+          31
+        ]
+      },
+      {
+        "taxa": [
+          "Hordeum"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Non abbiamo dati verificati sulla tossicità, ma le spighe secche (i forasacchi) possono infilarsi nel naso, nelle orecchie, negli occhi e tra le dita dei cani e spostarsi dentro il corpo (due fonti). Controlla il cane dopo i prati e portalo dal veterinario se starnutisce spesso o scuote la testa.",
+        "fonti": [
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow ornamental grasses",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Planting, Watering, Feeding, Pruning, Propagating, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "Ornamental grasses: cutting back",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/cutting-back",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Deciduous grasses, Evergreen grasses, Pampas grass, Aftercare"
+    },
+    {
+      "id": 3,
+      "titolo": "Ornamental grasses: dividing",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/dividing",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "When to divide, How to divide"
+    },
+    {
+      "id": 4,
+      "titolo": "Grasses",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/grasses",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Introduzione (graminacee, carici e giunchi)"
+    },
+    {
+      "id": 5,
+      "titolo": "Ornamental Grasses and Grass-like Plants",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/ornamental-grasses-and-grass-like-plants/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Maintenance, Propagation, Invasive"
+    },
+    {
+      "id": 6,
+      "titolo": "Miscanthus sinensis 'Zebrinus'",
+      "sito": "Missouri Botanical Garden, Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=u940",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Problems, Noteworthy Characteristics"
+    },
+    {
+      "id": 7,
+      "titolo": "Pennisetum alopecuroides",
+      "sito": "Missouri Botanical Garden, Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e500",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Problems, Noteworthy Characteristics"
+    },
+    {
+      "id": 8,
+      "titolo": "Festuca",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/festuca",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Growing guide"
+    },
+    {
+      "id": 9,
+      "titolo": "Stipa",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/stipa",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Growing guide"
+    },
+    {
+      "id": 10,
+      "titolo": "Nassella tenuissima",
+      "sito": "Missouri Botanical Garden, Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285344",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Problems, Noteworthy Characteristics"
+    },
+    {
+      "id": 11,
+      "titolo": "Cortaderia selloana",
+      "sito": "Missouri Botanical Garden, Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285194",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Problems, Noteworthy Characteristics"
+    },
+    {
+      "id": 12,
+      "titolo": "Hakonechloa macra",
+      "sito": "Missouri Botanical Garden, Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285349",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Problems, Noteworthy Characteristics"
+    },
+    {
+      "id": 13,
+      "titolo": "How to grow bamboo",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/grasses/bamboo/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Choosing, Planting, Watering, Feeding, Containing, Containers, Flowering, Problems"
+    },
+    {
+      "id": 14,
+      "titolo": "Bamboo control in gardens",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/grasses/bamboo-control",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Barriers, Trenching, Containers"
+    },
+    {
+      "id": 15,
+      "titolo": "Carex",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/carex",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Growing guide"
+    },
+    {
+      "id": 16,
+      "titolo": "Juncus effusus",
+      "sito": "Missouri Botanical Garden, Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c262",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Problems, Noteworthy Characteristics"
+    },
+    {
+      "id": 17,
+      "titolo": "Cyperus papyrus",
+      "sito": "Missouri Botanical Garden, Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279798",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Problems, Noteworthy Characteristics"
+    },
+    {
+      "id": 18,
+      "titolo": "Cyperus alternifolius 'Variegatus'",
+      "sito": "Missouri Botanical Garden, Plant Finder",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=255129",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Problems, Noteworthy Characteristics"
+    },
+    {
+      "id": 19,
+      "titolo": "Lawn care for drought conditions",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/lawns/drought-care",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Watering, Mowing, Autumn renovation"
+    },
+    {
+      "id": 20,
+      "titolo": "How to mow a lawn",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/lawns/how-to-mow-a-lawn",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Mowing height, How often"
+    },
+    {
+      "id": 21,
+      "titolo": "Cortaderia selloana",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/4431/cortaderia-selloana/details",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "How to care"
+    },
+    {
+      "id": 22,
+      "titolo": "Bamboo (Phyllostachys aurea)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/bamboo",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 23,
+      "titolo": "Pampas Grass (Cortaderia selloana)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/pampas-grass",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 24,
+      "titolo": "Phyllostachys aurea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/phyllostachys-aurea/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Edibility, Tags"
+    },
+    {
+      "id": 25,
+      "titolo": "Cortaderia selloana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cortaderia-selloana/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Leaf, Problems, Tags"
+    },
+    {
+      "id": 26,
+      "titolo": "Sorghum bicolor",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/sorghum-bicolor/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Tags"
+    },
+    {
+      "id": 27,
+      "titolo": "Sorghum halepense",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/sorghum-halepense/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Tags"
+    },
+    {
+      "id": 28,
+      "titolo": "Sudan Grass (Sorghum vulgare var. sudanense)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sudan-grass",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 29,
+      "titolo": "Johnsongrass (toxic plants)",
+      "sito": "Purdue University, Small Integrated Pasture Animal Center (SIPAC)",
+      "url": "https://ag.purdue.edu/department/arge/PACs/sipac/toxic-plants/johnsongrass.html",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Signs"
+    },
+    {
+      "id": 30,
+      "titolo": "Tall fescue (toxic plants)",
+      "sito": "Purdue University, Small Integrated Pasture Animal Center (SIPAC)",
+      "url": "https://ag.purdue.edu/department/arge/PACs/sipac/toxic-plants/tall-fescue.html",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Signs"
+    },
+    {
+      "id": 31,
+      "titolo": "Indiana Plants Poisonous to Livestock and Pets (WS-9)",
+      "sito": "Purdue University Extension",
+      "url": "https://ag.purdue.edu/btny/purdueweedscience/wp-content/uploads/2021/01/WS-9.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Foxtail barley, Tall fescue, Johnsongrass"
+    },
+    {
+      "id": 32,
+      "titolo": "Foxtails pose autumn threat to dogs",
+      "sito": "University of California, Davis",
+      "url": "https://www.ucdavis.edu/news/foxtails-pose-autumn-threat-dogs",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "intero articolo"
+    },
+    {
+      "id": 33,
+      "titolo": "Cassava and bamboo shoots",
+      "sito": "Food Standards Australia New Zealand (FSANZ)",
+      "url": "https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Bamboo shoots"
+    },
+    {
+      "id": 34,
+      "titolo": "Natural Toxins in Food Plants (Risk Assessment Studies Report No. 27)",
+      "sito": "Centre for Food Safety, Hong Kong",
+      "url": "https://cfs.gov.hk/english/programme/programme_rafs/programme_rafs_fc_01_17_report.html",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Cyanogenic glycosides, bamboo shoots"
+    },
+    {
+      "id": 35,
+      "titolo": "Regolamento di esecuzione (UE) 2017/1263 (seconda lista unionale)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2017_1263_seconda_lista_unionale.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato: Pennisetum setaceum"
+    },
+    {
+      "id": 36,
+      "titolo": "Regolamento di esecuzione (UE) 2019/1262 (terza lista unionale)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2019_1262_terza_lista_unionale.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato: Cortaderia jubata, Ehrharta calycina"
+    },
+    {
+      "id": 37,
+      "titolo": "Regolamento di esecuzione (UE) 2025/1422 (quinta lista unionale)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2025_1422_quinta_lista_unionale.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato: Cenchrus setaceus (Pennisetum setaceum)"
+    },
+    {
+      "id": 38,
+      "titolo": "Gli obblighi in breve (aggiornamento 2022)",
+      "sito": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/quadro-normativo-specie-aliene-invasive/allegati/gli-obblighi-in-breve-aggiornamento-2022.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Restrizioni (art. 7 del Regolamento UE 1143/2014); liste nere regionali"
+    },
+    {
+      "id": 39,
+      "titolo": "Cortaderia jubata (scheda della specie)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://specieinvasive.isprambiente.it/images/schede-specie/Cortaderia_jubata-Cortaderia_a_fiori_rosa.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Descrizione, differenze da C. selloana"
+    },
+    {
+      "id": 40,
+      "titolo": "A second update to the checklist of the vascular flora alien to Italy (Galasso et al. 2024, Plant Biosystems 158: 297-340)",
+      "sito": "Università Mediterranea di Reggio Calabria, archivio IRIS",
+      "url": "https://iris.unirc.it/retrieve/handle/20.500.12318/149937/428170/Checklist_Aliene_2024%20PostPrint.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Elenco delle specie: Poaceae"
+    },
+    {
+      "id": 41,
+      "titolo": "Allegato B: elenchi delle specie vegetali esotiche invasive (aggiornamento 2024)",
+      "sito": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2024-09/Allegato%20B_elenchi%20specie%20vegetali%20invasive_aggiornamento%202024.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Management List"
+    },
+    {
+      "id": 42,
+      "titolo": "DGR 2658/2019: aggiornamento delle liste nere delle specie alloctone",
+      "sito": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/quadro-normativo-specie-aliene-invasive/allegati/dgr-2658-2019-aggiornamento-delle-liste-nere-delle-specie-alloctone.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Lista nera delle specie vegetali: Bambù"
+    },
+    {
+      "id": 43,
+      "titolo": "Dracaena sanderiana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Tags, Poisonous to Humans"
+    },
+    {
+      "id": 44,
+      "titolo": "Nandina domestica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/nandina-domestica/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Tags"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-16"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-16"
+}

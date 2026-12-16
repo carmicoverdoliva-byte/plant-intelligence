@@ -488,11 +488,22 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     - Scheda del tipo **bromelie** in tre gruppi: con la coppa centrale (coppa piena, meglio acqua piovana, minimo
       10 °C), senza coppa (con l'ananas come eccezione: dal ciuffo del frutto, almeno 24 mesi per fiorire), tillandsie
       come eccezione (niente terra, immersione e asciugatura, mai sotto 12 °C). Pianta madre che muore dopo la
-      fioritura e polloni a un terzo della madre. Tre disaccordi dichiarati (frutta matura, acqua alle tillandsie,
-      acqua del rubinetto).
+      fioritura e polloni a un terzo della madre. Quattro disaccordi dichiarati (frutta matura, acqua alle tillandsie,
+      acqua del rubinetto, asciugatura del terriccio).
     - Indice: nomi vecchi Pseudananas, Ursulaea, Streptocalyx nelle bromelie.
     - Fonti A: RHS, NC State Extension, ASPCA, Clemson HGIC, University of Wisconsin Extension.
-    - Fonti A: RHS, NC State Extension, ASPCA.
+  - **Blocco graminacee, 2026-12-16 (tabella della tossicità uguale alla proposta: approvata dall'utente in anticipo):**
+    - Scheda del tipo **graminacee, bambù e carici** in tre gruppi: erbe ornamentali (pulizia di fine inverno: taglio
+      basso per quelle che seccano, pettinatura per le sempreverdi; poco o niente concime), bambù ("che corrono" con
+      barriera antiradice di almeno 60 cm, "a cespo"), carici e giunchi (papiro e cipero ombrello come eccezione, da
+      ridecidere con le acquatiche). Eccezioni: prato, pampas tagliente, semina spontanea, forasacchi, specie vietate
+      dall'UE (Cenchrus setaceus, Cortaderia jubata) e invasive (esempi regionali: Lombardia, Piemonte). Cinque
+      disaccordi dichiarati. La scheda non copre i cereali da granella.
+    - Indice: nomi vecchi Pennisetum, Uncinia, Rhynchelytrum, Vetiveria, Sinarundinaria, Ammophila, Spartina nelle
+      graminacee; mais (Zea) e citronella (Cymbopogon) negli ortaggi, con le righe nelle eccezioni e il caso di
+      tossicità della citronella.
+    - Fonti A: RHS, Missouri Botanical Garden, Clemson HGIC, NC State Extension, ASPCA, Purdue University, UC Davis,
+      FSANZ, Centre for Food Safety di Hong Kong, ISPRA, Regione Lombardia, Regione Piemonte, Galasso et al. 2024.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)
