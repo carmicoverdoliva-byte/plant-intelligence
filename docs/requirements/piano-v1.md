@@ -504,6 +504,30 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       tossicità della citronella.
     - Fonti A: RHS, Missouri Botanical Garden, Clemson HGIC, NC State Extension, ASPCA, Purdue University, UC Davis,
       FSANZ, Centre for Food Safety di Hong Kong, ISPRA, Regione Lombardia, Regione Piemonte, Galasso et al. 2024.
+    - Aggiornamento dello stesso giorno: tra i divieti UE anche "tenere" (art. 7 del Reg. 1143/2014); l'eccezione
+      dell'art. 31 non si scrive perché riguarda solo gli animali da compagnia.
+  - **Blocco acquatiche, 2026-12-16 (tabella della tossicità approvata dall'utente in anticipo):**
+    - Scheda del tipo **piante acquatiche e palustri** in quattro gruppi: ninfee e fior di loto, palustri e di bordo
+      stagno (con giunchi, papiro e ciperi), ossigenanti sommerse, galleggianti. Sette disaccordi dichiarati
+      (profondità di ninfee, loto e iris; superficie da coprire; terriccio; concime; cambi d'acqua contro le alghe).
+      Eccezioni: ninfee tropicali e loto, giunchi e ciperi, calla nel laghetto, carici di palude, mini-laghetto in vaso,
+      zanzare (gambusia vietata dall'UE dal 2022), piante velenose di riva, specie vietate dall'UE con le date
+      (lattuga d'acqua dal 2 agosto 2024, Crassula helmsii dal 2025), invasive in Italia (Galasso et al. 2024), esempio
+      della Lombardia (divieto di introdurle o liberarle in natura, non di coltivarle in un laghetto), come liberarsene.
+      La scheda non copre la cura in acquario né le piante marine.
+    - Indice: nelle acquatiche Calla, Caltha, Lythrum, Ludwigia, Lysichiton, Gymnocoronis, Hydrocotyle, Acorus,
+      Thalia, Peltandra, Saururus, Cicuta, le felci d'acqua (con le famiglie Salviniaceae e Marsileaceae nella ricerca
+      per famiglia), giunchi e ciperi (Juncus, Cyperus, Schoenoplectus, Scirpus, Bolboschoenus, Eleocharis, Isolepis),
+      piante d'acquario (Anubias, Hygrophila, Rotala); nomi vecchi Eichhornia, Jussiaea, Anacharis, Egeria, Limnobium,
+      Peplis; eccezioni per specie (iris, ranuncoli, menta, nontiscordardimé e veronica d'acqua, Alternanthera
+      philoxeroides, Microsorum pteropus).
+    - Graminacee: restano i carici, con la riga sui carici di palude e il rimando alle acquatiche; tolte le tre fonti
+      del Missouri Botanical Garden su giunchi e ciperi.
+    - Fonti A: RHS, NC State Extension, ASPCA, Cornell, Università della California, Penn State, Utah State, Texas
+      A&M, University of Florida, Clemson HGIC, CDC, Food Standards Agency, Agenzia europea dei medicinali, Alberta
+      Agriculture, nidirect, ISPRA, regolamenti UE, Regione Lombardia, Regione Piemonte, Galasso et al. 2024.
+      Il Missouri Botanical Garden si tratta come Gardenia (lo legge solo l'utente): le sue 10 fonti rimaste si
+      sostituiscono in un passo a parte.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

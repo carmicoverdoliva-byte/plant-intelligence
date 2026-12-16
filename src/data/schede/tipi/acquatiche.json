@@ -1,0 +1,1870 @@
+{
+  "id": "tipo/acquatiche",
+  "livello": "tipo",
+  "nome": "piante acquatiche e palustri",
+  "siApplicaA": "Le piante che vivono nell'acqua o nel terreno sempre bagnato, in quattro gruppi: 1) ninfee e fior di loto, con le radici sul fondo e le foglie che galleggiano; 2) piante palustri e di bordo stagno, come tifa, iris d'acqua, calla palustre, calta, pontederia, sagittaria, salcerella, calamo, giunchi, papiro e ciperi; 3) piante ossigenanti sommerse, come il ceratofillo, il millefoglio d'acqua nostrano (Myriophyllum spicatum), la violetta d'acqua (Hottonia) e la gamberaja (Callitriche); 4) piante galleggianti, come la lenticchia d'acqua, il morso di rana (Hydrocharis), la stratiote e la castagna d'acqua. La scheda non copre la cura in acquario né le piante marine.",
+  "eccezioni": [
+    "Ninfee tropicali e fior di loto: non reggono il gelo come le ninfee rustiche. Le ninfee tropicali vogliono acqua calda d'estate (almeno 21 °C) e d'inverno vanno in una vasca al chiuso sopra i 10 °C, oppure se ne conservano i tuberi nella sabbia umida. Il fior di loto, dove l'inverno è freddo, si sverna al riparo dal gelo; se resta fuori, l'acqua non deve gelare fino alle radici.",
+    "Giunchi, papiro e ciperi: vogliono le radici sempre bagnate, in acqua bassa o in un vaso dentro un sottovaso pieno d'acqua. Il papiro e il cipero ombrello non reggono il gelo: d'inverno vanno in casa, alla luce.",
+    "Calla (Zantedeschia aethiopica): ha la sua scheda tra le bulbose, ma si può tenere anche sul bordo del laghetto, in un cestello a non più di 30 cm di profondità.",
+    "Carici di palude (Carex elata, C. pendula, C. pseudocyperus): crescono nel fango o in meno di 5 cm d'acqua; per il resto valgono le cure della scheda delle graminacee.",
+    "Mini-laghetto in vaso: scegli un posto con un po' di sole, ma non tutto il giorno, riempilo di acqua piovana e metti fino a 5 piante adatte alle vasche piccole, con sassi e una rampa per gli animali. Si prepara in primavera o a inizio estate e d'estate va rabboccato.",
+    "Zanzare: l'acqua in movimento, con una fontanella o un ossigenatore, impedisce alle zanzare di deporre le uova, e il Bti (un batterio che uccide solo le larve) si può usare nei laghetti. Non usare la gambusia, il pesce \"mangiazanzare\": dal 2022 è vietata in tutta l'Unione europea.",
+    "Piante velenose di riva: lungo fossi e stagni crescono piante molto velenose, come la cicuta (Cicuta) e il finocchio acquatico velenoso (Oenanthe crocata), che si può scambiare per sedano o pastinaca selvatici. Non raccogliere mai da mangiare piante di riva se non sei sicuro di cosa sono. Anche il crescione raccolto in natura non va mangiato crudo, per il rischio di un parassita del fegato.",
+    "Specie vietate in tutta l'Unione europea (Regolamento UE 1143/2014): giacinto d'acqua (Pontederia crassipes, il vecchio Eichhornia crassipes), Cabomba caroliniana, Hydrocotyle ranunculoides, peste d'acqua arcuata (Lagarosiphon major), Ludwigia grandiflora, Ludwigia peploides, Lysichiton americanus e millefoglio d'acqua brasiliano (Myriophyllum aquaticum) dal 2016; Alternanthera philoxeroides, peste d'acqua di Nuttall (Elodea nuttallii) e Myriophyllum heterophyllum dal 2017; Gymnocoronis spilanthoides e Salvinia molesta dal 2019; lattuga d'acqua (Pistia stratiotes) dal 2 agosto 2024; Crassula helmsii dal 2025. Non si possono tenere, coltivare, vendere, regalare, scambiare, trasportare, far riprodurre né liberare nell'ambiente. Alcune si trovano ancora con nomi sbagliati, per esempio \"Elodea crispa\" (Lagarosiphon), \"Myriophyllum brasiliense\" (millefoglio d'acqua brasiliano), \"Crassula recurva\" o \"Tillaea\" (Crassula helmsii) e \"Jussiaea\" (Ludwigia): il riconoscimento da foto non basta a escludere una specie vietata.",
+    "Specie invasive in Italia: per l'ultimo aggiornamento dell'elenco delle piante esotiche d'Italia (2024) si diffondono in natura anche il fior di loto, la ninfea messicana (Nymphaea mexicana), la calla (Zantedeschia aethiopica), la peste d'acqua (Elodea canadensis), Egeria densa, Lemna minuta, Azolla filiculoides, Sagittaria latifolia, Heteranthera reniformis e il cipero ombrello più comune (Cyperus alternifolius subsp. flabelliformis). Ti consigliamo di non piantarle vicino a fossi e stagni naturali e di tenere il fior di loto in vaso. Alcune Regioni hanno regole proprie: per esempio la Lombardia mette nella sua lista nera anche la ninfea da giardino (Nymphaea × marliacea), il fior di loto, la pontederia, Sagittaria latifolia e Saururus cernuus; il divieto riguarda l'introdurle o liberarle negli ambienti naturali, non coltivarle in un laghetto. Informati sulle regole della tua regione.",
+    "Come liberarsi di piante e acqua: non svuotare mai acquari o laghetti in fossi, fiumi o laghi. Versa l'acqua su terreno asciutto e al sole, metti le piante nei rifiuti di casa."
+  ],
+  "riassunto": "Le piante d'acqua vogliono quasi tutte molto sole. Il punto più importante è la profondità: le palustri stanno nel fango o in pochi centimetri d'acqua, le ninfee più a fondo secondo la taglia, le ossigenanti sott'acqua e le galleggianti in superficie. Si piantano in cestelli con terra pesante, senza terriccio da vaso, e si concimano poco, solo con compresse infilate nella terra. Conviene lasciare libera circa metà della superficie e rabboccare con acqua piovana, così le alghe crescono meno. Alcune piante d'acqua sono vietate dall'UE o invasive: prima di comprarle leggi le eccezioni.",
+  "coseDaFare": [
+    "Metti ogni pianta alla profondità giusta per il suo gruppo, controllando il cartellino.",
+    "Pianta da metà primavera a inizio estate, in cestelli con terra pesante e ghiaietto sopra.",
+    "Lascia libera circa metà della superficie dell'acqua e sfoltisci le piante che si allargano troppo.",
+    "Rabbocca con acqua piovana e non versare mai concime nell'acqua.",
+    "Non liberare mai piante o acqua del laghetto o dell'acquario in fossi, fiumi o laghi."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutte le piante d'acqua vogliono il sole pieno: ninfee, fior di loto e pontederia hanno bisogno di almeno 6 ore di sole al giorno per fiorire bene. Alcune palustri si accontentano di meno sole. Un mini-laghetto in vaso vuole un po' di sole ma non tutto il giorno, perché la poca acqua si scalda troppo.",
+        "coseDaFare": [
+          "Metti il laghetto in un punto con almeno 6 ore di sole se vuoi ninfee e fior di loto.",
+          "Se la ninfea fa pochi fiori, controlla prima di tutto che abbia abbastanza sole.",
+          "Per un mini-laghetto in vaso scegli un posto con sole solo per una parte del giorno."
+        ],
+        "valori": [
+          {
+            "etichetta": "Ninfee",
+            "valore": "almeno 6 ore di sole al giorno, altrimenti pochi fiori",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Fior di loto",
+            "valore": "sole pieno, almeno 6 ore al giorno",
+            "fonti": [
+              28,
+              7
+            ]
+          },
+          {
+            "etichetta": "Pontederia",
+            "valore": "sole pieno (almeno 6 ore); regge anche la mezz'ombra",
+            "fonti": [
+              29
+            ]
+          },
+          {
+            "etichetta": "Alcune palustri",
+            "valore": "reggono anche solo circa 3 ore di sole",
+            "fonti": [
+              19
+            ]
+          },
+          {
+            "etichetta": "Calta",
+            "valore": "sole pieno, in terra ricca e paludosa sul bordo dell'acqua",
+            "fonti": [
+              9
+            ]
+          },
+          {
+            "etichetta": "Mini-laghetto in vaso",
+            "valore": "un po' di sole, ma non tutto il giorno: l'acqua si scalda troppo ed evapora in fretta",
+            "fonti": [
+              16
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          7,
+          9,
+          16,
+          19,
+          28,
+          29
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Per le piante d'acqua conta soprattutto la profondità. Le palustri stanno nel fango o in 5-30 cm d'acqua secondo la specie; le ninfee più a fondo, secondo la taglia; le ossigenanti vivono sott'acqua e le galleggianti sulla superficie. Le ninfee nuove si abbassano a tappe. Nel laghetto si rabbocca con acqua piovana e si lascia libera circa metà della superficie. Giunchi, papiro e cipero ombrello vogliono le radici sempre bagnate.",
+        "coseDaFare": [
+          "Metti le palustri nel fango o in pochi centimetri d'acqua, come indica il cartellino.",
+          "Appoggia il cestello delle ninfee nuove su dei mattoni, con 15-25 cm d'acqua sopra, e abbassalo piano piano.",
+          "Metti 4-5 mazzetti di ossigenanti e circa una galleggiante per ogni metro quadrato di superficie.",
+          "Rabbocca con acqua piovana, non con quella del rubinetto.",
+          "Tieni il cipero ombrello e il papiro in vaso dentro un sottovaso sempre pieno d'acqua."
+        ],
+        "valori": [
+          {
+            "etichetta": "Palustri in acqua molto bassa",
+            "valore": "fango o meno di 5 cm d'acqua: calta, nontiscordardimé di palude, veronica d'acqua, Iris versicolor, carici di palude",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Palustri in 5-15 cm d'acqua",
+            "valore": "calamo, giunco fiorito (Butomus), calla palustre, Iris laevigata e I. pseudacorus (vedi il disaccordo), giunco, pontederia, sagittaria, Schoenoplectus, tife piccole",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Palustri in 15-30 cm d'acqua",
+            "valore": "trifoglio fibrino (Menyanthes), calla (Zantedeschia aethiopica), Thalia",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Tifa comune",
+            "valore": "fino a circa 30 cm d'acqua",
+            "fonti": [
+              10
+            ]
+          },
+          {
+            "etichetta": "Calla (Zantedeschia) nel laghetto",
+            "valore": "in un cestello largo fino a 30 cm, a non più di 30 cm di profondità (su dei mattoni, se serve)",
+            "fonti": [
+              11
+            ]
+          },
+          {
+            "etichetta": "Violetta d'acqua (Hottonia)",
+            "valore": "acqua limpida e ferma o quasi, al sole; le piante adulte fino a 60 cm d'acqua",
+            "fonti": [
+              12
+            ]
+          },
+          {
+            "etichetta": "Menta d'acqua",
+            "valore": "in un cestello fino a 25 cm d'acqua, oppure nel fango di riva",
+            "fonti": [
+              17
+            ]
+          },
+          {
+            "etichetta": "Pontederia",
+            "valore": "fino a circa 30 cm d'acqua; regge piene fino a circa 50 cm",
+            "fonti": [
+              29
+            ]
+          },
+          {
+            "etichetta": "Calamo",
+            "valore": "terreno sempre umido o fino a circa 23 cm d'acqua",
+            "fonti": [
+              30
+            ]
+          },
+          {
+            "etichetta": "Giunco comune",
+            "valore": "terreno umido o bagnato, anche argilloso",
+            "fonti": [
+              31
+            ]
+          },
+          {
+            "etichetta": "Papiro",
+            "valore": "terreno bagnato o fino a circa 15 cm d'acqua",
+            "fonti": [
+              33
+            ]
+          },
+          {
+            "etichetta": "Cipero ombrello",
+            "valore": "radici sempre bagnate: in acqua bassa o, in casa, in un vaso dentro un sottovaso pieno d'acqua",
+            "fonti": [
+              34
+            ]
+          },
+          {
+            "etichetta": "Ninfee",
+            "valore": "nane 30-45 cm d'acqua, medie 45-75 cm, grandi 75-120 cm (vedi il disaccordo)",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Ninfee appena piantate",
+            "valore": "colletto sotto 15-25 cm d'acqua, con il cestello su dei mattoni; poi si abbassano a tappe. Le tropicali vanno subito alla loro profondità",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Fior di loto",
+            "valore": "40-60 cm d'acqua (15-22 cm le varietà piccole), partendo con il rizoma appena coperto (vedi il disaccordo)",
+            "fonti": [
+              7
+            ]
+          },
+          {
+            "etichetta": "Ossigenanti",
+            "valore": "4-5 mazzetti da 3-4 steli per ogni metro quadrato di superficie",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Galleggianti",
+            "valore": "circa 1 pianta per metro quadrato di superficie",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Quanta superficie coprire",
+            "valore": "circa metà (vedi il disaccordo)",
+            "fonti": [
+              3,
+              4,
+              27
+            ]
+          },
+          {
+            "etichetta": "Rabbocchi",
+            "valore": "con acqua piovana: quella del rubinetto porta sostanze che nutrono le alghe",
+            "fonti": [
+              14
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          10,
+          11,
+          12,
+          14,
+          17,
+          27,
+          29,
+          30,
+          31,
+          33,
+          34
+        ],
+        "disaccordi": [
+          {
+            "tema": "A che profondità mettere le ninfee rustiche",
+            "posizioni": [
+              {
+                "dice": "secondo la taglia: nane 30-45 cm, medie 45-75 cm, grandi 75-120 cm d'acqua",
+                "fonti": [
+                  1
+                ]
+              },
+              {
+                "dice": "circa 45-60 cm sotto la superficie",
+                "fonti": [
+                  18
+                ]
+              },
+              {
+                "dice": "circa 15-45 cm d'acqua sopra la pianta",
+                "fonti": [
+                  19
+                ]
+              }
+            ],
+            "sceltaPrudente": "Segui la taglia indicata sul cartellino e porta la ninfea alla sua profondità a tappe, partendo con poca acqua sopra."
+          },
+          {
+            "tema": "A che profondità mettere il fior di loto",
+            "posizioni": [
+              {
+                "dice": "circa 10 cm sotto la superficie",
+                "fonti": [
+                  19
+                ]
+              },
+              {
+                "dice": "circa 15 cm finché riparte, poi il fondo del vaso a non più di circa 45 cm",
+                "fonti": [
+                  23
+                ]
+              },
+              {
+                "dice": "40-60 cm per le varietà normali, 15-22 cm per quelle piccole, scendendo a gradi",
+                "fonti": [
+                  7
+                ]
+              }
+            ],
+            "sceltaPrudente": "Parti con il rizoma appena coperto e scendi piano, senza superare la profondità indicata per la tua varietà."
+          },
+          {
+            "tema": "Quanta superficie dell'acqua coprire con le piante",
+            "posizioni": [
+              {
+                "dice": "circa metà",
+                "fonti": [
+                  3,
+                  4,
+                  27
+                ]
+              },
+              {
+                "dice": "dal 50 al 75%",
+                "fonti": [
+                  19
+                ]
+              },
+              {
+                "dice": "non più del 70%",
+                "fonti": [
+                  20
+                ]
+              }
+            ],
+            "sceltaPrudente": "Copri circa metà della superficie e sfoltisci quando le piante ne coprono di più."
+          },
+          {
+            "tema": "A che profondità mettere gli iris d'acqua (Iris laevigata, I. pseudacorus)",
+            "posizioni": [
+              {
+                "dice": "in 5-15 cm d'acqua",
+                "fonti": [
+                  3
+                ]
+              },
+              {
+                "dice": "con il rizoma a filo dell'acqua",
+                "fonti": [
+                  8
+                ]
+              }
+            ],
+            "sceltaPrudente": "Mettili con il rizoma appena sotto il pelo dell'acqua, a pochi centimetri, e non più a fondo."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Le ninfee rustiche e le palustri nostrane restano fuori tutto l'anno. Le ninfee tropicali vogliono acqua calda d'estate e d'inverno vanno al riparo. Il fior di loto regge poco il gelo: dove l'inverno è freddo va protetto. Papiro e cipero ombrello d'inverno vanno in casa. Se il laghetto gela e ci sono pesci, il ghiaccio non va rotto a colpi.",
+        "coseDaFare": [
+          "Lascia fuori d'inverno le ninfee rustiche e le palustri nostrane.",
+          "Prima delle gelate porta al riparo le ninfee tropicali, il papiro e il cipero ombrello.",
+          "Se il laghetto gela, apri un foro appoggiando una pentola calda sul ghiaccio e togli la neve."
+        ],
+        "valori": [
+          {
+            "etichetta": "Ninfee rustiche",
+            "valore": "restano fuori tutto l'anno senza protezione",
+            "fonti": [
+              1,
+              18
+            ]
+          },
+          {
+            "etichetta": "Ninfee tropicali",
+            "valore": "acqua di almeno 21 °C d'estate; d'inverno almeno 10 °C, oppure tuberi conservati nella sabbia umida sopra i 10 °C",
+            "fonti": [
+              1,
+              21
+            ]
+          },
+          {
+            "etichetta": "Fior di loto",
+            "valore": "regge poco il gelo (classe RHS H1C): dove l'inverno è freddo si sverna al riparo dal gelo, con i rizomi appena umidi",
+            "fonti": [
+              7
+            ]
+          },
+          {
+            "etichetta": "Fior di loto lasciato fuori",
+            "valore": "l'acqua non deve gelare fino alle radici; i vasi con meno di 15 cm d'acqua sopra vanno portati più a fondo o al chiuso",
+            "fonti": [
+              28
+            ]
+          },
+          {
+            "etichetta": "Papiro",
+            "valore": "non regge il gelo: in casa prima della prima gelata, o sotto circa 4 °C, su un sottovaso pieno d'acqua, alla luce e a circa 15-18 °C",
+            "fonti": [
+              33
+            ]
+          },
+          {
+            "etichetta": "Ghiaccio (se ci sono pesci)",
+            "valore": "mai romperlo a colpi; si apre un foro appoggiando una pentola calda, e si toglie la neve perché arrivi luce",
+            "fonti": [
+              4
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          7,
+          18,
+          21,
+          28,
+          33
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "Le piante d'acqua si piantano in cestelli traforati, con terra pesante o di medio impasto, oppure con un terriccio per piante acquatiche senza torba. La terra da giardino va bene solo se non contiene concimi né diserbanti. Il terriccio da vaso è leggero, galleggia e sporca l'acqua. Sopra la terra si mette uno strato di ghiaietto lavato. Le ossigenanti hanno radici solo per ancorarsi.",
+        "coseDaFare": [
+          "Usa cestelli per piante acquatiche, foderati se hanno buchi larghi.",
+          "Riempili con terra pesante senza concimi o con terriccio acquatico senza torba.",
+          "Copri la terra con uno strato di ghiaietto lavato.",
+          "Non usare il terriccio universale da vaso."
+        ],
+        "valori": [
+          {
+            "etichetta": "Palustri, ossigenanti, ninfee",
+            "valore": "terra di medio impasto o pesante; terra da giardino solo se senza concimi né diserbanti; oppure terriccio per piante acquatiche senza torba",
+            "fonti": [
+              2,
+              1
+            ]
+          },
+          {
+            "etichetta": "Terriccio da vaso",
+            "valore": "da non usare per le ninfee: è leggero, galleggia e sporca l'acqua (vedi il disaccordo)",
+            "fonti": [
+              18
+            ]
+          },
+          {
+            "etichetta": "Cestelli",
+            "valore": "cestelli traforati per piante acquatiche, foderati se i buchi sono larghi, con ghiaietto lavato sopra la terra",
+            "fonti": [
+              1,
+              2,
+              18
+            ]
+          },
+          {
+            "etichetta": "Fior di loto",
+            "valore": "terra pesante arricchita con letame maturo",
+            "fonti": [
+              7
+            ]
+          },
+          {
+            "etichetta": "Ossigenanti",
+            "valore": "le radici servono solo ad ancorarle: bastano sabbia, terra o ghiaia",
+            "fonti": [
+              19
+            ]
+          },
+          {
+            "etichetta": "Iris d'acqua",
+            "valore": "cestelli con terriccio acquatico senza torba, anche per frenarne l'espansione",
+            "fonti": [
+              8
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          7,
+          8,
+          18,
+          19
+        ],
+        "disaccordi": [
+          {
+            "tema": "Che terra usare per ninfee e loto",
+            "posizioni": [
+              {
+                "dice": "terra pesante o argillosa, oppure terriccio acquatico senza torba; niente terricci da vaso o terre leggere",
+                "fonti": [
+                  1,
+                  2,
+                  18
+                ]
+              },
+              {
+                "dice": "terra da giardino o terriccio da vaso, con letame e concime",
+                "fonti": [
+                  25
+                ]
+              }
+            ],
+            "sceltaPrudente": "Usa terra pesante senza concimi o terriccio acquatico senza torba e coprila con il ghiaietto: il terriccio da vaso galleggia e porta nutrienti alle alghe."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "Le piante d'acqua si concimano poco e solo con compresse a lento rilascio, infilate nella terra del cestello: il concime sciolto nell'acqua fa crescere le alghe. Le ninfee ricevono le compresse in primavera, quando si piantano e quando si dividono.",
+        "coseDaFare": [
+          "In primavera infila una compressa di concime per piante acquatiche nella terra del cestello delle ninfee.",
+          "Metti qualche compressa anche quando pianti o dividi.",
+          "Non versare mai concime nell'acqua."
+        ],
+        "valori": [
+          {
+            "etichetta": "Ninfee",
+            "valore": "compresse di concime a lento rilascio infilate nella terra del cestello, in primavera (vedi il disaccordo)",
+            "fonti": [
+              1,
+              4
+            ]
+          },
+          {
+            "etichetta": "Alla messa a dimora",
+            "valore": "qualche compressa (2-4) nella terra del vaso",
+            "fonti": [
+              18,
+              1
+            ]
+          },
+          {
+            "etichetta": "Nell'acqua",
+            "valore": "mai: i nutrienti nell'acqua fanno crescere le alghe",
+            "fonti": [
+              14
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          14,
+          18
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanto spesso concimare le ninfee",
+            "posizioni": [
+              {
+                "dice": "una volta in primavera; secondo un'altra pagina della stessa fonte, solo se l'anno prima hanno fatto pochi fiori",
+                "fonti": [
+                  1,
+                  4
+                ]
+              },
+              {
+                "dice": "una volta al mese con le compresse",
+                "fonti": [
+                  25
+                ]
+              }
+            ],
+            "sceltaPrudente": "Una compressa in primavera; aggiungine solo se la ninfea fiorisce poco pur avendo abbastanza sole."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Le piante d'acqua crescono in fretta e ogni qualche anno vanno divise, quando riempiono il cestello o fioriscono meno. Le ninfee si dividono ogni 4-5 anni, da fine primavera a inizio estate; gli iris d'acqua ogni 3-4 anni, dopo la fioritura; le altre palustri in primavera. Il fior di loto ha rizomi fragili e si divide in primavera con molta delicatezza.",
+        "coseDaFare": [
+          "Dividi le ninfee quando le foglie si alzano sopra l'acqua invece di galleggiare.",
+          "Dividi le palustri in primavera, quando ricominciano a crescere.",
+          "Dividi il fior di loto in pezzi con almeno 2 nodi, senza spezzare i rizomi.",
+          "Lascia per qualche ora sul bordo le piante e le foglie tolte, così gli animaletti tornano in acqua."
+        ],
+        "valori": [
+          {
+            "etichetta": "Ninfee",
+            "valore": "ogni 4-5 anni, da fine primavera a inizio estate, quando le foglie si alzano sopra l'acqua o i fiori calano",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Iris d'acqua",
+            "valore": "ogni 3-4 anni, in estate dopo la fioritura",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Palustri",
+            "valore": "divisione in primavera, quando sono in crescita",
+            "fonti": [
+              6,
+              33,
+              32
+            ]
+          },
+          {
+            "etichetta": "Fior di loto",
+            "valore": "in primavera, con delicatezza: ogni pezzo con almeno 2 nodi",
+            "fonti": [
+              7,
+              19,
+              24
+            ]
+          },
+          {
+            "etichetta": "Mini-laghetto e vasche piccole",
+            "valore": "palustri ognuna nel suo vaso di circa 15 cm, rinvasate quando sono troppo fitte",
+            "fonti": [
+              3
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          6,
+          7,
+          8,
+          19,
+          24,
+          32,
+          33
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Le piante d'acqua si mettono a dimora da metà primavera a inizio estate, quando l'acqua si scalda. Le piante nuove conviene tenerle qualche settimana in un secchio, per non portare nel laghetto la lenticchia d'acqua. Il fior di loto e alcune palustri si allargano molto e vanno tenuti in vaso o sfoltiti ogni anno. Alcune piante d'acqua sono vietate in tutta l'UE e altre sono invasive in Italia.",
+        "coseDaFare": [
+          "Pianta da metà primavera a inizio estate.",
+          "Tieni le piante nuove qualche settimana in un secchio d'acqua prima di metterle nel laghetto.",
+          "Tieni il fior di loto sempre in vaso o in cestello.",
+          "Sfoltisci ogni anno giunchi, canne e palustri vigorose.",
+          "Prima di comprare una pianta d'acqua controlla che non sia vietata o invasiva."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando piantare",
+            "valore": "da metà primavera a inizio estate, quando l'acqua si scalda",
+            "fonti": [
+              2,
+              16
+            ]
+          },
+          {
+            "etichetta": "Piante nuove",
+            "valore": "qualche settimana in un secchio d'acqua prima di metterle nel laghetto, per non portare la lenticchia d'acqua",
+            "fonti": [
+              13
+            ]
+          },
+          {
+            "etichetta": "Fior di loto",
+            "valore": "molto invadente: sempre in vaso o in cestello",
+            "fonti": [
+              23,
+              26
+            ]
+          },
+          {
+            "etichetta": "Iris d'acqua",
+            "valore": "a circa 50 cm l'uno dall'altro; il periodo migliore per piantarli è aprile",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Giunchi, canne e carici vigorosi",
+            "valore": "possono coprire tutta l'acqua in pochi anni: di solito vanno sfoltiti ogni anno",
+            "fonti": [
+              5
+            ]
+          },
+          {
+            "etichetta": "Mini-laghetto in vaso",
+            "valore": "acqua piovana, fino a 5 piante adatte alle vasche piccole, sassi e una rampa per far uscire gli animali",
+            "fonti": [
+              16
+            ]
+          },
+          {
+            "etichetta": "Specie vietate in tutta l'UE",
+            "valore": "giacinto d'acqua (Pontederia crassipes, il vecchio Eichhornia crassipes), Cabomba caroliniana, Hydrocotyle ranunculoides, peste d'acqua arcuata (Lagarosiphon major), Ludwigia grandiflora, Ludwigia peploides, Lysichiton americanus e millefoglio d'acqua brasiliano (Myriophyllum aquaticum) dal 2016; Alternanthera philoxeroides, peste d'acqua di Nuttall (Elodea nuttallii) e Myriophyllum heterophyllum dal 2017; Gymnocoronis spilanthoides e Salvinia molesta dal 2019; lattuga d'acqua (Pistia stratiotes) dal 2 agosto 2024; Crassula helmsii dal 2025: non si tengono, coltivano, vendono, regalano, scambiano, trasportano, fanno riprodurre né liberano",
+            "fonti": [
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42
+            ]
+          },
+          {
+            "etichetta": "Nomi con cui si trovano ancora",
+            "valore": "Lagarosiphon venduta come \"Elodea crispa\", millefoglio d'acqua brasiliano come \"Myriophyllum brasiliense\" o semplice \"ossigenante\", Crassula helmsii come \"Crassula recurva\" o \"Tillaea\", Ludwigia come \"Jussiaea\"",
+            "fonti": [
+              44,
+              45
+            ]
+          },
+          {
+            "etichetta": "Invasive in Italia",
+            "valore": "fior di loto, ninfea messicana (Nymphaea mexicana), calla (Zantedeschia aethiopica), peste d'acqua (Elodea canadensis), Egeria densa, Lemna minuta, Azolla filiculoides, Sagittaria latifolia, Heteranthera reniformis e cipero ombrello (Cyperus alternifolius subsp. flabelliformis), secondo l'elenco delle piante esotiche del 2024",
+            "fonti": [
+              46
+            ]
+          },
+          {
+            "etichetta": "Regole regionali (esempio)",
+            "valore": "Lombardia: nella lista nera ci sono anche la ninfea da giardino (Nymphaea × marliacea), il fior di loto, la pontederia, Sagittaria latifolia e Saururus cernuus. Il divieto riguarda l'introdurle o liberarle negli ambienti naturali, non coltivarle in un laghetto. Informati sulle regole della tua regione",
+            "fonti": [
+              47,
+              48
+            ]
+          },
+          {
+            "etichetta": "Come liberarsene",
+            "valore": "mai svuotare acquari o laghetti in fossi, fiumi o laghi: l'acqua va versata su terreno asciutto e al sole, le piante nei rifiuti di casa",
+            "fonti": [
+              43
+            ]
+          },
+          {
+            "etichetta": "Zanzare",
+            "valore": "l'acqua in movimento (fontanella o ossigenatore) impedisce alle zanzare di deporre le uova; il Bti, un batterio che uccide solo le larve, si può usare nei laghetti",
+            "fonti": [
+              22
+            ]
+          },
+          {
+            "etichetta": "Gambusia",
+            "valore": "pesce \"mangiazanzare\" vietato in tutta l'UE dal 2022 (Gambusia affinis e G. holbrooki): non usarlo",
+            "fonti": [
+              40
+            ]
+          }
+        ],
+        "fonti": [
+          2,
+          5,
+          8,
+          13,
+          16,
+          22,
+          23,
+          26,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "I problemi più comuni sono le alghe, la lenticchia d'acqua che copre tutto, l'afide e la galerucella della ninfea e le macchie sulle foglie. Contro alghe e lenticchia la RHS dice che non ci sono diserbanti chimici autorizzati per chi ha un laghetto in giardino: si lavora sulle cause (troppo sole sull'acqua scoperta, troppi nutrienti) e si toglie a mano. Le alghe azzurre possono avvelenare i cani.",
+        "coseDaFare": [
+          "Contro le alghe fai crescere abbastanza piante, rabbocca con acqua piovana e togli a mano le alghe a fili.",
+          "D'estate togli la lenticchia d'acqua con un retino ogni settimana.",
+          "Togli subito le foglie di ninfea con le macchie.",
+          "Contro afidi e galerucella della ninfea spruzza le foglie con un getto d'acqua o togli gli insetti a mano.",
+          "Se un cane ha bevuto o nuotato in acqua con le alghe azzurre, sciacqualo subito e chiama il veterinario."
+        ],
+        "valori": [
+          {
+            "etichetta": "Lenticchia d'acqua",
+            "valore": "d'estate ogni pianta ne fa due nuove ogni 2-3 giorni: si toglie con un retino ogni settimana",
+            "fonti": [
+              13
+            ]
+          },
+          {
+            "etichetta": "Alghe: paglia d'orzo",
+            "valore": "circa 50 g per metro quadrato di superficie, in un sacchetto a rete, messa in primavera e tolta quando diventa nera (di solito dopo circa sei mesi)",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Alghe: profondità",
+            "valore": "un laghetto profondo almeno 60-75 cm soffre meno le alghe",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Alghe: prodotti chimici",
+            "valore": "la RHS dice che non ci sono diserbanti chimici autorizzati per i laghetti dei giardini: si lavora sulle cause",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Laghetto nuovo",
+            "valore": "l'acqua resta verde per circa 3 settimane: è normale",
+            "fonti": [
+              27
+            ]
+          },
+          {
+            "etichetta": "Alghe azzurre e cani",
+            "valore": "possono avvelenare i cani che bevono, nuotano o si leccano il pelo: se succede, sciacqua subito il cane con acqua pulita e chiama il veterinario",
+            "fonti": [
+              74
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          13,
+          14,
+          15,
+          24,
+          27,
+          74
+        ],
+        "disaccordi": [
+          {
+            "tema": "Cambiare l'acqua contro le alghe",
+            "posizioni": [
+              {
+                "dice": "si può cambiare una parte dell'acqua",
+                "fonti": [
+                  27
+                ]
+              },
+              {
+                "dice": "cambiare l'acqua risolve subito ma a lungo andare peggiora le cose",
+                "fonti": [
+                  14
+                ]
+              }
+            ],
+            "sceltaPrudente": "Non svuotare il laghetto: rabbocca con acqua piovana e lavora sulle cause delle alghe."
+          }
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Alghe verdi e alghe a fili",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "acqua verde come una zuppa di piselli",
+            "lunghi fili verdi in superficie"
+          ],
+          "prevenzione": [
+            "abbastanza piante",
+            "rabbocchi con acqua piovana",
+            "niente concime nell'acqua"
+          ],
+          "fonti": [
+            14,
+            27
+          ]
+        },
+        {
+          "nome": "Lenticchia d'acqua che copre tutto",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "piccole foglioline che coprono la superficie"
+          ],
+          "prevenzione": [
+            "piante nuove in quarantena in un secchio",
+            "retino ogni settimana d'estate"
+          ],
+          "fonti": [
+            13
+          ]
+        },
+        {
+          "nome": "Afide della ninfea",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "piccoli afidi bruno-rossicci o verdi su foglie e boccioli"
+          ],
+          "prevenzione": [
+            "getto d'acqua sulle foglie",
+            "taglia le foglie molto colpite"
+          ],
+          "fonti": [
+            15,
+            1
+          ]
+        },
+        {
+          "nome": "Galerucella della ninfea",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie rosicchiate e rovinate"
+          ],
+          "prevenzione": [
+            "togli a mano insetti e larve",
+            "taglia le foglie molto colpite"
+          ],
+          "fonti": [
+            15,
+            1
+          ]
+        },
+        {
+          "nome": "Macchie sulle foglie della ninfea",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie rossastre o grigio-brune, ad anelli, sulle foglie"
+          ],
+          "prevenzione": [
+            "togli subito le foglie colpite"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Ragnetto rosso sul fior di loto",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "le nostre fonti non descrivono i segni"
+          ],
+          "prevenzione": [
+            "le nostre fonti non indicano rimedi"
+          ],
+          "fonti": [
+            24
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "Per eliminare le alghe basta cambiare l'acqua del laghetto.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "La RHS spiega che cambiare l'acqua può risolvere il problema subito, ma a lungo andare lo peggiora: l'acqua nuova, soprattutto quella del rubinetto, porta altri nutrienti alle alghe. Per frenarle conviene lavorare sulle cause: abbastanza piante, rabbocchi con acqua piovana e, se serve, paglia d'orzo.",
+      "inPratica": "Non svuotare il laghetto: rabbocca con acqua piovana, aggiungi piante e togli a mano le alghe a fili.",
+      "fonti": [
+        14
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Per la maggior parte delle piante d'acqua non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali, e non mangiare mai piante raccolte lungo fossi e stagni se non sei sicuro di cosa sono.",
+    "fonti": [
+      35,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Cicuta"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La cicuta è una delle piante più velenose: può essere mortale per le persone e per cani, gatti e cavalli (convulsioni, tremori). La parte più pericolosa è la radice. Non raccogliere mai piante di riva da mangiare se non sei sicuro di cosa sono.",
+        "fonti": [
+          49,
+          50,
+          51,
+          64
+        ]
+      },
+      {
+        "taxa": [
+          "Oenanthe"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "Le fonti parlano del finocchio acquatico velenoso (Oenanthe crocata): è molto velenoso per le persone e può essere mortale; si scambia facilmente per sedano o pastinaca selvatici. Una fonte sola (RHS) lo segnala tossico anche per i cani, non ancora confermato da una seconda. Non mangiare mai piante di questo genere raccolte in natura.",
+        "fonti": [
+          52,
+          53,
+          54
+        ]
+      },
+      {
+        "taxa": [
+          "Calla palustris"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La calla palustre è tossica per le persone, soprattutto per i bambini, e per cani, gatti e cavalli: se masticata brucia e gonfia la bocca. Il succo può irritare pelle e occhi: usa i guanti.",
+        "fonti": [
+          55,
+          52,
+          56
+        ]
+      },
+      {
+        "taxa": [
+          "Iris pseudacorus",
+          "Iris laevigata",
+          "Iris versicolor"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Gli iris sono tossici in modo lieve per le persone e per cani, gatti e cavalli: possono dare bava, vomito e diarrea; la parte più ricca di sostanze tossiche è il rizoma. Tienili lontani da bambini e animali.",
+        "fonti": [
+          57,
+          58,
+          52,
+          59,
+          64
+        ]
+      },
+      {
+        "taxa": [
+          "Ranunculus flammula",
+          "Ranunculus lingua",
+          "Ranunculus aquatilis"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I ranuncoli sono tossici per le persone e per cani, gatti e cavalli: irritano bocca e intestino e, a contatto, la pelle. Le fonti parlano dei ranuncoli in generale e della specie Ranunculus flammula. Usa i guanti e tienili lontani da bambini e animali.",
+        "fonti": [
+          60,
+          61,
+          62,
+          52,
+          64
+        ]
+      },
+      {
+        "taxa": [
+          "Caltha"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "La calta è tossica per le persone (due fonti): non va mai mangiata cruda e può irritare l'intestino. Per gli animali una fonte sola (Cornell) la segnala tossica, non ancora confermato da una seconda. Tienila lontana da bambini e animali.",
+        "fonti": [
+          63,
+          64,
+          65
+        ]
+      },
+      {
+        "taxa": [
+          "Pistia"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La lattuga d'acqua è tossica per le persone: se masticata brucia la bocca, e il succo irrita pelle e occhi. Per gli animali non abbiamo dati verificati: tienila lontana. Ricorda che dal 2024 è vietata in tutta l'Unione europea.",
+        "fonti": [
+          35,
+          52
+        ]
+      },
+      {
+        "taxa": [
+          "Lysichiton"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (RHS) segnala che è nociva se mangiata e che irrita pelle e occhi; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati. Lysichiton americanus è vietata in tutta l'Unione europea.",
+        "fonti": [
+          52
+        ]
+      },
+      {
+        "taxa": [
+          "Orontium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) segnala che è tossica in modo lieve per le persone e può irritare bocca e intestino; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: tienila lontana da bambini e animali.",
+        "fonti": [
+          66
+        ]
+      },
+      {
+        "taxa": [
+          "Peltandra"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) segnala che è tossica per le persone, con gravità media (bruciore della bocca); non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: tienila lontana da bambini e animali.",
+        "fonti": [
+          67
+        ]
+      },
+      {
+        "taxa": [
+          "Acorus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Le fonti parlano del calamo (Acorus calamus): non è un avvelenamento immediato, ma una sostanza della pianta (l'asarone) è considerata pericolosa se la si mangia o la si usa come rimedio, soprattutto a lungo. Negli Stati Uniti è vietata negli alimenti e l'Agenzia europea dei medicinali chiede di ridurre al minimo l'asarone nei rimedi vegetali. Non usarla come cibo né come rimedio. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          68,
+          69
+        ]
+      },
+      {
+        "taxa": [
+          "Cyperus alternifolius"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (Università della California) segnala che il cipero ombrello è tossico in modo lieve per le persone; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: tienilo lontano da bambini e animali.",
+        "fonti": [
+          64
+        ]
+      },
+      {
+        "taxa": [
+          "Typha"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (governo dell'Alberta, sulla tifa comune Typha latifolia) segnala che ha fatto morire dei cavalli; non è ancora confermato da una seconda. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          56
+        ]
+      },
+      {
+        "taxa": [
+          "Nasturtium officinale",
+          "Nasturtium"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Il crescione (Nasturtium officinale) si mangia, ma non va mai mangiato crudo se raccolto in natura: può portare un parassita del fegato. Per le persone non abbiamo altri dati verificati. Una fonte sola (ASPCA) lo segnala tossico in modo lieve per cani, gatti e cavalli (vomito, diarrea), non ancora confermato da una seconda.",
+        "fonti": [
+          73,
+          72
+        ]
+      },
+      {
+        "taxa": [
+          "Pontederia crassipes",
+          "Eichhornia crassipes",
+          "Eichhornia"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Il giacinto d'acqua non è tossico per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati. Ricorda che è vietato in tutta l'Unione europea.",
+        "fonti": [
+          70,
+          71
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow waterlilies",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/waterlilies/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Choosing, Planting, Feeding, Dividing, Winter care, Propagating, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "Aquatic plants: planting guide",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/aquatic-bog/planting",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Timing, Soil, Floating plants, Marginals, Oxygenating plants"
+    },
+    {
+      "id": 3,
+      "titolo": "Choosing pond plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/ponds/pond-plants",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Submerged plants, Floating plants, Marginal plants (profondità), Waterlilies"
+    },
+    {
+      "id": 4,
+      "titolo": "Pond care: maintenance tips",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?pid=447",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Spring, Summer, Winter (ghiaccio, neve, rabbocchi)"
+    },
+    {
+      "id": 5,
+      "titolo": "Aquatic weeds",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?PID=429",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Marginal plants, Submerged plants, Floating plants: control"
+    },
+    {
+      "id": 6,
+      "titolo": "Pond plant propagation",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?PID=629",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Division, Cuttings, Turions"
+    },
+    {
+      "id": 7,
+      "titolo": "Nelumbo nucifera (sacred lotus)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/11438/nelumbo-nucifera/details",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "How to grow, Hardiness"
+    },
+    {
+      "id": 8,
+      "titolo": "How to grow irises for wet or moist soil",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/iris/wet-soil/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Planting, Dividing, Iris ensata"
+    },
+    {
+      "id": 9,
+      "titolo": "Caltha palustris (marsh marigold)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/2803/caltha-palustris/details",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "How to grow, Hardiness"
+    },
+    {
+      "id": 10,
+      "titolo": "Typha latifolia (bulrush)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/18566/typha-latifolia/details",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "How to grow"
+    },
+    {
+      "id": 11,
+      "titolo": "How to grow zantedeschia",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/zantedeschia/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Planting in a pond"
+    },
+    {
+      "id": 12,
+      "titolo": "Hottonia palustris (water violet)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/25646/hottonia-palustris/details",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "How to grow"
+    },
+    {
+      "id": 13,
+      "titolo": "Duckweed",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?pid=366",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Symptoms, Prevention, Control"
+    },
+    {
+      "id": 14,
+      "titolo": "Pond algae and blanket weed",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?pid=162",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Causes, How to deter and remove algae, Chemical control"
+    },
+    {
+      "id": 15,
+      "titolo": "Waterlily invertebrates",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/advice/profile?pid=827",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Waterlily aphid, Waterlily beetle, Control"
+    },
+    {
+      "id": 16,
+      "titolo": "How to make a wildlife container pond",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/ponds/wildlife-container-pond-steps",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Pick your position, Fill, Plants"
+    },
+    {
+      "id": 17,
+      "titolo": "Mentha aquatica (water mint)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/75995/i-mentha-aquatica-i/details",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Cultivation"
+    },
+    {
+      "id": 18,
+      "titolo": "Tips for growing water lilies",
+      "sito": "Utah State University Extension",
+      "url": "https://extension.usu.edu/archive/tips-for-growing-water-lilies",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Hardy and tropical lilies, Planting, Fertilizing"
+    },
+    {
+      "id": 19,
+      "titolo": "Plant life for water gardens (Earth-Kind Landscaping)",
+      "sito": "Texas A&M AgriLife Extension, Aggie Horticulture",
+      "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/water-gardening/plant-life-water-gardens/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Floating leafed plants, Marginal plants, Submerged plants"
+    },
+    {
+      "id": 20,
+      "titolo": "Water for wildlife: bird baths and backyard ponds",
+      "sito": "Penn State Extension",
+      "url": "https://extension.psu.edu/water-for-wildlife-bird-baths-and-backyard-ponds",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Plants"
+    },
+    {
+      "id": 21,
+      "titolo": "Fall garden tasks",
+      "sito": "Penn State Extension",
+      "url": "https://extension.psu.edu/fall-garden-tasks",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "How do I winterize the pond?"
+    },
+    {
+      "id": 22,
+      "titolo": "Pollinator-friendly mosquito control",
+      "sito": "Penn State Extension",
+      "url": "https://extension.psu.edu/pollinator-friendly-mosquito-control",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Water features, Bti"
+    },
+    {
+      "id": 23,
+      "titolo": "Nelumbo nucifera, sacred lotus (FP424)",
+      "sito": "University of Florida, IFAS Extension (EDIS)",
+      "url": "https://ask.ifas.ufl.edu/en/publication/FP424",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Use and Management"
+    },
+    {
+      "id": 24,
+      "titolo": "American lotus, Nelumbo lutea (AG380)",
+      "sito": "University of Florida, IFAS Extension (EDIS)",
+      "url": "https://ask.ifas.ufl.edu/en/publication/AG380",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Culture, Propagation, Pests"
+    },
+    {
+      "id": 25,
+      "titolo": "Nymphaea 'Attraction' (FP436)",
+      "sito": "University of Florida, IFAS Extension (EDIS)",
+      "url": "https://ask.ifas.ufl.edu/en/publication/FP436",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Use and Management"
+    },
+    {
+      "id": 26,
+      "titolo": "Aquatic & shoreline plant selection",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/aquatic-shoreline-plant-selection/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Water lilies, Lotus"
+    },
+    {
+      "id": 27,
+      "titolo": "Algae problems in water gardens",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/algae-problems-in-water-gardens/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Plants, Water changes, New ponds"
+    },
+    {
+      "id": 28,
+      "titolo": "Nelumbo nucifera",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/nelumbo-nucifera/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Cultural conditions (inverno)"
+    },
+    {
+      "id": 29,
+      "titolo": "Pontederia cordata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pontederia-cordata/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Description, Light"
+    },
+    {
+      "id": 30,
+      "titolo": "Acorus calamus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/acorus-calamus/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Description, Water"
+    },
+    {
+      "id": 31,
+      "titolo": "Juncus effusus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/juncus-effusus/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Description, Soil"
+    },
+    {
+      "id": 32,
+      "titolo": "Schoenoplectus tabernaemontani",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/schoenoplectus-tabernaemontani/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Description, Propagation"
+    },
+    {
+      "id": 33,
+      "titolo": "Cyperus papyrus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cyperus-papyrus/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Description (acqua, inverno in casa)"
+    },
+    {
+      "id": 34,
+      "titolo": "Cyperus alternifolius",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cyperus-alternifolius/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Description, Problems"
+    },
+    {
+      "id": 35,
+      "titolo": "Pistia stratiotes",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pistia-stratiotes/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans"
+    },
+    {
+      "id": 36,
+      "titolo": "Regolamento (UE) n. 1143/2014 sulle specie esotiche invasive",
+      "sito": "EUR-Lex, Gazzetta ufficiale dell'Unione europea",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj/ita",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Art. 7 (Restrizioni), par. 1"
+    },
+    {
+      "id": 37,
+      "titolo": "Regolamento di esecuzione (UE) 2016/1141 (prima lista unionale), GU L 189 del 14.7.2016",
+      "sito": "Boletín Oficial del Estado, copia della Gazzetta ufficiale UE",
+      "url": "https://www.boe.es/doue/2016/189/L00004-00008.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato: Cabomba, Eichhornia, Hydrocotyle, Lagarosiphon, Ludwigia, Lysichiton, Myriophyllum aquaticum"
+    },
+    {
+      "id": 38,
+      "titolo": "Regolamento di esecuzione (UE) 2017/1263 (seconda lista unionale)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2017_1263_seconda_lista_unionale.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato: Alternanthera philoxeroides, Elodea nuttallii, Myriophyllum heterophyllum"
+    },
+    {
+      "id": 39,
+      "titolo": "Regolamento di esecuzione (UE) 2019/1262 (terza lista unionale)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2019_1262_terza_lista_unionale.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato: Gymnocoronis spilanthoides, Salvinia molesta"
+    },
+    {
+      "id": 40,
+      "titolo": "Regolamento di esecuzione (UE) 2022/1203 (quarta lista unionale), GU L 186 del 13.7.2022",
+      "sito": "Boletín Oficial del Estado, copia della Gazzetta ufficiale UE",
+      "url": "https://www.boe.es/doue/2022/186/L00010-00013.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Art. 2 (Pistia dal 2 agosto 2024); Allegato, punti 1 (Gambusia affinis, G. holbrooki) e 2 (Pistia stratiotes)"
+    },
+    {
+      "id": 41,
+      "titolo": "Regolamento di esecuzione (UE) 2025/1422 (quinta lista unionale)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2025_1422_quinta_lista_unionale.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato: Crassula helmsii; Pontederia crassipes (nuovo nome di Eichhornia crassipes)"
+    },
+    {
+      "id": 42,
+      "titolo": "Specie di rilevanza unionale: lista delle specie",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/specie-di-rilevanza-unionale/specie-di-rilevanza-unionale-2",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Elenco con i nomi italiani"
+    },
+    {
+      "id": 43,
+      "titolo": "Peste d'acqua di Nuttall (Elodea nuttallii)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/index.php/it/specie-aliene-invasive/2-le-specie-invasive/70-specie-42",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Gestione e prevenzione (acquari e laghetti)"
+    },
+    {
+      "id": 44,
+      "titolo": "Invasive non-native aquatic plants",
+      "sito": "nidirect, governo dell'Irlanda del Nord",
+      "url": "https://www.nidirect.gov.uk/articles/invasive-aquatic-plants",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Specie e nomi con cui sono vendute"
+    },
+    {
+      "id": 45,
+      "titolo": "Ludwigia peploides (scheda della specie)",
+      "sito": "Regione Piemonte, Gruppo di lavoro specie esotiche",
+      "url": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-02/scheda%20l%20peploides.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Periodo e modalità di introduzione, Caratteri differenziali"
+    },
+    {
+      "id": 46,
+      "titolo": "A second update to the checklist of the vascular flora alien to Italy (Galasso et al. 2024, Plant Biosystems 158: 297-340)",
+      "sito": "Università Mediterranea di Reggio Calabria, archivio IRIS",
+      "url": "https://iris.unirc.it/retrieve/handle/20.500.12318/149937/428170/Checklist_Aliene_2024%20PostPrint.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Elenco per famiglia, stato N INV"
+    },
+    {
+      "id": 47,
+      "titolo": "Strategia regionale sulle specie esotiche invasive, Allegato II (DGR 7387/2022)",
+      "sito": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/quadro-normativo-specie-aliene-invasive/allegati/strategia-ias-allegato-1-dgr-7387-2022.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Elenco delle specie della lista nera (DGR 2658/2019)"
+    },
+    {
+      "id": 48,
+      "titolo": "Gli obblighi in breve (aggiornamento 2022)",
+      "sito": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/quadro-normativo-specie-aliene-invasive/allegati/gli-obblighi-in-breve-aggiornamento-2022.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Liste nere regionali: cosa è vietato"
+    },
+    {
+      "id": 49,
+      "titolo": "Cicuta maculata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cicuta-maculata/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Tags"
+    },
+    {
+      "id": 50,
+      "titolo": "Water Hemlock (Cicuta maculata)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/water-hemlock",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 51,
+      "titolo": "Cicuta spp. (water hemlock)",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=26",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Species affected"
+    },
+    {
+      "id": 52,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people (categorie B e C)"
+    },
+    {
+      "id": 53,
+      "titolo": "Guidance for safe foraging",
+      "sito": "Food Standards Agency (governo del Regno Unito)",
+      "url": "https://www.gov.uk/government/publications/guidance-for-safe-foraging/guidance-for-safe-foraging",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Sezione 2.1, hemlock water dropwort"
+    },
+    {
+      "id": 54,
+      "titolo": "Oenanthe crocata (hemlock water dropwort)",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/Plants/11723/i-Oenanthe-crocata-i/Details",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Potentially harmful"
+    },
+    {
+      "id": 55,
+      "titolo": "Calla palustris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/calla-palustris/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Tags"
+    },
+    {
+      "id": 56,
+      "titolo": "Poisonous outdoor plants: marsh plants",
+      "sito": "Alberta Agriculture and Irrigation (governo dell'Alberta)",
+      "url": "https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/agdex13355",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Water arum, Cattail, Marsh marigold"
+    },
+    {
+      "id": 57,
+      "titolo": "Iris pseudacorus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Tags"
+    },
+    {
+      "id": 58,
+      "titolo": "Iris spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=47",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species affected"
+    },
+    {
+      "id": 59,
+      "titolo": "Iris",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/iris",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 60,
+      "titolo": "Ranunculus flammula",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ranunculus-flammula/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Tags"
+    },
+    {
+      "id": 61,
+      "titolo": "Buttercup (Ranunculus spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/buttercup",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 62,
+      "titolo": "Ranunculus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=71",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Species affected"
+    },
+    {
+      "id": 63,
+      "titolo": "Caltha palustris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Edibility"
+    },
+    {
+      "id": 64,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity class: Marsh marigold, Umbrella plant (Cyperus alternifolius), Water hemlock, Iris, Ranunculus"
+    },
+    {
+      "id": 65,
+      "titolo": "Caltha palustris",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=21",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 66,
+      "titolo": "Orontium aquaticum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/orontium-aquaticum/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 67,
+      "titolo": "Peltandra virginica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 68,
+      "titolo": "21 CFR 189.110: Calamus and its derivatives",
+      "sito": "Cornell Law School, Legal Information Institute (testo del Code of Federal Regulations, USA)",
+      "url": "https://www.law.cornell.edu/cfr/text/21/189.110",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Testo della norma"
+    },
+    {
+      "id": 69,
+      "titolo": "Public statement on the use of herbal medicinal products containing asarone (EMEA/HMPC/139215/2005)",
+      "sito": "European Medicines Agency",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-asarone_en.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "IV. Toxicity, Conclusion"
+    },
+    {
+      "id": 70,
+      "titolo": "Water Hyacinth (Eichhornia crassipes)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/water-hyacinth",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Non-Toxicity"
+    },
+    {
+      "id": 71,
+      "titolo": "Pontederia crassipes",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pontederia-crassipes/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Tags (non-toxic for cats, dogs, horses)"
+    },
+    {
+      "id": 72,
+      "titolo": "Nasturtium (Watercress), Nasturtium officinale",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nasturtium-watercress",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 73,
+      "titolo": "About liver flukes",
+      "sito": "Centers for Disease Control and Prevention (CDC)",
+      "url": "https://www.cdc.gov/liver-flukes/about/index.html",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "How it spreads (crescione crudo)"
+    },
+    {
+      "id": 74,
+      "titolo": "Preventing pet and livestock illnesses caused by harmful algal blooms",
+      "sito": "Centers for Disease Control and Prevention (CDC)",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/prevention/preventing-pet-and-livestock-illnesses.html",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Signs, What to do"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-16"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-16"
+}

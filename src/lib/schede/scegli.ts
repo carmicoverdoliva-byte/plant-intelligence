@@ -25,6 +25,7 @@ import felci from "@/data/schede/tipi/felci.json";
 import conifere from "@/data/schede/tipi/conifere.json";
 import bromelie from "@/data/schede/tipi/bromelie.json";
 import graminacee from "@/data/schede/tipi/graminacee.json";
+import acquatiche from "@/data/schede/tipi/acquatiche.json";
 import { TIPI, type IdTipo } from "@/content/tipi-di-pianta";
 import type { NotaFamiglia, SchedaCura } from "./tipi";
 
@@ -53,6 +54,7 @@ const SCHEDE_TIPO: Partial<Record<IdTipo, SchedaCura>> = {
   conifere: conifere as SchedaCura,
   bromelie: bromelie as SchedaCura,
   graminacee: graminacee as SchedaCura,
+  acquatiche: acquatiche as SchedaCura,
 };
 const NOTE = new Map((famiglieDati as NotaFamiglia[]).map((n) => [n.famiglia, n]));
 const INDICE = indice as unknown as { specie: Record<string, string>; generi: Record<string, [string, string]> };
@@ -74,13 +76,15 @@ const FAMIGLIE_PER_TIPO: Record<string, IdTipo> = {
   Polypodiaceae: "felci", Pteridaceae: "felci", Aspleniaceae: "felci", Dennstaedtiaceae: "felci", Osmundaceae: "felci",
   Cyatheaceae: "felci", Lindsaeaceae: "felci", Hymenophyllaceae: "felci", Gleicheniaceae: "felci", Schizaeaceae: "felci",
   Marattiaceae: "felci", Ophioglossaceae: "felci", Equisetaceae: "felci", Psilotaceae: "felci", Hypodematiaceae: "felci",
-  Saccolomataceae: "felci", Matoniaceae: "felci", Dipteridaceae: "felci", Salviniaceae: "felci", Marsileaceae: "felci",
+  Saccolomataceae: "felci", Matoniaceae: "felci", Dipteridaceae: "felci",
   Nephrolepidaceae: "felci", Dryopteridaceae: "felci", Athyriaceae: "felci", Blechnaceae: "felci", Davalliaceae: "felci",
   Dicksoniaceae: "felci", Thelypteridaceae: "felci", Woodsiaceae: "felci", Onocleaceae: "felci", Lygodiaceae: "felci",
   Cystopteridaceae: "felci", Tectariaceae: "felci", Lomariopsidaceae: "felci", Cibotiaceae: "felci", Anemiaceae: "felci",
   Nymphaeaceae: "acquatiche", Pontederiaceae: "acquatiche", Typhaceae: "acquatiche", Hydrocharitaceae: "acquatiche",
   Potamogetonaceae: "acquatiche", Alismataceae: "acquatiche", Nelumbonaceae: "acquatiche", Cabombaceae: "acquatiche",
   Ceratophyllaceae: "acquatiche",
+  // 2026-12-16: felci d'acqua nelle acquatiche (decisione dell'utente)
+  Salviniaceae: "acquatiche", Marsileaceae: "acquatiche",
 };
 
 export interface SceltaScheda {

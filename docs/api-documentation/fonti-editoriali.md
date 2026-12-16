@@ -26,6 +26,11 @@ mano. **Nessun sito dà un permesso esplicito per usare il feed in un'app.** Per
    Testo dell'email per chiedere il permesso: [email-permesso-feed.md](email-permesso-feed.md) (da inviare a mano).
 3. **Gardenia:** gli articoli li **legge e li sceglie l'utente**, a mano. Nessuno strumento di intelligenza artificiale
    apre, legge o riassume le pagine di Gardenia, per rispetto del suo `robots.txt` [8].
+4. **Missouri Botanical Garden** (decisione dell'utente del 2026-12-16): vale la stessa regola di Gardenia. Il
+   `robots.txt` del sito principale (missouribotanicalgarden.org) mette ClaudeBot tra i programmi esclusi da tutto il
+   sito; il Plant Finder (plantfinder.mobot.org) non ha un `robots.txt` suo, ma è dello stesso ente. Le sue pagine
+   le legge solo l'utente; le fonti già usate nelle schede si sostituiscono con altre fonti A.
+   Per lo stesso motivo non usiamo Kew, Oregon State e Iowa State, che bloccano i programmi di Anthropic.
 
 ## Cosa usiamo e perché
 - **v1, "Approfondimenti" (F22):** un elenco **scelto a mano** di articoli per ogni scheda, con titolo, nome del sito,

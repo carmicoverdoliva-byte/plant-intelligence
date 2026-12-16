@@ -17,7 +17,7 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = process.argv[2];
 if (!FILE) throw new Error("Indica il percorso di wcvp_names.csv");
 
-const FELCI = new Set(["Polypodiaceae", "Nephrolepidaceae", "Pteridaceae", "Aspleniaceae", "Dryopteridaceae", "Athyriaceae", "Blechnaceae", "Davalliaceae", "Dennstaedtiaceae", "Lygodiaceae", "Osmundaceae", "Cyatheaceae", "Dicksoniaceae", "Thelypteridaceae", "Woodsiaceae", "Onocleaceae", "Lindsaeaceae", "Hymenophyllaceae", "Gleicheniaceae", "Schizaeaceae", "Marattiaceae", "Ophioglossaceae", "Equisetaceae", "Psilotaceae", "Cystopteridaceae", "Diplaziopsidaceae", "Tectariaceae", "Oleandraceae", "Lomariopsidaceae", "Hypodematiaceae", "Didymochlaenaceae", "Saccolomataceae", "Cibotiaceae", "Plagiogyriaceae", "Thyrsopteridaceae", "Loxsomataceae", "Metaxyaceae", "Culcitaceae", "Matoniaceae", "Dipteridaceae", "Anemiaceae", "Salviniaceae", "Marsileaceae", "Rhachidosoraceae", "Desmophlebiaceae", "Hemidictyaceae"]);
+const FELCI = new Set(["Polypodiaceae", "Nephrolepidaceae", "Pteridaceae", "Aspleniaceae", "Dryopteridaceae", "Athyriaceae", "Blechnaceae", "Davalliaceae", "Dennstaedtiaceae", "Lygodiaceae", "Osmundaceae", "Cyatheaceae", "Dicksoniaceae", "Thelypteridaceae", "Woodsiaceae", "Onocleaceae", "Lindsaeaceae", "Hymenophyllaceae", "Gleicheniaceae", "Schizaeaceae", "Marattiaceae", "Ophioglossaceae", "Equisetaceae", "Psilotaceae", "Cystopteridaceae", "Diplaziopsidaceae", "Tectariaceae", "Oleandraceae", "Lomariopsidaceae", "Hypodematiaceae", "Didymochlaenaceae", "Saccolomataceae", "Cibotiaceae", "Plagiogyriaceae", "Thyrsopteridaceae", "Loxsomataceae", "Metaxyaceae", "Culcitaceae", "Matoniaceae", "Dipteridaceae", "Anemiaceae", "Rhachidosoraceae", "Desmophlebiaceae", "Hemidictyaceae"]);
 const CONIFERE = new Set(["Pinaceae", "Cupressaceae", "Taxaceae", "Araucariaceae", "Podocarpaceae", "Sciadopityaceae", "Cephalotaxaceae"]);
 const FAMIGLIE = {
   Cactaceae: "cactus",
@@ -36,6 +36,9 @@ const FAMIGLIE = {
   Typhaceae: "acquatiche",
   Alismataceae: "acquatiche",
   Nelumbonaceae: "acquatiche",
+  // 2026-12-16: felci d'acqua nelle acquatiche (decisione dell'utente)
+  Salviniaceae: "acquatiche",
+  Marsileaceae: "acquatiche",
 };
 // Generi succulenti in famiglie miste
 const GENERI = {
@@ -65,6 +68,8 @@ const GENERI = {
   Pachypodium: "succulente",
   // 2026-12-16: mais e citronella nell'orto (decisione dell'utente)
   Zea: "ortaggi-aromatiche", Cymbopogon: "ortaggi-aromatiche",
+  // 2026-12-16: piante acquatiche e palustri, giunchi e ciperi, felci d'acqua e piante d'acquario (decisione dell'utente)
+  Calla: "acquatiche", Caltha: "acquatiche", Lythrum: "acquatiche", Ludwigia: "acquatiche", Lysichiton: "acquatiche", Gymnocoronis: "acquatiche", Hydrocotyle: "acquatiche", Acorus: "acquatiche", Thalia: "acquatiche", Peltandra: "acquatiche", Saururus: "acquatiche", Cicuta: "acquatiche", Salvinia: "acquatiche", Azolla: "acquatiche", Marsilea: "acquatiche", Pilularia: "acquatiche", Regnellidium: "acquatiche", Ceratopteris: "acquatiche", Juncus: "acquatiche", Cyperus: "acquatiche", Schoenoplectus: "acquatiche", Scirpus: "acquatiche", Bolboschoenus: "acquatiche", Eleocharis: "acquatiche", Isolepis: "acquatiche", Anubias: "acquatiche", Hygrophila: "acquatiche", Rotala: "acquatiche",
 };
 // Specie con un tipo diverso da quello del loro genere
 const SPECIE = {
@@ -121,6 +126,8 @@ const SPECIE = {
   "Ceropegia woodii": "succulente",
   // 2026-12-14: "felce" asparago (non è una felce) nelle piante tropicali da foglia, decisione dell'utente
   "Asparagus setaceus": "foglia-tropicale", "Asparagus densiflorus": "foglia-tropicale",
+  // 2026-12-16: iris, ranuncoli, menta, nontiscordardimé e veronica d'acqua, Alternanthera vietata dall'UE, felce di Giava (decisione dell'utente)
+  "Iris pseudacorus": "acquatiche", "Iris laevigata": "acquatiche", "Iris versicolor": "acquatiche", "Alternanthera philoxeroides": "acquatiche", "Ranunculus flammula": "acquatiche", "Ranunculus lingua": "acquatiche", "Ranunculus aquatilis": "acquatiche", "Mentha aquatica": "acquatiche", "Myosotis scorpioides": "acquatiche", "Veronica beccabunga": "acquatiche", "Microsorum pteropus": "acquatiche",
 };
 
 const tropicale = (clima) => /tropical/.test(clima) && clima !== "subtropical";
@@ -184,7 +191,7 @@ for (const [genere, g] of generi) {
   conteggio[base] = (conteggio[base] ?? 0) + 1;
 }
 // Nomi vecchi o sinonimi ancora molto usati, che WCVP non ha tra i generi accettati (decisione dell'utente del 2026-12-02)
-const SINONIMI = { Hylocereus: "cactus", Trichocereus: "cactus", Lobivia: "cactus", Notocactus: "cactus", Sulcorebutia: "cactus", Zygocactus: "cactus", Chamaecereus: "cactus", Echinofossulocactus: "cactus", Neoporteria: "cactus", Hamatocactus: "cactus", Wilcoxia: "cactus", Heliocereus: "cactus", Nopalxochia: "cactus", Dolichothele: "cactus", Ancistrocactus: "cactus", Neochilenia: "cactus", Pilocereus: "cactus", Brasilicactus: "cactus", Eriocactus: "cactus", Wigginsia: "cactus", Seticereus: "cactus", Pellaea: "felci", Matteuccia: "felci", Ceterach: "felci", Phyllitis: "felci", Cuprocyparis: "conifere", Cupressocyparis: "conifere", Hesperotropsis: "conifere", Pseudananas: "bromelie", Ursulaea: "bromelie", Streptocalyx: "bromelie", Pennisetum: "graminacee", Uncinia: "graminacee", Rhynchelytrum: "graminacee", Vetiveria: "graminacee", Sinarundinaria: "graminacee", Ammophila: "graminacee", Spartina: "graminacee" };
+const SINONIMI = { Hylocereus: "cactus", Trichocereus: "cactus", Lobivia: "cactus", Notocactus: "cactus", Sulcorebutia: "cactus", Zygocactus: "cactus", Chamaecereus: "cactus", Echinofossulocactus: "cactus", Neoporteria: "cactus", Hamatocactus: "cactus", Wilcoxia: "cactus", Heliocereus: "cactus", Nopalxochia: "cactus", Dolichothele: "cactus", Ancistrocactus: "cactus", Neochilenia: "cactus", Pilocereus: "cactus", Brasilicactus: "cactus", Eriocactus: "cactus", Wigginsia: "cactus", Seticereus: "cactus", Pellaea: "felci", Matteuccia: "felci", Ceterach: "felci", Phyllitis: "felci", Cuprocyparis: "conifere", Cupressocyparis: "conifere", Hesperotropsis: "conifere", Pseudananas: "bromelie", Ursulaea: "bromelie", Streptocalyx: "bromelie", Pennisetum: "graminacee", Uncinia: "graminacee", Rhynchelytrum: "graminacee", Vetiveria: "graminacee", Sinarundinaria: "graminacee", Ammophila: "graminacee", Spartina: "graminacee", Eichhornia: "acquatiche", Jussiaea: "acquatiche", Anacharis: "acquatiche", Egeria: "acquatiche", Limnobium: "acquatiche", Peplis: "acquatiche" };
 for (const [g, tipo] of Object.entries(SINONIMI)) if (!indice[g]) { indice[g] = [tipo, "manuale"]; conteggio.manuale = (conteggio.manuale ?? 0) + 1; }
 
 const uscita = {
