@@ -1,0 +1,1867 @@
+{
+  "id": "tipo/universale",
+  "livello": "tipo",
+  "nome": "pianta in vaso o in giardino (consigli generali)",
+  "siApplicaA": "Le piante per cui non abbiamo una scheda più precisa: quelle di un genere che non è nei nostri dati, e quelle che non entrano in nessun altro tipo, come la stella di Natale, altre euforbie e i solani ornamentali. Sono consigli generali validi per molte piante, non le cure della tua: se scopri il nome esatto, cerca le sue indicazioni. Se è una pianta grassa, un'orchidea da appartamento o una pianta d'acqua non seguire questa scheda, ma quella del suo tipo. La scheda vale anche per piante parassite, piante senza clorofilla e orchidee selvatiche, che di solito non si coltivano.",
+  "eccezioni": [
+    "Stella di Natale (Euphorbia pulcherrima): vuole molta luce ma non il sole diretto, stanze non oltre i 21 °C e niente correnti d'aria; sotto i 10 °C perde le foglie. Annaffiala quando la superficie del terriccio è asciutta, senza lasciare acqua nel coprivaso.",
+    "Euforbie: il lattice bianco irrita la pelle e può danneggiare gli occhi. Usa i guanti quando le tagli. Per quelle grasse, simili a cactus, guarda la scheda delle succulente.",
+    "Solani ornamentali (per esempio la ciliegia di Gerusalemme, Solanum pseudocapsicum): tutta la pianta è velenosa, e le bacche colorate possono essere mortali per persone e animali. Non tenerli dove ci sono bambini piccoli o animali.",
+    "Piante parassite, piante senza clorofilla e orchidee selvatiche: dipendono, in tutto o in parte, da altre piante o dai funghi del terreno, e spostate spesso muoiono (le nostre fonti lo dicono di due specie americane). Lasciale dove sono. Le piante selvatiche possono essere protette: per esempio in Piemonte (l.r. 32/1982) non si possono estirpare le parti sotterranee e per le specie a protezione assoluta è vietata anche la raccolta. Informati sulle regole della tua regione."
+  ],
+  "riassunto": "Se non sai che pianta è, osservala: luce giusta, acqua solo quando serve e un vaso con i fori risolvono gran parte dei problemi. Parti con prudenza, cambia una cosa alla volta e guarda come risponde. Finché non la conosci, tienila lontana da bambini e animali e non mangiarne nessuna parte.",
+  "coseDaFare": [
+    "Cerca il nome della pianta: sull'etichetta, dal vivaista o con altre foto.",
+    "Mettila in un posto luminoso, senza sole forte attraverso il vetro d'estate.",
+    "Prima di annaffiare tocca il terriccio: bagna solo se serve, e poi svuota il sottovaso.",
+    "Se era in casa tienila sopra i 10 °C circa; se viveva già all'aperto lasciala fuori, riparata dal gelo, e non portarla in una stanza riscaldata.",
+    "Tienila lontana da bambini e animali e non mangiarne nessuna parte."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Ogni pianta ha bisogno della sua quantità di luce. Se non la conosci, in casa comincia con una luce viva ma senza sole diretto d'estate; d'inverno, quando la luce è debole, anche il sole va bene. Le piante da fiore di solito vogliono più luce di quelle da foglia.",
+        "coseDaFare": [
+          "In casa scegli un posto luminoso, dove la pianta non fa un'ombra netta d'estate.",
+          "Se gli steli si allungano verso la luce, spostala in un punto più chiaro.",
+          "In giardino guarda quante ore di sole riceve il posto prima di piantare."
+        ],
+        "valori": [
+          {
+            "etichetta": "In casa, d'estate",
+            "valore": "luce viva senza sole diretto: attraverso il vetro può bruciare le foglie",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "In casa, d'inverno",
+            "valore": "va bene anche il sole diretto, perché la luce è debole",
+            "fonti": [
+              1
+            ]
+          },
+          {
+            "etichetta": "Troppa ombra",
+            "valore": "meno crescita e meno fiori; molte piante allungano gli steli per cercare la luce",
+            "fonti": [
+              6
+            ]
+          },
+          {
+            "etichetta": "Stella di Natale",
+            "valore": "almeno 6 ore al giorno di luce viva, senza sole diretto",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Ciliegia di Gerusalemme",
+            "valore": "sole pieno, almeno 6 ore; se il sole è troppo forte può perdere le foglie",
+            "fonti": [
+              17
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          6,
+          14,
+          17
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Non annaffiare a giorni fissi: il bisogno cambia con la pianta, la stagione e il vaso. Infila un dito nel terriccio: se è ancora umido aspetta, se è asciutto bagna a fondo finché l'acqua esce dai fori, poi svuota il sottovaso. In giardino contano soprattutto il primo anno e i periodi di siccità.",
+        "coseDaFare": [
+          "Infila un dito nel terriccio prima di annaffiare.",
+          "Bagna a fondo, poi svuota il sottovaso.",
+          "All'aperto annaffia la mattina presto, al piede della pianta.",
+          "Non usare l'acqua degli addolcitori domestici: contiene sali dannosi per le piante."
+        ],
+        "valori": [
+          {
+            "etichetta": "In vaso, in casa",
+            "valore": "annaffia quando il terriccio è asciutto a 5-7 cm di profondità; nei vasi piccoli guarda più in superficie. Meno spesso nelle stanze fresche, di più vicino ai termosifoni",
+            "fonti": [
+              10,
+              1
+            ]
+          },
+          {
+            "etichetta": "In vaso, all'aperto d'estate",
+            "valore": "controlla ogni giorno, anche due volte al giorno quando fa molto caldo",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Ristagno",
+            "valore": "se il vaso resta nell'acqua le radici soffocano: svuota il sottovaso",
+            "fonti": [
+              1,
+              10
+            ]
+          },
+          {
+            "etichetta": "In giardino, primo anno",
+            "valore": "terreno umido fino a circa 15 cm di profondità; per alberi e arbusti fino a 20-30 cm",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Alberi, arbusti e perenni già ambientati",
+            "valore": "di solito acqua solo in caso di siccità forte: è un consiglio inglese, nelle estati calde e secche controlla più spesso",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Stella di Natale",
+            "valore": "annaffia a fondo quando la superficie è asciutta; non lasciarla seccare del tutto",
+            "fonti": [
+              14
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          10,
+          14
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Il freddo che una pianta regge dipende dalla specie: non c'è un valore valido per tutte. Finché non la conosci, regolati su dove viveva: una pianta da casa sopra i 10 °C circa, una da esterno fuori ma riparata dal gelo. In casa tienila lontana da termosifoni e correnti fredde. In vaso le radici sono più esposte al freddo che in piena terra.",
+        "coseDaFare": [
+          "Cerca la temperatura minima della tua pianta, sull'etichetta o nella sua scheda.",
+          "D'inverno sposta i vasi vicino a un muro riparato e avvolgili.",
+          "Se il gelo la rovina, aspetta che finiscano le gelate prima di tagliare le parti secche."
+        ],
+        "valori": [
+          {
+            "etichetta": "Piante tropicali da casa",
+            "valore": "molte soffrono già sotto circa 10 °C",
+            "fonti": [
+              10
+            ]
+          },
+          {
+            "etichetta": "Classi di rusticità della RHS",
+            "valore": "minime: H1a sopra 15 °C, H1b 10-15 °C, H1c 5-10 °C (piante da casa o da serra); H2: da 1 a 5 °C, teme il gelo; H3: fino a −5 °C; H4: fino a −10 °C; H5: fino a −15 °C; H6: fino a −20 °C; H7: sotto −20 °C",
+            "fonti": [
+              7
+            ]
+          },
+          {
+            "etichetta": "Vasi all'aperto",
+            "valore": "d'inverno vicini tra loro, accanto a un muro, con il vaso avvolto",
+            "fonti": [
+              3,
+              8
+            ]
+          },
+          {
+            "etichetta": "Velo di tessuto non tessuto",
+            "valore": "quello pesante protegge di circa 2 °C",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Stella di Natale",
+            "valore": "di giorno non oltre 21 °C; sotto 10 °C perde le foglie",
+            "fonti": [
+              14
+            ]
+          }
+        ],
+        "fonti": [
+          3,
+          7,
+          8,
+          10,
+          14
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "In vaso servono i fori sul fondo e un terriccio che lasci passare l'acqua. In giardino conta il tipo di terreno: quello argilloso è ricco ma resta bagnato, quello sabbioso scola subito ma si asciuga in fretta. Alcune piante, dette acidofile, vogliono un terreno acido.",
+        "coseDaFare": [
+          "Usa sempre un vaso con i fori.",
+          "Non mettere ghiaia sul fondo: non migliora il drenaggio.",
+          "In giardino guarda com'è la terra dopo la pioggia: se resta bagnata a lungo, scegli piante adatte o usa un vaso."
+        ],
+        "valori": [
+          {
+            "etichetta": "Vaso",
+            "valore": "sempre con i fori; se quello decorativo non li ha, usalo come coprivaso",
+            "fonti": [
+              10,
+              4,
+              1
+            ]
+          },
+          {
+            "etichetta": "Strato di ghiaia sul fondo",
+            "valore": "da evitare: l'acqua si ferma nel terriccio, sopra la ghiaia",
+            "fonti": [
+              10,
+              13
+            ]
+          },
+          {
+            "etichetta": "Terreno argilloso",
+            "valore": "ricco, ma scola piano e d'inverno resta freddo e bagnato",
+            "fonti": [
+              5
+            ]
+          },
+          {
+            "etichetta": "Terreno sabbioso",
+            "valore": "scola e si scalda in fretta, ma si asciuga presto ed è povero",
+            "fonti": [
+              5
+            ]
+          },
+          {
+            "etichetta": "Piante acidofile",
+            "valore": "meglio acqua piovana e un concime adatto",
+            "fonti": [
+              1
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          5,
+          10,
+          13
+        ],
+        "disaccordi": [
+          {
+            "tema": "Ghiaia sul fondo dei vasi",
+            "posizioni": [
+              {
+                "dice": "mai: non migliora il drenaggio",
+                "fonti": [
+                  10,
+                  13
+                ]
+              },
+              {
+                "dice": "solo se il vaso non ha fori, per raccogliere l'acqua in più",
+                "fonti": [
+                  12
+                ]
+              }
+            ],
+            "sceltaPrudente": "Usa un vaso con i fori, senza ghiaia, e se vuoi mettilo dentro quello decorativo."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "Il concime serve quando la pianta cresce, di solito da primavera a fine estate. Se non la conosci, danne poco: troppo concime lascia sali nel terriccio e rovina le radici. D'inverno quasi tutte le piante in vaso ne fanno a meno.",
+        "coseDaFare": [
+          "Concima solo mentre la pianta cresce; se è malata, appena comprata o appena travasata, aspetta.",
+          "Segui la dose dell'etichetta, o resta sotto.",
+          "Non dare concime su terriccio asciutto: brucia le radici.",
+          "Se vedi una crosta bianca, sospendi e sciacqua il terriccio con molta acqua."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando",
+            "valore": "durante la crescita, in genere da primavera a fine estate",
+            "fonti": [
+              1,
+              3,
+              12
+            ]
+          },
+          {
+            "etichetta": "Quanto spesso",
+            "valore": "dipende dalle fonti, da una volta a settimana a una ogni 2-3 mesi (vedi il disaccordo)",
+            "fonti": [
+              1,
+              10,
+              12
+            ]
+          },
+          {
+            "etichetta": "Crosta bianca su terriccio o vaso",
+            "valore": "troppo concime o troppa acqua",
+            "fonti": [
+              12,
+              10
+            ]
+          },
+          {
+            "etichetta": "Che concime",
+            "valore": "per piante da foglia ricco di azoto o bilanciato; per piante da fiore con più fosforo e potassio",
+            "fonti": [
+              1,
+              12
+            ]
+          },
+          {
+            "etichetta": "Stella di Natale",
+            "valore": "niente concime mentre è fiorita",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Fine stagione",
+            "valore": "all'aperto niente concimi ricchi di azoto: i germogli teneri gelano facilmente",
+            "fonti": [
+              8
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          8,
+          10,
+          12,
+          14
+        ],
+        "disaccordi": [
+          {
+            "tema": "Ogni quanto concimare le piante in vaso",
+            "posizioni": [
+              {
+                "dice": "una o due volte al mese durante la crescita, al massimo una volta al mese d'inverno",
+                "fonti": [
+                  1
+                ]
+              },
+              {
+                "dice": "molto spesso: ogni sette giorni con la dose dimezzata, o ogni quattordici con quella intera",
+                "fonti": [
+                  10
+                ]
+              },
+              {
+                "dice": "ogni due o tre mesi, e niente durante il riposo invernale",
+                "fonti": [
+                  12
+                ]
+              }
+            ],
+            "sceltaPrudente": "Se non conosci la pianta puoi anche non concimarla per i primi mesi; poi una volta al mese mentre cresce, a dose ridotta, e niente d'inverno."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Si travasa quando le radici riempiono il vaso o il terriccio si è rovinato, meglio in primavera. Il vaso nuovo deve essere solo un po' più grande: in uno troppo largo il terriccio resta bagnato.",
+        "coseDaFare": [
+          "Sfila la pianta e guarda le radici prima di decidere.",
+          "Scegli un vaso largo circa 5 cm in più.",
+          "Se è in riposo, sta male o ha i boccioli, rimanda il travaso; fai eccezione se le radici marciscono per troppa acqua.",
+          "Se il vaso è troppo grande da spostare, cambia solo i primi centimetri di terriccio."
+        ],
+        "valori": [
+          {
+            "etichetta": "Segnali",
+            "valore": "radici che escono dal vaso, terriccio che si asciuga subito, pianta che cresce poco",
+            "fonti": [
+              10,
+              1
+            ]
+          },
+          {
+            "etichetta": "Periodo",
+            "valore": "meglio a inizio primavera; per una fonte, se serve, anche d'estate",
+            "fonti": [
+              10,
+              1,
+              13
+            ]
+          },
+          {
+            "etichetta": "Vaso nuovo",
+            "valore": "poco più largo: da 2,5 a 10 cm secondo le fonti (vedi il disaccordo)",
+            "fonti": [
+              13,
+              10,
+              1
+            ]
+          },
+          {
+            "etichetta": "Radici marce per troppa acqua",
+            "valore": "taglia quelle marroni e molli e rinvasa, anche in un vaso più piccolo",
+            "fonti": [
+              10
+            ]
+          },
+          {
+            "etichetta": "Piante che stanno bene strette",
+            "valore": "alcune, come l'amarillide, crescono meglio con le radici strette nel vaso",
+            "fonti": [
+              13
+            ]
+          },
+          {
+            "etichetta": "Vasi troppo grandi da spostare",
+            "valore": "un anno sì e uno no cambia i primi 5-7,5 cm di terriccio",
+            "fonti": [
+              13
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          4,
+          10,
+          13
+        ],
+        "disaccordi": [
+          {
+            "tema": "Ogni quanto travasare",
+            "posizioni": [
+              {
+                "dice": "ogni anno, con terriccio nuovo, le piante sane che crescono bene",
+                "fonti": [
+                  10
+                ]
+              },
+              {
+                "dice": "ogni anno quelle che crescono in fretta, ogni due o tre anni quelle lente",
+                "fonti": [
+                  13
+                ]
+              },
+              {
+                "dice": "ogni due o tre anni, o ogni qualche anno",
+                "fonti": [
+                  1,
+                  3
+                ]
+              }
+            ],
+            "sceltaPrudente": "Non seguire il calendario: in primavera guarda le radici e travasa solo se hanno riempito il vaso."
+          },
+          {
+            "tema": "Quanto più grande il vaso nuovo",
+            "posizioni": [
+              {
+                "dice": "2,5-5 cm più largo",
+                "fonti": [
+                  13
+                ]
+              },
+              {
+                "dice": "2,5-5 cm in più rispetto alle radici nei vasi piccoli, 5-7,5 cm in quelli grandi",
+                "fonti": [
+                  10
+                ]
+              },
+              {
+                "dice": "5-10 cm più largo",
+                "fonti": [
+                  1
+                ]
+              }
+            ],
+            "sceltaPrudente": "Circa 5 cm in più: in un vaso troppo grande il terriccio resta bagnato a lungo."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Con una pianta sconosciuta la cosa più utile è osservarla e darle un nome. Cambia una cosa alla volta (luce, acqua, posto) e aspetta di vedere l'effetto. Non potarla e non moltiplicarla finché non sai come si fa per la sua specie.",
+        "coseDaFare": [
+          "Fotografa foglie, fiori e frutti: aiutano a riconoscerla.",
+          "Cambia una cosa alla volta.",
+          "Taglia solo le parti secche o rovinate.",
+          "Usa sempre i guanti quando la tagli. Se il succo ti tocca la pelle, lavala e tienila al riparo dal sole: alcune linfe, con il sole, ustionano."
+        ],
+        "valori": [
+          {
+            "etichetta": "Stella di Natale, dopo la fioritura",
+            "valore": "a marzo-aprile si accorcia a circa 20 cm; fuori solo quando la notte resta sopra i 10 °C",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Stella di Natale, per farla rifiorire",
+            "valore": "da fine settembre o inizio ottobre, per 8-10 settimane, 14-16 ore di buio completo ogni notte e almeno 6-8 ore di luce forte di giorno",
+            "fonti": [
+              14,
+              16
+            ]
+          },
+          {
+            "etichetta": "Guanti",
+            "valore": "sempre, finché non sai che pianta è: poche piante hanno una linfa che al sole ustiona la pelle",
+            "fonti": [
+              9
+            ]
+          },
+          {
+            "etichetta": "Piante parassite e senza clorofilla",
+            "valore": "vivono legate ad altre piante o ai funghi del terreno; il trapianto di solito le uccide",
+            "fonti": [
+              20,
+              21
+            ]
+          },
+          {
+            "etichetta": "Piante selvatiche",
+            "valore": "possono essere protette: in Piemonte non si possono estirpare le parti sotterranee",
+            "fonti": [
+              27
+            ]
+          }
+        ],
+        "fonti": [
+          9,
+          14,
+          16,
+          20,
+          21,
+          27
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "Quando una pianta sta male, prima di pensare a parassiti o malattie controlla acqua, luce, temperatura e vaso: spesso il problema nasce lì. Troppa e poca acqua possono dare segni simili, quindi tocca sempre il terriccio.",
+        "coseDaFare": [
+          "Tocca il terriccio: è fradicio o asciutto?",
+          "Guarda sotto le foglie e lungo gli steli, dove si nascondono i parassiti.",
+          "Pensa a che cosa è cambiato di recente: posto, stagione, travaso."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          8,
+          11
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Troppa acqua",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie gialle che cadono",
+            "pianta che si affloscia anche se il terriccio è bagnato"
+          ],
+          "prevenzione": [
+            "annaffia solo dopo aver toccato il terriccio",
+            "svuota il sottovaso"
+          ],
+          "fonti": [
+            1,
+            11
+          ]
+        },
+        {
+          "nome": "Poca acqua",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie afflosciate",
+            "bordi delle foglie secchi e marroni (può succedere anche vicino ai termosifoni)"
+          ],
+          "prevenzione": [
+            "controlla più spesso d'estate e nei vasi piccoli"
+          ],
+          "fonti": [
+            1,
+            11,
+            4
+          ]
+        },
+        {
+          "nome": "Vaso troppo stretto",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "il terriccio si asciuga in fretta",
+            "la pianta cresce poco"
+          ],
+          "prevenzione": [
+            "travasa in un vaso un po' più grande"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Danni da gelo",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie scure o come inzuppate, che poi anneriscono",
+            "germogli giovani bruciacchiati in primavera"
+          ],
+          "prevenzione": [
+            "riparo e tessuto non tessuto",
+            "niente concimi ricchi di azoto a fine stagione"
+          ],
+          "fonti": [
+            8
+          ]
+        },
+        {
+          "nome": "Ragnetto rosso",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "puntini chiari sulle foglie",
+            "ragnatele sottili"
+          ],
+          "prevenzione": [
+            "controlla spesso le foglie"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Cocciniglie",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "batuffoli bianchi come cotone",
+            "scudetti marroni su steli e sotto le foglie"
+          ],
+          "prevenzione": [
+            "controlla steli e foglie, soprattutto delle piante nuove"
+          ],
+          "fonti": [
+            1
+          ]
+        },
+        {
+          "nome": "Moscerini del terriccio",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "minuscole mosche nere vicino al vaso"
+          ],
+          "prevenzione": [
+            "lascia asciugare il terriccio tra un'annaffiatura e l'altra",
+            "non annaffiare troppo"
+          ],
+          "fonti": [
+            1,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "Le piante vanno annaffiate una volta alla settimana.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "La RHS sconsiglia di annaffiare a giorni fissi: una pianta giovane in una settimana calda può aver bisogno di molta più acqua di una già ambientata con il fresco, e in una stanza fresca ne serve meno.",
+      "inPratica": "Tocca il terriccio e annaffia solo quando serve.",
+      "fonti": [
+        2,
+        1
+      ]
+    },
+    {
+      "mito": "La stella di Natale è velenosissima.",
+      "verdetto": "esagerato",
+      "cosaDiconoLeFonti": "Se mangiata può dare mal di stomaco, vomito o diarrea, e il lattice irrita la pelle e soprattutto gli occhi. Per l'ASPCA però la sua pericolosità è in genere sopravvalutata, e Clemson scrive che non è considerata tossica. NC State, RHS e Università della California la classificano comunque tra le piante tossiche, in forma lieve.",
+      "inPratica": "Tienila fuori dalla portata di bambini e animali e lavati le mani se tocchi il lattice, ma non serve buttarla.",
+      "fonti": [
+        22,
+        14,
+        16,
+        15,
+        9
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Non abbiamo dati verificati sulla tossicità di questa pianta: per prudenza tienila lontana da bambini e animali, usa i guanti quando la tagli e non mangiarne nessuna parte.",
+    "fonti": [
+      9,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "frasi": [
+      {
+        "testo": "Molte aracee d'appartamento (pothos, filodendro, monstera e altre) contengono cristalli di ossalato di calcio: se masticate irritano bocca, lingua e gola, con gonfiore, saliva, a volte vomito e difficoltà a deglutire. Sono indicate come problema per cani e gatti.",
+        "per": [
+          "Araceae"
+        ],
+        "fonti": [
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "testo": "Il lattice è irritante anche se ingerito: per esempio la corona di spine (Euphorbia milii) è indicata come tossica se mangiata, per bambini e animali. La stella di Natale può dare mal di stomaco, vomito o diarrea alle persone e irritare bocca e stomaco di cani e gatti, ma la sua pericolosità è spesso esagerata (due fonti). Tieni queste piante lontane da bambini e animali.",
+        "per": [
+          "Euphorbiaceae"
+        ],
+        "fonti": [
+          32,
+          22,
+          14
+        ]
+      },
+      {
+        "testo": "Dipende dalla pianta. Rosmarino, salvia e timo sono indicati non tossici per cani e gatti (due fonti). Per il basilico abbiamo una sola fonte, che lo dice non tossico: non basta, quindi non è verificato. Lavanda, origano, maggiorana e menta possono dare vomito o diarrea (per origano e maggiorana lo dice una fonte sola), la menta soprattutto se ne mangiano molta.",
+        "per": [
+          "Lamiaceae"
+        ],
+        "fonti": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "testo": "Foglie e fusti di pomodoro, patata e melanzana contengono solanina e sostanze simili: se mangiati possono dare disturbi allo stomaco e, in grande quantità, effetti più gravi (per patata e melanzana lo dice una fonte sola, anche per le persone). Il pomodoro maturo non è tossico per cani e gatti. Tieni le parti verdi lontane da bambini e animali.",
+        "per": [
+          "Solanaceae"
+        ],
+        "fonti": [
+          45,
+          46,
+          47,
+          48
+        ]
+      },
+      {
+        "testo": "Il prezzemolo, mangiato in grande quantità, rende la pelle degli animali sensibile al sole (scottature e arrossamenti).",
+        "per": [
+          "Apiaceae"
+        ],
+        "fonti": [
+          49,
+          50
+        ]
+      },
+      {
+        "testo": "Cipolla e aglio sono tossici per cani e gatti (due fonti), e una fonte indica lo stesso per porro ed erba cipollina: possono rovinare i globuli rossi e dare vomito, sangue nelle urine e debolezza. Tienili lontani da cani e gatti.",
+        "per": [
+          "Amaryllidaceae"
+        ],
+        "fonti": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ]
+      },
+      {
+        "testo": "I ficus d'appartamento sono tossici per cani e gatti (due fonti). Il loro lattice bianco può irritare la pelle e, se mangiato, lo stomaco: per le persone lo dicono una fonte per l'albero della gomma e una per il ficus lyrata.",
+        "per": [
+          "Moraceae"
+        ],
+        "fonti": [
+          57,
+          58,
+          59,
+          60,
+          61
+        ]
+      },
+      {
+        "testo": "Dipende dalla pianta. Schefflera ed edera sono tossiche per cani e gatti (due fonti), e così le Polyscias. La linfa di schefflera ed edera può irritare la pelle. La Fatsia japonica è indicata non tossica per cani e gatti (due fonti).",
+        "per": [
+          "Araliaceae"
+        ],
+        "fonti": [
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69
+        ]
+      },
+      {
+        "testo": "Dipende dalla pianta. Dracena, yucca e cordyline contengono saponine e sono tossiche per cani e gatti: possono farli vomitare (due fonti per ciascuna); per dracena e cordyline il vomito a volte contiene sangue. Una fonte indica tossica anche la sansevieria. Per falangio e beaucarnea abbiamo una sola fonte ciascuno, che li dice non tossici: non basta, quindi non sono verificati.",
+        "per": [
+          "Asparagaceae"
+        ],
+        "fonti": [
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78
+        ]
+      },
+      {
+        "testo": "Dipende dalla pianta. L'oleandro è molto tossico per persone e animali: ogni parte può essere mortale se mangiata (tre fonti), anche secca (una fonte), e il fumo dei rami bruciati è dannoso (due fonti). Per altre piante della famiglia: il falso gelsomino non è tossico per gli animali (due fonti), mentre per le persone una fonte lo classifica velenoso senza spiegare perché; il lattice della mandevilla può irritare la pelle (una fonte sola); per la hoya non abbiamo dati verificati.",
+        "per": [
+          "Apocynaceae"
+        ],
+        "fonti": [
+          79,
+          80,
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "testo": "Dipende dalla pianta. Azalee, rododendri e pieris contengono grayanotossine e sono tossici per cani e gatti (due fonti); per la pieris anche poche foglie possono causare problemi seri (una fonte). Per eriche e brugo non abbiamo dati verificati.",
+        "per": [
+          "Ericaceae"
+        ],
+        "fonti": [
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      },
+      {
+        "testo": "Le ortensie sono tossiche per cani e gatti (due fonti). Per le persone una fonte sola le indica tossiche, con gravità bassa (disturbi allo stomaco se mangiate in quantità), anche per i bambini; un'altra avverte che toccarle può peggiorare le allergie della pelle.",
+        "per": [
+          "Hydrangeaceae"
+        ],
+        "fonti": [
+          90,
+          91,
+          92
+        ]
+      },
+      {
+        "testo": "Una fonte sola segnala che alcune rutacee possono irritare la pelle: la ruta, il dittamo e l'arancio trifogliato. La ruta, mangiata in grande quantità, può dare mal di pancia, vomito e, nei casi gravi, convulsioni. Quando poti o maneggi le foglie usa i guanti e le maniche lunghe.",
+        "per": [
+          "Rutaceae"
+        ],
+        "fonti": [
+          93,
+          94,
+          95
+        ]
+      }
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Euphorbia pulcherrima"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La stella di Natale è tossica in modo lieve: se mangiata può dare mal di stomaco, vomito e diarrea alle persone, e irritare bocca e stomaco di cani, gatti e cavalli. Il lattice irrita la pelle e può danneggiare gli occhi. La sua pericolosità è spesso esagerata (due fonti).",
+        "fonti": [
+          16,
+          15,
+          14,
+          9,
+          22
+        ]
+      },
+      {
+        "taxa": [
+          "Euphorbia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le euforbie sono nocive se mangiate e il lattice bianco irrita pelle e occhi (più fonti, sul genere intero o su singole specie come la stella di Natale). Sono tossiche anche per cani, gatti, cavalli e bestiame. Usa i guanti quando le tagli.",
+        "fonti": [
+          15,
+          9,
+          25,
+          16,
+          22
+        ]
+      },
+      {
+        "taxa": [
+          "Solanum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I solani ornamentali e selvatici sono velenosi per le persone, bambini compresi, e per cani, gatti, cavalli e bestiame: vomito, diarrea, sonnolenza, debolezza e, nei casi gravi, convulsioni e problemi di respiro; possono essere mortali. È tossica tutta la pianta, non solo le bacche, e può irritare la pelle: usa i guanti. Le fonti parlano per esempio di ciliegia di Gerusalemme (Solanum pseudocapsicum), solano rampicante (S. laxum, il vecchio S. jasminoides) e dulcamara (S. dulcamara). Pomodoro, patata e melanzana sono nella scheda dell'orto.",
+        "fonti": [
+          15,
+          9,
+          17,
+          18,
+          19,
+          26,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow houseplants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/houseplants/growing-guide",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Light, Temperature, Watering, Feeding, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "Watering plants wisely",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/garden-jobs/watering",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "When and how to water, Containers, Trees and shrubs"
+    },
+    {
+      "id": 3,
+      "titolo": "Container maintenance",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/container-gardening/maintenance",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Summer care, Winter care, Repotting"
+    },
+    {
+      "id": 4,
+      "titolo": "Growing plants in containers",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/container-gardening/planting-up",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Choosing containers, Drainage"
+    },
+    {
+      "id": 5,
+      "titolo": "Soil types",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/soil-composts-mulches/soil-types",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Clay, Sandy, Loam"
+    },
+    {
+      "id": 6,
+      "titolo": "Shade gardening",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/garden-design/shade-gardening",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "How shade affects plants"
+    },
+    {
+      "id": 7,
+      "titolo": "RHS hardiness rating",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/trials-awards/award-of-garden-merit/rhs-hardiness-rating",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Categorie H1a-H7"
+    },
+    {
+      "id": 8,
+      "titolo": "Frost damage",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/frost-damage",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Symptoms, Prevention, Treatment"
+    },
+    {
+      "id": 9,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Categorie B e C: Euphorbia, Solanum"
+    },
+    {
+      "id": 10,
+      "titolo": "Extension Gardener Handbook, 18. Plants Grown in Containers",
+      "sito": "NC State Extension",
+      "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Containers, Potting media, Repotting, Fertilization"
+    },
+    {
+      "id": 11,
+      "titolo": "Extension Gardener Handbook, 7. Diagnostics",
+      "sito": "NC State Extension",
+      "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/7-diagnostics",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Watering, Abiotic and cultural factors"
+    },
+    {
+      "id": 12,
+      "titolo": "Indoor plants: cleaning, fertilizing, containers and light requirements (HGIC 1450)",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/indoor-plants-cleaning-fertilizing-containers-light-requirements/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Fertilizing, Soluble salts"
+    },
+    {
+      "id": 13,
+      "titolo": "Indoor plants: transplanting and repotting",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/indoor-plants-transplanting-repotting/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "When and how to repot"
+    },
+    {
+      "id": 14,
+      "titolo": "Poinsettia",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/poinsettia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Light, Temperature, Water, Reflowering, Toxicity"
+    },
+    {
+      "id": 15,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Euphorbia spp., Solanum spp."
+    },
+    {
+      "id": 16,
+      "titolo": "Euphorbia pulcherrima",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/euphorbia-pulcherrima/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Symptoms, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 17,
+      "titolo": "Solanum pseudocapsicum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/solanum-pseudocapsicum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Light, Problems, Poison Symptoms, Tags"
+    },
+    {
+      "id": 18,
+      "titolo": "Solanum laxum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/solanum-laxum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Light, Poison Symptoms, Tags"
+    },
+    {
+      "id": 19,
+      "titolo": "Solanum dulcamara",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/solanum-dulcamara/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Symptoms, Tags"
+    },
+    {
+      "id": 20,
+      "titolo": "Castilleja coccinea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/castilleja-coccinea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Description"
+    },
+    {
+      "id": 21,
+      "titolo": "Corallorhiza maculata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/corallorhiza-maculata/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Description"
+    },
+    {
+      "id": 22,
+      "titolo": "Poinsettia (Euphorbia pulcherrima)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/poinsettia",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 23,
+      "titolo": "Jerusalem Cherry (Solanum pseudocapsicum)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/jerusalem-cherry",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 24,
+      "titolo": "Nightshade (Solanum spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/nightshade",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 25,
+      "titolo": "Euphorbia spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=38",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 26,
+      "titolo": "Solanum spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=80",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 27,
+      "titolo": "Guida alla raccolta flora in Piemonte: normativa e procedure",
+      "sito": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/node/1737",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Raccolta della flora spontanea, specie a protezione assoluta"
+    },
+    {
+      "id": 28,
+      "titolo": "Epipremnum aureum (Devil's Vine)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/common-name/devils-vine/",
+      "consultato": "2026-11-18",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 29,
+      "titolo": "Philodendron hederaceum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/",
+      "consultato": "2026-11-18",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 30,
+      "titolo": "Monstera deliciosa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/",
+      "consultato": "2026-11-18",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 31,
+      "titolo": "Swiss-Cheese Plant, Monstera deliciosa",
+      "sito": "University of Wisconsin–Madison Extension",
+      "url": "https://hort.extension.wisc.edu/articles/monstera-deliciosa/",
+      "consultato": "2026-11-18",
+      "livello": "A",
+      "punto": "ossalati: tutte le parti velenose tranne il frutto maturo"
+    },
+    {
+      "id": 32,
+      "titolo": "Euphorbia milii (Crown of Thorns)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/euphorbia-milii/",
+      "consultato": "2026-11-18",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 33,
+      "titolo": "Rosemary",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/rosemary",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 34,
+      "titolo": "Sage",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sage",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 35,
+      "titolo": "Thyme",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/thyme",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 36,
+      "titolo": "Basil",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/basil",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 37,
+      "titolo": "Lavender",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lavender",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 38,
+      "titolo": "Oregano",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/oregano",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 39,
+      "titolo": "Marjoram",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/marjoram",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 40,
+      "titolo": "Mint",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/mint",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 41,
+      "titolo": "Lavandula angustifolia (English Lavender)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 42,
+      "titolo": "Salvia rosmarinus (Rosemary)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 43,
+      "titolo": "Salvia officinalis (Common Sage)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/salvia-officinalis/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 44,
+      "titolo": "Thymus vulgaris (Common Thyme)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/thymus-vulgaris/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 45,
+      "titolo": "Tomato Plant",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/tomato-plant",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 46,
+      "titolo": "Solanum lycopersicum (Tomato)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 47,
+      "titolo": "Solanum tuberosum (Potato)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/solanum-tuberosum/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 48,
+      "titolo": "Solanum melongena (Eggplant)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/solanum-melongena/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 49,
+      "titolo": "Parsley",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/parsley",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 50,
+      "titolo": "Petroselinum crispum (Parsley)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/petroselinum-crispum/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 51,
+      "titolo": "Onion",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/onion",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 52,
+      "titolo": "Garlic",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/garlic",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 53,
+      "titolo": "Chives",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/chives",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 54,
+      "titolo": "Leek",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/leek",
+      "consultato": "2026-11-26",
+      "livello": "A"
+    },
+    {
+      "id": 55,
+      "titolo": "Allium cepa (Onion)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/allium-cepa/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 56,
+      "titolo": "Allium sativum (Garlic)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/allium-sativum/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 57,
+      "titolo": "Weeping Fig (Ficus sp.)",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 58,
+      "titolo": "Ficus benjamina (Weeping Fig)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-benjamina/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 59,
+      "titolo": "Rubber Plant (HGIC 1510)",
+      "sito": "Clemson Cooperative Extension (HGIC)",
+      "url": "https://hgic.clemson.edu/factsheet/rubber-plant/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Problems"
+    },
+    {
+      "id": 60,
+      "titolo": "Ficus lyrata (Fiddle-leaf Fig)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-lyrata/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Description"
+    },
+    {
+      "id": 61,
+      "titolo": "Ficus elastica (Rubber Plant)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-elastica/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 62,
+      "titolo": "Schefflera",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/schefflera",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 63,
+      "titolo": "Heptapleurum arboricola (Dwarf Schefflera)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/heptapleurum-arboricola/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 64,
+      "titolo": "English Ivy",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/english-ivy",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 65,
+      "titolo": "Hedera helix (English Ivy)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hedera-helix/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 66,
+      "titolo": "Coffee Tree (Polyscias guilfoylei)",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/coffee-tree",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 67,
+      "titolo": "Polyscias fruticosa (Ming Aralia)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/polyscias-fruticosa/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Landscape problems"
+    },
+    {
+      "id": 68,
+      "titolo": "Japanese Aralia",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/japanese-aralia",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 69,
+      "titolo": "Fatsia japonica (Japanese Aralia)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/fatsia-japonica/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 70,
+      "titolo": "Corn Plant (Dracaena fragrans)",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/corn-plant",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 71,
+      "titolo": "Dracaena fragrans (Corn Plant)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-fragrans/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 72,
+      "titolo": "Yucca",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/yucca",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 73,
+      "titolo": "Yucca gigantea (Spineless Yucca)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/yucca-gigantea/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 74,
+      "titolo": "Ti-Plant (Cordyline)",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/ti-plant",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 75,
+      "titolo": "Cordyline fruticosa (Ti Plant)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cordyline-fruticosa/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 76,
+      "titolo": "Snake Plant",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 77,
+      "titolo": "Spider Plant",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/spider-plant",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 78,
+      "titolo": "Beaucarnea recurvata (Ponytail Palm)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/beaucarnea-recurvata/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Tags"
+    },
+    {
+      "id": 79,
+      "titolo": "Oleander",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/oleander",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 80,
+      "titolo": "Nerium oleander (Oleander)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/nerium-oleander/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Description"
+    },
+    {
+      "id": 81,
+      "titolo": "Oleander (HGIC 1079)",
+      "sito": "Clemson Cooperative Extension (HGIC)",
+      "url": "https://hgic.clemson.edu/factsheet/oleander/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Warning"
+    },
+    {
+      "id": 82,
+      "titolo": "Star Jasmine",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/star-jasmine",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 83,
+      "titolo": "Trachelospermum jasminoides",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/trachelospermum-jasminoides/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Tags, Whole Plant Traits"
+    },
+    {
+      "id": 84,
+      "titolo": "Mandevilla",
+      "sito": "UF/IFAS Gardening Solutions",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/mandevilla/",
+      "consultato": "2026-11-30",
+      "livello": "A",
+      "punto": "Planting and care"
+    },
+    {
+      "id": 85,
+      "titolo": "Azalea",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/azalea",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 86,
+      "titolo": "Rhododendron",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/rhododendron",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 87,
+      "titolo": "Rhododendron",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/rhododendron/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 88,
+      "titolo": "Pieris",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/pieris",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 89,
+      "titolo": "Pieris japonica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pieris-japonica/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans"
+    },
+    {
+      "id": 90,
+      "titolo": "Hydrangea",
+      "sito": "ASPCA Animal Poison Control Center",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hydrangea",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Toxicity"
+    },
+    {
+      "id": 91,
+      "titolo": "Hydrangea macrophylla (Bigleaf Hydrangea)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hydrangea-macrophylla/",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Tags"
+    },
+    {
+      "id": 92,
+      "titolo": "Shrubby hydrangeas: growing guide",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+      "consultato": "2026-11-26",
+      "livello": "A",
+      "punto": "Problems, Toxicity"
+    },
+    {
+      "id": 93,
+      "titolo": "Ruta graveolens (Common Rue, Garden Rue, Herb of Grace, Rue)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ruta-graveolens/",
+      "consultato": "2026-11-27",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Diseases, Insects, and Other Plant Problems"
+    },
+    {
+      "id": 94,
+      "titolo": "Dictamnus albus (Burning Bush, Dittany, Gas Plant, White Dittany)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dictamnus-albus/",
+      "consultato": "2026-11-27",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans"
+    },
+    {
+      "id": 95,
+      "titolo": "Citrus trifoliata (Hardy Orange, Trifoliate Orange)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/citrus-trifoliata/",
+      "consultato": "2026-11-27",
+      "livello": "A",
+      "punto": "Description, Poisonous to Humans"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-17"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-17"
+}

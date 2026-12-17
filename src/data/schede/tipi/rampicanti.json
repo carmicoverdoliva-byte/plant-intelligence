@@ -13,7 +13,8 @@
     "Il falso gelsomino vuole un posto caldo e riparato e nelle zone fredde va protetto d'inverno; sulla velocità di crescita le fonti non sono d'accordo (lenta per la RHS, rapida per NC State). Si pota poco, in primavera o dopo la fioritura.",
     "I caprifogli che fioriscono presto si potano dopo la fioritura, accorciando di un terzo i rami fioriti; quelli a fioritura tardiva solo con una spuntatura in primavera. Preferiscono la mezz'ombra.",
     "L'ortensia rampicante cresce bene anche su un muro a nord, all'inizio è lenta e fiorisce dopo 3-5 anni; si pota dopo la fioritura, d'estate.",
-    "Il gelsomino comune fiorisce sui rami vecchi e si pota dopo la fioritura; il gelsomino d'inverno (J. nudiflorum) ha rami lunghi e arcuati, che vanno guidati e legati a un sostegno."
+    "Il gelsomino comune fiorisce sui rami vecchi e si pota dopo la fioritura; il gelsomino d'inverno (J. nudiflorum) ha rami lunghi e arcuati, che vanno guidati e legati a un sostegno.",
+    "I solani rampicanti (Solanum laxum, il vecchio S. jasminoides, e S. crispum) sono velenosi in tutte le parti, bacche comprese: usa i guanti e non metterli dove giocano bambini o animali. Il Solanum laxum vuole sole o mezz'ombra e teme il gelo (zona USDA 9, circa −7 °C): scegli un muro riparato. Non confonderlo con il falso gelsomino (Trachelospermum)."
   ],
   "riassunto": "Piante molto diverse, che si arrampicano in modi diversi: da sole con radichette o ventose (edera, vite americana, bignonia), avvolgendosi (glicine, caprifoglio, falso gelsomino, mandevilla), con viticci o piccioli (passiflora, clematide) o da legare. Il sostegno va messo prima di piantare e deve essere adatto alla forza della pianta. Si piantano in primavera o autunno, a 30-45 cm dal muro, si annaffiano con regolarità almeno per la prima stagione e si potano ogni anno nel periodo giusto per ciascuna. Le più vigorose vanno tenute lontane da grondaie, tegole e finestre.",
   "coseDaFare": [
@@ -710,7 +711,13 @@
       36,
       39,
       40,
-      41
+      41,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
     ],
     "casi": [
       {
@@ -888,6 +895,22 @@
         "nota": "Per la Bignonia capreolata non abbiamo dati verificati sulla tossicità: per prudenza tienila lontana da bambini e animali.",
         "fonti": [
           42
+        ]
+      },
+      {
+        "taxa": [
+          "Solanum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I solani rampicanti sono velenosi per le persone, bambini compresi, e per cani, gatti, cavalli e bestiame: vomito, diarrea, debolezza, confusione e, nei casi gravi, danni a cuore, fegato e reni. Possono irritare la pelle: usa i guanti. Le fonti parlano del genere, di Solanum laxum e della dulcamara (S. dulcamara).",
+        "fonti": [
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
         ]
       }
     ]
@@ -1270,6 +1293,60 @@
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Description, Cultural Conditions, Insects and Diseases"
+    },
+    {
+      "id": 43,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Euphorbia spp., Solanum spp."
+    },
+    {
+      "id": 44,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Categorie B e C: Euphorbia, Solanum"
+    },
+    {
+      "id": 45,
+      "titolo": "Solanum laxum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/solanum-laxum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Light, Poison Symptoms, Tags"
+    },
+    {
+      "id": 46,
+      "titolo": "Solanum dulcamara",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/solanum-dulcamara/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Symptoms, Tags"
+    },
+    {
+      "id": 47,
+      "titolo": "Solanum spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=80",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 48,
+      "titolo": "Nightshade (Solanum spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/nightshade",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
     }
   ],
   "verifica": {

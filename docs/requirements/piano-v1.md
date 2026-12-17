@@ -559,6 +559,12 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     - Mandragola tossica per le persone (ATS Val Padana; casi clinici di Siviglia e Catania).
     - Tropicali da foglia: clivia tossica; nome vecchio Sansevieria. Annuali: garofanino cinese e garofano dei poeti
       tossici anche per le persone, come il genere Dianthus.
+  - **Scheda universale, 2026-12-17 (approvata dall'utente):** consigli generali e prudenti per piante sconosciute, stella di
+    Natale, altre euforbie, solani ornamentali, parassite e orchidee selvatiche. Quattro disaccordi, due falsi miti. Gli
+    avvisi di tossicità per famiglia sono copiati dalle note di famiglia (una prova controlla che restino uguali).
+    Tutti i 26 tipi hanno la loro scheda.
+    - Euforbie grasse (E. trigona, tirucalli, ingens, lactea, obesa, oltre a E. milii) nelle succulente con il caso di
+      tossicità delle euforbie; solani rampicanti (S. laxum, S. crispum) nei rampicanti con il caso dei solani.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

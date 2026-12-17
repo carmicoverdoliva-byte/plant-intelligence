@@ -165,10 +165,11 @@
       },
       {
         "tema": "tossicità",
-        "testo": "Il lattice è irritante anche se ingerito: per esempio la corona di spine (Euphorbia milii) è indicata come tossica se mangiata, per bambini e animali. Per la stella di Natale abbiamo per ora una sola fonte, secondo cui irrita bocca e stomaco di cani e gatti ma la sua pericolosità è spesso esagerata. Tieni queste piante lontane da bambini e animali.",
+        "testo": "Il lattice è irritante anche se ingerito: per esempio la corona di spine (Euphorbia milii) è indicata come tossica se mangiata, per bambini e animali. La stella di Natale può dare mal di stomaco, vomito o diarrea alle persone e irritare bocca e stomaco di cani e gatti, ma la sua pericolosità è spesso esagerata (due fonti). Tieni queste piante lontane da bambini e animali.",
         "fonti": [
           2,
-          4
+          4,
+          5
         ]
       }
     ],
@@ -207,6 +208,15 @@
         "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/poinsettia",
         "consultato": "2026-11-18",
         "livello": "A"
+      },
+      {
+        "id": 5,
+        "titolo": "Poinsettia",
+        "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+        "url": "https://hgic.clemson.edu/factsheet/poinsettia/",
+        "consultato": "2026-12-17",
+        "livello": "A",
+        "punto": "Toxicity"
       }
     ],
     "verifica": {

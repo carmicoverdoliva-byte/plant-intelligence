@@ -5,7 +5,8 @@
   "siApplicaA": "Le piante con foglie o fusti carnosi che conservano acqua, escluse i cactus: albero di giada (Crassula), echeveria, kalanchoe, sedum, aloe, haworthia. Si coltivano in casa o, nella bella stagione, anche fuori.",
   "eccezioni": [
     "I cactus hanno una scheda a parte.",
-    "La kalanchoe da fiore vuole luce viva ma non il sole diretto per molte ore, che può bruciarle le foglie."
+    "La kalanchoe da fiore vuole luce viva ma non il sole diretto per molte ore, che può bruciarle le foglie.",
+    "Le euforbie grasse (per esempio corona di spine, Euphorbia trigona, E. tirucalli, E. ingens, E. lactea, E. obesa) somigliano ai cactus, ma se le tagli esce un lattice bianco che irrita la pelle e può danneggiare gli occhi: usa sempre i guanti e proteggi gli occhi."
   ],
   "riassunto": "Tanta luce, terriccio molto drenante, annaffiature abbondanti ma solo con il terriccio asciutto, e un riposo invernale fresco e quasi senza acqua. Uno dei problemi più comuni è la troppa acqua, ma anche troppo poca le fa soffrire.",
   "coseDaFare": [
@@ -416,7 +417,15 @@
       5,
       7,
       8,
-      9
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
     ],
     "casi": [
       {
@@ -452,6 +461,24 @@
         "nota": "Per la palma del Madagascar (Pachypodium) non abbiamo dati verificati sulla tossicità: per prudenza tienila lontana da bambini e animali. Ha fusti spessi e spinosi: maneggiala con i guanti.",
         "fonti": [
           9
+        ]
+      },
+      {
+        "taxa": [
+          "Euphorbia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le euforbie grasse sono tossiche per le persone, bambini compresi, e per cani e gatti. Il lattice bianco irrita la pelle, anche con vesciche, e può danneggiare gli occhi; se mangiate irritano la bocca e danno vomito e diarrea. Usa i guanti quando le tagli. Le fonti parlano del genere e di corona di spine, E. tirucalli, E. trigona ed E. lactea.",
+        "fonti": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
         ]
       }
     ],
@@ -562,6 +589,78 @@
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Description, Hardiness, How to grow"
+    },
+    {
+      "id": 10,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Euphorbia spp., Solanum spp."
+    },
+    {
+      "id": 11,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Categorie B e C: Euphorbia, Solanum"
+    },
+    {
+      "id": 12,
+      "titolo": "Euphorbia spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=38",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 13,
+      "titolo": "Euphorbia milii (Crown of Thorns)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/euphorbia-milii/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Symptoms, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 14,
+      "titolo": "Euphorbia tirucalli",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/euphorbia-tirucalli/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Symptoms, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 15,
+      "titolo": "Euphorbia trigona",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/euphorbia-trigona/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Symptoms, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 16,
+      "titolo": "Euphorbia lactea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/euphorbia-lactea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Symptoms, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 17,
+      "titolo": "Pencil Cactus (Euphorbia tirucalli)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/pencil-cactus",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
     }
   ],
   "verifica": {

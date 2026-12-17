@@ -316,7 +316,7 @@ try {
   s = await scheda("specie=Pinus%20pinea&genere=Pinus&famiglia=Pinaceae");
   ok(s.ok && s.tipo === "conifere" && s.scheda?.id === "tipo/conifere", "Scheda: pino domestico → scheda verificata delle conifere (dal 2026-12-14)");
   s = await scheda("specie=Euphorbia%20pulcherrima&genere=Euphorbia&famiglia=Euphorbiaceae");
-  ok(s.ok && s.tipo === "universale" && s.scheda === null, "Scheda: stella di Natale → tipo \"universale\", scheda dichiarata in preparazione (mai inventata)");
+  ok(s.ok && s.tipo === "universale" && s.scheda?.id === "tipo/universale", "Scheda: stella di Natale → scheda universale (dal 2026-12-17 tutti i tipi hanno la loro scheda)");
   s = await scheda("specie=Solanum%20lycopersicum&genere=Solanum&famiglia=Solanaceae");
   ok(s.tipo === "ortaggi-aromatiche" && s.base === "manuale", "Scheda: pomodoro → ortaggi (eccezione per specie)");
   s = await scheda("specie=Planta%20ignota&genere=Planta");

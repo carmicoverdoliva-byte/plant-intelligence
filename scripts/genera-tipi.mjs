@@ -138,6 +138,8 @@ const SPECIE = {
   "Iris pseudacorus": "acquatiche", "Iris laevigata": "acquatiche", "Iris versicolor": "acquatiche", "Alternanthera philoxeroides": "acquatiche", "Ranunculus flammula": "acquatiche", "Ranunculus lingua": "acquatiche", "Ranunculus aquatilis": "acquatiche", "Mentha aquatica": "acquatiche", "Myosotis scorpioides": "acquatiche", "Veronica beccabunga": "acquatiche", "Microsorum pteropus": "acquatiche",
   // 2026-12-16: erbacee perenni, blocco 1: papavero orientale, salvie, tradescanzie ed euforbie da giardino; Coreopsis tinctoria nelle annuali (decisione dell'utente)
   "Papaver orientale": "erbacee-perenni", "Salvia nemorosa": "erbacee-perenni", "Salvia pratensis": "erbacee-perenni", "Salvia × sylvestris": "erbacee-perenni", "Salvia × superba": "erbacee-perenni", "Salvia verticillata": "erbacee-perenni", "Tradescantia virginiana": "erbacee-perenni", "Tradescantia × andersoniana": "erbacee-perenni", "Euphorbia characias": "erbacee-perenni", "Euphorbia polychroma": "erbacee-perenni", "Euphorbia epithymoides": "erbacee-perenni", "Euphorbia amygdaloides": "erbacee-perenni", "Euphorbia griffithii": "erbacee-perenni", "Coreopsis tinctoria": "annuali",
+  // 2026-12-17: euforbie grasse nelle succulente, solani rampicanti nei rampicanti (decisioni dell'utente)
+  "Euphorbia trigona": "succulente", "Euphorbia tirucalli": "succulente", "Euphorbia ingens": "succulente", "Euphorbia lactea": "succulente", "Euphorbia obesa": "succulente", "Solanum laxum": "rampicanti", "Solanum jasminoides": "rampicanti", "Solanum crispum": "rampicanti",
 };
 
 const tropicale = (clima) => /tropical/.test(clima) && clima !== "subtropical";

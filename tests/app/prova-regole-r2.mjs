@@ -765,6 +765,23 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   ok(sch.falsiMiti.length === 2 && !sch.fonti.some((x) => /mobot|missouribotanicalgarden/.test(x.url)), "Perenni: due falsi miti; nessuna fonte del Missouri Botanical Garden");
 }
 
+// Scheda universale (2026-12-17)
+{
+  const u = (s, f) => scegliScheda(s, s.split(" ")[0], f);
+  const casi = [["Genereignoto ignotus", ""], ["Euphorbia pulcherrima", "Euphorbiaceae"], ["Solanum pseudocapsicum", "Solanaceae"], ["Neottia ovata", "Orchidaceae"], ["Orobanche minor", "Orobanchaceae"], ["Araceaignota ignota", "Araceae"]].filter(([s, f]) => u(s, f).scheda?.id !== "tipo/universale");
+  ok(casi.length === 0, "Universale: scheda per genere sconosciuto, stella di Natale, solani ornamentali, orchidee selvatiche e parassite" + (casi.length ? " — " + casi.join("; ") : ""));
+  const tu = t("universale"), w = (s, f = "") => tossicitaPerPianta(tu, s, s.split(" ")[0], f);
+  ok(["Euphorbia pulcherrima", "Euphorbia tirucalli", "Solanum pseudocapsicum", "Solanum laxum"].every((s) => w(s).persone === "tossica" && w(s).animali === "tossica") && /esagerata/.test(w("Euphorbia pulcherrima").nota) && !/esagerata/.test(w("Euphorbia tirucalli").nota), "Universale: euforbie e solani tossici; stella di Natale lieve e spesso esagerata");
+  ok(w("Genereignoto ignotus", "Famigliaignota").persone === "non verificata" && w("Genereignoto ignotus", "Famigliaignota").nota === NOTA_PRUDENTE, "Universale: pianta sconosciuta → non verificata con la nota prudente");
+  const fam = JSON.parse(readFileSync(new URL("../../src/data/schede/famiglie.json", import.meta.url), "utf8"));
+  const attese = fam.filter((n) => n.famiglia !== "Crassulaceae" && n.note.some((x) => x.tema === "tossicità"));
+  ok(attese.length === tu.frasi.length && attese.every((n) => w("Genereignoto ignotus", n.famiglia).nota === n.note.find((x) => x.tema === "tossicità").testo), "Universale: gli avvisi di tossicità per famiglia restano uguali alle note di famiglia (aracee, solanacee, apocinacee…)");
+  const tutti = readFileSync(new URL("../../src/content/tipi-di-pianta.ts", import.meta.url), "utf8").match(/^  "?[a-z-]+"?: \{ nome:/gm).length;
+  const sp = [["Euphorbia trigona", "succulente"], ["Euphorbia tirucalli", "succulente"], ["Euphorbia ingens", "succulente"], ["Euphorbia lactea", "succulente"], ["Euphorbia obesa", "succulente"], ["Euphorbia milii", "succulente"], ["Solanum laxum", "rampicanti"], ["Solanum jasminoides", "rampicanti"], ["Solanum crispum", "rampicanti"], ["Euphorbia pulcherrima", "universale"], ["Solanum pseudocapsicum", "universale"], ["Euphorbia characias", "erbacee-perenni"], ["Solanum lycopersicum", "ortaggi-aromatiche"]].filter(([s, a]) => { const x = u(s, "").scheda, y = tossicitaPerPianta(x.tossicita, s, s.split(" ")[0], ""); return x.id !== "tipo/" + a || !/^tossica/.test(y.persone) || y.animali !== "tossica"; });
+  ok(sp.length === 0, "Euforbie grasse nelle succulente, solani rampicanti nei rampicanti, con i casi di tossicità" + (sp.length ? " — " + JSON.stringify(sp) : ""));
+  ok(tutti === 26 && readdirSync(new URL("../../src/data/schede/tipi/", import.meta.url)).filter((f) => f.endsWith(".json")).length === 26, "Tutti i 26 tipi hanno la loro scheda");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");

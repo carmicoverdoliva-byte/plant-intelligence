@@ -27,6 +27,7 @@ import bromelie from "@/data/schede/tipi/bromelie.json";
 import graminacee from "@/data/schede/tipi/graminacee.json";
 import acquatiche from "@/data/schede/tipi/acquatiche.json";
 import perenni from "@/data/schede/tipi/erbacee-perenni.json";
+import universale from "@/data/schede/tipi/universale.json";
 import { TIPI, type IdTipo } from "@/content/tipi-di-pianta";
 import type { NotaFamiglia, SchedaCura } from "./tipi";
 
@@ -57,6 +58,7 @@ const SCHEDE_TIPO: Partial<Record<IdTipo, SchedaCura>> = {
   graminacee: graminacee as SchedaCura,
   acquatiche: acquatiche as SchedaCura,
   "erbacee-perenni": perenni as SchedaCura,
+  universale: universale as SchedaCura,
 };
 const NOTE = new Map((famiglieDati as NotaFamiglia[]).map((n) => [n.famiglia, n]));
 const INDICE = indice as unknown as { specie: Record<string, string>; generi: Record<string, [string, string]> };

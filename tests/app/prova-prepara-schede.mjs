@@ -43,7 +43,7 @@ const lancia = (tetto, ...args) =>
   new Promise((r) => {
     const p = spawn(process.execPath, ["scripts/prepara-schede.mjs", ...args], {
       env: { ...process.env, UPSTASH_REDIS_REST_URL: `${F}/upstash`, UPSTASH_REDIS_REST_TOKEN: "finto", CLOUDFLARE_API_URL: `${F}/cloudflare`, CLOUDFLARE_ACCOUNT_ID: "conto-finto", CLOUDFLARE_AI_TOKEN: "token-finto", GBIF_API_URL: F,
-        CARTELLA_PREPARA: CARTELLA, TETTO_NEURON: String(tetto), SPECIE: "Epipremnum aureum,Monstera deliciosa,Zamioculcas zamiifolia,Phalaenopsis,Euphorbia pulcherrima" },
+        CARTELLA_PREPARA: CARTELLA, TETTO_NEURON: String(tetto), SPECIE: "Epipremnum aureum,Monstera deliciosa,Zamioculcas zamiifolia,Phalaenopsis" },
     });
     let t = "";
     p.stdout.on("data", (d) => (t += d));
@@ -55,8 +55,8 @@ const ok = (c, d, t) => { fatti++; if (!c) { errori++; if (t) console.log(t); } 
 try {
   let t = await lancia(6000, "--elenco");
   ok(/Da generare: 3 /.test(t) && chiamateAi === 0 && redis.size === 0, "--elenco: dice cosa farebbe, senza AI e senza salvare", t);
-  // Dal 2026-11-26 il pomodoro e il Ficus elastica, dal 2026-11-30 l'edera, dal 2026-12-14 le felci hanno la scheda del tipo: l'esempio senza fonti A era l'aspidistra, che dal 2026-12-16 è nelle tropicali da foglia: ora è la stella di Natale (scheda universale, non ancora scritta)
-  ok(/senza scheda del tipo con fonti A: 1 \(Euphorbia pulcherrima\)/.test(t) && /solo genere: 1 \(Phalaenopsis\)/.test(t), "Saltate: Euphorbia pulcherrima senza fonti A, Phalaenopsis solo genere", t);
+  // Dal 2026-12-17 tutti i tipi, anche l'universale, hanno una scheda con fonti A: nessuna specie resta saltata per questo
+  ok(/senza scheda del tipo con fonti A: 0/.test(t) && /solo genere: 1 \(Phalaenopsis\)/.test(t), "Saltate: nessuna senza fonti A, Phalaenopsis solo genere", t);
   t = await lancia(450); // la prima costa 100; per la seconda servono al peggio 100 + 300 = 400; per la terza 500: fermo
   ok(/Generate e salvate: 2 /.test(t) && /FERMATO PRIMA DELLA FINE: tetto di neuron/.test(t) && chiamateAi === 2, "Tetto: si ferma prima di poterlo superare", t);
   t = await lancia(450);
