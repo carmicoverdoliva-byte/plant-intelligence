@@ -14,7 +14,7 @@ const unaFonteSpiegata = (x, nota) => ![x.persone, x.animali].includes("tossica 
 const FREQUENZE = ["frequente", "occasionale", "raro", "non indicata"];
 const VERDETTI = ["falso", "esagerato", "vero in parte", "fonti in disaccordo"];
 // Siti che non vogliono strumenti di AI: non si scaricano (regola della skill plant-schede)
-const SITI_VIETATI = ["gardenia.cairoeditore.it", "www.missouribotanicalgarden.org"];
+const SITI_VIETATI = ["gardenia.cairoeditore.it", "missouribotanicalgarden.org", "mobot.org", "kew.org", "oregonstate.edu", "iastate.edu", "biomedcentral.com"];
 
 let errori = 0, avvisi = 0;
 const errore = (dove, msg) => { errori++; console.log(`✗ ${dove}: ${msg}`); };
@@ -165,7 +165,7 @@ if (RETE) {
       if (SITI_VIETATI.some((d) => f.url.includes(d))) continue;
       if (!pagine.has(f.url)) {
         try {
-          const r = await fetch(f.url, { redirect: "follow", signal: AbortSignal.timeout(20000), headers: { "User-Agent": "Mandragola/0.1 (https://mandragola-app.vercel.app; controllo fonti)" } });
+          const r = await fetch(f.url, { redirect: "follow", signal: AbortSignal.timeout(20000), headers: { "User-Agent": "Mandragola/0.1 (https://mandragola-app.vercel.app; controllo fonti)", "Accept-Language": "it,en;q=0.8" } }); // senza lingua la RHS risponde 404 ad alcune pagine
           pagine.set(f.url, { stato: r.status, testo: r.ok && /html|text/.test(r.headers.get("content-type") ?? "") ? (await r.text()).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, " ") : "" });
         } catch {
           pagine.set(f.url, { stato: 0, testo: "" });

@@ -692,114 +692,132 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Dipende dalla pianta. Glicine, clematide ed edera sono tossici per cani, gatti e cavalli (due fonti); per le persone una fonte sola segnala glicine, clematide, edera, vite americana, bignonia, mandevilla, passiflora, caprifoglio giapponese e ortensia. Gelsomino comune e falso gelsomino non sono tossici per gli animali (due fonti). Molti rampicanti irritano la pelle: pota con i guanti.",
+    "nota": "Dipende dalla pianta. Glicine, clematide, edera e ortensia rampicante sono tossici per cani, gatti e cavalli (due fonti); per le persone lo sono glicine, clematide, edera, vite americana, bignonia e ortensia (più fonti) e, secondo una fonte sola, mandevilla, passiflora e caprifoglio giapponese. Gelsomino comune e falso gelsomino non sono tossici per gli animali (due fonti). Molti rampicanti irritano la pelle: pota con i guanti.",
     "fonti": [
       10,
       11,
       15,
       16,
       17,
+      18,
       19,
       21,
       22,
       24,
       25,
+      26,
       27,
       29,
       30,
+      32,
       33,
+      34,
       36,
       39,
       40,
       41,
+      42,
       43,
       44,
       45,
       46,
       47,
-      48
+      48,
+      49
     ],
     "casi": [
       {
         "taxa": [
           "Wisteria"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il glicine è tossico per cani, gatti e cavalli (due fonti): può dare vomito (a volte con sangue), diarrea e abbattimento. Per le persone una fonte sola (NC State) lo segnala come velenoso, con gravità bassa, in tutte le parti (anche semi, fiori e corteccia); non è ancora confermato da una seconda fonte. Tieni bambini e animali lontani da semi e baccelli.",
+        "nota": "Il glicine è tossico per cani, gatti e cavalli (due fonti): può dare vomito (a volte con sangue), diarrea e abbattimento. Per le persone NC State lo segnala come velenoso, con gravità bassa, in tutte le parti (anche semi, fiori e corteccia). Tieni bambini e animali lontani da semi e baccelli. Anche l'Università della California e Cornell indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           10,
-          11
+          11,
+          43,
+          49
         ]
       },
       {
         "taxa": [
           "Clematis"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "La clematide è tossica per cani, gatti e cavalli (due fonti): dà salivazione, vomito e diarrea. Per le persone una fonte sola (NC State) la indica come molto velenosa se mangiata, ma il gusto amaro e il bruciore in bocca di solito fermano subito; la linfa può irritare la pelle. Non è ancora confermato da una seconda fonte. Pota con i guanti.",
+        "nota": "La clematide è tossica per cani, gatti e cavalli (due fonti): dà salivazione, vomito e diarrea. Per le persone NC State la indica come molto velenosa se mangiata, ma il gusto amaro e il bruciore in bocca di solito fermano subito; la linfa può irritare la pelle. Pota con i guanti. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone. Anche la RHS segnala che può irritare la pelle.",
         "fonti": [
           15,
-          16
+          16,
+          43,
+          44
         ]
       },
       {
         "taxa": [
           "Hedera"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "L'edera è tossica per cani, gatti e cavalli (due fonti): le foglie più delle bacche, con vomito, dolore alla pancia, salivazione e diarrea. Per le persone: che irriti la pelle lo dicono due fonti (NC State, anche con vesciche; RHS); che foglie e bacche facciano male se mangiate lo dice una fonte sola (NC State), non ancora confermato da una seconda. Pota con guanti e maniche lunghe.",
+        "nota": "L'edera è tossica per cani, gatti e cavalli (due fonti): le foglie più delle bacche, con vomito, dolore alla pancia, salivazione e diarrea. Per le persone irrita la pelle (NC State, anche con vesciche, e RHS) e foglie e bacche fanno male se mangiate (NC State); anche la RHS la dice dannosa se mangiata. Pota con guanti e maniche lunghe. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           17,
           18,
-          19
+          19,
+          43,
+          44
         ]
       },
       {
         "taxa": [
           "Parthenocissus quinquefolia"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Una fonte sola (NC State) avverte che le bacche della vite del Canada sono molto pericolose per le persone se mangiate; non è ancora confermato da una seconda fonte. Tienile lontane dai bambini. Per gli animali non abbiamo dati verificati: per prudenza tienili lontani dalle bacche.",
+        "nota": "NC State avverte che le bacche della vite del Canada sono molto pericolose per le persone se mangiate. Tienile lontane dai bambini. Per gli animali non abbiamo dati verificati: per prudenza tienili lontani dalle bacche. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          21
+          21,
+          43,
+          44
         ]
       },
       {
         "taxa": [
           "Parthenocissus tricuspidata"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (RHS) indica la vite americana (P. tricuspidata) come dannosa se mangiata e irritante per la pelle, per le persone e per gli animali; non è ancora confermato da una seconda fonte. Tieni bambini e animali lontani dalle bacche e pota con i guanti.",
+        "nota": "La RHS indica la vite americana (P. tricuspidata) come dannosa se mangiata e irritante per la pelle, per le persone e per gli animali; per gli animali è una fonte sola. Tieni bambini e animali lontani dalle bacche e pota con i guanti. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          22
+          22,
+          43
         ]
       },
       {
         "taxa": [
           "Parthenocissus"
         ],
-        "persone": "non verificata",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Per le altre viti americane non abbiamo dati verificati. Per due specie le fonti segnalano bacche pericolose se mangiate e foglie che irritano la pelle: per prudenza tieni bambini e animali lontani dalle bacche e pota con i guanti.",
+        "nota": "Le viti americane sono dannose per le persone: le bacche non vanno mangiate e la linfa irrita la pelle (Università della California e RHS, sul genere). Per gli animali, su queste altre specie, non abbiamo dati verificati. Tieni bambini e animali lontani dalle bacche e pota con i guanti.",
         "fonti": [
           21,
-          22
+          22,
+          43,
+          44
         ]
       },
       {
         "taxa": [
           "Campsis"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Una fonte sola (NC State) avverte che la bignonia irrita la pelle (arrossamento e gonfiore per pochi minuti) ed è poco tossica se mangiata; non è ancora confermato da una seconda fonte. Pota con i guanti. Per gli animali non abbiamo dati verificati.",
+        "nota": "NC State avverte che la bignonia irrita la pelle (arrossamento e gonfiore per pochi minuti) ed è poco tossica se mangiata. Pota con i guanti. Per gli animali non abbiamo dati verificati. Anche l'Università della California segnala che può irritare la pelle.",
         "fonti": [
-          24
+          24,
+          43
         ]
       },
       {
@@ -841,13 +859,14 @@
           "Hydrangea anomala",
           "Hydrangea petiolaris"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Le ortensie sono tossiche per cani, gatti e cavalli (due fonti, che parlano di altre ortensie: il giudizio vale per tutto il genere; nessuna nomina l'ortensia rampicante). Vomito, diarrea, abbattimento. Per le persone: che possa irritare la pelle o peggiorarne le allergie lo dicono due fonti (RHS per l'ortensia rampicante, NC State per l'ortensia comune); che tutte le parti, se mangiate, diano lievi disturbi allo stomaco lo dice per l'ortensia rampicante una fonte sola (RHS), non ancora confermato da una seconda. Usa i guanti.",
+        "nota": "Le ortensie sono tossiche per cani, gatti e cavalli (due fonti, che parlano di altre ortensie: il giudizio vale per tutto il genere; nessuna nomina l'ortensia rampicante). Vomito, diarrea, abbattimento. Per le persone: che possa irritare la pelle o peggiorarne le allergie lo dicono due fonti (RHS per l'ortensia rampicante, Università della California per tutto il genere); che, se mangiate, diano lievi disturbi allo stomaco lo dicono la RHS per l'ortensia rampicante e NC State per l'ortensia comune. Usa i guanti.",
         "fonti": [
           39,
           40,
-          41
+          41,
+          43
         ]
       },
       {
@@ -956,7 +975,7 @@
       "id": 5,
       "titolo": "Climbers and wall shrubs: pruning established plants",
       "sito": "Royal Horticultural Society",
-      "url": "https://rhs.org.uk/Advice/profile?PID=379",
+      "url": "https://www.rhs.org.uk/plants/types/climbers/established-pruning-guide",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "When to prune, Pruning groups 11-13, Problems"
@@ -1010,7 +1029,7 @@
       "id": 11,
       "titolo": "Wisteria",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/wisteria",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/wisteria",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1055,7 +1074,7 @@
       "id": 16,
       "titolo": "Clematis",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/clematis",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/clematis",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1073,7 +1092,7 @@
       "id": 18,
       "titolo": "How to grow Hedera (ivy)",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/advice/profile?PID=1032",
+      "url": "https://www.rhs.org.uk/plants/ivy/growing-guide",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Cultivation notes, Pruning and training, Problems"
@@ -1082,7 +1101,7 @@
       "id": 19,
       "titolo": "English Ivy",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/english-ivy",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-ivy",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1154,7 +1173,7 @@
       "id": 27,
       "titolo": "Jasmine",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/jasmine",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jasmine",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity"
@@ -1181,7 +1200,7 @@
       "id": 30,
       "titolo": "Star Jasmine",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/star-jasmine",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/star-jasmine",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity"
@@ -1271,7 +1290,7 @@
       "id": 40,
       "titolo": "Hydrangea",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hydrangea",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hydrangea",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1301,16 +1320,16 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Euphorbia spp., Solanum spp."
+      "punto": "Toxicity class: Euphorbia spp., Solanum spp., Wisteria, Clematis, Hedera, Parthenocissus, Campsis, Hydrangea"
     },
     {
       "id": 44,
       "titolo": "Potentially harmful garden plants",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Categorie B e C: Euphorbia, Solanum"
+      "punto": "Categorie B e C: Euphorbia, Solanum, Clematis, Parthenocissus, Hedera"
     },
     {
       "id": 45,
@@ -1343,10 +1362,19 @@
       "id": 48,
       "titolo": "Nightshade (Solanum spp.)",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/nightshade",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nightshade",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 49,
+      "titolo": "Wisteria spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=93",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
     }
   ],
   "verifica": {

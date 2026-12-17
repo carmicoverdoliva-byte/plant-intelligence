@@ -565,6 +565,14 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     Tutti i 26 tipi hanno la loro scheda.
     - Euforbie grasse (E. trigona, tirucalli, ingens, lactea, obesa, oltre a E. milii) nelle succulente con il caso di
       tossicità delle euforbie; solani rampicanti (S. laxum, S. crispum) nei rampicanti con il caso dei solani.
+  - **Controllo finale di coerenza sui 26 tipi, 2026-12-17 (autonomia data dall'utente):**
+    - Tossicità: i casi "una fonte" diventano "tossica" quando una seconda fonte A nomina lo stesso genere o la stessa specie
+      (per le persone contano anche la lista dell'Università della California e l'elenco RHS). Circa 70 casi aggiornati,
+      per esempio dittamo, ortensie, rododendri, narciso, tulipano, edera, glicine, lauroceraso, dracene.
+    - Indirizzi nuovi di RHS e ASPCA; date della verifica in tutte le schede; nomi vecchi Poncirus e Schedonorus.
+    - Nessuna delle fonti citate sta su un sito che vieta Claude (robots.txt controllati il 2026-12-17).
+    - Prove automatiche nuove: fonti vietate, "tossica" con almeno due fonti, note coerenti con il valore, piante raggiungibili.
+    - Dubbi non corretti (circa 220 generi "non verificata" con fonti di pericolo già disponibili): in attesa dell'utente.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

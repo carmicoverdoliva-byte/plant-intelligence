@@ -483,7 +483,11 @@
       21,
       22,
       23,
-      24
+      24,
+      25,
+      26,
+      27,
+      28
     ],
     "frasi": [
       {
@@ -512,22 +516,28 @@
         "taxa": [
           "Caladium"
         ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Il Caladium è un'aracea: una fonte sola lo indica tossico per persone, bambini, cani e gatti, con gravità media. Masticato brucia e gonfia labbra, bocca e lingua e può dare nausea e vomito; la linfa irrita la pelle: usa i guanti.",
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il Caladium è un'aracea: per NC State è tossico per persone, bambini, cani e gatti (per gli animali lo conferma l'ASPCA), con gravità media. Masticato brucia e gonfia labbra, bocca e lingua e può dare nausea e vomito; la linfa irrita la pelle: usa i guanti. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          10
+          10,
+          24,
+          25,
+          26
         ]
       },
       {
         "taxa": [
           "Colocasia"
         ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "La Colocasia è un'aracea: una fonte sola la indica tossica per persone, bambini, cani e gatti, con gravità media, se mangiata cruda. Dà bruciore e gonfiore della bocca, molta saliva, vomito e fatica a deglutire.",
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La Colocasia è un'aracea: per NC State è tossica per persone, bambini, cani e gatti (per gli animali lo conferma l'ASPCA), con gravità media, se mangiata cruda. Dà bruciore e gonfiore della bocca, molta saliva, vomito e fatica a deglutire. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          12
+          12,
+          24,
+          25,
+          27
         ]
       },
       {
@@ -535,12 +545,14 @@
           "Asparagus setaceus",
           "Asparagus densiflorus"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "La \"felce\" asparago è tossica per cani e gatti (due fonti: NC State sull'Asparagus setaceus, ASPCA sull'Asparagus densiflorus 'Sprengeri', due specie dello stesso genere): le bacche, se mangiate, danno vomito, dolore alla pancia e diarrea, e toccarla spesso può irritare la pelle. Per le persone una fonte sola (NC State) avverte che le bacche danno gli stessi disturbi e la linfa irrita la pelle, con gravità media; non è ancora confermato da una seconda fonte. Tieni le bacche lontane da bambini e animali e usa i guanti.",
+        "nota": "La \"felce\" asparago è tossica per cani e gatti (due fonti: NC State sull'Asparagus setaceus, ASPCA sull'Asparagus densiflorus 'Sprengeri', due specie dello stesso genere): le bacche, se mangiate, danno vomito, dolore alla pancia e diarrea, e toccarla spesso può irritare la pelle. Per le persone NC State avverte che le bacche danno gli stessi disturbi e la linfa irrita la pelle, con gravità media. Tieni le bacche lontane da bambini e animali e usa i guanti. Anche l'Università della California e la RHS segnalano che può irritare la pelle, e per la RHS i frutti sono dannosi se mangiati.",
         "fonti": [
           13,
-          14
+          14,
+          24,
+          25
         ]
       },
       {
@@ -574,12 +586,14 @@
           "Dracaena",
           "Sansevieria"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Le dracene (anche la sansevieria, che oggi è classificata tra le dracene) sono tossiche per cani e gatti (due fonti: una per tutte le dracene, l'altra per il bambù della fortuna, Dracaena sanderiana): vomito, a volte con sangue, abbattimento, perdita dell'appetito e salivazione; nei gatti le pupille si dilatano. Per le persone una fonte sola (NC State, sul bambù della fortuna) dice di non mangiarla e che la linfa può irritare la pelle; non è ancora confermato da una seconda fonte.",
+        "nota": "Le dracene (anche la sansevieria, che oggi è classificata tra le dracene) sono tossiche per cani e gatti (due fonti: una per tutte le dracene, l'altra per il bambù della fortuna, Dracaena sanderiana): vomito, a volte con sangue, abbattimento, perdita dell'appetito e salivazione; nei gatti le pupille si dilatano. Per le persone NC State dice di non mangiare il bambù della fortuna e indica la sansevieria (Dracaena trifasciata) come tossica se mangiata, un problema anche per i bambini; la linfa di entrambe può irritare la pelle. Anche l'Università della California indica la sansevieria tra le piante pericolose per le persone.",
         "fonti": [
           20,
-          21
+          21,
+          24,
+          28
         ]
       },
       {
@@ -718,7 +732,7 @@
       "id": 14,
       "titolo": "Asparagus Fern",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -727,7 +741,7 @@
       "id": 15,
       "titolo": "African Violet (Saintpaulia spp.)",
       "sito": "ASPCA",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/african-violet",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-violet",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Toxicity"
@@ -736,7 +750,7 @@
       "id": 16,
       "titolo": "Cape Primrose (Streptocarpus spp.)",
       "sito": "ASPCA",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cape-primrose",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cape-primrose",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Toxicity"
@@ -754,7 +768,7 @@
       "id": 18,
       "titolo": "Cast Iron Plant (Aspidistra elatior)",
       "sito": "ASPCA",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cast-iron-plant",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Toxicity"
@@ -772,7 +786,7 @@
       "id": 20,
       "titolo": "Dracaena (Dracaena spp.)",
       "sito": "ASPCA",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dracaena",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Toxicity, Toxic Principles, Clinical Signs"
@@ -790,7 +804,7 @@
       "id": 22,
       "titolo": "Clivia Lily (Clivia spp.)",
       "sito": "ASPCA",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/clivia-lily",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/clivia-lily",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -811,7 +825,43 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Clivia spp."
+      "punto": "Toxicity class: Clivia spp., Caladium, Colocasia, Asparagus, Dracaena"
+    },
+    {
+      "id": 25,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Caladium, Colocasia, Asparagus"
+    },
+    {
+      "id": 26,
+      "titolo": "Caladium (Caladium hortulanum)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/caladium",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 27,
+      "titolo": "Elephant Ears (Colocasia esculenta)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/elephant-ears-colocasia-esculenta",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 28,
+      "titolo": "Dracaena trifasciata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Symptoms, Poisonous to Humans, Tags"
     }
   ],
   "verifica": {

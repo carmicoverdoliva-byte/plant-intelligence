@@ -770,7 +770,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Molte bulbose sono velenose: tieni bulbi, tuberi, foglie e fiori lontano da bambini e animali. I gigli e le emerocallidi sono molto pericolosi per i gatti (due fonti). Narciso, tulipano, giacinto, colchico, ciclamino, amarillide, gladiolo, iris, calla e dalia sono tossici per gli animali (due fonti). Per le persone una fonte sola segnala molte di queste piante, in particolare colchico, gloriosa e scilla come molto pericolosi. Alstroemeria e muscari non sono tossici per gli animali (due fonti).",
+    "nota": "Molte bulbose sono velenose: tieni bulbi, tuberi, foglie e fiori lontano da bambini e animali. I gigli e le emerocallidi sono molto pericolosi per i gatti (due fonti). Narciso, tulipano, giacinto, colchico, ciclamino, amarillide, gladiolo, iris, calla, gloriosa, ranuncolo e dalia sono tossici per gli animali (due fonti). Quasi tutte lo sono anche per le persone (più fonti): colchico, gloriosa e scilla sono molto pericolosi. Alstroemeria e muscari non sono tossici per gli animali (due fonti).",
     "fonti": [
       10,
       16,
@@ -817,7 +817,17 @@
       69,
       70,
       71,
-      72
+      72,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
     ],
     "casi": [
       {
@@ -850,144 +860,167 @@
         "taxa": [
           "Colchicum"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il colchico è molto velenoso per cani, gatti e cavalli (due fonti): vomito con sangue, diarrea, shock e danni a più organi. Per le persone una fonte sola (NC State) lo indica come molto tossico e può essere mortale se mangiato; non è ancora confermato da una seconda fonte. Somiglia al croco da zafferano: non confonderli. Tienilo lontano da bambini e animali.",
+        "nota": "Il colchico è molto velenoso per cani, gatti e cavalli (due fonti): vomito con sangue, diarrea, shock e danni a più organi. Per le persone NC State lo indica come molto tossico e può essere mortale se mangiato. Somiglia al croco da zafferano: non confonderli. Tienilo lontano da bambini e animali. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           22,
-          61
+          61,
+          74,
+          75
         ]
       },
       {
         "taxa": [
           "Gloriosa"
         ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (NC State) indica la gloriosa come molto tossica per le persone, anche per i bambini, e un pericolo per cani, gatti e cavalli: intorpidimento della bocca, vomito con sangue, difficoltà a respirare, convulsioni, danni a più organi. Irrita anche la pelle. Non è ancora confermato da una seconda fonte. Usa i guanti e tienila lontana da bambini e animali.",
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "NC State indica la gloriosa come molto tossica per le persone, anche per i bambini, e per cani, gatti e cavalli (due fonti, con l'ASPCA): intorpidimento della bocca, vomito con sangue, difficoltà a respirare, convulsioni, danni a più organi. Irrita anche la pelle. Usa i guanti e tienila lontana da bambini e animali. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          41
+          41,
+          74,
+          75,
+          78
         ]
       },
       {
         "taxa": [
           "Scilla"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Una fonte sola (NC State) indica la scilla come molto tossica per le persone, mortale se mangiata, e irritante per la pelle; non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati: tienila lontana da loro.",
+        "nota": "NC State indica la scilla come molto tossica per le persone, mortale se mangiata, e irritante per la pelle. Per gli animali non abbiamo dati verificati: tienila lontana da loro. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          27
+          27,
+          74,
+          75
         ]
       },
       {
         "taxa": [
           "Narcissus"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il narciso è tossico per cani, gatti e cavalli (due fonti), soprattutto il bulbo: vomito, salivazione, diarrea; in grandi quantità convulsioni, pressione bassa e problemi al cuore. Per le persone una fonte sola (NC State) lo indica tossico, con gravità media, e irritante per la pelle; non è ancora confermato da una seconda fonte.",
+        "nota": "Il narciso è tossico per cani, gatti e cavalli (due fonti), soprattutto il bulbo: vomito, salivazione, diarrea; in grandi quantità convulsioni, pressione bassa e problemi al cuore. Per le persone NC State lo indica tossico, con gravità media, e irritante per la pelle. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           19,
-          59
+          59,
+          74,
+          75
         ]
       },
       {
         "taxa": [
           "Tulipa"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il tulipano è tossico per cani, gatti e cavalli (due fonti), soprattutto il bulbo: vomito, abbattimento, diarrea, salivazione. Per le persone una fonte sola (NC State) lo indica poco tossico se mangiato e irritante per la pelle (formicolio, arrossamento, vesciche); non è ancora confermato da una seconda fonte. Usa i guanti.",
+        "nota": "Il tulipano è tossico per cani, gatti e cavalli (due fonti), soprattutto il bulbo: vomito, abbattimento, diarrea, salivazione. Per le persone NC State lo indica poco tossico se mangiato e irritante per la pelle (formicolio, arrossamento, vesciche). Usa i guanti. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           18,
-          58
+          58,
+          74,
+          75
         ]
       },
       {
         "taxa": [
           "Hyacinthus"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il giacinto è tossico per cani, gatti e cavalli (due fonti): vomito forte, diarrea, abbattimento, tremori. Per le persone una fonte sola (NC State) lo indica tossico se mangiato in quantità, soprattutto il bulbo; che i bulbi irritino la pelle lo dicono due fonti (NC State e RHS): usa i guanti.",
+        "nota": "Il giacinto è tossico per cani, gatti e cavalli (due fonti): vomito forte, diarrea, abbattimento, tremori. Per le persone NC State lo indica tossico se mangiato in quantità, soprattutto il bulbo; che i bulbi irritino la pelle lo dicono due fonti (NC State e RHS): usa i guanti. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           10,
           20,
-          60
+          60,
+          74
         ]
       },
       {
         "taxa": [
           "Cyclamen"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il ciclamino è tossico per cani, gatti e cavalli (due fonti), soprattutto il tubero: salivazione, vomito, diarrea; in grandi quantità problemi al cuore, convulsioni e morte. Per le persone una fonte sola (NC State) lo indica tossico, anche per i bambini, e irritante per la pelle; non è ancora confermato da una seconda fonte.",
+        "nota": "Il ciclamino è tossico per cani, gatti e cavalli (due fonti), soprattutto il tubero: salivazione, vomito, diarrea; in grandi quantità problemi al cuore, convulsioni e morte. Per le persone NC State lo indica tossico, anche per i bambini, e irritante per la pelle. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           28,
           29,
-          62
+          62,
+          74
         ]
       },
       {
         "taxa": [
           "Hippeastrum"
         ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (NC State) indica l'amarillide da casa (Hippeastrum) tossica per le persone, soprattutto il bulbo, con gravità media, e un problema per cani, gatti e cavalli; non è ancora confermato da una seconda fonte. Tienila lontana da bambini e animali.",
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "NC State indica l'amarillide da casa (Hippeastrum) tossica per le persone, soprattutto il bulbo, con gravità media, e un problema per cani, gatti e cavalli (lo conferma l'ASPCA per cani e gatti). Tienila lontana da bambini e animali. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          53
+          53,
+          74,
+          75,
+          79
         ]
       },
       {
         "taxa": [
           "Amaryllis"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "L'amarillide belladonna (Amaryllis) è tossica per cani, gatti e cavalli (due fonti): vomito, abbattimento, diarrea, dolore alla pancia, salivazione, tremori; secondo una fonte è più pericolosa per gli animali. Per le persone una fonte sola (NC State) la indica poco tossica; non è ancora confermato da una seconda fonte.",
+        "nota": "L'amarillide belladonna (Amaryllis) è tossica per cani, gatti e cavalli (due fonti): vomito, abbattimento, diarrea, dolore alla pancia, salivazione, tremori; secondo una fonte è più pericolosa per gli animali. Per le persone NC State la indica poco tossica. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           49,
-          63
+          63,
+          74
         ]
       },
       {
         "taxa": [
           "Gladiolus"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il gladiolo è tossico per cani, gatti e cavalli (due fonti), soprattutto il cormo: salivazione, vomito, abbattimento, diarrea. Per le persone una fonte sola (NC State) lo indica poco tossico; non è ancora confermato da una seconda fonte.",
+        "nota": "Il gladiolo è tossico per cani, gatti e cavalli (due fonti), soprattutto il cormo: salivazione, vomito, abbattimento, diarrea. Per le persone NC State lo indica poco tossico. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           36,
-          64
+          64,
+          74
         ]
       },
       {
         "taxa": [
           "Iris"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Gli iris sono tossici per cani, gatti e cavalli (due fonti): salivazione, vomito, abbattimento, diarrea. Per le persone una fonte sola (NC State) li indica poco tossici e irritanti per la pelle; non è ancora confermato da una seconda fonte.",
+        "nota": "Gli iris sono tossici per cani, gatti e cavalli (due fonti): salivazione, vomito, abbattimento, diarrea. Per le persone NC State li indica poco tossici e irritanti per la pelle. Anche l'Università della California, la RHS e Cornell indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           30,
           34,
-          65
+          65,
+          74,
+          75,
+          76
         ]
       },
       {
         "taxa": [
           "Zantedeschia"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "La calla è tossica per cani e gatti (due fonti): irritazione e bruciore di bocca, lingua e labbra, salivazione, vomito, difficoltà a deglutire. Per le persone una fonte sola (NC State) la indica tossica, con gravità media, e irritante per la pelle; non è ancora confermato da una seconda fonte.",
+        "nota": "La calla è tossica per cani e gatti (due fonti): irritazione e bruciore di bocca, lingua e labbra, salivazione, vomito, difficoltà a deglutire. Per le persone NC State la indica tossica, con gravità media, e irritante per la pelle. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           38,
-          66
+          66,
+          74,
+          75
         ]
       },
       {
@@ -1006,23 +1039,29 @@
         "taxa": [
           "Allium"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "L'aglio ornamentale è tossico per cani e gatti (due fonti: una sull'aglio gigante, una sulla cipolla, dello stesso genere): vomito e anemia. Per le persone una fonte sola (NC State, sull'aglio gigante) lo indica poco tossico se mangiato; non è ancora confermato da una seconda fonte.",
+        "nota": "L'aglio ornamentale è tossico per cani e gatti (due fonti: una sull'aglio gigante, una sulla cipolla, dello stesso genere): vomito e anemia. Per le persone NC State (sull'aglio gigante) lo indica poco tossico se mangiato. Anche l'Università della California e Cornell indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           25,
-          70
+          70,
+          74,
+          77
         ]
       },
       {
         "taxa": [
           "Ranunculus asiaticus"
         ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (NC State) indica il ranuncolo da fiore poco tossico per le persone, irritante per la pelle, e un problema per cani, gatti e cavalli; non è ancora confermato da una seconda fonte. Usa i guanti.",
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "NC State indica il ranuncolo da fiore poco tossico per le persone, irritante per la pelle, e un problema per cani, gatti e cavalli (lo confermano sul genere l'ASPCA e, per cavalli e bestiame, Cornell). Usa i guanti. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          33
+          33,
+          74,
+          75,
+          80,
+          81
         ]
       },
       {
@@ -1030,26 +1069,50 @@
           "Anemone coronaria",
           "Anemone blanda"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Una fonte sola (NC State) avverte che l'anemone irrita (per l'anemone coronaria anche come pericolo per i bambini) la pelle e la bocca e, mangiato in quantità, dà vomito e diarrea; non è ancora confermato da una seconda fonte. Usa i guanti. Per gli animali non abbiamo dati verificati.",
+        "nota": "NC State avverte che l'anemone irrita la pelle e la bocca e, mangiato in quantità, dà vomito e diarrea; l'Anemone coronaria è segnalata anche come pericolo per i bambini. Usa i guanti. Per gli animali non abbiamo dati verificati. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           31,
-          32
+          32,
+          74
         ]
       },
       {
         "taxa": [
-          "Galanthus",
-          "Zephyranthes",
+          "Galanthus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "NC State indica il bucaneve come tossico per le persone se mangiato, soprattutto il bulbo (nausea, vomito, diarrea). Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone. Per gli animali non abbiamo dati verificati: tienilo lontano da loro.",
+        "fonti": [
+          23,
+          74,
+          75
+        ]
+      },
+      {
+        "taxa": [
           "Ornithogalum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "Il latte di gallina è tossico per le persone se mangiato, soprattutto il bulbo, e può irritare la pelle (NC State; lo confermano Università della California, RHS e Cornell). Per gli animali una fonte sola (NC State) lo segnala velenoso per il bestiame; non è ancora confermato da una seconda.",
+        "fonti": [
+          47,
+          74,
+          75,
+          83
+        ]
+      },
+      {
+        "taxa": [
+          "Zephyranthes"
         ],
         "persone": "tossica (una fonte)",
         "animali": "non verificata",
-        "nota": "Una fonte sola (NC State) indica bucaneve, zefirante e latte di gallina come tossici per le persone se mangiati, soprattutto i bulbi (nausea, vomito, diarrea), e che il latte di gallina può irritare la pelle; non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati: tienili lontani da loro.",
+        "nota": "Una fonte sola (NC State) indica la zefirante come tossica per le persone se mangiata, soprattutto il bulbo (vomito e diarrea); non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati: tienila lontana da loro.",
         "fonti": [
-          23,
-          47,
           50
         ]
       },
@@ -1058,10 +1121,11 @@
           "Oxalis"
         ],
         "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (NC State, sull'Oxalis triangularis) la indica poco tossica, con effetti seri solo in grandi quantità, e un problema per cani, gatti e cavalli; non è ancora confermato da una seconda fonte.",
+        "animali": "tossica",
+        "nota": "Una fonte sola (NC State, sull'Oxalis triangularis) la indica poco tossica, con effetti seri solo in grandi quantità; per le persone non è ancora confermato da una seconda fonte. Per cani, gatti e cavalli è tossica (due fonti): salivazione, tremori e, raramente, danni ai reni.",
         "fonti": [
-          46
+          46,
+          82
         ]
       },
       {
@@ -1080,12 +1144,14 @@
         "taxa": [
           "Alstroemeria"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non tossica",
-        "nota": "L'alstroemeria non è tossica per cani, gatti e cavalli (due fonti). Per le persone una fonte sola (NC State) avverte che la linfa può irritare molto la pelle e gli occhi; non è ancora confermato da una seconda fonte. Usa i guanti.",
+        "nota": "L'alstroemeria non è tossica per cani, gatti e cavalli (due fonti). Per le persone NC State avverte che la linfa può irritare molto la pelle e gli occhi. Usa i guanti. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone. Anche la RHS segnala che può irritare la pelle.",
         "fonti": [
           42,
-          67
+          67,
+          74,
+          75
         ]
       },
       {
@@ -1604,7 +1670,7 @@
       "id": 55,
       "titolo": "Lily",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lily",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lily",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1613,7 +1679,7 @@
       "id": 56,
       "titolo": "Easter Lily",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/easter-lily",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/easter-lily",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1631,7 +1697,7 @@
       "id": 58,
       "titolo": "Tulip",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/tulip",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tulip",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1640,7 +1706,7 @@
       "id": 59,
       "titolo": "Daffodil",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/daffodil",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/daffodil",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1649,7 +1715,7 @@
       "id": 60,
       "titolo": "Hyacinth",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hyacinth",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hyacinth",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1658,7 +1724,7 @@
       "id": 61,
       "titolo": "Autumn Crocus",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/autumn-crocus",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/autumn-crocus",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1667,7 +1733,7 @@
       "id": 62,
       "titolo": "Cyclamen",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cyclamen",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cyclamen",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1676,7 +1742,7 @@
       "id": 63,
       "titolo": "Amaryllis",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/amaryllis",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/amaryllis",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1685,7 +1751,7 @@
       "id": 64,
       "titolo": "Gladiola",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/gladiola",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/gladiola",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1694,7 +1760,7 @@
       "id": 65,
       "titolo": "Iris",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/iris",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/iris",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1703,7 +1769,7 @@
       "id": 66,
       "titolo": "Calla Lily",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/calla-lily",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calla-lily",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1712,7 +1778,7 @@
       "id": 67,
       "titolo": "Peruvian Lily",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/peruvian-lily",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peruvian-lily",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1721,7 +1787,7 @@
       "id": 68,
       "titolo": "Canna Lily",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/canna-lily",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/canna-lily",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1730,7 +1796,7 @@
       "id": 69,
       "titolo": "Grape Hyacinth",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/grape-hyacinth",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/grape-hyacinth",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1739,7 +1805,7 @@
       "id": 70,
       "titolo": "Onion",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/onion",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/onion",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1748,7 +1814,7 @@
       "id": 71,
       "titolo": "Begonia",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/begonia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/begonia",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1757,7 +1823,7 @@
       "id": 72,
       "titolo": "Dahlia",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dahlia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dahlia",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1770,6 +1836,96 @@
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Elenco delle specie: Araceae (Zantedeschia aethiopica, INV)"
+    },
+    {
+      "id": 74,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Colchicum, Scilla, Narcissus, Tulipa, Zantedeschia, Cyclamen, Amaryllis, Gladiolus, Hyacinthus, Iris, Allium, Alstroemeria, Gloriosa, Hippeastrum, Ranunculus, Anemone, Galanthus, Ornithogalum"
+    },
+    {
+      "id": 75,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Colchicum, Scilla, Narcissus, Tulipa, Zantedeschia, Iris, Alstroemeria, Gloriosa, Hippeastrum, Ranunculus, Galanthus, Ornithogalum"
+    },
+    {
+      "id": 76,
+      "titolo": "Iris spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=47",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 77,
+      "titolo": "Allium spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=7",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 78,
+      "titolo": "Gloriosa Lily (Gloriosa superba)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/gloriosa-lily",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 79,
+      "titolo": "Barbados Lily (Hippeastrum spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/barbados-lily",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 80,
+      "titolo": "Buttercup (Ranunculus spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/buttercup",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 81,
+      "titolo": "Ranunculus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=71",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 82,
+      "titolo": "Shamrock Plant (Oxalis spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/shamrock-plant",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 83,
+      "titolo": "Ornithogalum umbellatum",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=62",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected"
     }
   ],
   "verifica": {

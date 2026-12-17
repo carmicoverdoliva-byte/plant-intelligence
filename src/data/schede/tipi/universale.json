@@ -787,7 +787,8 @@
       92,
       93,
       94,
-      95
+      95,
+      96
     ],
     "frasi": [
       {
@@ -870,7 +871,7 @@
         ]
       },
       {
-        "testo": "I ficus d'appartamento sono tossici per cani e gatti (due fonti). Il loro lattice bianco può irritare la pelle e, se mangiato, lo stomaco: per le persone lo dicono una fonte per l'albero della gomma e una per il ficus lyrata.",
+        "testo": "I ficus d'appartamento sono tossici per cani e gatti (due fonti). Il loro lattice bianco può irritare la pelle e, se mangiato, lo stomaco: per le persone lo dicono Clemson per l'albero della gomma e NC State per il ficus lyrata, e l'Università della California segnala che entrambi possono irritare la pelle.",
         "per": [
           "Moraceae"
         ],
@@ -879,7 +880,8 @@
           58,
           59,
           60,
-          61
+          61,
+          15
         ]
       },
       {
@@ -899,7 +901,7 @@
         ]
       },
       {
-        "testo": "Dipende dalla pianta. Dracena, yucca e cordyline contengono saponine e sono tossiche per cani e gatti: possono farli vomitare (due fonti per ciascuna); per dracena e cordyline il vomito a volte contiene sangue. Una fonte indica tossica anche la sansevieria. Per falangio e beaucarnea abbiamo una sola fonte ciascuno, che li dice non tossici: non basta, quindi non sono verificati.",
+        "testo": "Dipende dalla pianta. Dracena, yucca e cordyline contengono saponine e sono tossiche per cani e gatti: possono farli vomitare (due fonti per ciascuna); per dracena e cordyline il vomito a volte contiene sangue. Anche la sansevieria è tossica per loro (due fonti). Per falangio e beaucarnea abbiamo una sola fonte ciascuno, che li dice non tossici: non basta, quindi non sono verificati.",
         "per": [
           "Asparagaceae"
         ],
@@ -912,7 +914,8 @@
           75,
           76,
           77,
-          78
+          78,
+          96
         ]
       },
       {
@@ -943,25 +946,27 @@
         ]
       },
       {
-        "testo": "Le ortensie sono tossiche per cani e gatti (due fonti). Per le persone una fonte sola le indica tossiche, con gravità bassa (disturbi allo stomaco se mangiate in quantità), anche per i bambini; un'altra avverte che toccarle può peggiorare le allergie della pelle.",
+        "testo": "Le ortensie sono tossiche per cani e gatti (due fonti). Sono tossiche, con gravità bassa, anche per le persone (più fonti): disturbi allo stomaco se mangiate; toccarle può peggiorare le allergie della pelle.",
         "per": [
           "Hydrangeaceae"
         ],
         "fonti": [
           90,
           91,
-          92
+          92,
+          15
         ]
       },
       {
-        "testo": "Una fonte sola segnala che alcune rutacee possono irritare la pelle: la ruta, il dittamo e l'arancio trifogliato. La ruta, mangiata in grande quantità, può dare mal di pancia, vomito e, nei casi gravi, convulsioni. Quando poti o maneggi le foglie usa i guanti e le maniche lunghe.",
+        "testo": "Alcune rutacee possono irritare la pelle: la ruta e il dittamo (due fonti) e l'arancio trifogliato (una fonte sola). La ruta, mangiata in grande quantità, può dare mal di pancia, vomito e, nei casi gravi, convulsioni. Quando poti o maneggi le foglie usa i guanti e le maniche lunghe.",
         "per": [
           "Rutaceae"
         ],
         "fonti": [
           93,
           94,
-          95
+          95,
+          9
         ]
       }
     ],
@@ -1048,7 +1053,7 @@
       "id": 4,
       "titolo": "Growing plants in containers",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/container-gardening/planting-up",
+      "url": "https://www.rhs.org.uk/container-gardening/growing-plants-in-containers",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Choosing containers, Drainage"
@@ -1075,7 +1080,7 @@
       "id": 7,
       "titolo": "RHS hardiness rating",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/plants/trials-awards/award-of-garden-merit/rhs-hardiness-rating",
+      "url": "https://www.rhs.org.uk/advice/rhs-hardiness-rating",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Categorie H1a-H7"
@@ -1093,7 +1098,7 @@
       "id": 9,
       "titolo": "Potentially harmful garden plants",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Categorie B e C: Euphorbia, Solanum"
@@ -1210,7 +1215,7 @@
       "id": 22,
       "titolo": "Poinsettia (Euphorbia pulcherrima)",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/poinsettia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinsettia",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1219,7 +1224,7 @@
       "id": 23,
       "titolo": "Jerusalem Cherry (Solanum pseudocapsicum)",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/jerusalem-cherry",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jerusalem-cherry",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1228,7 +1233,7 @@
       "id": 24,
       "titolo": "Nightshade (Solanum spp.)",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/nightshade",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nightshade",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1309,7 +1314,7 @@
       "id": 33,
       "titolo": "Rosemary",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/rosemary",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1317,7 +1322,7 @@
       "id": 34,
       "titolo": "Sage",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sage",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sage",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1325,7 +1330,7 @@
       "id": 35,
       "titolo": "Thyme",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/thyme",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/thyme",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1333,7 +1338,7 @@
       "id": 36,
       "titolo": "Basil",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/basil",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/basil",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1341,7 +1346,7 @@
       "id": 37,
       "titolo": "Lavender",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lavender",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1349,7 +1354,7 @@
       "id": 38,
       "titolo": "Oregano",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/oregano",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oregano",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1357,7 +1362,7 @@
       "id": 39,
       "titolo": "Marjoram",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/marjoram",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/marjoram",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1365,7 +1370,7 @@
       "id": 40,
       "titolo": "Mint",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/mint",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mint",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1409,7 +1414,7 @@
       "id": 45,
       "titolo": "Tomato Plant",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/tomato-plant",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tomato-plant",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1444,7 +1449,7 @@
       "id": 49,
       "titolo": "Parsley",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/parsley",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1461,7 +1466,7 @@
       "id": 51,
       "titolo": "Onion",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/onion",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/onion",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1469,7 +1474,7 @@
       "id": 52,
       "titolo": "Garlic",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/garlic",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/garlic",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1477,7 +1482,7 @@
       "id": 53,
       "titolo": "Chives",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/chives",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chives",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1485,7 +1490,7 @@
       "id": 54,
       "titolo": "Leek",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/leek",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/leek",
       "consultato": "2026-11-26",
       "livello": "A"
     },
@@ -1511,7 +1516,7 @@
       "id": 57,
       "titolo": "Weeping Fig (Ficus sp.)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1556,7 +1561,7 @@
       "id": 62,
       "titolo": "Schefflera",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/schefflera",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/schefflera",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1574,7 +1579,7 @@
       "id": 64,
       "titolo": "English Ivy",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/english-ivy",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-ivy",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1592,7 +1597,7 @@
       "id": 66,
       "titolo": "Coffee Tree (Polyscias guilfoylei)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/coffee-tree",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coffee-tree",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1610,7 +1615,7 @@
       "id": 68,
       "titolo": "Japanese Aralia",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/japanese-aralia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-aralia",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1628,7 +1633,7 @@
       "id": 70,
       "titolo": "Corn Plant (Dracaena fragrans)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/corn-plant",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/corn-plant",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1646,7 +1651,7 @@
       "id": 72,
       "titolo": "Yucca",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/yucca",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yucca",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1664,7 +1669,7 @@
       "id": 74,
       "titolo": "Ti-Plant (Cordyline)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/ti-plant",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ti-plant",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1682,7 +1687,7 @@
       "id": 76,
       "titolo": "Snake Plant",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1691,7 +1696,7 @@
       "id": 77,
       "titolo": "Spider Plant",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/spider-plant",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-plant",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1709,7 +1714,7 @@
       "id": 79,
       "titolo": "Oleander",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/oleander",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oleander",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1736,7 +1741,7 @@
       "id": 82,
       "titolo": "Star Jasmine",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/star-jasmine",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/star-jasmine",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity"
@@ -1763,7 +1768,7 @@
       "id": 85,
       "titolo": "Azalea",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/azalea",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/azalea",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1772,7 +1777,7 @@
       "id": 86,
       "titolo": "Rhododendron",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/rhododendron",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rhododendron",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1790,7 +1795,7 @@
       "id": 88,
       "titolo": "Pieris",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/pieris",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pieris",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1808,7 +1813,7 @@
       "id": 90,
       "titolo": "Hydrangea",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hydrangea",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hydrangea",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1857,10 +1862,21 @@
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Description, Poisonous to Humans"
+    },
+    {
+      "id": 96,
+      "titolo": "Dracaena trifasciata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/",
+      "punto": "Poison Symptoms, Poisonous to Humans, Tags",
+      "consultato": "2026-12-17",
+      "livello": "A"
     }
   ],
   "verifica": {
-    "controlliAutomatici": "2026-12-17"
+    "controlliAutomatici": "2026-12-17",
+    "verificaIndipendente": "2026-12-17",
+    "tabellaTossicita": "2026-12-17"
   },
   "versione": 1,
   "aggiornata": "2026-12-17"

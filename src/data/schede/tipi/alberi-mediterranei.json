@@ -1022,7 +1022,7 @@
       "id": 21,
       "titolo": "Ceratonia siliqua (carob)",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/plants/3403/i-ceratonia-siliqua-i/details",
+      "url": "https://www.rhs.org.uk/plants/3403/ceratonia-siliqua/details",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Hardiness, Size, How to care"
@@ -1040,7 +1040,7 @@
       "id": 23,
       "titolo": "Pistacia lentiscus (mastic tree)",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/plants/25153/wd/details",
+      "url": "https://www.rhs.org.uk/plants/25153/pistacia-lentiscus/details",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Hardiness, Size, How to grow, Pests, Diseases"
@@ -1049,7 +1049,7 @@
       "id": 24,
       "titolo": "Phillyrea latifolia (green olive)",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/plants/12668/Phillyrea-latifolia/Details",
+      "url": "https://www.rhs.org.uk/plants/12668/phillyrea-latifolia/details",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Hardiness, Size, How to care, Pests"
@@ -1058,7 +1058,7 @@
       "id": 25,
       "titolo": "Phillyrea angustifolia (narrow-leaved mock privet)",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/plants/24488/Phillyrea-angustifolia/Details",
+      "url": "https://www.rhs.org.uk/plants/24488/phillyrea-angustifolia/details",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Hardiness, Size, How to care, Pests"
@@ -1067,7 +1067,7 @@
       "id": 26,
       "titolo": "Bay Laurel",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/bay-laurel",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bay-laurel",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity, Toxic Principles, Clinical Signs"
@@ -1076,7 +1076,7 @@
       "id": 27,
       "titolo": "Carob",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/carob",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/carob",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity"

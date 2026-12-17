@@ -730,7 +730,7 @@
       "id": 10,
       "titolo": "Blushing Bromeliad (Neoregelia spp.)",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/blushing-bromeliad",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/blushing-bromeliad",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity"
@@ -739,7 +739,7 @@
       "id": 11,
       "titolo": "Earth Star (Cryptanthus)",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/earth-star",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/earth-star",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity"
@@ -773,7 +773,9 @@
     }
   ],
   "verifica": {
-    "controlliAutomatici": "2026-12-14"
+    "controlliAutomatici": "2026-12-14",
+    "verificaIndipendente": "2026-12-14",
+    "tabellaTossicita": "2026-12-14"
   },
   "versione": 1,
   "aggiornata": "2026-12-14"

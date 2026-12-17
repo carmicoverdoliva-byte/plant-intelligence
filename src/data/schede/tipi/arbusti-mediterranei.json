@@ -517,9 +517,10 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. L'oleandro è molto tossico per persone e animali, anche il fumo dei rami bruciati. La lantana è tossica per cani e gatti; il geranio lo è secondo una fonte, che lo indica tossico anche per le persone. Pittosporo e callistemon sono indicati non tossici per cani e gatti (due fonti). Le yucche da giardino sono un problema per cani, gatti e cavalli secondo una fonte sola. Per le altre non abbiamo dati verificati: tienile lontane da bambini e animali.",
+    "nota": "Dipende dalla pianta. L'oleandro è molto tossico per persone e animali, anche il fumo dei rami bruciati. La lantana è tossica per persone, cani e gatti; il geranio lo è per gli animali (due fonti) e, secondo una fonte sola, anche per le persone. La linfa del plumbago può irritare molto la pelle (più fonti). Pittosporo e callistemon sono indicati non tossici per cani e gatti (due fonti). Le yucche da giardino sono tossiche per cani, gatti e cavalli (due fonti). Per le altre non abbiamo dati verificati: tienile lontane da bambini e animali.",
     "fonti": [
       2,
+      3,
       7,
       8,
       10,
@@ -533,7 +534,11 @@
       18,
       19,
       20,
-      21
+      21,
+      22,
+      23,
+      24,
+      25
     ],
     "casi": [
       {
@@ -553,13 +558,15 @@
         "taxa": [
           "Lantana"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "La lantana è tossica per cani e gatti: vomito, diarrea, debolezza (due fonti). Per le persone una fonte sola la indica tossica, in particolare per i bambini; un'altra dice che i frutti possono essere velenosi, soprattutto se mangiati in quantità. Le foglie possono irritare la pelle sensibile.",
+        "nota": "La lantana è tossica per cani e gatti: vomito, diarrea, debolezza (due fonti). Per le persone NC State la indica tossica, in particolare per i bambini; Clemson aggiunge che i frutti possono essere velenosi, soprattutto se mangiati in quantità. Le foglie possono irritare la pelle sensibile. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           3,
           11,
-          12
+          12,
+          22,
+          23
         ]
       },
       {
@@ -567,8 +574,8 @@
           "Pelargonium"
         ],
         "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Per cani e gatti una fonte sola indica il geranio tossico: vomito, poco appetito, abbattimento e irritazione della pelle. Non è ancora confermato da una seconda fonte. Per le persone una fonte sola lo indica tossico, con gravità bassa: vomito e poco appetito se mangiato, e le foglie possono irritare la pelle.",
+        "animali": "tossica",
+        "nota": "Il geranio è tossico per cani, gatti e cavalli (due fonti): vomito, poco appetito, abbattimento e irritazione della pelle. Per le persone una fonte sola lo indica tossico, con gravità bassa: vomito e poco appetito se mangiato, e le foglie possono irritare la pelle; non è ancora confermato da una seconda fonte.",
         "fonti": [
           13,
           18
@@ -603,24 +610,28 @@
         "taxa": [
           "Plumbago"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Una fonte sola dice che la linfa del plumbago può irritare molto la pelle, con arrossamenti e vesciche: usa i guanti. Per cani e gatti non abbiamo dati verificati: tienilo comunque lontano.",
+        "nota": "NC State dice che la linfa del plumbago può irritare molto la pelle, con arrossamenti e vesciche: usa i guanti. Per cani e gatti non abbiamo dati verificati: tienilo comunque lontano. Anche l'Università della California e la RHS segnalano che può irritare la pelle.",
         "fonti": [
-          8
+          8,
+          22,
+          23
         ]
       },
       {
         "taxa": [
           "Yucca"
         ],
-        "persone": "non verificata",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola indica le yucche da giardino come un problema per cani, gatti e cavalli, senza dire quali sintomi danno; non è ancora confermato da una seconda fonte. Tienile lontane dagli animali. Per le persone non abbiamo dati verificati: di alcune yucche si mangiano i fiori, ma la stessa fonte segnala una specie (Yucca aloifolia) come problema per i bambini. Le foglie hanno punte dure e taglienti.",
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Le yucche sono tossiche per cani, gatti e cavalli (due fonti): danno vomito a cani e gatti, e ai cavalli problemi di fegato e di pelle. Tienile lontane dagli animali. Per le persone una fonte sola (NC State) indica tossiche foglie e radici di Yucca gigantea e segnala Yucca aloifolia come problema per i bambini; non è ancora confermato da una seconda. Di alcune yucche si mangiano i fiori. Le foglie hanno punte dure e taglienti.",
         "fonti": [
           19,
           20,
-          21
+          21,
+          24,
+          25
         ]
       }
     ],
@@ -747,7 +758,7 @@
       "id": 10,
       "titolo": "Oleander",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/oleander",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oleander",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -756,7 +767,7 @@
       "id": 11,
       "titolo": "Lantana",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lantana",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lantana",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -774,7 +785,7 @@
       "id": 13,
       "titolo": "Geranium (Pelargonium)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/geranium",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -783,7 +794,7 @@
       "id": 14,
       "titolo": "Japanese Pittosporum",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/japanese-pittosporum",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-pittosporum",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -801,7 +812,7 @@
       "id": 16,
       "titolo": "Bottlebrush (Callistemon)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/bottlebrush",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bottlebrush",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -850,6 +861,42 @@
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Landscape, Tags (Problem for Cats, Children, Dogs, Horses)"
+    },
+    {
+      "id": 22,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Lantana, Plumbago"
+    },
+    {
+      "id": 23,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Lantana, Plumbago"
+    },
+    {
+      "id": 24,
+      "titolo": "Yucca (Yucca spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yucca",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 25,
+      "titolo": "Yucca gigantea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/yucca-gigantea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Problems, Poisonous to Humans"
     }
   ],
   "verifica": {

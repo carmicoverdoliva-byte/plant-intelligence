@@ -746,7 +746,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Dipende dall'albero. Per la maggior parte degli alberi di questo tipo non abbiamo dati verificati: per prudenza tieni bambini e animali lontani da foglie, semi e frutti. Sono tossici per gli animali la melia e i ciliegi da fiore (due fonti); l'albizia e l'acero rosso (per i cavalli) secondo una fonte sola. La lagerstroemia non è tossica per gli animali (due fonti). Per le persone una fonte sola (NC State) segnala come velenosi i frutti della melia e la polpa dei semi del ginkgo.",
+    "nota": "Dipende dall'albero. Per la maggior parte degli alberi di questo tipo non abbiamo dati verificati: per prudenza tieni bambini e animali lontani da foglie, semi e frutti. Sono tossici per gli animali la melia e i ciliegi da fiore (due fonti); l'acero rosso lo è per i cavalli (due fonti); l'albizia secondo una fonte sola. La lagerstroemia non è tossica per gli animali (due fonti). Per le persone sono velenosi i frutti della melia e i semi del ginkgo (più fonti).",
     "fonti": [
       15,
       18,
@@ -757,19 +757,23 @@
       32,
       33,
       34,
-      35
+      35,
+      36,
+      37,
+      38
     ],
     "casi": [
       {
         "taxa": [
           "Melia"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "La melia è tossica per cani, gatti e cavalli (due fonti): i frutti maturi sono la parte più pericolosa, ma lo sono anche corteccia, foglie e fiori. Può dare vomito, diarrea, salivazione, debolezza e convulsioni. Per le persone una fonte sola (NC State) la segnala come velenosa, soprattutto i frutti e solo se se ne mangiano molti, e la indica come un pericolo per i bambini; non è ancora confermato da una seconda fonte. Raccogli i frutti caduti.",
+        "nota": "La melia è tossica per cani, gatti e cavalli (due fonti): i frutti maturi sono la parte più pericolosa, ma lo sono anche corteccia, foglie e fiori. Può dare vomito, diarrea, salivazione, debolezza e convulsioni. Per le persone NC State la segnala come velenosa, soprattutto i frutti e solo se se ne mangiano molti, e la indica come un pericolo per i bambini. Raccogli i frutti caduti. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           33,
-          34
+          34,
+          36
         ]
       },
       {
@@ -807,10 +811,11 @@
           "Acer rubrum"
         ],
         "persone": "non verificata",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (ASPCA) indica l'acero rosso come tossico per i cavalli, soprattutto le foglie appassite, che danneggiano il sangue; non è ancora confermato da una seconda fonte. Per cani e gatti la stessa fonte lo dà come non tossico. Non lasciare foglie cadute o rami potati dove pascolano i cavalli. Per le persone non abbiamo dati verificati.",
+        "animali": "tossica",
+        "nota": "L'acero rosso è tossico per i cavalli (due fonti), soprattutto le foglie appassite, che danneggiano il sangue. Per cani e gatti l'ASPCA lo dà come non tossico. Non lasciare foglie cadute o rami potati dove pascolano i cavalli. Per le persone non abbiamo dati verificati.",
         "fonti": [
-          15
+          15,
+          38
         ]
       },
       {
@@ -819,9 +824,10 @@
         ],
         "persone": "non verificata",
         "animali": "non verificata",
-        "nota": "Per gli aceri non abbiamo dati verificati sulla tossicità. Una fonte (ASPCA) dice che le foglie appassite dell'acero rosso sono tossiche per i cavalli: per prudenza non lasciare foglie e rami di acero dove pascolano i cavalli e tienili lontani da bambini e animali.",
+        "nota": "Per questo acero non abbiamo dati verificati sulla tossicità. Le foglie appassite dell'acero rosso sono tossiche per i cavalli (due fonti, ASPCA e Cornell): per prudenza non lasciare foglie e rami di acero dove pascolano i cavalli e tienili lontani da bambini e animali.",
         "fonti": [
-          15
+          15,
+          38
         ]
       },
       {
@@ -840,11 +846,13 @@
         "taxa": [
           "Ginkgo"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Per le persone una fonte sola (NC State) avverte che la polpa dei semi del ginkgo irrita la pelle e, se mangiata, irrita bocca e gola e dà mal di pancia, nausea e diarrea; la gravità è bassa e serve mangiarne molta. Non è ancora confermato da una seconda fonte. Usa i guanti se raccogli i semi e scegli alberi maschi. Per gli animali non abbiamo dati verificati.",
+        "nota": "Per le persone NC State avverte che la polpa dei semi del ginkgo irrita la pelle e, se mangiata, irrita bocca e gola e dà mal di pancia, nausea e diarrea; la gravità è bassa e serve mangiarne molta. Usa i guanti se raccogli i semi e scegli alberi maschi. Per gli animali non abbiamo dati verificati. Anche l'Università della California segnala che può irritare la pelle, e la RHS che i semi sono dannosi se mangiati.",
         "fonti": [
-          35
+          35,
+          36,
+          37
         ]
       },
       {
@@ -919,7 +927,7 @@
       "id": 7,
       "titolo": "Trees: reducing size safely",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/advice/profile?PID=276",
+      "url": "https://www.rhs.org.uk/plants/types/trees/reducing-size-safely",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Timing, Methods, Professional help, Problems"
@@ -991,7 +999,7 @@
       "id": 15,
       "titolo": "Red Maple",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/red-maple",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/red-maple",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1018,7 +1026,7 @@
       "id": 18,
       "titolo": "Magnolia Bush",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/magnolia-bush",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/magnolia-bush",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity"
@@ -1081,7 +1089,7 @@
       "id": 25,
       "titolo": "Cherry",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cherry",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1117,7 +1125,7 @@
       "id": 29,
       "titolo": "Crape Myrtle",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/crape-myrtle",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/crape-myrtle",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity"
@@ -1162,7 +1170,7 @@
       "id": 34,
       "titolo": "Chinaberry Tree",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/chinaberry-tree",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinaberry-tree",
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1175,6 +1183,33 @@
       "consultato": "2026-11-30",
       "livello": "A",
       "punto": "Description, Cultural Conditions, Poisonous to Humans"
+    },
+    {
+      "id": 36,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Melia, Ginkgo"
+    },
+    {
+      "id": 37,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Ginkgo"
+    },
+    {
+      "id": 38,
+      "titolo": "Acer rubrum (red maple)",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=96",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
     }
   ],
   "verifica": {

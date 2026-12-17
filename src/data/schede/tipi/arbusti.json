@@ -760,99 +760,115 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Bosso, agrifoglio, ligustro e nandina sono tossici per cani e gatti; la nandina contiene sostanze che liberano cianuro. Per le persone la brugmansia è molto velenosa, e bosso, agrifoglio, ligustro, nandina, evonimo, aucuba e iperico sono indicati tossici, ognuno da una fonte sola. L'ibisco da giardino e la fatsia sono indicati non tossici per cani e gatti (due fonti). Per le altre non abbiamo dati verificati: tienile lontane da bambini e animali.",
+    "nota": "Dipende dalla pianta. Bosso, agrifoglio, ligustro, nandina, iperico comune, lauroceraso e lauro portoghese sono tossici per cani e gatti; la nandina contiene sostanze che liberano cianuro. Per le persone la brugmansia è molto velenosa, e bosso, agrifoglio, ligustro, nandina, evonimo, aucuba, iperico e lauroceraso sono tossici (almeno due fonti ciascuno). L'ibisco da giardino e la fatsia sono indicati non tossici per cani e gatti (due fonti). Per le altre non abbiamo dati verificati: tienile lontane da bambini e animali.",
     "fonti": [
       21,
       22,
+      26,
       27,
       28,
       29,
       30,
       31,
       32,
+      33,
       34,
       35,
       36,
       37,
       38,
       39,
+      40,
       41,
+      43,
       44,
       46,
       47,
       48,
-      49
+      49,
+      50,
+      51,
+      52
     ],
     "casi": [
       {
         "taxa": [
           "Buxus"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il bosso è tossico per cani e gatti (due fonti); una fonte indica vomito e diarrea. Per le persone una fonte sola lo indica tossico, con gravità bassa: mangiato in quantità può dare disturbi allo stomaco e vertigini, e la linfa può irritare la pelle. Usa i guanti quando lo poti.",
+        "nota": "Il bosso è tossico per cani e gatti (due fonti); una fonte indica vomito e diarrea. Per le persone NC State lo indica tossico, con gravità bassa: mangiato in quantità può dare disturbi allo stomaco e vertigini, e la linfa può irritare la pelle. Usa i guanti quando lo poti. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           27,
-          28
+          28,
+          50
         ]
       },
       {
         "taxa": [
           "Ilex"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "L'agrifoglio è tossico per cani e gatti (due fonti); una fonte indica vomito, diarrea e abbattimento, di solito lievi. Per le persone una fonte sola lo indica tossico, con gravità bassa: le bacche sono pericolose soprattutto per i bambini.",
+        "nota": "L'agrifoglio è tossico per cani e gatti (due fonti); una fonte indica vomito, diarrea e abbattimento, di solito lievi. Per le persone NC State lo indica tossico, con gravità bassa: le bacche sono pericolose soprattutto per i bambini. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           29,
-          30
+          30,
+          50
         ]
       },
       {
         "taxa": [
           "Ligustrum"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il ligustro è tossico per cani e gatti (due fonti); una fonte indica soprattutto disturbi allo stomaco, più raramente problemi al cuore e alla coordinazione. Bacche e foglie sono le parti velenose. Per le persone una fonte sola lo indica tossico, con gravità media: disturbi allo stomaco, mal di testa, debolezza e battito accelerato.",
+        "nota": "Il ligustro è tossico per cani e gatti (due fonti); una fonte indica soprattutto disturbi allo stomaco, più raramente problemi al cuore e alla coordinazione. Bacche e foglie sono le parti velenose. Per le persone NC State lo indica tossico, con gravità media: disturbi allo stomaco, mal di testa, debolezza e battito accelerato. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           31,
-          32
+          32,
+          50,
+          51
         ]
       },
       {
         "taxa": [
           "Nandina"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "La nandina è tossica per cani e gatti: foglie, bacche e fusti contengono sostanze che liberano cianuro e possono dare debolezza, convulsioni e problemi a respirare (due fonti). Per le persone una fonte sola la indica molto tossica, anche per i bambini: attenzione alle bacche.",
+        "nota": "La nandina è tossica per cani e gatti: foglie, bacche e fusti contengono sostanze che liberano cianuro e possono dare debolezza, convulsioni e problemi a respirare (due fonti). Per le persone NC State la indica molto tossica, anche per i bambini: attenzione alle bacche. Anche la RHS indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           35,
-          36
+          36,
+          51
         ]
       },
       {
         "taxa": [
           "Euonymus"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola indica tossica per cani e gatti una specie di evonimo (Euonymus atropurpureus): vomito, diarrea, debolezza e, in grande quantità, problemi al cuore. Per le persone una fonte sola indica tossico l'evonimo giapponese, con gravità bassa: mangiato in grande quantità può dare vomito, diarrea e debolezza. Tienilo lontano da bambini e animali.",
+        "nota": "Una fonte sola (ASPCA) indica tossica per cani e gatti una specie di evonimo (Euonymus atropurpureus): vomito, diarrea, debolezza e, in grande quantità, problemi al cuore. Per le persone NC State indica tossico l'evonimo giapponese, con gravità bassa: mangiato in grande quantità può dare vomito, diarrea e debolezza. Tienilo lontano da bambini e animali. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           33,
-          34
+          34,
+          50,
+          51
         ]
       },
       {
         "taxa": [
           "Brugmansia"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "La brugmansia è molto velenosa: fiori, foglie e semi, se mangiati, possono dare allucinazioni, febbre, battito accelerato e paralisi. Lo dice una fonte sola, che la segnala come pericolo anche per i bambini. Per cani e gatti non abbiamo dati verificati: tienila comunque lontana.",
+        "nota": "La brugmansia è molto velenosa: fiori, foglie e semi, se mangiati, possono dare allucinazioni, febbre, battito accelerato e paralisi. NC State la segnala come pericolo anche per i bambini. Per cani e gatti non abbiamo dati verificati: tienila comunque lontana. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          22
+          22,
+          50,
+          51
         ]
       },
       {
@@ -883,23 +899,26 @@
         "taxa": [
           "Hypericum perforatum"
         ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola indica l'iperico comune tossico per cani e gatti: rende la pelle sensibile al sole, con piaghe. Per le persone una fonte sola lo indica tossico, con gravità media: la linfa o la pianta mangiata possono rendere la pelle sensibile al sole e dare disturbi allo stomaco. Tienilo lontano da bambini e animali.",
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'iperico comune è tossico per cani, gatti, cavalli e bestiame (più fonti): rende la pelle sensibile al sole, con piaghe. Per le persone NC State lo indica tossico, con gravità media: la linfa o la pianta mangiata possono rendere la pelle sensibile al sole e dare disturbi allo stomaco. Tienilo lontano da bambini e animali. Anche l'Università della California segnala come pericoloso per le persone un iperico dello stesso genere, Hypericum calycinum.",
         "fonti": [
           40,
-          46
+          46,
+          50,
+          52
         ]
       },
       {
         "taxa": [
           "Hypericum calycinum"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Per le persone una fonte sola indica l'iperico calicino molto velenoso se mangiato (gravità alta); la linfa può irritare la pelle. Per cani e gatti non abbiamo dati verificati: tienilo comunque lontano.",
+        "nota": "Per le persone NC State indica l'iperico calicino molto velenoso se mangiato (gravità alta); la linfa può irritare la pelle. Per cani e gatti non abbiamo dati verificati: tienilo comunque lontano. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          44
+          44,
+          50
         ]
       },
       {
@@ -928,35 +947,38 @@
         "taxa": [
           "Aucuba"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Per le persone una fonte sola indica l'aucuba tossica, con gravità bassa: frutti e foglie, se mangiati, possono dare nausea, vomito e a volte febbre. Per cani e gatti non abbiamo dati verificati: tienila comunque lontana.",
+        "nota": "Per le persone NC State indica l'aucuba tossica, con gravità bassa: frutti e foglie, se mangiati, possono dare nausea, vomito e a volte febbre. Per cani e gatti non abbiamo dati verificati: tienila comunque lontana. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          41
+          41,
+          50
         ]
       },
       {
         "taxa": [
           "Prunus laurocerasus"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il lauroceraso è velenoso: foglie, semi e fusti contengono sostanze che liberano cianuro, soprattutto quando le foglie appassiscono. Per cani, gatti e cavalli è tossico (due fonti): dà mucose rosso mattone, pupille dilatate, fatica a respirare, affanno e shock. Per le persone una fonte sola lo indica tossico, con gravità alta, non ancora confermato da una seconda: può dare affanno, debolezza, agitazione, convulsioni, fino al coma e all'arresto del respiro. Non mangiare foglie e semi e raccogli subito i rami potati, perché le foglie che appassiscono sono le più pericolose.",
+        "nota": "Il lauroceraso è velenoso: foglie, semi e fusti contengono sostanze che liberano cianuro, soprattutto quando le foglie appassiscono. Per cani, gatti e cavalli è tossico (due fonti): dà mucose rosso mattone, pupille dilatate, fatica a respirare, affanno e shock. Per le persone NC State lo indica tossico, con gravità alta: può dare affanno, debolezza, agitazione, convulsioni, fino al coma e all'arresto del respiro. Non mangiare foglie e semi e raccogli subito i rami potati, perché le foglie che appassiscono sono le più pericolose. Anche la RHS indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           47,
-          49
+          49,
+          51
         ]
       },
       {
         "taxa": [
           "Prunus lusitanica"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il lauro portoghese ha in foglie, semi e fusti le stesse sostanze del lauroceraso, che liberano cianuro. Per cani, gatti e cavalli è tossico (due fonti). Per le persone una fonte sola lo indica tossico, con gravità bassa, non ancora confermato da una seconda. I frutti si mangiano solo ben maturi: se sono amari, non mangiarli.",
+        "nota": "Il lauro portoghese ha in foglie, semi e fusti le stesse sostanze del lauroceraso, che liberano cianuro. Per cani, gatti e cavalli è tossico (due fonti). Per le persone NC State lo indica tossico, con gravità bassa. I frutti si mangiano solo ben maturi: se sono amari, non mangiarli. Anche la RHS indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           48,
-          49
+          49,
+          51
         ]
       }
     ],
@@ -979,7 +1001,7 @@
           44,
           46
         ],
-        "testo": "Due specie di iperico sono indicate tossiche, ognuna da una fonte sola: l'iperico comune per persone e animali, l'iperico calicino per le persone. Per questa pianta non abbiamo dati verificati: tienila lontana da bambini e animali."
+        "testo": "Due specie di iperico sono tossiche: l'iperico comune per persone e animali, l'iperico calicino per le persone (due fonti ciascuno). Per questa pianta non abbiamo dati verificati: tienila lontana da bambini e animali."
       }
     ]
   },
@@ -1213,7 +1235,7 @@
       "id": 26,
       "titolo": "Rose",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/rose",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Non-Toxicity"
@@ -1222,7 +1244,7 @@
       "id": 27,
       "titolo": "Boxwood",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/boxwood",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boxwood",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1240,7 +1262,7 @@
       "id": 29,
       "titolo": "English Holly",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/english-holly",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-holly",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1258,7 +1280,7 @@
       "id": 31,
       "titolo": "Privet",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/privet",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/privet",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1276,7 +1298,7 @@
       "id": 33,
       "titolo": "Burning Bush",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/burning-bush",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/burning-bush",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1294,7 +1316,7 @@
       "id": 35,
       "titolo": "Heavenly Bamboo",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/heavenly-bamboo",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heavenly-bamboo",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1312,7 +1334,7 @@
       "id": 37,
       "titolo": "Hibiscus (Hibiscus syriacus)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hibiscus",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hibiscus",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Non-Toxicity"
@@ -1330,7 +1352,7 @@
       "id": 39,
       "titolo": "Japanese Aralia (Fatsia japonica)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/japanese-aralia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-aralia",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Non-Toxicity"
@@ -1339,7 +1361,7 @@
       "id": 40,
       "titolo": "St. John's Wort (Hypericum perforatum)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/st-johns-wort",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/st-johns-wort",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1420,10 +1442,37 @@
       "id": 49,
       "titolo": "Cherry",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cherry",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
       "consultato": "2026-11-27",
       "livello": "A",
       "punto": "Toxicity, Toxic Principles, Clinical Signs"
+    },
+    {
+      "id": 50,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Buxus, Ilex, Aucuba, Ligustrum, Euonymus, Brugmansia, Hypericum"
+    },
+    {
+      "id": 51,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Ligustrum, Nandina, Euonymus, Brugmansia, Prunus"
+    },
+    {
+      "id": 52,
+      "titolo": "Hypericum perforatum",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=46",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
     }
   ],
   "verifica": {

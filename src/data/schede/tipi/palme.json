@@ -5,7 +5,7 @@
   "siApplicaA": "Le palme vere (famiglia delle Arecaceae), in due gruppi: 1) palme da appartamento: kenzia (Howea), palmetta (Chamaedorea), areca (Dypsis), Rhapis, palma nana da datteri (Phoenix roebelenii); 2) palme da esterno: palma nana (Chamaerops), palma cinese (Trachycarpus), palma delle Canarie (Phoenix canariensis), Washingtonia, Butia, Jubaea, Brahea, Sabal, Trithrinax. Palma delle Canarie e Washingtonia si coltivano anche in vaso e in casa.",
   "eccezioni": [
     "Non sono palme, anche se spesso si chiamano così, e hanno la loro scheda: cicas (palma del sago), yucca, beaucarnea, dracena e tronchetto della felicità, cordyline, palma del Madagascar (Pachypodium), palma del viaggiatore (Ravenala).",
-    "ATTENZIONE: la cicas (Cycas), che si vende come \"palma\", è molto tossica per gli animali (due fonti) e per le persone (una fonte sola, NC State): mangiarne qualunque parte, soprattutto i semi, può causare danni gravi al fegato e la morte.",
+    "ATTENZIONE: la cicas (Cycas), che si vende come \"palma\", è molto tossica per gli animali (due fonti) e per le persone (NC State e RHS): mangiarne qualunque parte, soprattutto i semi, può causare danni gravi al fegato e la morte.",
     "Una palma ha un solo punto di crescita, in cima: se muore, per il gelo o per un danno, la palma non ricaccia dal basso come altre piante. Non si pota come gli altri alberi: si tolgono solo le foglie vecchie secche, senza tagliarle a filo del tronco.",
     "Le palme del genere Phoenix e la palma nana hanno spine robuste sui piccioli delle foglie: lavora con i guanti.",
     "Punteruolo rosso: secondo il servizio fitosanitario della Regione Toscana (pagina del 2018), questo insetto colpisce soprattutto la palma delle Canarie, in particolare lungo le coste, e in Toscana ne ha fatte morire migliaia; consiglia di controllare spesso le palme, trattarle dove possibile e abbattere presto quelle colpite e non più recuperabili, tritando finemente i resti. Se hai dubbi su una palma, chiedi al servizio fitosanitario della tua regione."
@@ -534,7 +534,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Molte palme da appartamento non sono tossiche per cani e gatti (due fonti): kenzia, palmetta, areca, Rhapis e palma cinese. Per le altre non abbiamo dati verificati. Attenzione: la cicas, che spesso si chiama \"palma\", non è una palma ed è molto tossica per gli animali (due fonti) e per le persone (una fonte sola).",
+    "nota": "Molte palme da appartamento non sono tossiche per cani e gatti (due fonti): kenzia, palmetta, areca, Rhapis e palma cinese. Per le altre non abbiamo dati verificati. Attenzione: la cicas, che spesso si chiama \"palma\", non è una palma ed è molto tossica per gli animali (due fonti) e per le persone (due fonti).",
     "fonti": [
       3,
       4,
@@ -549,7 +549,8 @@
       15,
       16,
       17,
-      18
+      18,
+      20
     ],
     "casi": [
       {
@@ -640,7 +641,7 @@
       "id": 1,
       "titolo": "Palms: hardy",
       "sito": "Royal Horticultural Society",
-      "url": "https://rhs.org.uk/advice/profile?PID=609",
+      "url": "https://www.rhs.org.uk/plants/types/trees/hardy-palms",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Quick facts, Cultivation, Pruning, Problems, Hardy palms"
@@ -748,7 +749,7 @@
       "id": 13,
       "titolo": "Areca Palm",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/areca-palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/areca-palm",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity"
@@ -757,7 +758,7 @@
       "id": 14,
       "titolo": "Parlor Palm",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/parlor-palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parlor-palm",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity"
@@ -766,7 +767,7 @@
       "id": 15,
       "titolo": "Kentia Palm",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/kentia-palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kentia-palm",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity"
@@ -775,7 +776,7 @@
       "id": 16,
       "titolo": "Lady Palm",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lady-palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lady-palm",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity"
@@ -784,7 +785,7 @@
       "id": 17,
       "titolo": "Windmill Palm",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/windmill-palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/windmill-palm",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity"
@@ -793,7 +794,7 @@
       "id": 18,
       "titolo": "Sago Palm",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity"
@@ -806,6 +807,15 @@
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Pagina aggiornata al 31/10/2018"
+    },
+    {
+      "id": 20,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Cycas"
     }
   ],
   "verifica": {

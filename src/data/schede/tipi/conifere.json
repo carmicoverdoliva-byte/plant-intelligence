@@ -574,7 +574,10 @@
       17,
       18,
       19,
-      20
+      20,
+      25,
+      26,
+      27
     ],
     "casi": [
       {
@@ -606,22 +609,26 @@
         "taxa": [
           "Podocarpus"
         ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (NC State, sul Podocarpus macrophyllus) segnala che i semi sono velenosi per le persone, con gravità bassa (nausea, vomito e diarrea), e indica la pianta come un problema per cani, gatti e cavalli (nei cavalli coliche). Non è ancora confermato da una seconda fonte. Tieni i frutti lontani da bambini e animali.",
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "NC State (sul Podocarpus macrophyllus) segnala che i semi sono velenosi per le persone, con gravità bassa (nausea, vomito e diarrea), e indica la pianta come un problema per cani, gatti e cavalli (nei cavalli coliche), come l'ASPCA. Tieni i frutti lontani da bambini e animali. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          15
+          15,
+          25,
+          26
         ]
       },
       {
         "taxa": [
           "Juniperus"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Una fonte sola (NC State, sul Juniperus virginiana, un'altra specie dello stesso genere) segnala una tossicità bassa per le persone: mangiarne molto può dare diarrea. Non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati.",
+        "nota": "NC State (sul Juniperus virginiana, un'altra specie dello stesso genere) segnala una tossicità bassa per le persone: mangiarne molto può dare diarrea. Per gli animali non abbiamo dati verificati. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
-          16
+          16,
+          25,
+          27
         ]
       },
       {
@@ -666,7 +673,7 @@
       "id": 2,
       "titolo": "Conifers: brown patches",
       "sito": "Royal Horticultural Society",
-      "url": "https://rhs.org.uk/advice/Profile?pid=132",
+      "url": "https://www.rhs.org.uk/problems/conifers-brown-patches",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Symptoms, Causes, Control"
@@ -819,7 +826,7 @@
       "id": 19,
       "titolo": "Yew",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/yew",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yew",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -828,7 +835,7 @@
       "id": 20,
       "titolo": "Norfolk Island Pine",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/norfolk-island-pine",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-pine",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -868,10 +875,39 @@
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Cocciniglia tartaruga del pino: normativa nazionale e regionale"
+    },
+    {
+      "id": 25,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Podocarpus, Juniperus"
+    },
+    {
+      "id": 26,
+      "titolo": "Buddhist Pine (Podocarpus macrophyllus)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/buddhist-pine",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 27,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Juniperus"
     }
   ],
   "verifica": {
-    "controlliAutomatici": "2026-12-14"
+    "controlliAutomatici": "2026-12-14",
+    "verificaIndipendente": "2026-12-14",
+    "tabellaTossicita": "2026-12-14"
   },
   "versione": 1,
   "aggiornata": "2026-12-14"

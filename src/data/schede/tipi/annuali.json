@@ -684,7 +684,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Dipende dalla pianta. Ipomea, garofanini e garofano dei poeti sono tossici per gli animali (due fonti); begonia, coleus, pervinca del Madagascar, lobelia, pisello odoroso, portulaca e nasturzio lo sono secondo una fonte sola. Petunia, zinnia, celosia e gerbera non sono tossiche per gli animali (due fonti); la calendula non lo è per cani e gatti (due fonti). Per le persone una fonte sola segnala pervinca del Madagascar, lobelia, coleus, pisello odoroso, ipomea, tagete e pratolina; garofanini e garofano dei poeti sono tossici in modo lieve anche per le persone (tre fonti). Per le altre non abbiamo dati verificati: tieni bambini e animali lontani da semi e foglie.",
+    "nota": "Dipende dalla pianta. Ipomea, garofanini e garofano dei poeti sono tossici per gli animali (due fonti); anche pervinca del Madagascar, lobelia e, per i cavalli, pisello odoroso (due fonti); begonia, coleus, portulaca e nasturzio lo sono secondo una fonte sola. Petunia, zinnia, celosia e gerbera non sono tossiche per gli animali (due fonti); la calendula non lo è per cani e gatti (due fonti). Per le persone sono tossici pisello odoroso, ipomea, tagete, pratolina, garofanini e garofano dei poeti (più fonti); una fonte sola segnala pervinca del Madagascar, lobelia e coleus. Per le altre non abbiamo dati verificati: tieni bambini e animali lontani da semi e foglie.",
     "fonti": [
       11,
       15,
@@ -728,7 +728,10 @@
       62,
       63,
       64,
-      65
+      65,
+      66,
+      67,
+      68
     ],
     "casi": [
       {
@@ -796,13 +799,15 @@
           "Ipomoea purpurea",
           "Ipomoea tricolor"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "L'ipomea è tossica per cani, gatti e cavalli (due fonti): dà vomito e, se si mangiano molti semi, allucinazioni. Per le persone una fonte sola (NC State) avverte che soprattutto i semi possono dare allucinazioni, nausea, vomito e diarrea; non è ancora confermato da una seconda fonte. Tieni i semi lontani da bambini e animali e pota con i guanti.",
+        "nota": "L'ipomea è tossica per cani, gatti e cavalli (due fonti): dà vomito e, se si mangiano molti semi, allucinazioni. Per le persone NC State avverte che soprattutto i semi possono dare allucinazioni, nausea, vomito e diarrea. Tieni i semi lontani da bambini e animali e pota con i guanti. Anche l'Università della California e la RHS indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           42,
           43,
-          58
+          58,
+          64,
+          65
         ]
       },
       {
@@ -850,10 +855,11 @@
           "Catharanthus"
         ],
         "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (NC State) avverte che la pervinca del Madagascar è velenosa per le persone se se ne mangia molta: vomito, diarrea, pressione bassa, allucinazioni, fino a convulsioni, coma e morte; la stessa fonte la segnala come un problema per cani, gatti e cavalli, senza dire i sintomi. Non è ancora confermato da una seconda fonte. Tienila lontana da bambini e animali.",
+        "animali": "tossica",
+        "nota": "Una fonte sola (NC State) avverte che la pervinca del Madagascar è velenosa per le persone se se ne mangia molta: vomito, diarrea, pressione bassa, allucinazioni, fino a convulsioni, coma e morte; per le persone non è ancora confermato da una seconda fonte. Per cani, gatti e cavalli è tossica (due fonti): vomito, diarrea, tremori e convulsioni. Tienila lontana da bambini e animali.",
         "fonti": [
-          18
+          18,
+          67
         ]
       },
       {
@@ -861,46 +867,53 @@
           "Lobelia erinus"
         ],
         "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Per le persone una fonte sola (NC State) avverte che la lobelia, mangiata in quantità, può dare nausea, vomito, diarrea e debolezza. Per gli animali una fonte sola (ASPCA, su un'altra lobelia) la indica tossica per cani, gatti e cavalli. Nessuno dei due è ancora confermato da una seconda fonte.",
+        "animali": "tossica",
+        "nota": "Per le persone una fonte sola (NC State) avverte che la lobelia, mangiata in quantità, può dare nausea, vomito, diarrea e debolezza; non è ancora confermato da una seconda fonte. Per cani, gatti e cavalli è tossica (due fonti, su un'altra specie, Lobelia cardinalis).",
         "fonti": [
           15,
-          63
+          63,
+          68
         ]
       },
       {
         "taxa": [
           "Lathyrus odoratus"
         ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Per le persone una fonte sola (NC State) avverte che i semi e i baccelli del pisello odoroso sono velenosi: non confonderli con i piselli dell'orto e non piantarli vicino. Per gli animali una fonte sola (ASPCA, su un pisello perenne dello stesso genere) lo indica tossico per i cavalli. Nessuno dei due è ancora confermato da una seconda fonte.",
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Per le persone NC State avverte che i semi e i baccelli del pisello odoroso sono velenosi: non confonderli con i piselli dell'orto e non piantarli vicino. Per gli animali è tossico per i cavalli (due fonti, sul genere e su un pisello perenne, Lathyrus latifolius). Anche l'Università della California, la RHS e Cornell indicano questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           41,
-          57
+          57,
+          64,
+          65,
+          66
         ]
       },
       {
         "taxa": [
           "Tagetes"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Una fonte sola (NC State) avverte che il succo del tagete, sulla pelle esposta al sole, può dare arrossamento, bruciore e vesciche, e che il profumo può irritare naso e occhi; non è ancora confermato da una seconda fonte. Usa i guanti. Per gli animali non abbiamo dati verificati.",
+        "nota": "NC State avverte che il succo del tagete, sulla pelle esposta al sole, può dare arrossamento, bruciore e vesciche, e che il profumo può irritare naso e occhi. Usa i guanti. Per gli animali non abbiamo dati verificati. Anche l'Università della California e la RHS (su Tagetes minuta) segnalano che può irritare la pelle.",
         "fonti": [
           36,
-          37
+          37,
+          64,
+          65
         ]
       },
       {
         "taxa": [
           "Bellis perennis"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Una fonte sola (NC State) segnala la pratolina come moderatamente tossica per le persone se mangiata (stitichezza, diarrea, vomito, spossatezza), da evitare in gravidanza e allattamento, e irritante per la pelle; la stessa fonte dice che fiori e foglie giovani si mangiano in piccole quantità. Non è ancora confermato da una seconda fonte. Per gli animali non abbiamo dati verificati.",
+        "nota": "NC State segnala la pratolina come moderatamente tossica per le persone se mangiata (stitichezza, diarrea, vomito, spossatezza), da evitare in gravidanza e allattamento, e irritante per la pelle; la stessa fonte dice che fiori e foglie giovani si mangiano in piccole quantità. Per gli animali non abbiamo dati verificati. Anche l'Università della California segnala che può irritare la pelle.",
         "fonti": [
-          45
+          45,
+          64
         ]
       },
       {
@@ -1419,7 +1432,7 @@
       "id": 49,
       "titolo": "Petunia",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/petunia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/petunia",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1428,7 +1441,7 @@
       "id": 50,
       "titolo": "Pot Marigold",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/pot-marigold",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pot-marigold",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1437,7 +1450,7 @@
       "id": 51,
       "titolo": "Begonia",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/begonia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/begonia",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1446,7 +1459,7 @@
       "id": 52,
       "titolo": "Zinnia",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/zinnia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/zinnia",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1455,7 +1468,7 @@
       "id": 53,
       "titolo": "Sunflower",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sunflower",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sunflower",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1464,7 +1477,7 @@
       "id": 54,
       "titolo": "Nasturtium",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/nasturtium",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nasturtium",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1473,7 +1486,7 @@
       "id": 55,
       "titolo": "Celosia Plumosa",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/celosia-plumosa",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/celosia-plumosa",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1482,7 +1495,7 @@
       "id": 56,
       "titolo": "Coleus",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/coleus",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coleus",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1491,7 +1504,7 @@
       "id": 57,
       "titolo": "Sweet Pea",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sweet-pea",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweet-pea",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1500,7 +1513,7 @@
       "id": 58,
       "titolo": "Morning Glory",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/morning-glory",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/morning-glory",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1509,7 +1522,7 @@
       "id": 59,
       "titolo": "Gerber Daisy",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/gerber-daisy",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/gerber-daisy",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1518,7 +1531,7 @@
       "id": 60,
       "titolo": "Moss Rose",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/moss-rose",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/moss-rose",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1527,7 +1540,7 @@
       "id": 61,
       "titolo": "Scarlet Sage",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/scarlet-sage",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/scarlet-sage",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1536,7 +1549,7 @@
       "id": 62,
       "titolo": "Carnation",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/carnation",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/carnation",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1545,7 +1558,7 @@
       "id": 63,
       "titolo": "Lobelia",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lobelia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lobelia",
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1557,16 +1570,43 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Dianthus spp. (pink)"
+      "punto": "Toxicity class: Dianthus spp. (pink), Ipomoea, Lathyrus, Tagetes, Bellis"
     },
     {
       "id": 65,
       "titolo": "Potentially harmful garden plants",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Categoria C: Dianthus (carnation, sweet William)"
+      "punto": "Categoria C: Dianthus (carnation, sweet William), Ipomoea, Lathyrus, Tagetes"
+    },
+    {
+      "id": 66,
+      "titolo": "Lathyrus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=50",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 67,
+      "titolo": "Periwinkle (Vinca rosea, nome vecchio di Catharanthus roseus)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/periwinkle",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 68,
+      "titolo": "Lobelia cardinalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lobelia-cardinalis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Symptoms, Poisonous to Humans, Tags"
     }
   ],
   "verifica": {

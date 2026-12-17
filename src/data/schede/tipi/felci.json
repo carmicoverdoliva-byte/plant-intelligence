@@ -6,7 +6,7 @@
   "eccezioni": [
     "Il corno d'alce (Platycerium) e le altre felci epifite vogliono più caldo delle altre felci da casa (sopra i 16 °C), aria molto umida e acqua solo quando il terriccio comincia a seccare.",
     "Le felci arboree (Dicksonia) non reggono sotto i −5 °C: d'estate si bagna il tronco, d'inverno si protegge la cima con paglia e con le fronde piegate sopra; quelle in vaso si spostano al riparo.",
-    "Felci spontanee nei boschi e nei prati: sono piante selvatiche: ti consigliamo di lasciarle dove sono, senza raccoglierle né sradicarle. Per esempio in Friuli Venezia Giulia tutta la flora spontanea è protetta e si raccolgono solo piccole quantità, senza estirpare radici e rizomi: informati sulle regole della tua regione.",
+    "Felci spontanee nei boschi e nei prati: sono piante selvatiche: ti consigliamo di lasciarle dove sono, senza raccoglierle né sradicarle. Per esempio il Friuli Venezia Giulia protegge le piante selvatiche: se ne possono prendere solo poche, lasciando nel terreno radici e rizomi: informati sulle regole della tua regione.",
     "La \"felce\" asparago e la cicas non sono felci: sono trattate in altre schede.",
     "Felce aquilina (Pteridium): i germogli non vanno mangiati, né dalle persone né dagli animali; non raccoglierla a fine estate e in autunno, soprattutto con il tempo secco, per non respirare molte spore."
   ],
@@ -333,7 +333,7 @@
           },
           {
             "etichetta": "Felci spontanee",
-            "valore": "Sono piante selvatiche: ti consigliamo di lasciarle dove sono, senza raccoglierle né sradicarle. Per esempio in Friuli Venezia Giulia tutta la flora spontanea è protetta e si raccolgono solo piccole quantità, senza estirpare radici e rizomi: informati sulle regole della tua regione.",
+            "valore": "Sono piante selvatiche: ti consigliamo di lasciarle dove sono, senza raccoglierle né sradicarle. Per esempio il Friuli Venezia Giulia protegge le piante selvatiche: se ne possono prendere solo poche, lasciando nel terreno radici e rizomi: informati sulle regole della tua regione.",
             "fonti": [
               18
             ]
@@ -459,7 +459,8 @@
       19,
       20,
       21,
-      22
+      22,
+      23
     ],
     "casi": [
       {
@@ -478,12 +479,13 @@
         "taxa": [
           "Pteridium"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "La felce aquilina è pericolosa per gli animali (due fonti): per i cavalli è tossica perché causa una carenza di vitamina B1, con debolezza, dimagrimento, tremori e anche la morte; un'altra fonte sconsiglia di farne mangiare i germogli agli animali, per le sostanze cancerogene della pianta. Per le persone una fonte sola (RHS) sconsiglia di mangiare i germogli, per le stesse sostanze, e di raccoglierla a fine estate e in autunno, soprattutto con il tempo secco, per non respirare molte spore; non è ancora confermato da una seconda fonte.",
+        "nota": "La felce aquilina è pericolosa per gli animali (due fonti): per i cavalli è tossica perché causa una carenza di vitamina B1, con debolezza, dimagrimento, tremori e anche la morte; un'altra fonte sconsiglia di farne mangiare i germogli agli animali, per le sostanze cancerogene della pianta. Per le persone la RHS sconsiglia di mangiare i germogli, per le stesse sostanze, e di raccoglierla a fine estate e in autunno, soprattutto con il tempo secco, per non respirare molte spore. Anche Cornell indica questa pianta tra quelle pericolose per le persone.",
         "fonti": [
           5,
-          15
+          15,
+          23
         ]
       },
       {
@@ -653,7 +655,7 @@
       "id": 14,
       "titolo": "Boston Fern",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/boston-fern",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -662,7 +664,7 @@
       "id": 15,
       "titolo": "Bracken Fern",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/bracken-fern",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bracken-fern",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -671,7 +673,7 @@
       "id": 16,
       "titolo": "Sword Fern",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sword-fern",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sword-fern",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -680,7 +682,7 @@
       "id": 17,
       "titolo": "Rabbit's Foot Fern",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/rabbits-foot-fern",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rabbits-foot-fern",
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -707,7 +709,7 @@
       "id": 20,
       "titolo": "Field Horsetail (Equisetum arvense)",
       "sito": "ASPCA",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/field-horsetail",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/field-horsetail",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Toxicity, Toxic Principles, Clinical Signs"
@@ -729,10 +731,21 @@
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Description, Poison Symptoms, Poison Toxic Principle"
+    },
+    {
+      "id": 23,
+      "titolo": "Pteridium aquilinum",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=69",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
     }
   ],
   "verifica": {
-    "controlliAutomatici": "2026-12-14"
+    "controlliAutomatici": "2026-12-14",
+    "verificaIndipendente": "2026-12-14",
+    "tabellaTossicita": "2026-12-14"
   },
   "versione": 1,
   "aggiornata": "2026-12-14"

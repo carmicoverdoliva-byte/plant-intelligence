@@ -647,13 +647,18 @@
     "fonti": [
       3,
       6,
+      8,
       10,
       11,
       16,
       17,
+      18,
       19,
       20,
       21,
+      22,
+      23,
+      24,
       25,
       26,
       27,
@@ -661,32 +666,36 @@
       29,
       30,
       31,
-      32
+      32,
+      33,
+      34
     ],
     "casi": [
       {
         "taxa": [
           "Ficus elastica"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "L'albero della gomma è tossico per cani e gatti (due fonti). Per le persone una fonte sola dice che il suo lattice bianco può irritare la pelle e, se mangiato, lo stomaco: tienilo lontano dai bambini piccoli e usa i guanti quando lo poti.",
+        "nota": "L'albero della gomma è tossico per cani e gatti (due fonti). Per le persone Clemson dice che il suo lattice bianco può irritare la pelle e, se mangiato, lo stomaco: tienilo lontano dai bambini piccoli e usa i guanti quando lo poti. Anche l'Università della California segnala che può irritare la pelle.",
         "fonti": [
           3,
           16,
-          18
+          18,
+          33
         ]
       },
       {
         "taxa": [
           "Ficus lyrata"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Il ficus lyrata è tossico per cani e gatti (due fonti): masticato irrita bocca e gola. Per le persone una fonte sola lo indica tossico se mangiato e dice che la linfa irrita la pelle: tienilo lontano dai bambini e usa i guanti quando lo poti.",
+        "nota": "Il ficus lyrata è tossico per cani e gatti (due fonti): masticato irrita bocca e gola. Per le persone NC State lo indica tossico se mangiato e dice che la linfa irrita la pelle: tienilo lontano dai bambini e usa i guanti quando lo poti. Anche l'Università della California segnala che può irritare la pelle.",
         "fonti": [
           16,
-          19
+          19,
+          33
         ]
       },
       {
@@ -695,7 +704,7 @@
         ],
         "persone": "non verificata",
         "animali": "tossica",
-        "nota": "I ficus sono tossici per cani e gatti (due fonti). Per le persone non abbiamo dati verificati su questo ficus; per l'albero della gomma e il ficus lyrata una fonte ciascuno dice che il lattice può irritare pelle e stomaco: tienilo lontano dai bambini piccoli.",
+        "nota": "I ficus sono tossici per cani e gatti (due fonti). Per le persone non abbiamo dati verificati su questo ficus; per l'albero della gomma e il ficus lyrata due fonti ciascuno dicono che il lattice può irritare la pelle: tienilo lontano dai bambini piccoli.",
         "fonti": [
           3,
           16,
@@ -708,12 +717,14 @@
           "Schefflera",
           "Heptapleurum"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "La schefflera è tossica per cani e gatti (due fonti): masticata irrita bocca e gola e può far vomitare. Per le persone una fonte sola la indica tossica e dice che la linfa può irritare la pelle: tienila lontana dai bambini e usa i guanti quando la poti.",
+        "nota": "La schefflera è tossica per cani e gatti (due fonti): masticata irrita bocca e gola e può far vomitare. Per le persone NC State la indica tossica e dice che la linfa può irritare la pelle: tienila lontana dai bambini e usa i guanti quando la poti. Anche l'Università della California (su Schefflera actinophylla) e la RHS la segnalano per le persone.",
         "fonti": [
           20,
-          21
+          21,
+          33,
+          34
         ]
       },
       {
@@ -969,7 +980,7 @@
       "id": 12,
       "titolo": "How to grow banana plants",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/advice/profile?pid=311",
+      "url": "https://www.rhs.org.uk/plants/banana/growing-guide",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Planting, Ongoing Care, Propagating, Problems"
@@ -1005,7 +1016,7 @@
       "id": 16,
       "titolo": "Weeping Fig (Ficus sp.)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1041,7 +1052,7 @@
       "id": 20,
       "titolo": "Schefflera",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/schefflera",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/schefflera",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1059,7 +1070,7 @@
       "id": 22,
       "titolo": "Money Tree (Pachira aquatica)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/money-tree",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1086,7 +1097,7 @@
       "id": 25,
       "titolo": "Yucca",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/yucca",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yucca",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1095,7 +1106,7 @@
       "id": 26,
       "titolo": "Sago Palm (Cycas revoluta)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1104,7 +1115,7 @@
       "id": 27,
       "titolo": "Banana",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/banana",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/banana",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity"
@@ -1122,7 +1133,7 @@
       "id": 29,
       "titolo": "Ti-Plant (Cordyline)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/ti-plant",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ti-plant",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1140,7 +1151,7 @@
       "id": 31,
       "titolo": "Coffee Tree (Polyscias guilfoylei)",
       "sito": "ASPCA Animal Poison Control Center",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/coffee-tree",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coffee-tree",
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
@@ -1153,6 +1164,24 @@
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Landscape problems"
+    },
+    {
+      "id": 33,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Ficus, Schefflera"
+    },
+    {
+      "id": 34,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Schefflera"
     }
   ],
   "verifica": {

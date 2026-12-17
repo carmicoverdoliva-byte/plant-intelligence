@@ -1226,7 +1226,7 @@
       "id": 4,
       "titolo": "Pond care: maintenance tips",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/advice/profile?pid=447",
+      "url": "https://www.rhs.org.uk/ponds/care",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Spring, Summer, Winter (ghiaccio, neve, rabbocchi)"
@@ -1235,7 +1235,7 @@
       "id": 5,
       "titolo": "Aquatic weeds",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/advice/profile?PID=429",
+      "url": "https://www.rhs.org.uk/weeds/aquatic-weeds",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Marginal plants, Submerged plants, Floating plants: control"
@@ -1244,7 +1244,7 @@
       "id": 6,
       "titolo": "Pond plant propagation",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/advice/profile?PID=629",
+      "url": "https://www.rhs.org.uk/propagation/pond-propagation",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Division, Cuttings, Turions"
@@ -1307,7 +1307,7 @@
       "id": 13,
       "titolo": "Duckweed",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/advice/profile?pid=366",
+      "url": "https://www.rhs.org.uk/weeds/duckweed",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Symptoms, Prevention, Control"
@@ -1316,7 +1316,7 @@
       "id": 14,
       "titolo": "Pond algae and blanket weed",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/advice/profile?pid=162",
+      "url": "https://www.rhs.org.uk/weeds/pond-algae-and-blanket-weed",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Causes, How to deter and remove algae, Chemical control"
@@ -1325,7 +1325,7 @@
       "id": 15,
       "titolo": "Waterlily invertebrates",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/advice/profile?pid=827",
+      "url": "https://www.rhs.org.uk/biodiversity/waterlily-invertebrates",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Waterlily aphid, Waterlily beetle, Control"
@@ -1343,7 +1343,7 @@
       "id": 17,
       "titolo": "Mentha aquatica (water mint)",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/plants/75995/i-mentha-aquatica-i/details",
+      "url": "https://www.rhs.org.uk/plants/75995/mentha-aquatica/details",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Cultivation"
@@ -1658,7 +1658,7 @@
       "id": 52,
       "titolo": "Potentially harmful garden plants",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Plants potentially harmful to people (categorie B e C)"
@@ -1676,7 +1676,7 @@
       "id": 54,
       "titolo": "Oenanthe crocata (hemlock water dropwort)",
       "sito": "Royal Horticultural Society",
-      "url": "https://www.rhs.org.uk/Plants/11723/i-Oenanthe-crocata-i/Details",
+      "url": "https://www.rhs.org.uk/plants/11723/oenanthe-crocata/details",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Potentially harmful"
@@ -1863,7 +1863,9 @@
     }
   ],
   "verifica": {
-    "controlliAutomatici": "2026-12-16"
+    "controlliAutomatici": "2026-12-16",
+    "verificaIndipendente": "2026-12-16",
+    "tabellaTossicita": "2026-12-16"
   },
   "versione": 1,
   "aggiornata": "2026-12-16"

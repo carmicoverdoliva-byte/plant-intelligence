@@ -779,7 +779,8 @@
       23,
       24,
       25,
-      26
+      26,
+      43
     ],
     "casi": [
       {
@@ -848,11 +849,12 @@
           "Schedonorus arundinaceus"
         ],
         "persone": "non verificata",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (Purdue University) segnala che la festuca da prato può far ammalare cavalli e bovini al pascolo, per colpa di un fungo che vive dentro la pianta (zoppia, problemi nelle cavalle gravide); non è ancora confermato da una seconda fonte. Le fonti parlano solo di cavalli e bovini (e forse di altri ruminanti) e non della festuca blu da giardino. Per le persone non abbiamo dati verificati.",
+        "animali": "tossica",
+        "nota": "La festuca da prato può far ammalare cavalli e bovini al pascolo, per colpa di un fungo che vive dentro la pianta (zoppia, problemi nelle cavalle gravide): lo dicono due fonti, Purdue e Cornell. Le fonti parlano solo di cavalli e bovini (e forse di altri ruminanti) e non della festuca blu da giardino. Per le persone non abbiamo dati verificati.",
         "fonti": [
           22,
-          23
+          23,
+          43
         ]
       },
       {
@@ -870,7 +872,9 @@
     ]
   },
   "verifica": {
-    "controlliAutomatici": "2026-12-16"
+    "controlliAutomatici": "2026-12-16",
+    "verificaIndipendente": "2026-12-16",
+    "tabellaTossicita": "2026-12-16"
   },
   "versione": 1,
   "aggiornata": "2026-12-16",
@@ -996,7 +1000,7 @@
       "id": 14,
       "titolo": "Bamboo (Phyllostachys aurea)",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/bamboo",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Toxicity"
@@ -1005,7 +1009,7 @@
       "id": 15,
       "titolo": "Pampas Grass (Cortaderia selloana)",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/pampas-grass",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pampas-grass",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Toxicity"
@@ -1050,7 +1054,7 @@
       "id": 20,
       "titolo": "Sudan Grass (Sorghum vulgare var. sudanense)",
       "sito": "ASPCA Animal Poison Control",
-      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sudan-grass",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sudan-grass",
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Toxicity"
@@ -1252,6 +1256,15 @@
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Insects Diseases and Other Plant Problems, Soil Drainage, USDA Plant Hardiness Zone"
+    },
+    {
+      "id": 43,
+      "titolo": "Festuca arundinacea",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=40",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
     }
   ]
 }
