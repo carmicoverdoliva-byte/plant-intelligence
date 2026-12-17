@@ -551,6 +551,14 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
       mediterranei; borragine nelle annuali; restionacee nelle graminacee (anche nella ricerca per famiglia, con una riga
       nella frase iniziale della scheda); 85 generi di piante parassite, senza clorofilla e orchidee selvatiche di terra
       nella scheda universale. Asparago e rabarbaro restano nelle perenni.
+  - **Erbacee perenni, blocco 2 (scheda), 2026-12-17 (tabella della tossicità approvata dall'utente):**
+    - Scheda del tipo in quattro gruppi (bordura al sole, ombra, roccia e coprisuolo, spontanee), cinque disaccordi, due falsi
+      miti, specie vietate dall'UE con le date, invasive in Italia (Galasso et al. 2024), esempio della Lombardia.
+    - Piante che si mangiano: l'eccezione vale per l'ingestione, non per i pericoli da contatto (ortica "tossica" perché
+      punge; rabarbaro "non verificata" con l'avviso sulle foglie). Regola aggiunta alla skill plant-schede.
+    - Mandragola tossica per le persone (ATS Val Padana; casi clinici di Siviglia e Catania).
+    - Tropicali da foglia: clivia tossica; nome vecchio Sansevieria. Annuali: garofanino cinese e garofano dei poeti
+      tossici anche per le persone, come il genere Dianthus.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

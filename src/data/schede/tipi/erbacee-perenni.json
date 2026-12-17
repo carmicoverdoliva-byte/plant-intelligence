@@ -1,0 +1,3207 @@
+{
+  "id": "tipo/erbacee-perenni",
+  "livello": "tipo",
+  "nome": "erbacee perenni",
+  "siApplicaA": "Le piante erbacee che vivono molti anni, coltivate in giardino e in vaso, in quattro gruppi: 1) perenni da bordura al sole, come echinacea, rudbeckia, achillea, gaura, salvie perenni, nepeta, phlox, delfinio, lupino, peonia, iris, agapanto e acanto; 2) perenni da ombra e mezz'ombra, come hosta, heuchera, astilbe, elleboro, epimedium, brunnera, pulmonaria, bergenia, mughetto, sigillo di Salomone, liriope, ophiopogon e cuore di Maria; 3) perenni da roccia e coprisuolo, come sassifraghe, aubrezia, cerastio, arabis, armeria, garofanini, campanule nane, genziane, ajuga, pervinca, lamium e primule; 4) perenni spontanee, di prato e officinali, come tarassaco, ortica, consolida maggiore e centaurea. Ci sono anche asparago e rabarbaro, ma la scheda non copre la coltivazione dell'orto. Le perenni con bulbo, cormo o tubero (per esempio tulipano, dalia, emerocallide) sono nella scheda delle bulbose; graminacee e felci hanno la loro scheda.",
+  "eccezioni": [
+    "Peonie: vogliono sole pieno e restano molti anni nello stesso posto. Le gemme rosse vanno coperte al massimo da 2,5 cm di terra: piantate più a fondo fioriscono poco. Dividile solo se fioriscono meno, a fine autunno, con almeno tre gemme per pezzo. In autunno taglia le foglie a terra, contro la botrite della peonia.",
+    "Iris barbata: il rizoma (lo stelo carnoso orizzontale) va a filo del terreno nei terreni pesanti e appena sotto in quelli sabbiosi. Dividi i cespi ogni 3-5 anni, circa sei settimane dopo la fioritura.",
+    "Ellebori: vogliono mezz'ombra o luce filtrata e terreno fresco ma drenato, e non vanno piantati più a fondo di come erano nel vaso. Alcuni (Helleborus niger, H. lividus, H. × sternii) temono il gelo e il bagnato d'inverno: meglio in vaso, da spostare in un posto riparato.",
+    "Hosta: amano mezz'ombra e terreno fresco. Le lumache le mangiano volentieri: controlla i germogli in primavera. Le foglie nuove temono le gelate tardive.",
+    "Agapanto: sole pieno e terreno drenato. In vaso (almeno 20-23 cm) va protetto d'inverno, da novembre ad aprile, in un posto luminoso, senza gelo e al riparo dalla pioggia.",
+    "Euforbie da giardino (Euphorbia characias, E. polychroma, E. epithymoides, E. amygdaloides, E. griffithii): la linfa bianca irrita pelle e occhi e la pianta è nociva se mangiata. Usa i guanti quando le tagli. Quasi mai concime: con troppo nutrimento diventano molli e allungate. Le altre euforbie, come la stella di Natale, non sono in questa scheda.",
+    "Salvie: quelle perenni da giardino (per esempio Salvia nemorosa, S. pratensis, S. × sylvestris e S. verticillata) sono rustiche e vogliono sole e terreno drenato. Le salvie da aiuola sono nella scheda delle annuali, quelle a cespuglio tra gli arbusti, la salvia da cucina tra le aromatiche.",
+    "Piante da roccia: vogliono sole, terreno sassoso e uno strato di ghiaia in superficie, che tiene asciutte le foglie basse e tiene lontane le lumache. Temono più il bagnato d'inverno che il freddo: i vasi vanno rialzati da terra e riparati dalla pioggia.",
+    "Garofani da giardino (Dianthus): sole pieno e terreno drenato, meglio neutro o calcareo. Garofanino cinese e garofano dei poeti sono nella scheda delle annuali.",
+    "Aquilegie: vivono pochi anni, ma si riseminano da sole se lasci maturare i semi.",
+    "Orchidee di terra da giardino (Bletilla, Cypripedium, Pleione): le nostre fonti non ne descrivono la coltivazione. Il Cypripedium può dare allergia alla pelle. Non raccogliere né trapiantare piante selvatiche: per esempio in Piemonte la legge regionale (l.r. 32/1982) vieta di estirparne le parti sotterranee, e per le specie a protezione assoluta anche di raccoglierle. Informati sulle regole della tua regione.",
+    "Asparago e rabarbaro: si coltivano anche per mangiarli, ma la scheda non copre la coltivazione dell'orto. Del rabarbaro si mangiano solo i gambi delle foglie, cotti: le foglie sono velenose. Dell'asparago non vanno mangiate le bacche, e la pianta può dare allergia alla pelle.",
+    "Piante spontanee: non raccogliere piante da mangiare se non sei sicuro di cosa sono. Nei prati e lungo i fossi crescono piante molto velenose, come il panace. L'ortica punge: usa i guanti.",
+    "Panace (Heracleum): se la linfa tocca la pelle e poi la pelle va al sole, provoca ustioni e vesciche gravi; anche i pezzi tagliati restano pericolosi per ore. Non toccarlo a mani nude: guanti e abiti lunghi, e per le piante grandi meglio rivolgersi a una ditta specializzata.",
+    "Specie vietate in tutta l'Unione europea (Regolamento UE 1143/2014): panace di Persia (Heracleum persicum), panace di Sosnowsky (Heracleum sosnowskyi) e Persicaria perfoliata dal 2016; panace di Mantegazza (Heracleum mantegazzianum) e Asclepias syriaca dal 2017; poligono dell'Himalaya (Koenigia polystachya) dal 2022; poligono del Giappone e di Sachalin (Reynoutria japonica, R. sachalinensis e l'ibrido R. × bohemica) dal 2025. Non si possono tenere, coltivare, vendere, regalare, scambiare, trasportare, far riprodurre né liberare nell'ambiente.",
+    "Specie invasive in Italia: per l'ultimo aggiornamento dell'elenco delle piante esotiche d'Italia (2024) si diffondono in natura anche alcune perenni da giardino, per esempio Erigeron karvinskianus, la bella di notte (Mirabilis jalapa), la verga d'oro (Solidago canadensis e S. gigantea), il topinambur (Helianthus tuberosus), il senecione sudafricano (Senecio inaequidens), l'uva turca (Phytolacca americana) e Viola sororia. Ti consigliamo di non piantarle vicino a campi incolti, fossi e boschi.",
+    "Regole regionali: alcune regioni hanno liste nere di specie invasive. Per esempio in Lombardia la lista nera comprende il lupino da giardino (Lupinus polyphyllus), il topinambur, il senecione sudafricano e i poligoni giapponesi; il divieto riguarda introdurle o liberarle negli ambienti naturali. Informati sulle regole della tua regione.",
+    "Come liberarsi delle piante invasive: non buttare in natura sfalci, radici o terra con pezzi di pianta. Il poligono del Giappone ricresce anche da pezzi di rizoma di 1 cm."
+  ],
+  "riassunto": "Le erbacee perenni vivono molti anni: d'inverno molte perdono la parte sopra terra e ripartono in primavera. Quasi tutte vogliono un terreno che scola bene; quelle da bordura amano il sole, quelle da ombra la mezz'ombra, quelle da roccia sole e ghiaia. Si piantano in primavera o in autunno, si annaffiano con regolarità il primo anno e ogni qualche anno si dividono.",
+  "coseDaFare": [
+    "Scegli la pianta adatta al posto: sole, mezz'ombra o ombra, terreno asciutto o fresco.",
+    "Il primo anno annaffia con regolarità, poi solo nei periodi secchi.",
+    "Metti i sostegni in primavera alle piante alte.",
+    "Dividi i cespi quando diventano troppo fitti o fioriscono meno.",
+    "Tieni lontane da bambini e animali le perenni velenose, e usa i guanti quando le tagli."
+  ],
+  "sezioni": {
+    "luce": {
+      "lineeGuida": {
+        "riassunto": "Le perenni da bordura vogliono quasi tutte il sole pieno: all'ombra fioriscono poco. Quelle da ombra (hosta, heuchera, elleboro) stanno meglio in mezz'ombra o sotto la luce filtrata degli alberi, e il sole forte brucia le foglie chiare. Le piante da roccia vogliono sole.",
+        "coseDaFare": [
+          "Prima di comprare guarda l'etichetta: sole, mezz'ombra o ombra.",
+          "Metti le perenni da bordura dove hanno almeno 6 ore di sole diretto.",
+          "Metti hosta, heuchera ed ellebori dove il sole arriva solo per una parte del giorno."
+        ],
+        "valori": [
+          {
+            "etichetta": "Perenni da bordura (echinacea, rudbeckia, achillea, lupino, agapanto, peonia)",
+            "valore": "sole pieno, almeno 6 ore di sole diretto; all'ombra fioriscono poco",
+            "fonti": [
+              2,
+              17,
+              14,
+              11,
+              48,
+              49,
+              47
+            ]
+          },
+          {
+            "etichetta": "Perenni da ombra (hosta, heuchera, elleboro, brunnera, pulmonaria, tiarella)",
+            "valore": "mezz'ombra o luce filtrata dagli alberi; i tipi a foglia chiara si bruciano col sole forte",
+            "fonti": [
+              9,
+              16,
+              10,
+              64,
+              65,
+              66
+            ]
+          },
+          {
+            "etichetta": "Hosta a foglia gialla e heuchera a foglia scura",
+            "valore": "reggono un po' più di sole",
+            "fonti": [
+              9,
+              16
+            ]
+          },
+          {
+            "etichetta": "Piante da roccia (garofanini, cerastio, armeria, iberis)",
+            "valore": "meglio in pieno sole; cerastio e armeria reggono anche la mezz'ombra",
+            "fonti": [
+              18,
+              53,
+              67,
+              68
+            ]
+          },
+          {
+            "etichetta": "Coprisuolo adattabili (ajuga, liriope)",
+            "valore": "dal sole pieno all'ombra",
+            "fonti": [
+              54,
+              51
+            ]
+          }
+        ],
+        "fonti": [
+          2,
+          7,
+          9,
+          10,
+          11,
+          14,
+          16,
+          17,
+          18,
+          47,
+          48,
+          49,
+          51,
+          53,
+          54,
+          64,
+          65,
+          66,
+          67,
+          68
+        ]
+      },
+      "pollice": []
+    },
+    "acqua": {
+      "lineeGuida": {
+        "riassunto": "Le perenni appena piantate vanno annaffiate con regolarità per tutto il primo anno, anche quelle che reggono la siccità. Dopo, in piena terra, la maggior parte ha bisogno d'acqua solo nei periodi secchi; in vaso vanno annaffiate spesso d'estate. Meglio annaffiare a fondo e di rado, al piede della pianta.",
+        "coseDaFare": [
+          "Il primo anno tieni il terreno umido ma non fradicio.",
+          "Dopo, annaffia a fondo nei periodi secchi, bagnando il terreno e non le foglie.",
+          "Annaffia la mattina: la sera favorisci le lumache.",
+          "D'estate controlla spesso la terra delle piante in vaso."
+        ],
+        "valori": [
+          {
+            "etichetta": "Primo anno dopo la messa a dimora",
+            "valore": "annaffiature regolari, terreno umido ma non fradicio, anche per le piante che reggono la siccità",
+            "fonti": [
+              1,
+              2
+            ]
+          },
+          {
+            "etichetta": "Perenni già ambientate, in piena terra",
+            "valore": "acqua solo nei periodi secchi lunghi, oppure circa 2,5 cm d'acqua a settimana in stagione (vedi il disaccordo)",
+            "fonti": [
+              1,
+              35
+            ]
+          },
+          {
+            "etichetta": "Come annaffiare",
+            "valore": "a fondo e di rado, al piede della pianta e non sulle foglie; meglio la mattina",
+            "fonti": [
+              35,
+              2,
+              21
+            ]
+          },
+          {
+            "etichetta": "Piante da roccia",
+            "valore": "acqua sul terreno, mai sulle foglie: se restano bagnate marciscono",
+            "fonti": [
+              6
+            ]
+          },
+          {
+            "etichetta": "Hosta",
+            "valore": "terreno almeno un po' umido fino a 15 cm di profondità; se si seccano, i bordi delle foglie diventano marroni",
+            "fonti": [
+              9
+            ]
+          },
+          {
+            "etichetta": "Agapanto",
+            "valore": "una volta ambientato vuole poca acqua; nelle estati molto secche un po' d'acqua a fine estate aiuta la fioritura dell'anno dopo",
+            "fonti": [
+              14
+            ]
+          },
+          {
+            "etichetta": "Perenni in vaso",
+            "valore": "annaffiature regolari in stagione, soprattutto col caldo",
+            "fonti": [
+              1,
+              9
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          6,
+          9,
+          14,
+          21,
+          35
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quanta acqua dare alle perenni già ambientate",
+            "posizioni": [
+              {
+                "dice": "dopo il primo anno la maggior parte vuole acqua solo nei periodi secchi lunghi",
+                "fonti": [
+                  1
+                ]
+              },
+              {
+                "dice": "in stagione servono circa 2,5 cm d'acqua a settimana, di più se l'estate è molto calda",
+                "fonti": [
+                  35
+                ]
+              }
+            ],
+            "sceltaPrudente": "Controlla il terreno a qualche centimetro di profondità: se è asciutto, annaffia a fondo. Come riferimento, circa 2,5 cm d'acqua a settimana, pioggia compresa."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "temperatura": {
+      "lineeGuida": {
+        "riassunto": "Quasi tutte le perenni da giardino sono rustiche: d'inverno le erbacee perdono la parte sopra terra e ripartono in primavera. Più del freddo fa male il bagnato d'inverno, soprattutto alle piante da roccia, all'agapanto e ai penstemon. Alcune vengono da climi più caldi e vanno protette.",
+        "coseDaFare": [
+          "Nei posti freddi tieni in vaso, per ripararle d'inverno, le piante delicate come l'agapanto sempreverde.",
+          "Proteggi dalle gelate tardive le foglie nuove delle hosta con un velo di tessuto non tessuto.",
+          "In autunno accorcia i penstemon al massimo di un terzo: le foglie rimaste proteggono la base; il taglio vero si fa ad aprile-maggio."
+        ],
+        "valori": [
+          {
+            "etichetta": "Molto rustiche (zona USDA 3)",
+            "valore": "fino a circa −40 °C: mughetto, delfinio, heuchera, cerastio, rudbeckia, achillea",
+            "fonti": [
+              62,
+              57,
+              44,
+              53,
+              48,
+              49
+            ]
+          },
+          {
+            "etichetta": "Salvia nemorosa (zona USDA 4)",
+            "valore": "fino a circa −34 °C",
+            "fonti": [
+              15,
+              50
+            ]
+          },
+          {
+            "etichetta": "Meno rustiche (zona USDA 7)",
+            "valore": "fino a circa −18 °C: acanto, gaillardia, verbena bonariensis",
+            "fonti": [
+              52,
+              59,
+              81
+            ]
+          },
+          {
+            "etichetta": "Agapanto (zone USDA 8b-11)",
+            "valore": "fino a circa −9 °C; i tipi sempreverdi e quelli in vaso vanno riparati dal gelo",
+            "fonti": [
+              43,
+              14
+            ]
+          },
+          {
+            "etichetta": "Penstemon",
+            "valore": "alcuni reggono circa −10 °C, in un posto riparato e con terreno che scola",
+            "fonti": [
+              20
+            ]
+          },
+          {
+            "etichetta": "Foglie nuove delle hosta",
+            "valore": "le gelate tardive le rovinano; un velo pesante di tessuto non tessuto dà circa 2 °C di protezione",
+            "fonti": [
+              9
+            ]
+          },
+          {
+            "etichetta": "Pacciame d'inverno",
+            "valore": "dove l'inverno è freddo, 5-10 cm di materiale organico dopo alcune gelate, quando il terreno si è raffreddato; nelle zone miti di solito non serve",
+            "fonti": [
+              35
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          9,
+          14,
+          15,
+          20,
+          35,
+          43,
+          44,
+          48,
+          49,
+          50,
+          52,
+          53,
+          57,
+          59,
+          62,
+          81
+        ]
+      },
+      "pollice": []
+    },
+    "terriccio": {
+      "lineeGuida": {
+        "riassunto": "La maggior parte delle perenni vuole un terreno fertile e ben drenato: il ristagno d'acqua d'inverno le fa marcire. Le piante da ombra vogliono terra ricca di sostanza organica e fresca; quelle da roccia e i garofani terra sassosa e drenante. Prima di piantare togli bene le erbacce.",
+        "coseDaFare": [
+          "Prima di piantare togli le erbacce, comprese le radici.",
+          "Migliora il terreno con compost maturo.",
+          "Per le piante da roccia in vaso usa metà terriccio a base di terra e metà ghiaietto.",
+          "Se il terreno resta bagnato d'inverno, usa aiuole rialzate o vasi."
+        ],
+        "valori": [
+          {
+            "etichetta": "Perenni da bordura",
+            "valore": "terreno fertile e ben drenato; evita le zone basse dove l'acqua ristagna",
+            "fonti": [
+              2,
+              35,
+              11
+            ]
+          },
+          {
+            "etichetta": "Perenni da ombra",
+            "valore": "terreno ricco e fresco, migliorato con compost o letame maturo; le hosta crescono anche nell'argilla",
+            "fonti": [
+              9,
+              10,
+              19
+            ]
+          },
+          {
+            "etichetta": "Piante da roccia",
+            "valore": "terreno sassoso che scola subito; in vaso metà terriccio a base di terra e metà ghiaietto o sabbia grossa, con uno strato di ghiaia sopra",
+            "fonti": [
+              6
+            ]
+          },
+          {
+            "etichetta": "Garofani",
+            "valore": "terreno drenato, meglio neutro o calcareo",
+            "fonti": [
+              18
+            ]
+          },
+          {
+            "etichetta": "Euforbie a foglia grigia e lupini",
+            "valore": "terreno leggero e drenante; nel terreno che ristagna soffrono",
+            "fonti": [
+              13,
+              17
+            ]
+          },
+          {
+            "etichetta": "Pacciame",
+            "valore": "5-7 cm di compost o corteccia, lasciando libero attorno alla base degli steli",
+            "fonti": [
+              2,
+              35
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          6,
+          9,
+          10,
+          11,
+          13,
+          17,
+          18,
+          19,
+          35
+        ]
+      },
+      "pollice": []
+    },
+    "concime": {
+      "lineeGuida": {
+        "riassunto": "In piena terra la maggior parte delle perenni non ha bisogno di concime: basta uno strato di compost o letame maturo ogni primavera. Troppo concime fa crescere foglie e steli molli che si piegano, e può favorire malattie. In vaso serve un concime durante la stagione di crescita.",
+        "coseDaFare": [
+          "Ogni primavera stendi compost o letame maturo attorno alle piante.",
+          "Concima solo se il terreno è povero o la pianta cresce poco.",
+          "In vaso dai un concime durante la stagione di crescita."
+        ],
+        "valori": [
+          {
+            "etichetta": "Perenni in piena terra",
+            "valore": "di solito nessun concime: basta compost o letame maturo ogni primavera; nei terreni poveri un concime equilibrato in primavera",
+            "fonti": [
+              1,
+              3,
+              35
+            ]
+          },
+          {
+            "etichetta": "Troppo concime",
+            "valore": "molte foglie, steli molli che si piegano, più malattie e parassiti",
+            "fonti": [
+              35,
+              5,
+              13
+            ]
+          },
+          {
+            "etichetta": "Peonie",
+            "valore": "un concime generico in primavera, circa 70 g per metro quadro, poi pacciame lontano dal centro della pianta",
+            "fonti": [
+              11
+            ]
+          },
+          {
+            "etichetta": "Perenni in vaso",
+            "valore": "concime durante la stagione di crescita: per esempio liquido una volta al mese per le hosta, ricco di potassio per i lupini",
+            "fonti": [
+              1,
+              9,
+              17
+            ]
+          },
+          {
+            "etichetta": "Euforbie e piante da roccia",
+            "valore": "quasi mai concime; le piante da roccia in vaso un concime a lenta cessione a inizio primavera",
+            "fonti": [
+              13,
+              6
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          3,
+          5,
+          6,
+          9,
+          11,
+          13,
+          17,
+          35
+        ]
+      },
+      "pollice": []
+    },
+    "travaso": {
+      "lineeGuida": {
+        "riassunto": "Le perenni si allargano col tempo: quando il cespo è troppo fitto, il centro si svuota o i fiori calano, si tolgono dal terreno e si dividono. Si dividono in primavera o in autunno, quando non sono in piena crescita. In vaso si rinvasano in un vaso più grande man mano che crescono.",
+        "coseDaFare": [
+          "Dividi quando il cespo è troppo fitto o fiorisce meno.",
+          "Tieni le parti esterne più vigorose, con 3-5 germogli ciascuna, e butta il centro vecchio.",
+          "Ripianta subito alla stessa profondità e annaffia bene.",
+          "Non dividere peonie e cuore di Maria se non serve."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando dividere",
+            "valore": "in primavera (marzo-maggio), quando i germogli sono alti 5-7 cm, o in autunno (settembre-novembre), almeno 4-6 settimane prima che il terreno geli",
+            "fonti": [
+              4,
+              35,
+              36
+            ]
+          },
+          {
+            "etichetta": "Ogni quanto",
+            "valore": "dipende dalla pianta, di solito ogni 2-5 anni (vedi il disaccordo); astri e crisantemi anche ogni 1-2 anni",
+            "fonti": [
+              4,
+              36,
+              35
+            ]
+          },
+          {
+            "etichetta": "Come",
+            "valore": "parti con 3-5 germogli sani, prese dal bordo del cespo; elleboro e delfinio (radici legnose o carnose) si tagliano con vanga o coltello",
+            "fonti": [
+              4,
+              35,
+              36
+            ]
+          },
+          {
+            "etichetta": "Iris barbata",
+            "valore": "ogni 3-5 anni (vedi il disaccordo), circa sei settimane dopo la fioritura; pezzi di rizoma lunghi fino a 15 cm con un ciuffo di foglie accorciato a 15 cm",
+            "fonti": [
+              12
+            ]
+          },
+          {
+            "etichetta": "Hosta",
+            "valore": "ogni 4-5 anni, in primavera o a fine autunno",
+            "fonti": [
+              9,
+              4
+            ]
+          },
+          {
+            "etichetta": "Meglio non dividere",
+            "valore": "peonie e cuore di Maria (solo se vuoi altre piante); gipsofila, eringio, echinops, dittamo e Baptisia",
+            "fonti": [
+              36,
+              35
+            ]
+          },
+          {
+            "etichetta": "Perenni in vaso",
+            "valore": "rinvaso in un vaso più grande man mano che crescono; le piante da roccia ogni qualche anno con terriccio nuovo",
+            "fonti": [
+              1,
+              6
+            ]
+          },
+          {
+            "etichetta": "Agapanto in vaso",
+            "valore": "vaso di almeno 20-23 cm di diametro",
+            "fonti": [
+              14
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          4,
+          6,
+          9,
+          12,
+          14,
+          35,
+          36
+        ],
+        "disaccordi": [
+          {
+            "tema": "Ogni quanto dividere le perenni",
+            "posizioni": [
+              {
+                "dice": "la maggior parte ogni 2-3 anni",
+                "fonti": [
+                  4
+                ]
+              },
+              {
+                "dice": "la maggior parte ogni 3-5 anni",
+                "fonti": [
+                  36
+                ]
+              },
+              {
+                "dice": "quando stanno nello stesso posto da più di 3 anni e il cespo è troppo fitto",
+                "fonti": [
+                  35
+                ]
+              }
+            ],
+            "sceltaPrudente": "Non seguire un calendario fisso: dividi quando il cespo è troppo fitto, il centro si svuota o i fiori calano."
+          },
+          {
+            "tema": "Quando dividere le perenni che fioriscono in primavera",
+            "posizioni": [
+              {
+                "dice": "d'estate, dopo la fioritura, quando fanno radici nuove (per esempio gli iris)",
+                "fonti": [
+                  4
+                ]
+              },
+              {
+                "dice": "in autunno, come le perenni che fioriscono d'estate",
+                "fonti": [
+                  36
+                ]
+              }
+            ],
+            "sceltaPrudente": "Dividile dopo la fioritura, evitando i giorni più caldi, e tieni il terreno umido finché ripartono."
+          },
+          {
+            "tema": "Ogni quanto dividere l'iris barbata",
+            "posizioni": [
+              {
+                "dice": "ogni 3-5 anni",
+                "fonti": [
+                  12
+                ]
+              },
+              {
+                "dice": "ogni 1-2 anni, per tenerla sotto controllo e vigorosa",
+                "fonti": [
+                  36
+                ]
+              }
+            ],
+            "sceltaPrudente": "Aspetta almeno 3 anni, ma dividila prima se il cespo è già troppo fitto o fiorisce meno."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "coltivarla": {
+      "lineeGuida": {
+        "riassunto": "Le perenni si piantano in primavera o in autunno, con il terreno umido, alla stessa profondità del vaso e alla giusta distanza. Le alte si sostengono presto, i fiori appassiti si tolgono per averne altri, e a fine stagione si tagliano gli steli secchi, in autunno o a fine inverno.",
+        "coseDaFare": [
+          "Pianta in primavera o in autunno, quando il terreno è umido.",
+          "Interra solo le radici: la base della pianta resta a filo del terreno.",
+          "Lascia tra una pianta e l'altra un po' meno della larghezza da adulta.",
+          "Metti i sostegni in primavera.",
+          "Togli i fiori appassiti, se non vuoi i semi.",
+          "A fine stagione taglia gli steli secchi, oppure lasciali fino a fine inverno per gli insetti utili e gli uccelli."
+        ],
+        "valori": [
+          {
+            "etichetta": "Quando piantare",
+            "valore": "in primavera (marzo-inizio maggio) o in autunno (fine settembre-ottobre); le piante in vaso tutto l'anno, se il terreno non è gelato o fradicio",
+            "fonti": [
+              2,
+              1
+            ]
+          },
+          {
+            "etichetta": "Profondità",
+            "valore": "come nel vaso, con la base della pianta a filo del terreno; piantare troppo a fondo fa male",
+            "fonti": [
+              2,
+              35,
+              10
+            ]
+          },
+          {
+            "etichetta": "Distanza",
+            "valore": "un po' meno della larghezza da adulta: per una pianta larga 60 cm, circa 50 cm",
+            "fonti": [
+              2
+            ]
+          },
+          {
+            "etichetta": "Sostegni",
+            "valore": "da mettere in primavera, quando la pianta è a circa un terzo dell'altezza; il sostegno 15-30 cm più basso della pianta adulta",
+            "fonti": [
+              5,
+              35
+            ]
+          },
+          {
+            "etichetta": "Cimatura",
+            "valore": "accorciare le punte a fine maggio, o pizzicarle da inizio primavera a inizio luglio, rende le piante più basse e compatte e ritarda la fioritura",
+            "fonti": [
+              1,
+              35
+            ]
+          },
+          {
+            "etichetta": "Fiori appassiti",
+            "valore": "toglierli allunga la fioritura; lasciali se vuoi i semi o che la pianta si risemini",
+            "fonti": [
+              35,
+              19,
+              6
+            ]
+          },
+          {
+            "etichetta": "Dopo la prima fioritura",
+            "valore": "gerani e delfini si tagliano quasi a terra per avere foglie nuove e una seconda fioritura; l'aquilegia si taglia tutta",
+            "fonti": [
+              3,
+              19
+            ]
+          },
+          {
+            "etichetta": "Taglio di fine stagione",
+            "valore": "in autunno o a fine inverno (vedi il disaccordo); le parti malate si tolgono sempre",
+            "fonti": [
+              3,
+              35,
+              1
+            ]
+          },
+          {
+            "etichetta": "Sempreverdi",
+            "valore": "kniphofia sempreverdi e altre perenni che restano verdi non si tagliano: si tolgono solo le foglie secche",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Penstemon e perenni poco rustiche",
+            "valore": "si tagliano solo ad aprile-maggio, quando non c'è più rischio di gelate",
+            "fonti": [
+              3
+            ]
+          },
+          {
+            "etichetta": "Coprisuolo",
+            "valore": "meglio piante sempreverdi o fitte; finché non coprono il terreno togli le erbacce e annaffia nei periodi secchi del primo o dei primi due anni",
+            "fonti": [
+              8
+            ]
+          },
+          {
+            "etichetta": "Specie vietate in tutta l'UE",
+            "valore": "panace di Persia, di Sosnowsky e di Mantegazza, Asclepias syriaca, Persicaria perfoliata, poligono dell'Himalaya, poligono del Giappone e di Sachalin: non si tengono, coltivano, vendono, regalano, scambiano, trasportano, fanno riprodurre né liberano (vedi le eccezioni)",
+            "fonti": [
+              139,
+              140,
+              141,
+              142,
+              143
+            ]
+          },
+          {
+            "etichetta": "Specie invasive in Italia",
+            "valore": "per esempio Erigeron karvinskianus, bella di notte, verga d'oro, topinambur, senecione sudafricano, uva turca e Viola sororia: meglio non piantarle vicino a campi incolti, fossi e boschi",
+            "fonti": [
+              144
+            ]
+          },
+          {
+            "etichetta": "Liste nere regionali",
+            "valore": "per esempio in Lombardia: divieto di introdurre o liberare le specie della lista negli ambienti naturali, tra cui il lupino da giardino (Lupinus polyphyllus)",
+            "fonti": [
+              145,
+              146
+            ]
+          },
+          {
+            "etichetta": "Piante selvatiche",
+            "valore": "in Piemonte non si possono estirpare le parti sotterranee delle piante selvatiche, e per le specie a protezione assoluta è vietata anche la raccolta",
+            "fonti": [
+              150
+            ]
+          },
+          {
+            "etichetta": "Poligono del Giappone",
+            "valore": "ricresce anche da pezzi di rizoma di 1 cm: non buttare in natura sfalci, radici o terra",
+            "fonti": [
+              33
+            ]
+          }
+        ],
+        "fonti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          19,
+          33,
+          35,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          150
+        ],
+        "disaccordi": [
+          {
+            "tema": "Quando tagliare gli steli secchi",
+            "posizioni": [
+              {
+                "dice": "in autunno, per ordine e pulizia, oppure a fine inverno, per lasciare riparo e cibo agli animali",
+                "fonti": [
+                  3
+                ]
+              },
+              {
+                "dice": "le foglie secche proteggono la pianta e gli animali, ma possono ospitare malattie e insetti",
+                "fonti": [
+                  35
+                ]
+              }
+            ],
+            "sceltaPrudente": "Togli subito in autunno le parti malate (per esempio le foglie delle peonie); il resto, se è sano, lascialo fino a fine inverno."
+          }
+        ]
+      },
+      "pollice": []
+    },
+    "problemi": {
+      "lineeGuida": {
+        "riassunto": "Le perenni di solito sono robuste. I problemi più comuni sono lumache e chiocciole, soprattutto su hosta e germogli giovani; l'oidio (mal bianco) su delfini, phlox e acanto; la ruggine della malvarosa; il marciume delle radici nei terreni che ristagnano. In vaso attenzione all'oziorrinco, un coleottero le cui larve mangiano le radici.",
+        "coseDaFare": [
+          "Controlla le piante dalla primavera, quando i germogli sono teneri.",
+          "Lascia spazio e aria attorno alle piante che prendono l'oidio.",
+          "Togli le foglie malate e non metterle nel compost.",
+          "Evita i ristagni d'acqua."
+        ],
+        "valori": [],
+        "fonti": [
+          1,
+          5,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          35
+        ]
+      },
+      "pollice": [],
+      "elenco": [
+        {
+          "nome": "Lumache e chiocciole",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "germogli giovani rosicchiati",
+            "foglie bucate, soprattutto delle hosta"
+          ],
+          "prevenzione": [
+            "scegli piante con foglie spesse o cerose, meno appetite",
+            "annaffia la mattina e non la sera",
+            "uno strato di ghiaia attorno alle piante da roccia"
+          ],
+          "fonti": [
+            21,
+            1,
+            6
+          ]
+        },
+        {
+          "nome": "Oidio (mal bianco)",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "polvere bianca su foglie, steli e fiori",
+            "foglie scolorite o deformate"
+          ],
+          "prevenzione": [
+            "piante non troppo fitte, con aria che circola",
+            "acqua nei periodi secchi"
+          ],
+          "fonti": [
+            22,
+            35
+          ]
+        },
+        {
+          "nome": "Ruggine della malvarosa",
+          "tipo": "malattia",
+          "frequenza": "frequente",
+          "segni": [
+            "macchie gialle o arancioni sopra le foglie",
+            "pustole bruno-rossicce sotto",
+            "parte dalle foglie basse e sale"
+          ],
+          "prevenzione": [
+            "controlla spesso le piante e togli le foglie colpite"
+          ],
+          "fonti": [
+            23
+          ]
+        },
+        {
+          "nome": "Oziorrinco",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "intaccature irregolari sui bordi delle foglie (adulti)",
+            "piante in vaso che appassiscono e muoiono tra autunno e primavera (le larve mangiano le radici)"
+          ],
+          "prevenzione": [
+            "controlla soprattutto le piante in vaso, come primule, heuchera e sedum"
+          ],
+          "fonti": [
+            24
+          ]
+        },
+        {
+          "nome": "Afide dell'elleboro",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "afidi verde chiaro su fiori e foglie, a inizio primavera",
+            "foglie appiccicose"
+          ],
+          "prevenzione": [
+            "controlla gli ellebori dalla primavera",
+            "favorisci coccinelle, sirfidi e altri predatori"
+          ],
+          "fonti": [
+            25
+          ]
+        },
+        {
+          "nome": "Ruggine della heuchera",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie sopra le foglie",
+            "pustole arancio-brune o grigio-bianche sotto"
+          ],
+          "prevenzione": [
+            "guarda bene le foglie prima di comprare",
+            "tieni separate per 3-4 settimane le piante nuove"
+          ],
+          "fonti": [
+            26
+          ]
+        },
+        {
+          "nome": "Peronospora dell'aquilegia",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie gialle o viola sulle foglie, che si arricciano e seccano",
+            "fiori deformati"
+          ],
+          "prevenzione": [
+            "togli subito le piante colpite, non nel compost"
+          ],
+          "fonti": [
+            27
+          ]
+        },
+        {
+          "nome": "Botrite della peonia",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "macchie brune su foglie e steli",
+            "boccioli che non si aprono",
+            "muffa grigia col tempo umido"
+          ],
+          "prevenzione": [
+            "togli e butta subito le parti colpite",
+            "in autunno taglia le foglie a terra"
+          ],
+          "fonti": [
+            28,
+            11
+          ]
+        },
+        {
+          "nome": "Muffa grigia",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "muffa grigio-bruna su boccioli, foglie e fiori che marciscono"
+          ],
+          "prevenzione": [
+            "togli le parti morte o marce"
+          ],
+          "fonti": [
+            29
+          ]
+        },
+        {
+          "nome": "Marciume delle radici",
+          "tipo": "malattia",
+          "frequenza": "non indicata",
+          "segni": [
+            "la pianta appassisce",
+            "foglie gialle o rade"
+          ],
+          "prevenzione": [
+            "terreno che scola bene, niente ristagni"
+          ],
+          "fonti": [
+            30,
+            1
+          ]
+        },
+        {
+          "nome": "Miridi (cimici delle piante)",
+          "tipo": "parassita",
+          "frequenza": "non indicata",
+          "segni": [
+            "foglie con tanti forellini dal bordo bruno",
+            "fiori deformati o mancanti"
+          ],
+          "prevenzione": [
+            "di solito la pianta si riprende: accetta qualche danno"
+          ],
+          "fonti": [
+            31
+          ]
+        },
+        {
+          "nome": "Steli che si piegano o si spezzano",
+          "tipo": "cura",
+          "frequenza": "non indicata",
+          "segni": [
+            "cespi che si aprono o si sdraiano dopo pioggia e vento"
+          ],
+          "prevenzione": [
+            "sostegni in primavera",
+            "meno concime"
+          ],
+          "fonti": [
+            5,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "falsiMiti": [
+    {
+      "mito": "Le perenni vanno tagliate tutte in autunno.",
+      "verdetto": "falso",
+      "cosaDiconoLeFonti": "Si possono tagliare in autunno oppure a fine inverno. Lasciati in piedi, gli steli secchi danno riparo e cibo agli insetti utili e agli uccelli e proteggono la base della pianta. Vanno tolte subito solo le parti malate.",
+      "inPratica": "In autunno togli solo le parti malate; il resto taglialo a fine inverno, prima che spuntino i germogli nuovi.",
+      "fonti": [
+        3,
+        1,
+        35
+      ]
+    },
+    {
+      "mito": "Le perenni che reggono la siccità non vanno mai annaffiate.",
+      "verdetto": "vero in parte",
+      "cosaDiconoLeFonti": "Una volta ambientate reggono bene il secco, ma il primo anno, o i primi due per alcune euforbie, vanno annaffiate con regolarità come tutte le altre, finché le radici non si sono allargate.",
+      "inPratica": "Annaffia con regolarità il primo anno; dopo, solo nei periodi molto secchi.",
+      "fonti": [
+        2,
+        1,
+        13
+      ]
+    }
+  ],
+  "approfondimenti": [],
+  "tossicita": {
+    "persone": "non verificata",
+    "animali": "non verificata",
+    "nota": "Molte perenni sono velenose, alcune in modo grave (per esempio aconito, digitale, mughetto, elleboro, delfinio, veratro). Per quelle senza dati verificati tienile lontane da bambini e animali, usa i guanti quando le tagli o le dividi e non mangiare mai piante raccolte se non sei sicuro di cosa sono.",
+    "fonti": [
+      13,
+      32,
+      34,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      49,
+      51,
+      55,
+      56,
+      57,
+      58,
+      60,
+      61,
+      62,
+      63,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      147,
+      148,
+      149
+    ],
+    "casi": [
+      {
+        "taxa": [
+          "Aconitum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "L'aconito è una delle piante più velenose del giardino: tutte le parti sono tossiche per le persone e la RHS consiglia di evitare anche il contatto con la pelle (tre fonti). Per gli animali una fonte sola (Cornell) lo segnala tossico per bovini e capre; non è ancora confermato da una seconda.",
+        "fonti": [
+          37,
+          34,
+          121
+        ]
+      },
+      {
+        "taxa": [
+          "Digitalis"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La digitale è molto velenosa per le persone e per cani, gatti e cavalli: dà nausea, vomito, diarrea e battito del cuore irregolare.",
+        "fonti": [
+          37,
+          34,
+          56,
+          127,
+          97
+        ]
+      },
+      {
+        "taxa": [
+          "Convallaria"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il mughetto è velenoso in tutte le sue parti, per le persone e per cani, gatti e cavalli: può dare dolori di pancia, diarrea e battito del cuore lento e irregolare.",
+        "fonti": [
+          37,
+          34,
+          62,
+          124,
+          98
+        ]
+      },
+      {
+        "taxa": [
+          "Helleborus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Gli ellebori sono tossici per le persone, soprattutto i bambini, e per cani, gatti e cavalli: bruciano bocca e gola e danno vomito e diarrea. La linfa può irritare la pelle.",
+        "fonti": [
+          37,
+          34,
+          39,
+          129,
+          99,
+          40
+        ]
+      },
+      {
+        "taxa": [
+          "Delphinium"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Delfini e speronelle sono tossici in tutte le parti per le persone e per cani, gatti, cavalli e bestiame.",
+        "fonti": [
+          37,
+          34,
+          125,
+          100,
+          57
+        ]
+      },
+      {
+        "taxa": [
+          "Veratrum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "Il veratro è velenoso per le persone (tre fonti); NC State lo indica di gravità alta: brucia bocca e gola e dà vomito, debolezza e convulsioni. Per gli animali una fonte sola (Cornell, sul veratro californiano Veratrum californicum) lo segnala tossico per le pecore; non è ancora confermato da una seconda.",
+        "fonti": [
+          37,
+          34,
+          90,
+          138
+        ]
+      },
+      {
+        "taxa": [
+          "Atropa"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "La belladonna è molto velenosa per le persone in tutte le sue parti (tre fonti). Per gli animali una fonte sola (Cornell) la segnala tossica per le capre; non è ancora confermato da una seconda.",
+        "fonti": [
+          37,
+          34,
+          123
+        ]
+      },
+      {
+        "taxa": [
+          "Hyoscyamus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "Il giusquiamo è molto velenoso per le persone: dà salivazione, mal di testa, vomito, battito veloce e convulsioni (tre fonti). Per gli animali una fonte sola (NC State) lo segnala pericoloso per cani, gatti e cavalli; non è ancora confermato da una seconda.",
+        "fonti": [
+          37,
+          34,
+          91
+        ]
+      },
+      {
+        "taxa": [
+          "Mandragora"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La mandragola è velenosa per le persone (tre fonti): poche ore dopo averla mangiata dà bocca secca, vista annebbiata, battito veloce, agitazione e allucinazioni. Le foglie si possono scambiare per borragine, bietole o spinaci: non raccogliere mai erbe da mangiare se non sei sicuro di cosa sono. Per gli animali non abbiamo dati verificati: tienila lontana.",
+        "fonti": [
+          147,
+          148,
+          149
+        ]
+      },
+      {
+        "taxa": [
+          "Lupinus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I lupini da giardino sono tossici, soprattutto i semi, per le persone e per cani, gatti, cavalli e bestiame.",
+        "fonti": [
+          37,
+          34,
+          45,
+          132
+        ]
+      },
+      {
+        "taxa": [
+          "Lobelia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le lobelie perenni (per esempio Lobelia cardinalis) sono tossiche per le persone e per cani, gatti e cavalli, soprattutto le foglie se mangiate in quantità, e possono irritare la pelle. La lobelia da aiuola (L. erinus) è nella scheda delle annuali.",
+        "fonti": [
+          37,
+          34,
+          61,
+          131,
+          116
+        ]
+      },
+      {
+        "taxa": [
+          "Iris"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Gli iris sono tossici in modo lieve per le persone e per cani, gatti e cavalli: la parte più tossica è il rizoma. Possono dare vomito e diarrea, e una breve irritazione della pelle.",
+        "fonti": [
+          37,
+          34,
+          41,
+          130,
+          101
+        ]
+      },
+      {
+        "taxa": [
+          "Chrysanthemum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I crisantemi sono tossici in modo lieve per le persone e per cani, gatti e cavalli: mal di pancia e vomito se mangiati; le foglie possono dare allergia alla pelle.",
+        "fonti": [
+          37,
+          34,
+          89,
+          102
+        ]
+      },
+      {
+        "taxa": [
+          "Leucanthemum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "La margherita perenne (Leucanthemum × superbum, prima chiamata Chrysanthemum maximum) è tossica in modo lieve per le persone: se mangiata dà salivazione, irritazione della bocca, vomito e diarrea, e le foglie irritano la pelle (due fonti). Per gli animali una fonte sola (NC State) la segnala per cani e gatti; non è ancora confermato da una seconda.",
+        "fonti": [
+          58,
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Tanacetum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "Il tanaceto e il partenio possono irritare la pelle delle persone (due fonti); il tanaceto comune (Tanacetum vulgare) è pericoloso se mangiato in grande quantità (NC State). Per gli animali una fonte sola (NC State) li segnala pericolosi per cani, gatti, cavalli e bovini; non è ancora confermato da una seconda.",
+        "fonti": [
+          37,
+          80,
+          79
+        ]
+      },
+      {
+        "taxa": [
+          "Dianthus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I garofani sono tossici in modo lieve per le persone (dannosi se mangiati e possibile allergia della pelle) e per cani, gatti e cavalli (disturbi di pancia e della pelle).",
+        "fonti": [
+          37,
+          34,
+          103,
+          46
+        ]
+      },
+      {
+        "taxa": [
+          "Primula"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le primule possono dare irritazione e allergia della pelle alle persone, soprattutto la primula obconica, e se mangiate un vomito lieve a cani, gatti e cavalli.",
+        "fonti": [
+          37,
+          34,
+          55,
+          104
+        ]
+      },
+      {
+        "taxa": [
+          "Agapanthus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "L'agapanto è tossico per le persone se mangiato e la linfa irrita pelle e occhi. Per gli animali non abbiamo dati verificati: tienilo lontano.",
+        "fonti": [
+          37,
+          34,
+          43
+        ]
+      },
+      {
+        "taxa": [
+          "Asclepias"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le asclepiadi sono tossiche per le persone e per cani, gatti, cavalli e bestiame: se mangiate in quantità danno vomito, mal di pancia, debolezza e confusione; il lattice irrita la pelle.",
+        "fonti": [
+          37,
+          34,
+          72,
+          71,
+          122,
+          105
+        ]
+      },
+      {
+        "taxa": [
+          "Lamprocapnos",
+          "Dicentra"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il cuore di Maria (Lamprocapnos spectabilis, prima chiamato Dicentra spectabilis) e le Dicentra sono tossici per le persone e per cani e gatti: possono dare tremori, vomito e diarrea, e irritare la pelle.",
+        "fonti": [
+          37,
+          73,
+          126
+        ]
+      },
+      {
+        "taxa": [
+          "Achillea"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "L'achillea è tossica per cani, gatti e cavalli (due fonti). Per le persone una fonte sola (Università della California) la segnala tossica in modo lieve e irritante per la pelle; non è ancora confermato da una seconda.",
+        "fonti": [
+          106,
+          49,
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Aquilegia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (Università della California) segnala che l'aquilegia è tossica in modo lieve per le persone; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Ranunculus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I ranuncoli sono tossici per le persone e per cani, gatti, cavalli e bestiame: irritano bocca e intestino e, a contatto, la pelle.",
+        "fonti": [
+          37,
+          34,
+          134,
+          117,
+          86
+        ]
+      },
+      {
+        "taxa": [
+          "Anemone"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (Università della California) segnala che gli anemoni sono tossici in modo lieve per le persone e irritano la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Pulsatilla"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La pulsatilla è tossica per le persone (due fonti): NC State la indica di gravità alta, l'Università della California di tossicità minore e irritante per la pelle. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          87,
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Papaver orientale"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I papaveri sono tossici per le persone (tre fonti). Per gli animali la tossicità è di solito bassa (NC State); Cornell, sui papaveri in generale, li segnala nei bovini.",
+        "fonti": [
+          37,
+          70,
+          133
+        ]
+      },
+      {
+        "taxa": [
+          "Alkekengi",
+          "Physalis alkekengi"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "L'alchechengi è dannoso se mangiato, tranne il frutto maturo (due fonti). Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          37,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Vinca"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (Università della California) segnala che le pervinche sono molto tossiche per le persone; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Polygonatum"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Il sigillo di Salomone è dannoso per le persone se mangiato: vomito e diarrea (due fonti). Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          34,
+          63
+        ]
+      },
+      {
+        "taxa": [
+          "Helenium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (NC State) segnala che l'helenium è tossico per le persone se mangiato in grande quantità; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          60
+        ]
+      },
+      {
+        "taxa": [
+          "Gaillardia",
+          "Aster"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (Università della California) segnala che possono irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Senecio",
+          "Jacobaea"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I senecioni, come il senecione di San Giacomo (Jacobaea vulgaris), sono tossici per le persone e per cani, gatti, cavalli e bestiame: il danno al fegato arriva anche molto tempo dopo averli mangiati.",
+        "fonti": [
+          37,
+          136,
+          94
+        ]
+      },
+      {
+        "taxa": [
+          "Heracleum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il panace è pericoloso: la linfa, se la pelle va poi al sole, provoca ustioni e vesciche gravi; anche i pezzi tagliati restano pericolosi per ore. Fa male anche agli occhi, e a cani, gatti e cavalli (due fonti, sulla specie americana Heracleum maximum). Non toccarlo a mani nude.",
+        "fonti": [
+          34,
+          32,
+          95,
+          118,
+          96
+        ]
+      },
+      {
+        "taxa": [
+          "Phytolacca"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "L'uva turca è tossica per le persone: se mangiata dà vomito e diarrea (tre fonti). Per gli animali domestici una fonte sola (NC State) la segnala velenosa in tutte le parti; non è ancora confermato da una seconda.",
+        "fonti": [
+          37,
+          34,
+          92
+        ]
+      },
+      {
+        "taxa": [
+          "Chelidonium"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La celidonia è tossica per le persone, con gravità alta: se mangiata dà nausea e vomito e può danneggiare il fegato; il lattice irrita molto pelle e occhi (due fonti). Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          34,
+          93
+        ]
+      },
+      {
+        "taxa": [
+          "Dictamnus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Una fonte sola (RHS) segnala che il dittamo, toccato e poi esposto al sole, danneggia la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Symphytum"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La consolida maggiore non va usata come cibo o rimedio: se mangiata più volte può danneggiare il fegato (due fonti). Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          34,
+          78
+        ]
+      },
+      {
+        "taxa": [
+          "Urtica"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "L'ortica punge: i peli di foglie e fusti danno bruciore e prurito per alcuni minuti (quattro fonti). Il pericolo è toccarla: usa i guanti. Le foglie giovani, ben cotte, si mangiano: la cottura toglie il potere urticante (NC State). Per gli animali una fonte sola (Cornell) la segnala per i cani; non è ancora confermato da una seconda.",
+        "fonti": [
+          37,
+          34,
+          76,
+          137
+        ]
+      },
+      {
+        "taxa": [
+          "Taraxacum"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Il tarassaco si mangia, ma non abbiamo dati verificati sulla tossicità: una fonte (NC State) segnala che il lattice può irritare la pelle. Non mangiare piante raccolte se non sei sicuro di cosa sono.",
+        "fonti": [
+          77
+        ]
+      },
+      {
+        "taxa": [
+          "Rheum"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Del rabarbaro si mangiano solo i gambi delle foglie, cotti: le foglie sono velenose e non vanno mai mangiate (quattro fonti). Il rabarbaro è tossico per cani, gatti, cavalli e bestiame.",
+        "fonti": [
+          37,
+          34,
+          74,
+          135,
+          107
+        ]
+      },
+      {
+        "taxa": [
+          "Asparagus officinalis"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Dell'asparago si mangiano i germogli. Può irritare la pelle (Università della California), e le bacche non vanno mangiate: la RHS lo dice dell'asparago ornamentale. Per gli animali una fonte sola (ASPCA, su un'altra specie, l'asparago ornamentale Asparagus densiflorus) lo segnala tossico per cani e gatti; non è ancora confermato da una seconda.",
+        "fonti": [
+          37,
+          34,
+          75,
+          120
+        ]
+      },
+      {
+        "taxa": [
+          "Gypsophila"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La gipsofila può irritare pelle, occhi, naso e vie respiratorie se la si maneggia spesso (due fonti). Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          37,
+          83
+        ]
+      },
+      {
+        "taxa": [
+          "Cypripedium"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Il Cypripedium può dare allergia o irritazione della pelle (due fonti). Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          37,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Tradescantia virginiana",
+          "Tradescantia × andersoniana"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Le tradescanzie possono dare allergia o irritazione della pelle (due fonti). Per gli animali non abbiamo dati verificati.",
+        "fonti": [
+          37,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Euphorbia characias",
+          "Euphorbia polychroma",
+          "Euphorbia epithymoides",
+          "Euphorbia amygdaloides",
+          "Euphorbia griffithii"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le euforbie sono nocive se mangiate e il lattice bianco irrita molto pelle e occhi, per le persone e per cani, gatti, cavalli e bestiame. Usa i guanti quando le tagli.",
+        "fonti": [
+          37,
+          34,
+          13,
+          128,
+          42
+        ]
+      },
+      {
+        "taxa": [
+          "Nepeta"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Le fonti parlano dell'erba gatta (Nepeta cataria): è tossica per i gatti: può dare vomito e diarrea (due fonti). Per le persone e per gli altri animali non abbiamo dati verificati.",
+        "fonti": [
+          108,
+          88
+        ]
+      },
+      {
+        "taxa": [
+          "Hosta"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Le hosta sono tossiche per cani, gatti e cavalli (due fonti): possono dare vomito, diarrea e abbattimento. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          109,
+          38
+        ]
+      },
+      {
+        "taxa": [
+          "Paeonia"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Una fonte sola (ASPCA) segnala che la peonia è tossica per cani, gatti e cavalli; non è ancora confermato da una seconda. Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          110
+        ]
+      },
+      {
+        "taxa": [
+          "Liriope"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non tossica",
+        "nota": "La liriope non è tossica per cani, gatti e cavalli (due fonti). Per le persone una fonte sola (NC State) la segnala con gravità bassa, senza casi conosciuti: è prudenza, per la parentela con piante tossiche; non è ancora confermato da una seconda fonte.",
+        "fonti": [
+          111,
+          51
+        ]
+      },
+      {
+        "taxa": [
+          "Heuchera"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La heuchera non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          112,
+          44
+        ]
+      },
+      {
+        "taxa": [
+          "Coreopsis"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La coreopsis non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          113,
+          85
+        ]
+      },
+      {
+        "taxa": [
+          "Alcea"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non tossica",
+        "nota": "La malvarosa non è tossica per cani, gatti e cavalli (due fonti). Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda.",
+        "fonti": [
+          114,
+          82,
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Echinops"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "L'echinops non è tossico per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          115,
+          84
+        ]
+      },
+      {
+        "taxa": [
+          "Phlox subulata"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Il phlox strisciante (Phlox subulata) non è tossico per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati.",
+        "fonti": [
+          119,
+          69
+        ]
+      }
+    ]
+  },
+  "fonti": [
+    {
+      "id": 1,
+      "titolo": "How to grow perennial plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/perennials/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Planting, Watering, Feeding, Staking, Winter protection, Caring for older plants, Pruning, Problems"
+    },
+    {
+      "id": 2,
+      "titolo": "Perennials: planting guide",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, When to plant, Bareroot and container-grown plants, Spacing, Aftercare"
+    },
+    {
+      "id": 3,
+      "titolo": "Perennials: cutting back",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/perennials/cutting-back",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Autumn, Spring, Evergreen and tender perennials, Early-flowering perennials"
+    },
+    {
+      "id": 4,
+      "titolo": "Perennials: dividing for vigour",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/perennials/dividing",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Timing, How to divide, Hostas"
+    },
+    {
+      "id": 5,
+      "titolo": "Perennials: staking for support",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/perennials/staking",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Why stake, When to stake, Types of support"
+    },
+    {
+      "id": 6,
+      "titolo": "How to grow alpines",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/types/alpines/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Planting, Containers, Watering, Feeding, Winter care, Pruning"
+    },
+    {
+      "id": 7,
+      "titolo": "Shade planting: annuals, bulbs and perennials",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/for-places/shade-planting-annuals-bulbs-perennials",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Perennials for dry and damp shade"
+    },
+    {
+      "id": 8,
+      "titolo": "Ground cover plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/for-places/ground-cover",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Introduzione, Herbaceous perennials"
+    },
+    {
+      "id": 9,
+      "titolo": "How to grow hostas",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/hosta/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, Planting, Watering, Feeding, Winter care, Dividing"
+    },
+    {
+      "id": 10,
+      "titolo": "How to grow hellebores",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/hellebore/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Choosing, Where to plant, How to plant, Watering"
+    },
+    {
+      "id": 11,
+      "titolo": "Herbaceous and intersectional peonies",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/peony/herbaceous/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, How to plant, Watering, Feeding, Cutting back, Dividing"
+    },
+    {
+      "id": 12,
+      "titolo": "Irises: dividing",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/iris/dividing",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Bearded irises, Siberian irises"
+    },
+    {
+      "id": 13,
+      "titolo": "How to grow garden euphorbias",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/euphorbia/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, Watering, Feeding, Deadheading, Toxicity"
+    },
+    {
+      "id": 14,
+      "titolo": "How to grow agapanthus",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/agapanthus/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, Containers, Watering, Feeding, Overwintering"
+    },
+    {
+      "id": 15,
+      "titolo": "How to grow salvias",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/salvia/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Types of salvia (border salvias), Where to plant"
+    },
+    {
+      "id": 16,
+      "titolo": "How to grow heuchera",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/heuchera/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, Soil"
+    },
+    {
+      "id": 17,
+      "titolo": "How to grow lupins",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/lupins/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, Containers, Feeding"
+    },
+    {
+      "id": 18,
+      "titolo": "How to grow Dianthus",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/dianthus/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, Soil, Hardiness"
+    },
+    {
+      "id": 19,
+      "titolo": "How to grow aquilegias",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/aquilegia/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, Watering, Feeding, Deadheading, Pruning, Propagation"
+    },
+    {
+      "id": 20,
+      "titolo": "How to grow penstemons",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/plants/penstemons/growing-guide",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Where to plant, Watering, Feeding, Winter protection"
+    },
+    {
+      "id": 21,
+      "titolo": "Slugs and snails",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/biodiversity/slugs-and-snails",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Plants affected, Management"
+    },
+    {
+      "id": 22,
+      "titolo": "Powdery mildews",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/powdery-mildews",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Plants affected, Symptoms"
+    },
+    {
+      "id": 23,
+      "titolo": "Hollyhock rust",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/hollyhock-rust",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Plants affected, Symptoms"
+    },
+    {
+      "id": 24,
+      "titolo": "Vine weevil",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/biodiversity/vine-weevil",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Plants affected, Symptoms"
+    },
+    {
+      "id": 25,
+      "titolo": "Hellebore aphid",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/biodiversity/hellebore-aphid",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Symptoms, Management"
+    },
+    {
+      "id": 26,
+      "titolo": "Heuchera rust",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/heuchera-rust",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Symptoms, Non-chemical control"
+    },
+    {
+      "id": 27,
+      "titolo": "Aquilegia downy mildew",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/aquilegia-downy-mildew",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 28,
+      "titolo": "Peony wilt",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/peony-wilt",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 29,
+      "titolo": "Grey mould",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/grey-mould",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Symptoms, Control"
+    },
+    {
+      "id": 30,
+      "titolo": "Phytophthora root rot",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/disease/phytophthora-root-rot",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Symptoms"
+    },
+    {
+      "id": 31,
+      "titolo": "Capsid bugs",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/biodiversity/capsid-bugs",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Symptoms, Management"
+    },
+    {
+      "id": 32,
+      "titolo": "Giant hogweed",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/weeds/giant-hogweed",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Health risks, Removal"
+    },
+    {
+      "id": 33,
+      "titolo": "Japanese knotweed",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/weeds/japanese-knotweed",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Spread, Control"
+    },
+    {
+      "id": 34,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people (categorie B e C)"
+    },
+    {
+      "id": 35,
+      "titolo": "Extension Gardener Handbook, 10. Herbaceous Ornamentals",
+      "sito": "NC State Extension",
+      "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/10-herbaceous-ornamentals",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Watering, Mulching, Fertilizing, Staking, Deadheading and pruning, Pinching, Dividing, Winter protection"
+    },
+    {
+      "id": 36,
+      "titolo": "Dividing perennials (HGIC)",
+      "sito": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/dividing-perennials/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "When to divide, How often, How to divide, Rhizomes"
+    },
+    {
+      "id": 37,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity class"
+    },
+    {
+      "id": 38,
+      "titolo": "Hosta plantaginea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hosta-plantaginea/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 39,
+      "titolo": "Helleborus orientalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/helleborus-orientalis/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 40,
+      "titolo": "Helleborus niger",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/helleborus-niger/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 41,
+      "titolo": "Iris germanica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/iris-germanica/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 42,
+      "titolo": "Euphorbia characias",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/euphorbia-characias/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 43,
+      "titolo": "Agapanthus praecox",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/agapanthus-praecox/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 44,
+      "titolo": "Heuchera sanguinea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/heuchera-sanguinea/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 45,
+      "titolo": "Lupinus perennis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lupinus-perennis/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 46,
+      "titolo": "Dianthus deltoides",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dianthus-deltoides/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 47,
+      "titolo": "Echinacea purpurea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 48,
+      "titolo": "Rudbeckia fulgida",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/rudbeckia-fulgida/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 49,
+      "titolo": "Achillea millefolium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/achillea-millefolium/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 50,
+      "titolo": "Salvia nemorosa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/salvia-nemorosa/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 51,
+      "titolo": "Liriope muscari",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/liriope-muscari/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 52,
+      "titolo": "Acanthus mollis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 53,
+      "titolo": "Cerastium tomentosum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cerastium-tomentosum/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 54,
+      "titolo": "Ajuga reptans",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ajuga-reptans/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 55,
+      "titolo": "Primula vulgaris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/primula-vulgaris/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 56,
+      "titolo": "Digitalis purpurea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/digitalis-purpurea/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 57,
+      "titolo": "Delphinium elatum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/delphinium-elatum/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 58,
+      "titolo": "Leucanthemum × superbum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/leucanthemum-x-superbum/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 59,
+      "titolo": "Gaillardia × grandiflora",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/gaillardia-x-grandiflora/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 60,
+      "titolo": "Helenium autumnale",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/helenium-autumnale/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 61,
+      "titolo": "Lobelia cardinalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lobelia-cardinalis/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 62,
+      "titolo": "Convallaria majalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/convallaria-majalis/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 63,
+      "titolo": "Polygonatum biflorum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 64,
+      "titolo": "Brunnera macrophylla",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/brunnera-macrophylla/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 65,
+      "titolo": "Pulmonaria saccharata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pulmonaria-saccharata/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 66,
+      "titolo": "Tiarella cordifolia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tiarella-cordifolia/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 67,
+      "titolo": "Armeria maritima",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/armeria-maritima/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 68,
+      "titolo": "Iberis sempervirens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/iberis-sempervirens/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 69,
+      "titolo": "Phlox subulata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/phlox-subulata/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 70,
+      "titolo": "Papaver orientale",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/papaver-orientale/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 71,
+      "titolo": "Asclepias tuberosa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 72,
+      "titolo": "Asclepias syriaca",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/asclepias-syriaca/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 73,
+      "titolo": "Lamprocapnos spectabilis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lamprocapnos-spectabilis/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 74,
+      "titolo": "Rheum rhabarbarum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/rheum-rhabarbarum/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 75,
+      "titolo": "Asparagus officinalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/asparagus-officinalis/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 76,
+      "titolo": "Urtica dioica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/urtica-dioica/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 77,
+      "titolo": "Taraxacum officinale",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/taraxacum-officinale/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 78,
+      "titolo": "Symphytum officinale",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 79,
+      "titolo": "Tanacetum parthenium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tanacetum-parthenium/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 80,
+      "titolo": "Tanacetum vulgare",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tanacetum-vulgare/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 81,
+      "titolo": "Verbena bonariensis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/verbena-bonariensis/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 82,
+      "titolo": "Alcea rosea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/alcea-rosea/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 83,
+      "titolo": "Gypsophila paniculata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/gypsophila-paniculata/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 84,
+      "titolo": "Echinops ritro",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/echinops-ritro/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 85,
+      "titolo": "Coreopsis verticillata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/coreopsis-verticillata/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 86,
+      "titolo": "Ranunculus acris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ranunculus-acris/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 87,
+      "titolo": "Pulsatilla vulgaris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/pulsatilla-vulgaris/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 88,
+      "titolo": "Nepeta cataria",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/nepeta-cataria/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 89,
+      "titolo": "Chrysanthemum × morifolium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/chrysanthemum-morifolium/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 90,
+      "titolo": "Veratrum viride",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/veratrum-viride/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 91,
+      "titolo": "Hyoscyamus niger",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hyoscyamus-niger/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 92,
+      "titolo": "Phytolacca americana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/phytolacca-americana/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 93,
+      "titolo": "Chelidonium majus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/chelidonium-majus/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 94,
+      "titolo": "Jacobaea vulgaris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/jacobaea-vulgaris/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 95,
+      "titolo": "Heracleum mantegazzianum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/heracleum-mantegazzianum/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 96,
+      "titolo": "Heracleum maximum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/heracleum-maximum/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Light, Soil, USDA Plant Hardiness Zone, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 97,
+      "titolo": "Foxglove (Digitalis purpurea)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/foxglove",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 98,
+      "titolo": "Lily of the Valley (Convallaria majalis)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lily-valley",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 99,
+      "titolo": "Christmas Rose (Helleborus niger)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/christmas-rose",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 100,
+      "titolo": "Larkspur (Delphinium species)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/larkspur",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 101,
+      "titolo": "Iris (Iris species)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/iris",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 102,
+      "titolo": "Chrysanthemum (Chrysanthemum spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/chrysanthemum",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 103,
+      "titolo": "Carnation (Dianthus caryophyllus)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/carnation",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 104,
+      "titolo": "Primrose (Primula vulgaris)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/primrose",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 105,
+      "titolo": "Milkweed (Asclepias species)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/milkweed",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 106,
+      "titolo": "Yarrow (Achillea millefolium)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/yarrow",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 107,
+      "titolo": "Rhubarb (Rheum rhabarbarum)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/rhubarb",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 108,
+      "titolo": "Catnip (Nepeta cataria)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/catnip",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 109,
+      "titolo": "Hosta (Hosta plantaginea)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hosta",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 110,
+      "titolo": "Peony (Paeonia officinalis)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/peony",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 111,
+      "titolo": "Turf Lily (Liriope muscari)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/turf-lily",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 112,
+      "titolo": "Coral Bells (Heuchera sanguinea)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/coral-bells",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 113,
+      "titolo": "Coreopsis (Coreopsis spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/coreopsis",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 114,
+      "titolo": "Hollyhock (Alcea rosea)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hollyhock",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 115,
+      "titolo": "Globe Thistle (Echinops spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/globe-thistle",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 116,
+      "titolo": "Cardinal Flower (Lobelia cardinalis)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cardinal-flower",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 117,
+      "titolo": "Buttercup (Ranunculus spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/buttercup",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 118,
+      "titolo": "Giant Hogweed (Heracleum maximum)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/giant-hogweed",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 119,
+      "titolo": "Moss Phlox (Phlox subulata)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/moss-phlox",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 120,
+      "titolo": "Asparagus Fern (Asparagus densiflorus)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 121,
+      "titolo": "Aconitum spp. (monkshood)",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=2",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 122,
+      "titolo": "Asclepias spp. (milkweed)",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=17",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 123,
+      "titolo": "Atropa belladonna",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=19",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 124,
+      "titolo": "Convallaria majalis",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=30",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 125,
+      "titolo": "Delphinium spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=33",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 126,
+      "titolo": "Dicentra spp. (bleeding heart)",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=34",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 127,
+      "titolo": "Digitalis purpurea",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=35",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 128,
+      "titolo": "Euphorbia spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=38",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 129,
+      "titolo": "Helleborus niger",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=44",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 130,
+      "titolo": "Iris spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=47",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 131,
+      "titolo": "Lobelia spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=53",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 132,
+      "titolo": "Lupinus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=55",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 133,
+      "titolo": "Papaver spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=63",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 134,
+      "titolo": "Ranunculus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=71",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 135,
+      "titolo": "Rheum rhaponticum (rhubarb)",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=72",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 136,
+      "titolo": "Senecio spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=79",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 137,
+      "titolo": "Urtica spp. (stinging nettle)",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=90",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 138,
+      "titolo": "Veratrum californicum",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=92",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 139,
+      "titolo": "Regolamento (UE) n. 1143/2014 sulle specie esotiche invasive",
+      "sito": "EUR-Lex, Gazzetta ufficiale dell'Unione europea",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj/ita",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Art. 7 (Restrizioni), par. 1"
+    },
+    {
+      "id": 140,
+      "titolo": "Regolamento di esecuzione (UE) 2016/1141 (prima lista unionale), GU L 189 del 14.7.2016",
+      "sito": "Boletín Oficial del Estado, copia della Gazzetta ufficiale UE",
+      "url": "https://www.boe.es/doue/2016/189/L00004-00008.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato: Heracleum persicum, Heracleum sosnowskyi, Persicaria perfoliata"
+    },
+    {
+      "id": 141,
+      "titolo": "Regolamento di esecuzione (UE) 2017/1263 (seconda lista unionale)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2017_1263_seconda_lista_unionale.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato: Asclepias syriaca, Heracleum mantegazzianum"
+    },
+    {
+      "id": 142,
+      "titolo": "Regolamento di esecuzione (UE) 2022/1203 (quarta lista unionale), GU L 186 del 13.7.2022",
+      "sito": "Boletín Oficial del Estado, copia della Gazzetta ufficiale UE",
+      "url": "https://www.boe.es/doue/2022/186/L00010-00013.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato, punto 1: Koenigia polystachya"
+    },
+    {
+      "id": 143,
+      "titolo": "Regolamento di esecuzione (UE) 2025/1422 (quinta lista unionale)",
+      "sito": "ISPRA, portale delle specie esotiche invasive",
+      "url": "https://www.specieinvasive.isprambiente.it/images/liste/reg_Esecuzione_2025_1422_quinta_lista_unionale.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Allegato, punto 1: Reynoutria japonica, R. sachalinensis, R. × bohemica"
+    },
+    {
+      "id": 144,
+      "titolo": "A second update to the checklist of the vascular flora alien to Italy (Galasso et al. 2024, Plant Biosystems 158: 297-340)",
+      "sito": "Università Mediterranea di Reggio Calabria, archivio IRIS",
+      "url": "https://iris.unirc.it/retrieve/handle/20.500.12318/149937/428170/Checklist_Aliene_2024%20PostPrint.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Elenco per famiglia, stato N INV"
+    },
+    {
+      "id": 145,
+      "titolo": "DGR 2658/2019: aggiornamento delle liste nere delle specie alloctone",
+      "sito": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/quadro-normativo-specie-aliene-invasive/allegati/dgr-2658-2019-aggiornamento-delle-liste-nere-delle-specie-alloctone.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Lista nera delle specie vegetali"
+    },
+    {
+      "id": 146,
+      "titolo": "Gli obblighi in breve (aggiornamento 2022)",
+      "sito": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/quadro-normativo-specie-aliene-invasive/allegati/gli-obblighi-in-breve-aggiornamento-2022.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Liste nere regionali: cosa è vietato"
+    },
+    {
+      "id": 147,
+      "titolo": "Commestibile o velenosa?",
+      "sito": "ATS Val Padana (Regione Lombardia), Sicurezza alimentare",
+      "url": "https://www.ats-valpadana.it/system/files/news/files/589/814/Commestibile%20o%20velenosa.pdf",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "La mandragora o mandragola"
+    },
+    {
+      "id": 148,
+      "titolo": "Atropine poisoning by Mandragora autumnalis. A report of 15 cases (Jiménez-Mejías et al. 1990, Med Clin 95: 689-692)",
+      "sito": "Hospital Universitario Virgen del Rocío, Siviglia (riassunto su PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2087109/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Riassunto"
+    },
+    {
+      "id": 149,
+      "titolo": "Six clinical cases of Mandragora autumnalis poisoning (Piccillo et al. 2002, Eur J Emerg Med 9: 342-347)",
+      "sito": "Università di Catania (riassunto su PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12501035/",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Riassunto"
+    },
+    {
+      "id": 150,
+      "titolo": "Guida alla raccolta flora in Piemonte: normativa e procedure",
+      "sito": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/node/1737",
+      "consultato": "2026-12-16",
+      "livello": "A",
+      "punto": "Raccolta della flora spontanea, specie a protezione assoluta"
+    }
+  ],
+  "verifica": {
+    "controlliAutomatici": "2026-12-16"
+  },
+  "versione": 1,
+  "aggiornata": "2026-12-16"
+}

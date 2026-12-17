@@ -480,7 +480,10 @@
       18,
       19,
       20,
-      21
+      21,
+      22,
+      23,
+      24
     ],
     "frasi": [
       {
@@ -577,6 +580,19 @@
         "fonti": [
           20,
           21
+        ]
+      },
+      {
+        "taxa": [
+          "Clivia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La clivia è tossica per le persone e per cani e gatti (due fonti per ciascuno): se mangiata dà vomito, salivazione e diarrea; in grande quantità anche convulsioni e disturbi del cuore. La parte più velenosa è il bulbo. Il succo può irritare la pelle.",
+        "fonti": [
+          22,
+          23,
+          24
         ]
       }
     ]
@@ -769,6 +785,33 @@
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Poison Severity, Poison Symptoms, Tags"
+    },
+    {
+      "id": 22,
+      "titolo": "Clivia Lily (Clivia spp.)",
+      "sito": "ASPCA",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/clivia-lily",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 23,
+      "titolo": "Clivia miniata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/clivia-miniata/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poison Severity, Poison Symptoms, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 24,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Clivia spp."
     }
   ],
   "verifica": {

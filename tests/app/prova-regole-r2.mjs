@@ -737,6 +737,34 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   ok(dr.persone === "tossica (una fonte)" && dr.animali === "tossica" && dt.animali === "tossica" && ds.animali === "tossica" && ds.persone === "tossica (una fonte)" && /una fonte sola/.test(dr.nota) && /Dracaena sanderiana/.test(dr.nota), "Dracene (anche la sansevieria, col nome nuovo e con quello vecchio): persone tossica (una fonte, sul bambù della fortuna), animali tossica (due fonti), con la riga antiveleni");
 }
 
+// Erbacee perenni, blocco 2 (2026-12-16): scheda del tipo verificata
+{
+  const sc = (sp) => scegliScheda(sp, sp.split(" ")[0], "").scheda?.id ?? null;
+  const fuori = ["Hosta plantaginea", "Helleborus × hybridus", "Paeonia lactiflora", "Iris germanica", "Echinacea purpurea", "Aconitum napellus", "Dianthus caryophyllus", "Acanthus mollis", "Liriope muscari", "Salvia nemorosa", "Euphorbia characias", "Saxifraga × arendsii", "Urtica dioica", "Rheum rhabarbarum", "Heracleum mantegazzianum", "Reynoutria japonica"].filter((s) => sc(s) !== "tipo/erbacee-perenni");
+  ok(fuori.length === 0, "Perenni: scheda verificata per i quattro gruppi, le specie spostate e le invasive" + (fuori.length ? " — fuori: " + fuori.join(", ") : ""));
+  const pe = t("erbacee-perenni");
+  const w = (sp) => tossicitaPerPianta(pe, sp, sp.split(" ")[0], "");
+  const tab = [
+    ["Aconitum napellus", "tossica", "tossica (una fonte)"], ["Digitalis purpurea", "tossica", "tossica"], ["Convallaria majalis", "tossica", "tossica"],
+    ["Helleborus niger", "tossica", "tossica"], ["Delphinium elatum", "tossica", "tossica"], ["Iris germanica", "tossica", "tossica"],
+    ["Dianthus caryophyllus", "tossica", "tossica"], ["Hosta plantaginea", "non verificata", "tossica"], ["Paeonia lactiflora", "non verificata", "tossica (una fonte)"],
+    ["Liriope muscari", "tossica (una fonte)", "non tossica"], ["Heuchera sanguinea", "non verificata", "non tossica"], ["Rheum rhabarbarum", "non verificata", "tossica"],
+    ["Urtica dioica", "tossica", "tossica (una fonte)"], ["Heracleum mantegazzianum", "tossica", "tossica"], ["Euphorbia characias", "tossica", "tossica"],
+    ["Salvia nemorosa", "non verificata", "non verificata"], ["Echinacea purpurea", "non verificata", "non verificata"], ["Phlox subulata", "non verificata", "non tossica"],
+    ["Phlox paniculata", "non verificata", "non verificata"], ["Nepeta cataria", "non verificata", "tossica"], ["Asparagus officinalis", "non verificata", "tossica (una fonte)"], ["Mandragora autumnalis", "tossica", "non verificata"],
+  ].filter(([s, p, a]) => w(s).persone !== p || w(s).animali !== a).map(([s, p, a]) => `${s}: ${w(s).persone}/${w(s).animali} (attesi ${p}/${a})`);
+  ok(tab.length === 0, "Perenni: tabella della tossicità (aconito, digitale, mughetto, elleboro, delfinio, iris, garofano, hosta, peonia, liriope, heuchera, rabarbaro, ortica, panace, euforbie, valori generali)" + (tab.length ? " — " + tab.join("; ") : ""));
+  ok(/una fonte sola/.test(w("Liriope muscari").nota) && /nessun|senza casi/.test(w("Liriope muscari").nota) && /solo i gambi/.test(w("Rheum rhabarbarum").nota), "Perenni: liriope 'una fonte, gravità bassa, è prudenza'; rabarbaro 'si mangiano solo i gambi'");
+  ok(/guanti/.test(w("Urtica dioica").nota) && /foglie giovani, ben cotte, si mangiano/.test(w("Urtica dioica").nota) && /borragine/.test(w("Mandragora officinarum").nota), "Perenni: ortica pericolosa al contatto, foglie giovani cotte commestibili; mandragola scambiata per borragine");
+  const cl = tossicitaPerPianta(t("foglia-tropicale"), "Clivia miniata", "Clivia", ""), dc = ["Dianthus chinensis", "Dianthus barbatus"].map((s) => tossicitaPerPianta(t("annuali"), s, "Dianthus", ""));
+  ok(cl.persone === "tossica" && cl.animali === "tossica" && dc.every((x) => x.persone === "tossica" && x.animali === "tossica") && tipoDi("Sansevieria trifasciata") === "foglia-tropicale", "Clivia tossica; garofanino cinese e garofano dei poeti tossici come il genere Dianthus; nome vecchio Sansevieria nelle tropicali da foglia");
+  const sch = scegliScheda("Hosta plantaginea", "Hosta", "").scheda;
+  const dis = Object.values(sch.sezioni).flatMap((z) => z.lineeGuida.disaccordi ?? []);
+  const ecc = sch.eccezioni.join(" ");
+  ok(dis.length === 5 && dis.every((d) => d.sceltaPrudente) && /Reynoutria japonica, R\. sachalinensis e l'ibrido R\. × bohemica\) dal 2025/.test(ecc) && /Heracleum mantegazzianum\) e Asclepias syriaca dal 2017/.test(ecc) && /Non si possono tenere, coltivare/.test(ecc) && /Lombardia/.test(ecc) && /introdurle o liberarle negli ambienti naturali/.test(ecc) && /tua regione/.test(ecc) && /non copre la coltivazione dell'orto/.test(sch.siApplicaA), "Perenni: cinque disaccordi con la via prudente; specie vietate dall'UE con le date; Lombardia; regole della tua regione; orto non coperto");
+  ok(sch.falsiMiti.length === 2 && !sch.fonti.some((x) => /mobot|missouribotanicalgarden/.test(x.url)), "Perenni: due falsi miti; nessuna fonte del Missouri Botanical Garden");
+}
+
 // Lettura del JSON del modello (gpt-oss-20b chiudeva con una graffa in meno)
 ok(JSON.stringify(leggiJson('{"a":{"b":[1,2]}')) === '{"a":{"b":[1,2]}}', "JSON: aggiunta la graffa finale mancante (caso gpt-oss)");
 ok(JSON.stringify(leggiJson('Ecco: {"a":"testo con } e ]"}')) === '{"a":"testo con } e ]"}', "JSON: le parentesi dentro i testi non si contano");

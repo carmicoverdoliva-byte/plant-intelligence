@@ -684,7 +684,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Dipende dalla pianta. Ipomea, garofanini e garofano dei poeti sono tossici per gli animali (due fonti); begonia, coleus, pervinca del Madagascar, lobelia, pisello odoroso, portulaca e nasturzio lo sono secondo una fonte sola. Petunia, zinnia, celosia e gerbera non sono tossiche per gli animali (due fonti); la calendula non lo è per cani e gatti (due fonti). Per le persone una fonte sola segnala pervinca del Madagascar, lobelia, coleus, pisello odoroso, ipomea, tagete, garofanini e pratolina. Per le altre non abbiamo dati verificati: tieni bambini e animali lontani da semi e foglie.",
+    "nota": "Dipende dalla pianta. Ipomea, garofanini e garofano dei poeti sono tossici per gli animali (due fonti); begonia, coleus, pervinca del Madagascar, lobelia, pisello odoroso, portulaca e nasturzio lo sono secondo una fonte sola. Petunia, zinnia, celosia e gerbera non sono tossiche per gli animali (due fonti); la calendula non lo è per cani e gatti (due fonti). Per le persone una fonte sola segnala pervinca del Madagascar, lobelia, coleus, pisello odoroso, ipomea, tagete e pratolina; garofanini e garofano dei poeti sono tossici in modo lieve anche per le persone (tre fonti). Per le altre non abbiamo dati verificati: tieni bambini e animali lontani da semi e foglie.",
     "fonti": [
       11,
       15,
@@ -726,7 +726,9 @@
       60,
       61,
       62,
-      63
+      63,
+      64,
+      65
     ],
     "casi": [
       {
@@ -808,13 +810,15 @@
           "Dianthus chinensis",
           "Dianthus barbatus"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Garofanino cinese e garofano dei poeti sono tossici per cani, gatti e cavalli (due fonti: una su un'altra specie dello stesso genere, il garofano D. caryophyllus): lievi disturbi alla pancia e alla pelle. Per le persone una fonte sola (NC State) li segnala con gravità bassa: le foglie possono irritare per poco la pelle e dare vomito; non è ancora confermato da una seconda fonte.",
+        "nota": "Garofanino cinese e garofano dei poeti sono tossici per cani, gatti e cavalli (due fonti: una su un'altra specie dello stesso genere, il garofano D. caryophyllus): lievi disturbi alla pancia e alla pelle. Anche per le persone sono tossici in modo lieve (tre fonti): possono irritare la pelle o dare allergia, e se mangiati dare vomito.",
         "fonti": [
           27,
           44,
-          62
+          62,
+          64,
+          65
         ]
       },
       {
@@ -1545,6 +1549,24 @@
       "consultato": "2026-12-01",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 64,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Dianthus spp. (pink)"
+    },
+    {
+      "id": 65,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/Advice/Profile?PID=524",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Categoria C: Dianthus (carnation, sweet William)"
     }
   ],
   "verifica": {

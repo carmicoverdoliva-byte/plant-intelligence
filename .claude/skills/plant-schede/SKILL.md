@@ -23,7 +23,7 @@ Per **ogni pianta e ogni sezione** cerca almeno **2 fonti** (3 se i dati sono nu
 
 | Livello | Esempi | Cosa può sostenere |
 |---|---|---|
-| **A — scientifico/istituzionale** | orti botanici (Kew, Missouri Botanical Garden), università e servizi di divulgazione (NC State, UF/IFAS, università italiane), enti di ricerca (CREA, Georgofili), RHS, servizi pubblici, studi pubblicati | tutto: numeri, tossicità, verdetti dei falsi miti |
+| **A — scientifico/istituzionale** | orti botanici (non Kew né Missouri Botanical Garden: bloccano l'AI), università e servizi di divulgazione (NC State, UF/IFAS, università italiane), enti di ricerca (CREA, Georgofili), RHS, servizi pubblici, studi pubblicati | tutto: numeri, tossicità, verdetti dei falsi miti |
 | **B — vivai specializzati e associazioni** | vivai con schede tecniche serie (es. Vivai Le Georgiche), associazioni di settore | consigli pratici; numeri solo se d'accordo con una fonte A o con un'altra B |
 | **C — riviste e blog di settore affidabili** | siti confermati in `fonti-editoriali.md` (Vita in Campagna, Gardenia…) | consigli pratici coerenti con A/B; mai da soli per un numero, per la tossicità o per un verdetto |
 
@@ -91,6 +91,11 @@ fonte).
    - **Fonti su un'altra specie dello stesso genere** (decisione dell'utente del 2026-12-01): valgono per gli avvisi di
      pericolo ("tossica", "tossica (una fonte)"), scrivendo sempre nella nota di quale specie parla la fonte (es. lobelia,
      pisello odoroso, portulaca). Per dire **"non tossica"** invece non bastano (es. girasole: resta "non verificata").
+   - **Piante che si mangiano** (decisioni dell'utente del 2026-12-16 e 2026-12-17): per le persone "non verificata", con
+     un avviso chiaro nella nota su ciò che non si mangia (es. rabarbaro: solo i gambi, cotti). L'eccezione riguarda
+     **l'ingestione, non i pericoli da contatto**: se la pianta punge, ustiona o irrita la pelle valgono le regole
+     normali, e la nota dice anche che cosa si mangia e come (es. ortica: "tossica" perché punge; le foglie giovani,
+     cotte, si mangiano).
    - Altrimenti "non verificata" con il consiglio prudente.
    Vale per i casi, per i valori generali delle schede del tipo e per il testo delle note di famiglia (dove la fonte
    è una sola, si dice).
