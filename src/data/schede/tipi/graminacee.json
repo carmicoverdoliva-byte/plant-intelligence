@@ -780,7 +780,8 @@
       24,
       25,
       26,
-      43
+      43,
+      44
     ],
     "casi": [
       {
@@ -819,13 +820,14 @@
         "taxa": [
           "Cortaderia selloana"
         ],
-        "persone": "non verificata",
+        "persone": "tossica (una fonte)",
         "animali": "non tossica",
-        "nota": "L'erba della pampas non è tossica per cani, gatti e cavalli (due fonti). Per le persone non abbiamo dati verificati sulla tossicità, ma le foglie sono molto taglienti: maneggiala con guanti spessi e occhiali.",
+        "nota": "L'erba della pampas non è tossica per cani, gatti e cavalli (due fonti). Per le persone una fonte sola (Università della California) la mette tra le piante pericolose se si mangiano; non è ancora confermato da una seconda. Il rischio più comune sono le foglie, molto taglienti: maneggiala con guanti spessi e occhiali.",
         "fonti": [
           13,
           15,
-          17
+          17,
+          44
         ]
       },
       {
@@ -867,6 +869,29 @@
         "fonti": [
           23,
           24
+        ]
+      },
+      {
+        "taxa": [
+          "Cynodon"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti se hai la pelle sensibile. Per le persone una fonte sola (Università della California su Cynodon dactylon) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          44
+        ]
+      },
+      {
+        "taxa": [
+          "Festuca"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Dà irritazione della pelle a chi è sensibile. Per gli animali il pericolo noto riguarda un'altra specie, la Festuca arundinacea, che può far ammalare cavalli e bovini al pascolo per colpa di un fungo: sulle festuche da giardino non abbiamo dati verificati. Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda.",
+        "fonti": [
+          43,
+          44
         ]
       }
     ]
@@ -1265,6 +1290,15 @@
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 44,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Cynodon dactylon, Festuca, Cortaderia"
     }
   ]
 }

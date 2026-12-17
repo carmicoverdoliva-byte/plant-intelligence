@@ -746,7 +746,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Dipende dall'albero. Per la maggior parte degli alberi di questo tipo non abbiamo dati verificati: per prudenza tieni bambini e animali lontani da foglie, semi e frutti. Sono tossici per gli animali la melia e i ciliegi da fiore (due fonti); l'acero rosso lo è per i cavalli (due fonti); l'albizia secondo una fonte sola. La lagerstroemia non è tossica per gli animali (due fonti). Per le persone sono velenosi i frutti della melia e i semi del ginkgo (più fonti).",
+    "nota": "Dipende dall'albero. Sono velenosi per le persone maggiociondolo, robinia, ippocastano, sofora, eucalipto, quercia, edera velenosa (Toxicodendron), i frutti della melia, i semi del ginkgo e i semi dei ciliegi da fiore (almeno due fonti ciascuno). Sono tossici per gli animali melia, ciliegi da fiore, robinia, ippocastano, aralia ed eucalipto; per i cavalli anche aceri e querce (due fonti ciascuno). La lagerstroemia non è tossica per gli animali (due fonti). Per quelli senza dati verificati, tieni bambini e animali lontani da foglie, semi e frutti.",
     "fonti": [
       15,
       18,
@@ -760,7 +760,34 @@
       35,
       36,
       37,
-      38
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
     ],
     "casi": [
       {
@@ -778,25 +805,6 @@
       },
       {
         "taxa": [
-          "Prunus serrulata",
-          "Prunus yedoensis",
-          "Prunus subhirtella",
-          "Prunus sargentii",
-          "Prunus incisa",
-          "Prunus campanulata",
-          "Prunus speciosa",
-          "Prunus jamasakura"
-        ],
-        "persone": "non verificata",
-        "animali": "tossica",
-        "nota": "I ciliegi da fiore sono tossici per cani, gatti e cavalli (due fonti): foglie, rametti e semi contengono sostanze che liberano cianuro, soprattutto quando le foglie appassiscono. I segni sono mucose rosso mattone, pupille dilatate, fatica a respirare e shock. Raccogli i rami potati. Per le persone non abbiamo dati verificati: per prudenza non far mangiare ai bambini semi e foglie.",
-        "fonti": [
-          24,
-          25
-        ]
-      },
-      {
-        "taxa": [
           "Albizia"
         ],
         "persone": "non verificata",
@@ -810,23 +818,12 @@
         "taxa": [
           "Acer rubrum"
         ],
-        "persone": "non verificata",
+        "persone": "tossica (una fonte)",
         "animali": "tossica",
-        "nota": "L'acero rosso è tossico per i cavalli (due fonti), soprattutto le foglie appassite, che danneggiano il sangue. Per cani e gatti l'ASPCA lo dà come non tossico. Non lasciare foglie cadute o rami potati dove pascolano i cavalli. Per le persone non abbiamo dati verificati.",
+        "nota": "Dà irritazione della pelle a chi è sensibile. L'acero rosso danneggia il sangue dei cavalli, soprattutto con le foglie appassite. Per cani e gatti l'ASPCA lo dà come non tossico. Non lasciare foglie cadute o rami potati dove pascolano i cavalli. Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per cavalli due fonti segnalano un pericolo (ASPCA; Cornell).",
         "fonti": [
           15,
-          38
-        ]
-      },
-      {
-        "taxa": [
-          "Acer"
-        ],
-        "persone": "non verificata",
-        "animali": "non verificata",
-        "nota": "Per questo acero non abbiamo dati verificati sulla tossicità. Le foglie appassite dell'acero rosso sono tossiche per i cavalli (due fonti, ASPCA e Cornell): per prudenza non lasciare foglie e rami di acero dove pascolano i cavalli e tienili lontani da bambini e animali.",
-        "fonti": [
-          15,
+          36,
           38
         ]
       },
@@ -864,6 +861,301 @@
         "nota": "Per la magnolia non abbiamo dati verificati: una fonte sola (ASPCA) dice che la magnolia stellata non è tossica per cani, gatti e cavalli, ma ne servono due per dirlo. Per prudenza tienila lontana da bambini e animali.",
         "fonti": [
           18
+        ]
+      },
+      {
+        "taxa": [
+          "Aesculus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'ippocastano è velenoso, soprattutto i semi, che somigliano alle castagne ma non si mangiano mai: vomito, diarrea, debolezza, pupille dilatate e, nei casi gravi, paralisi. Negli animali anche convulsioni e coma. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State su Aesculus hippocastanum; Università della California; RHS; Cornell). Per gli animali tre fonti segnalano un pericolo: NC State su Aesculus hippocastanum per cani, gatti e cavalli; ASPCA per cani, gatti e cavalli; Cornell per bovini e capre.",
+        "fonti": [
+          36,
+          37,
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "taxa": [
+          "Ailanthus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Usa guanti e maniche lunghe quando tagli l'ailanto. Per le persone due fonti segnalano che può irritare la pelle (Università della California su Ailanthus altissima; RHS); una fonte sola (Università della California su Ailanthus altissima) segnala anche un pericolo se si mangia. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36,
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Alnus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti quando lo poti. Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Aralia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Corteccia, radici e bacche acerbe dell'aralia, se mangiate, danno salivazione, vomito e diarrea; corteccia e radici irritano anche la pelle: usa i guanti. Per le persone una fonte sola (NC State su Aralia spinosa) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Aralia spinosa; ASPCA su Aralia spinosa).",
+        "fonti": [
+          42,
+          43
+        ]
+      },
+      {
+        "taxa": [
+          "Betula"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti quando la poti, se hai la pelle sensibile. Per le persone una fonte sola (Università della California) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Cornus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti quando lo poti. Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Cotinus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La linfa resinosa dell'albero della nebbia può dare dermatite, soprattutto a chi è già allergico all'edera velenosa, sua parente: usa i guanti quando lo poti. Per le persone due fonti segnalano che può irritare la pelle (Università della California su Cotinus coggygria; NC State su Cotinus coggygria). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36,
+          44
+        ]
+      },
+      {
+        "taxa": [
+          "Eucalyptus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Foglie e corteccia dell'eucalipto, se mangiate, danno salivazione, vomito, diarrea, abbattimento e debolezza; toccarle può irritare la pelle. L'olio essenziale è molto tossico se ingerito. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California) e dicono che può irritare la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          36,
+          45,
+          46
+        ]
+      },
+      {
+        "taxa": [
+          "Fraxinus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti quando lo poti. Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Fremontodendron"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Dà fastidio a pelle e occhi: usa guanti e occhiali quando lo poti. Per le persone una fonte sola (RHS) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Heteromeles"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Non mangiarne foglie e bacche. Per le persone una fonte sola (Università della California su Heteromeles arbutifolia) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Laburnum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il maggiociondolo è velenoso in ogni parte. Il pericolo maggiore sono i baccelli con i semi: nausea, vomito e, con dosi alte, forte sonnolenza, convulsioni e coma. Insegna ai bambini a non toccarli. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State su Laburnum anagyroides; Università della California su Laburnum anagyroides; RHS; Cornell su Laburnum anagyroides). Per gli animali due fonti segnalano un pericolo: NC State su Laburnum anagyroides per cavalli e capre; Cornell su Laburnum anagyroides per cani, cavalli, bovini e maiali.",
+        "fonti": [
+          36,
+          37,
+          47,
+          48
+        ]
+      },
+      {
+        "taxa": [
+          "Quercus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Foglie e ghiande, nei cavalli, danno mal di pancia, stitichezza e poi diarrea, anche con sangue; le ghiande possono bloccare l'intestino. Non lasciarle mangiare. Per le persone due fonti segnalano un pericolo se si mangia (Università della California; NC State su Quercus alba); può anche irritare la pelle (Università della California). Per gli animali tre fonti segnalano un pericolo: NC State per cavalli; ASPCA per cavalli; Cornell per cavalli e bovini.",
+        "fonti": [
+          36,
+          49,
+          50,
+          51,
+          52
+        ]
+      },
+      {
+        "taxa": [
+          "Robinia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La robinia ha corteccia, foglie e semi velenosi: vomito, diarrea con sangue, debolezza, polso debole e, nei casi gravi, la morte. Per NC State i fiori sono commestibili, il resto della pianta no. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State su Robinia pseudoacacia; Università della California su Robinia pseudoacacia; RHS su Robinia pseudoacacia; Cornell su Robinia pseudoacacia); può anche irritare la pelle (RHS su Robinia pseudoacacia). Per gli animali tre fonti segnalano un pericolo: NC State su Robinia pseudoacacia per cani, gatti e cavalli; ASPCA per cani, gatti e cavalli; Cornell su Robinia pseudoacacia per cavalli, bovini, pecore, capre e pollame.",
+        "fonti": [
+          36,
+          37,
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "taxa": [
+          "Schinus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Non mangiare le bacche e usa i guanti quando lo poti. Anche il falso pepe (Schinus molle) può irritare la pelle. Per le persone una fonte sola (Università della California su Schinus terebinthifolius) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Styphnolobium",
+          "Sophora"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Baccelli e semi della sofora, se mangiati, danno vomito, diarrea, agitazione e, nei casi gravi, coma. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Styphnolobium japonicum e Sophora davidii; RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          37,
+          56,
+          57
+        ]
+      },
+      {
+        "taxa": [
+          "Toxicodendron"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "L'edera velenosa e le piante simili fanno venire bolle e prurito forti, che durano a lungo. Non toccarle e non bruciarle mai: anche il fumo è pericoloso. Per cani, gatti e cavalli ASPCA e NC State le indicano non tossiche. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Toxicodendron radicans; RHS) e tre che può irritare la pelle (NC State su Toxicodendron radicans; Università della California su Toxicodendron diversilobum; RHS).",
+        "fonti": [
+          36,
+          37,
+          58,
+          59
+        ]
+      },
+      {
+        "taxa": [
+          "Triadica"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "L'albero del sego (il vecchio Sapium sebiferum), se mangiato, può dare nausea e vomito. Per le persone le fonti parlano di rischi diversi: una fonte sola (NC State su Triadica sebifera) segnala un pericolo se si mangia e una fonte sola (Università della California su Sapium sebiferum) che può irritare la pelle. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36,
+          60
+        ]
+      },
+      {
+        "taxa": [
+          "Vernicia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "L'albero del tung (Vernicia fordii) è molto velenoso in ogni parte: forti dolori alla pancia, vomito, diarrea, debolezza e respiro lento. Per le persone una fonte sola (NC State su Vernicia fordii) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          61
+        ]
+      },
+      {
+        "taxa": [
+          "Ulmus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti quando lo poti. Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Umbellularia"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Il profumo forte delle foglie può far starnutire e dare mal di testa. Non usarlo al posto dell'alloro. Per le persone due fonti segnalano che può irritare la pelle (Università della California su Umbellularia californica; NC State su Umbellularia californica). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          36,
+          62
+        ]
+      },
+      {
+        "taxa": [
+          "Acer"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Dà irritazione della pelle a chi è sensibile. Per i cavalli sono pericolose le foglie, soprattutto appassite: le fonti parlano dell'acero rosso e dell'acero saccarino, ma per prudenza non lasciare foglie e rami di nessun acero dove pascolano. Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per cavalli due fonti segnalano un pericolo (ASPCA su Acer rubrum; Cornell su Acer rubrum e Acer saccharinum).",
+        "fonti": [
+          15,
+          36,
+          38,
+          63
+        ]
+      },
+      {
+        "taxa": [
+          "Prunus serrulata",
+          "Prunus yedoensis",
+          "Prunus subhirtella",
+          "Prunus sargentii",
+          "Prunus incisa",
+          "Prunus campanulata",
+          "Prunus speciosa",
+          "Prunus jamasakura"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I ciliegi da fiore hanno foglie, rametti e semi con sostanze che liberano cianuro, soprattutto quando le foglie appassiscono: negli animali danno mucose rosso mattone, pupille dilatate, fatica a respirare e shock. Raccogli i rami potati e non far mangiare ai bambini semi e foglie. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Prunus 'Kanzan' e Prunus avium; Università della California: semi di ciliegio). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          24,
+          25,
+          36,
+          64,
+          65
         ]
       }
     ]
@@ -1191,7 +1483,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Melia, Ginkgo"
+      "punto": "Toxicity class: Melia, Ginkgo, Aesculus, Ailanthus altissima, Alnus, Betula, Cornus, Cotinus coggygria, Eucalyptus, Fraxinus, Heteromeles arbutifolia, Laburnum anagyroides, Quercus, Robinia pseudoacacia, Schinus terebinthifolius, Schinus molle, Toxicodendron diversilobum, Sapium sebiferum, Ulmus, Umbellularia californica, Acer spp., Prunus"
     },
     {
       "id": 37,
@@ -1200,7 +1492,7 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Plants potentially harmful to people: Ginkgo"
+      "punto": "Plants potentially harmful to people: Ginkgo, Aesculus, Ailanthus, Fremontodendron, Laburnum, Robinia pseudoacacia, Sophora, Toxicodendron"
     },
     {
       "id": 38,
@@ -1210,6 +1502,249 @@
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 39,
+      "titolo": "Aesculus hippocastanum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 40,
+      "titolo": "Aesculus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=4",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 41,
+      "titolo": "Buckeye",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/buckeye",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 42,
+      "titolo": "Aralia spinosa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/aralia-spinosa/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 43,
+      "titolo": "Angelica Tree",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/angelica-tree",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 44,
+      "titolo": "Cotinus coggygria",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 45,
+      "titolo": "Eucalyptus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/eucalyptus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 46,
+      "titolo": "Eucalyptus",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/eucalyptus",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 47,
+      "titolo": "Laburnum anagyroides",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/laburnum-anagyroides/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 48,
+      "titolo": "Laburnum anagyroides",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=48",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 49,
+      "titolo": "Quercus alba",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/quercus-alba/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 50,
+      "titolo": "Quercus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/quercus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 51,
+      "titolo": "Oak",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oak",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 52,
+      "titolo": "Quercus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=70",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 53,
+      "titolo": "Robinia pseudoacacia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/robinia-pseudoacacia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 54,
+      "titolo": "Robinia pseudoacacia",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=74",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 55,
+      "titolo": "Locust",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/locust",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 56,
+      "titolo": "Styphnolobium japonicum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/styphnolobium-japonicum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 57,
+      "titolo": "Sophora davidii",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/sophora-davidii/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 58,
+      "titolo": "Toxicodendron radicans",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/toxicodendron-radicans/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 59,
+      "titolo": "Poison Ivy",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poison-ivy",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 60,
+      "titolo": "Triadica sebifera",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/triadica-sebifera/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 61,
+      "titolo": "Vernicia fordii",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/vernicia-fordii/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 62,
+      "titolo": "Umbellularia californica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/umbellularia-californica/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 63,
+      "titolo": "Acer saccharinum",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=98",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 64,
+      "titolo": "Prunus 'Kanzan'",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-kanzan/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 65,
+      "titolo": "Prunus avium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-avium/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
     }
   ],
   "verifica": {

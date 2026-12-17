@@ -671,7 +671,10 @@
       10,
       11,
       14,
-      15
+      15,
+      16,
+      17,
+      18
     ],
     "casi": [
       {
@@ -701,17 +704,6 @@
       },
       {
         "taxa": [
-          "Opuntia"
-        ],
-        "persone": "non verificata",
-        "animali": "non verificata",
-        "nota": "Per le opunzie non abbiamo dati verificati sulla tossicità: una fonte sola (NC State, sull'opunzia rustica) le dà come non tossiche per cani, gatti e cavalli, ma ne servono due. Per le persone frutti e pale di alcune opunzie si mangiano, dopo aver tolto i glochidi: la stessa fonte avverte che irritano la pelle. Usa sempre i guanti.",
-        "fonti": [
-          5
-        ]
-      },
-      {
-        "taxa": [
           "Rhipsalidopsis",
           "Hatiora",
           "Rhipsalis",
@@ -724,6 +716,20 @@
           7,
           9,
           11
+        ]
+      },
+      {
+        "taxa": [
+          "Opuntia"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Frutti e pale di alcune opunzie si mangiano, ma solo dopo aver tolto i glochidi, i ciuffi di spine sottilissime che si piantano nella pelle: usa sempre i guanti e proteggi gli occhi. Per gli animali ASPCA e NC State le indicano non tossiche, ma le spine possono ferire. Per le persone due fonti segnalano che può irritare la pelle (RHS; NC State).",
+        "fonti": [
+          5,
+          16,
+          17,
+          18
         ]
       }
     ]
@@ -863,6 +869,33 @@
       "consultato": "2026-12-02",
       "livello": "A",
       "punto": "Toxicity"
+    },
+    {
+      "id": 16,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Opuntia"
+    },
+    {
+      "id": 17,
+      "titolo": "Opuntia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/opuntia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 18,
+      "titolo": "Tree Cactus",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tree-cactus",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
     }
   ],
   "verifica": {

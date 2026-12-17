@@ -563,7 +563,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Per la maggior parte delle conifere non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali. Il tasso invece è molto velenoso. Attenzione anche ai peli urticanti dei bruchi della processionaria sui pini.",
+    "nota": "Per la maggior parte delle conifere non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali. Il tasso invece è molto velenoso. La tuia è pericolosa se si mangia e irrita la pelle, come il cipresso di Leyland (due fonti ciascuno). Attenzione anche ai peli urticanti dei bruchi della processionaria sui pini.",
     "fonti": [
       3,
       4,
@@ -577,7 +577,10 @@
       20,
       25,
       26,
-      27
+      27,
+      28,
+      29,
+      30
     ],
     "casi": [
       {
@@ -636,10 +639,47 @@
           "Pinus"
         ],
         "persone": "non verificata",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (NC State, sul Pinus ponderosa, un'altra specie dello stesso genere) segnala un problema per i cavalli; la stessa fonte la indica come non tossica per cani e gatti. Non è ancora confermato da una seconda fonte. Per le persone non abbiamo dati verificati. Attenzione ai peli urticanti dei bruchi della processionaria.",
+        "animali": "tossica",
+        "nota": "I pini sono pericolosi per cavalli e bovini; per cani e gatti l'ASPCA lo dice non tossico. Per i cavalli lo segnalano NC State e l'ASPCA (che su questo non è sempre coerente); per i bovini l'ASPCA e Cornell: gli aghi possono causare aborti e parti prematuri. Le fonti parlano tutte del Pinus ponderosa, un'altra specie dello stesso genere. Per le persone non abbiamo dati verificati. Attenzione ai peli urticanti dei bruchi della processionaria.",
         "fonti": [
-          17
+          17,
+          28,
+          29,
+          30
+        ]
+      },
+      {
+        "taxa": [
+          "Abies"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti quando lo poti o tocchi la resina. Per le persone una fonte sola (Università della California su Abies balsamea) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          25
+        ]
+      },
+      {
+        "taxa": [
+          "Sequoia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti quando la poti e non mangiarne le parti. Per le persone una fonte sola (Università della California su Sequoia sempervirens) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          25
+        ]
+      },
+      {
+        "taxa": [
+          "Thuja"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La tuia non va mangiata e il contatto può dare allergia della pelle: pota la siepe con guanti e maniche lunghe. Per le persone due fonti segnalano un pericolo se si mangia (Università della California; RHS) e dicono che può irritare la pelle. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          25,
+          27
         ]
       },
       {
@@ -649,12 +689,13 @@
           "Cupressocyparis",
           "Hesperotropsis"
         ],
-        "persone": "non verificata",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Per il cipresso di Leyland non abbiamo dati verificati sulla tossicità. Le foglie possono irritare la pelle (due fonti): usa i guanti quando lo poti.",
+        "nota": "Pota il cipresso di Leyland con guanti e maniche lunghe. Per le persone due fonti segnalano che può irritare la pelle (RHS su Cuprocyparis leylandii; NC State su x Hesperotropsis leylandii). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
         "fonti": [
           3,
-          18
+          18,
+          27
         ]
       }
     ]
@@ -883,7 +924,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Podocarpus, Juniperus"
+      "punto": "Toxicity class: Podocarpus, Juniperus, Abies balsamea, Sequoia sempervirens, Thuja"
     },
     {
       "id": 26,
@@ -901,7 +942,34 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Plants potentially harmful to people: Juniperus"
+      "punto": "Plants potentially harmful to people: Juniperus, Thuja, Cuprocyparis leylandii"
+    },
+    {
+      "id": 28,
+      "titolo": "Ponderosa Pine (Pinus ponderosa)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ponderosa-pine",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 29,
+      "titolo": "Blackjack Pine (Pinus ponderosa)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/blackjack-pine",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 30,
+      "titolo": "Pinus ponderosa",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=66",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
     }
   ],
   "verifica": {

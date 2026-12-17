@@ -466,7 +466,7 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Molte aracee, come monstera e filodendro, contengono cristalli che irritano bocca e gola se masticate, e la linfa può irritare la pelle (vedi la nota sulla famiglia). In questo tipo ci sono molte aracee (per esempio spatifillo, anturio, aglaonema, dieffenbachia, zamioculcas), ma per ciascuna non abbiamo ancora due fonti. Finché non conosci la specie, tienila lontana da bambini e animali.",
+    "nota": "Dipende dalla pianta. Molte aracee di questo tipo (monstera, filodendro, spatifillo, anturio, aglaonema, alocasia, dieffenbachia) sono tossiche per persone e animali: contengono cristalli che irritano bocca e gola se masticate, e la linfa può irritare la pelle (almeno due fonti ciascuna). Anche la Zamia, la begonia e la tradescanzia sono tossiche per gli animali (due fonti). Finché non conosci la specie, tienila lontana da bambini e animali.",
     "fonti": [
       7,
       9,
@@ -487,7 +487,30 @@
       25,
       26,
       27,
-      28
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
     ],
     "frasi": [
       {
@@ -498,7 +521,7 @@
           7,
           9
         ],
-        "testo": "È un'aracea: molte aracee, come monstera e filodendro, contengono cristalli che irritano bocca e gola se masticate, e la linfa può irritare la pelle (vedi la nota sulla famiglia)."
+        "testo": "È un'aracea: molte aracee, come monstera, filodendro, spatifillo e dieffenbachia, contengono cristalli che irritano bocca e gola se masticate, e la linfa può irritare la pelle (vedi la nota sulla famiglia)."
       },
       {
         "per": [
@@ -508,7 +531,7 @@
           7,
           9
         ],
-        "testo": "Per le aracee di questo tipo (per esempio spatifillo, anturio, aglaonema, dieffenbachia, zamioculcas) non abbiamo ancora due fonti: tienila lontana da bambini e animali."
+        "testo": "Per questa aracea non abbiamo ancora dati verificati: per prudenza tienila lontana da bambini e animali e usa i guanti quando la tagli."
       }
     ],
     "casi": [
@@ -607,6 +630,166 @@
           22,
           23,
           24
+        ]
+      },
+      {
+        "taxa": [
+          "Dieffenbachia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La dieffenbachia è una delle piante da casa più pericolose: masticata brucia e gonfia labbra, lingua e gola e rende difficile parlare e deglutire. Per gli animali può essere mortale. La linfa irrita la pelle e può danneggiare gli occhi. Usa i guanti e tienila dove bambini e animali non arrivano. Per le persone tre fonti segnalano un pericolo se si mangia (NC State su Dieffenbachia seguine; Università della California; RHS) e dicono che può irritare la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Dieffenbachia seguine; ASPCA su Dieffenbachia amoena).",
+        "fonti": [
+          24,
+          25,
+          29,
+          30
+        ]
+      },
+      {
+        "taxa": [
+          "Spathiphyllum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Lo spatifillo è un'aracea: masticato brucia labbra, lingua e gola, fa salivare e può dare vomito. Tienilo lontano da bambini e animali. Per le persone tre fonti segnalano un pericolo se si mangia (NC State; Università della California; RHS) e due che può irritare la pelle (Università della California; RHS). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          24,
+          25,
+          31,
+          32
+        ]
+      },
+      {
+        "taxa": [
+          "Anthurium"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'anturio è un'aracea: masticato irrita e gonfia bocca, lingua e labbra, fa salivare e può dare vomito. La linfa irrita pelle e occhi: usa i guanti quando lo tagli. Per le persone tre fonti segnalano un pericolo se si mangia (NC State; Università della California; RHS) e dicono che può irritare la pelle. Per gli animali due fonti segnalano un pericolo: NC State per cani e gatti; ASPCA su Anthurium scherzerianum per cani, gatti e cavalli.",
+        "fonti": [
+          24,
+          25,
+          33,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Aglaonema"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'aglaonema è un'aracea: masticata irrita e gonfia bocca, lingua e labbra e rende difficile deglutire. Usa i guanti quando la tagli. Per le persone tre fonti segnalano un pericolo se si mangia (NC State; Università della California; RHS) e dicono che può irritare la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA su Aglaonema modestum).",
+        "fonti": [
+          24,
+          25,
+          35,
+          36
+        ]
+      },
+      {
+        "taxa": [
+          "Alocasia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'alocasia è un'aracea: masticata dà dolore e bruciore a labbra, bocca e gola, con nausea, vomito e diarrea; nei casi gravi può anche uccidere. La linfa irrita pelle e occhi: usa i guanti. Per le persone tre fonti segnalano un pericolo se si mangia (NC State; Università della California; RHS) e dicono che può irritare la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          24,
+          25,
+          37,
+          38
+        ]
+      },
+      {
+        "taxa": [
+          "Zamioculcas"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "La zamioculcas è un'aracea: se si mangiano molte foglie può dare vomito e diarrea. Usa i guanti quando la tagli o la rinvasi. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Zamioculcas zamiifolia; RHS); può anche irritare la pelle (RHS). Per cani e gatti una fonte sola (NC State su Zamioculcas zamiifolia) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          25,
+          39
+        ]
+      },
+      {
+        "taxa": [
+          "Strelitzia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Nella strelitzia le parti da evitare sono soprattutto frutti e semi: possono dare nausea e vomito, e agli animali sonnolenza, di solito in forma lieve. Per le persone una fonte sola (NC State su Strelitzia nicolai) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Strelitzia reginae; ASPCA su Strelitzia reginae).",
+        "fonti": [
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "taxa": [
+          "Tradescantia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La linfa e le foglie delle tradescanzie possono arrossare la pelle e far venire prurito, anche agli animali; mangiate, danno un fastidio di solito lieve a bocca e stomaco. Per le persone tre fonti segnalano che può irritare la pelle (NC State; Università della California; RHS); una fonte sola (NC State) segnala anche un pericolo se si mangia. Per gli animali due fonti segnalano un pericolo: NC State per cani e gatti; ASPCA su Tradescantia fluminensis per cani, gatti e cavalli.",
+        "fonti": [
+          24,
+          25,
+          43,
+          44
+        ]
+      },
+      {
+        "taxa": [
+          "Begonia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Nelle begonie la parte più tossica è quella sotto terra: cani e gatti possono vomitare e salivare. La linfa può irritare la pelle. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California: alcune specie) e dicono che può irritare la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          24,
+          45,
+          46
+        ]
+      },
+      {
+        "taxa": [
+          "Zamia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La zamia è molto pericolosa, soprattutto i semi: negli animali ne possono bastare uno o due per uccidere. Dà vomito e diarrea, anche con sangue, e danni al fegato. Se un animale ne mangia, chiama subito il veterinario. Per le persone una fonte sola (NC State su Zamia furfuracea) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          47,
+          48,
+          49
+        ]
+      },
+      {
+        "taxa": [
+          "Phoradendron"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le bacche di questo vischio americano, mangiate in quantità, danno vomito, diarrea, pressione bassa e fatica a respirare. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Phoradendron leucarpum; Università della California); può anche irritare la pelle (Università della California). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Phoradendron leucarpum; ASPCA su Phoradendron flavescens).",
+        "fonti": [
+          24,
+          50,
+          51
+        ]
+      },
+      {
+        "taxa": [
+          "Viscum"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Il vischio non va mangiato: attenzione ai rametti usati a Natale, con le bacche a portata dei bambini. Per le persone due fonti segnalano un pericolo se si mangia (Università della California su Viscum album; RHS su Viscum album). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          24,
+          25
         ]
       }
     ]
@@ -825,7 +1008,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Clivia spp., Caladium, Colocasia, Asparagus, Dracaena"
+      "punto": "Toxicity class: Clivia spp., Caladium, Colocasia, Asparagus, Dracaena, Dieffenbachia, Spathiphyllum, Anthurium, Aglaonema, Alocasia, Tradescantia, Begonia, Phoradendron, Viscum album"
     },
     {
       "id": 25,
@@ -834,7 +1017,7 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Plants potentially harmful to people: Caladium, Colocasia, Asparagus"
+      "punto": "Plants potentially harmful to people: Caladium, Colocasia, Asparagus, Dieffenbachia, Spathiphyllum, Anthurium, Aglaonema, Alocasia, Zamioculcas, Tradescantia, Viscum album"
     },
     {
       "id": 26,
@@ -862,6 +1045,213 @@
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Poison Symptoms, Poisonous to Humans, Tags"
+    },
+    {
+      "id": 29,
+      "titolo": "Dieffenbachia seguine",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dieffenbachia-seguine/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 30,
+      "titolo": "Charming Dieffenbachia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/charming-dieffenbachia",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 31,
+      "titolo": "Spathiphyllum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/spathiphyllum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 32,
+      "titolo": "Mauna Loa Peace Lily",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mauna-loa-peace-lily",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 33,
+      "titolo": "Anthurium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/anthurium/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 34,
+      "titolo": "Flamingo Flower",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/flamingo-flower",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 35,
+      "titolo": "Aglaonema",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/aglaonema/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 36,
+      "titolo": "Chinese Evergreen",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-evergreen",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 37,
+      "titolo": "Alocasia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/alocasia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 38,
+      "titolo": "Alocasia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alocasia",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 39,
+      "titolo": "Zamioculcas zamiifolia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 40,
+      "titolo": "Strelitzia nicolai",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/strelitzia-nicolai/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 41,
+      "titolo": "Strelitzia reginae",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/strelitzia-reginae/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 42,
+      "titolo": "Bird of Paradise Flower",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 43,
+      "titolo": "Tradescantia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tradescantia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 44,
+      "titolo": "Inch Plant",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/inch-plant",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 45,
+      "titolo": "Begonia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/begonia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 46,
+      "titolo": "Begonia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/begonia",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 47,
+      "titolo": "Zamia furfuracea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/zamia-furfuracea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 48,
+      "titolo": "Zamia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/zamia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 49,
+      "titolo": "Cardboard Palm",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cardboard-palm",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 50,
+      "titolo": "Phoradendron leucarpum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/phoradendron-leucarpum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 51,
+      "titolo": "Mistletoe &quot;American&quot;",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mistletoe-american",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
     }
   ],
   "verifica": {

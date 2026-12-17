@@ -572,7 +572,14 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     - Indirizzi nuovi di RHS e ASPCA; date della verifica in tutte le schede; nomi vecchi Poncirus e Schedonorus.
     - Nessuna delle fonti citate sta su un sito che vieta Claude (robots.txt controllati il 2026-12-17).
     - Prove automatiche nuove: fonti vietate, "tossica" con almeno due fonti, note coerenti con il valore, piante raggiungibili.
-    - Dubbi non corretti (circa 220 generi "non verificata" con fonti di pericolo già disponibili): in attesa dell'utente.
+    - Dubbi (circa 220 generi "non verificata" con fonti di pericolo già disponibili): risolti con il blocco qui sotto.
+  - **Blocco sulla tossicità dei generi "non verificata", 2026-12-17 (decisioni dell'utente):**
+    - Ogni pianta letta alla fonte (NC State, ASPCA, Cornell, Università della California, RHS): 240 casi nuovi o aggiornati.
+    - Piante che si mangiano: persone "non verificata" con l'avviso su parti verdi, semi o cottura; i pericoli da contatto
+      contano (fico, agrumi, ananas, opunzia, carota). Nasturzio e viola: "non verificata" per decisione dell'utente.
+    - Disaccordi: vale l'avviso (pampas, pittosporo, pini). Albero di giada e Ficus benjamina: persone "una fonte"
+      (decisione dell'utente), con le altre fonti sul genere dette nella nota.
+    - Verifica indipendente fatta; prove automatiche con una tabella di circa 60 piante.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

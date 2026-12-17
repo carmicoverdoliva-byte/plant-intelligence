@@ -643,7 +643,7 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Ficus, schefflera, yucca, cordyline e Polyscias sono tossici per cani e gatti (due fonti). La Cycas è molto pericolosa: tutte le parti, soprattutto i semi. Il banano è indicato non tossico per cani e gatti (due fonti). La linfa di ficus, schefflera e croton può irritare la pelle. Per le altre non abbiamo dati verificati: tienile lontane da bambini e animali.",
+    "nota": "Dipende dalla pianta. Alcune sono velenosissime per persone e animali: ricino, oleandro giallo, acocantera, cestro, brunfelsia, melia e la Cycas, soprattutto i semi. Ficus, schefflera, yucca, cordyline e Polyscias sono tossici per cani e gatti (due fonti). Il banano è indicato non tossico per cani e gatti (due fonti). La linfa di ficus, schefflera, frangipani e croton può irritare la pelle. Per quelle senza dati verificati, tienile lontane da bambini e animali.",
     "fonti": [
       3,
       6,
@@ -668,7 +668,42 @@
       31,
       32,
       33,
-      34
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
     ],
     "casi": [
       {
@@ -700,16 +735,17 @@
       },
       {
         "taxa": [
-          "Ficus"
+          "Ficus benjamina"
         ],
-        "persone": "non verificata",
+        "persone": "tossica (una fonte)",
         "animali": "tossica",
-        "nota": "I ficus sono tossici per cani e gatti (due fonti). Per le persone non abbiamo dati verificati su questo ficus; per l'albero della gomma e il ficus lyrata due fonti ciascuno dicono che il lattice può irritare la pelle: tienilo lontano dai bambini piccoli.",
+        "nota": "Quando si taglia, il benjamina perde un lattice bianco che può dare irritazione della pelle: usa i guanti e tienilo lontano dai bambini piccoli. Per le persone una fonte sola (RHS) parla proprio del benjamina: può irritare la pelle ed è pericoloso se si mangia. NC State e Università della California lo dicono dei ficus in generale, per la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
         "fonti": [
-          3,
           16,
           17,
-          19
+          33,
+          34,
+          68
         ]
       },
       {
@@ -802,14 +838,341 @@
       },
       {
         "taxa": [
-          "Polyscias"
+          "Acalypha"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "L'acalifa, se mangiata, dà vomito e diarrea; il succo può irritare la pelle. Per gli animali le fonti non sono d'accordo: l'ASPCA la dice tossica, NC State dice non tossiche Acalypha hispida e Acalypha wilkesiana. Per prudenza vale l'avviso. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Acalypha virginica; Università della California) e dicono che può irritare la pelle. Per cani, gatti e cavalli una fonte sola (ASPCA su Acalypha godseffiana) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          33,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      },
+      {
+        "taxa": [
+          "Acokanthera"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "L'acocantera è molto velenosa: non mangiarne nessuna parte, nemmeno i frutti. Per le persone due fonti segnalano un pericolo se si mangia (Università della California; RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Allamanda"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "L'allamanda, se mangiata in quantità, può dare nausea, diarrea, labbra gonfie e febbre; la linfa irrita pelle e occhi: usa i guanti quando la poti. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Allamanda cathartica; RHS) e dicono che può irritare la pelle. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          34,
+          40
+        ]
+      },
+      {
+        "taxa": [
+          "Ageratina"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'Ageratina altissima (il vecchio Eupatorium rugosum) è molto velenosa: debolezza, nausea, vomito, danni al cuore e coma. È pericoloso anche il latte delle mucche che l'hanno mangiata. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Ageratina altissima; Cornell su Eupatorium rugosum). Per gli animali due fonti segnalano un pericolo: NC State su Ageratina altissima per cavalli; Cornell su Eupatorium rugosum per cani, cavalli, bovini, pecore, capre e conigli.",
+        "fonti": [
+          41,
+          42
+        ]
+      },
+      {
+        "taxa": [
+          "Brachychiton"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti quando lo poti. Per le persone una fonte sola (Università della California su Brachychiton populneus) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33
+        ]
+      },
+      {
+        "taxa": [
+          "Brunfelsia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La brunfelsia è molto pericolosa: vomito, diarrea, salivazione, tremori e convulsioni, anche per diversi giorni. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Brunfelsia pauciflora; RHS); può anche irritare la pelle (NC State su Brunfelsia pauciflora). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Brunfelsia pauciflora; ASPCA).",
+        "fonti": [
+          34,
+          43,
+          44
+        ]
+      },
+      {
+        "taxa": [
+          "Caesalpinia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Nella cesalpinia le parti da evitare sono soprattutto i semi: danno vomito e diarrea. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California su Caesalpinia gilliesii). Per gli animali due fonti segnalano un pericolo: NC State per cani e gatti; ASPCA su Caesalpinia gilliessi per cani, gatti e cavalli.",
+        "fonti": [
+          33,
+          45,
+          46
+        ]
+      },
+      {
+        "taxa": [
+          "Carissa"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "I frutti ben maturi della carissa si mangiano, ma il lattice, in quantità, dà vomito e diarrea. Per gli animali ASPCA e NC State la indicano non tossica, ma ha spine che possono ferire. Per le persone due fonti segnalano un pericolo se si mangia (Università della California su Carissa macrocarpa; NC State su Carissa macrocarpa).",
+        "fonti": [
+          33,
+          47,
+          48
+        ]
+      },
+      {
+        "taxa": [
+          "Cestrum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "I cestri sono molto velenosi: mal di testa, capogiri, allucinazioni, vomito, diarrea, spasmi e, nei casi gravi, paralisi e danni al fegato. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California). Per cani, gatti, cavalli e bovini una fonte sola (NC State) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          33,
+          49
+        ]
+      },
+      {
+        "taxa": [
+          "Cinnamomum camphora"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "L'albero della canfora non è quello della cannella: non usarne foglie e legno in cucina. Per le persone una fonte sola (Università della California) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33
+        ]
+      },
+      {
+        "taxa": [
+          "Clusia"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "La clusia può dare vomito e disturbi di stomaco. Per le persone non abbiamo dati verificati. Per cani, gatti e cavalli una fonte sola (ASPCA su Clusia major) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          50
+        ]
+      },
+      {
+        "taxa": [
+          "Coffea"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Il caffè si beve, ma la pianta tenuta in casa non va mangiata: può dare vomito e diarrea. Per le persone una fonte sola (Università della California su Coffea arabica) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33
+        ]
+      },
+      {
+        "taxa": [
+          "Corynocarpus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Non mangiarne nessuna parte. Per le persone una fonte sola (Università della California su Corynocarpus laevigata) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33
+        ]
+      },
+      {
+        "taxa": [
+          "Croton"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "Questi sono i veri Croton, non il croton da appartamento (Codiaeum). In grande quantità danno vomito e diarrea; il contatto può dare vesciche. Per le persone una fonte sola (NC State su Croton capitatus) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per cani, gatti, cavalli e bovini una fonte sola (NC State su Croton capitatus) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          51
+        ]
+      },
+      {
+        "taxa": [
+          "Erythrina"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "I semi dell'eritrina sono velenosi: danno vomito e diarrea. Tienili lontani dai bambini. Per le persone due fonti segnalano un pericolo se si mangia (Università della California; NC State su Erythrina herbacea). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33,
+          52
+        ]
+      },
+      {
+        "taxa": [
+          "Frangula"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "I frutti della frangola danno nausea, vomito e diarrea. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Frangula alnus; RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          34,
+          53
+        ]
+      },
+      {
+        "taxa": [
+          "Jatropha"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La jatropha è velenosa in ogni parte e la linfa può irritare la pelle: usa i guanti e tienila lontana da bambini e animali. Per le persone due fonti segnalano un pericolo se si mangia (Università della California; NC State su Jatropha podagrica) e dicono che può irritare la pelle. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33,
+          54
+        ]
+      },
+      {
+        "taxa": [
+          "Lyonia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La lionia è molto velenosa: salivazione, vomito, debolezza, battito lento e disturbi gravi del cuore, anche mortali. Possono bastare poche foglie. Per le persone una fonte sola (NC State su Lyonia lucida) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Lyonia lucida; ASPCA).",
+        "fonti": [
+          55,
+          56,
+          57
+        ]
+      },
+      {
+        "taxa": [
+          "Macadamia"
         ],
         "persone": "non verificata",
         "animali": "tossica",
-        "nota": "Le Polyscias sono indicate tossiche per cani e gatti (due fonti, su due specie diverse). Per le persone non abbiamo dati verificati: tienila comunque lontana dai bambini.",
+        "nota": "Le noci di macadamia si mangiano, ma non vanno mai date ai cani: debolezza, vomito, tremori, temperatura alta e muscoli rigidi. Per cani due fonti segnalano un pericolo (NC State su Macadamia integrifolia; ASPCA su Macadamia integrifolia).",
+        "fonti": [
+          58,
+          59
+        ]
+      },
+      {
+        "taxa": [
+          "Melia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I frutti della melia sono la parte più velenosa: vomito, diarrea, salivazione, debolezza e convulsioni. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Melia azedarach; Università della California su Melia azedarach). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Melia azedarach; ASPCA su Melia azedarach).",
+        "fonti": [
+          33,
+          60,
+          61
+        ]
+      },
+      {
+        "taxa": [
+          "Myoporum"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Non mangiare foglie e frutti. Per le persone una fonte sola (Università della California su Myoporum laetum) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33
+        ]
+      },
+      {
+        "taxa": [
+          "Myrsine"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Non mangiarne nessuna parte: può dare vomito e diarrea. Per le persone una fonte sola (Università della California su Myrsine africana) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33
+        ]
+      },
+      {
+        "taxa": [
+          "Plumeria"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Il frangipani irrita la pelle e gli occhi: usa i guanti quando lo poti. Per le persone due fonti segnalano che può irritare la pelle (Università della California su Plumeria rubra; RHS); una fonte sola (RHS) segnala anche un pericolo se si mangia. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          33,
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Polyscias"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La polyscias può dare vomito, perdita di appetito e abbattimento agli animali; la linfa irrita la pelle: usa i guanti quando la tagli. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California) e tre che può irritare la pelle (NC State; Università della California; RHS). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA su Polyscias guilfoylei).",
         "fonti": [
           31,
-          32
+          32,
+          33,
+          34,
+          62
+        ]
+      },
+      {
+        "taxa": [
+          "Ricinus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il ricino è velenosissimo: i semi contengono ricina, che può uccidere persone e animali. I disturbi (nausea, vomito, diarrea con sangue, debolezza) possono arrivare anche più tardi. Se qualcuno li ha ingeriti, chiama subito i soccorsi. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State su Ricinus communis; Università della California; RHS; Cornell su Ricinus communis); può anche irritare la pelle (NC State su Ricinus communis). Per cani, gatti e cavalli tre fonti segnalano un pericolo (NC State su Ricinus communis; ASPCA su Ricinus communis; Cornell su Ricinus communis).",
+        "fonti": [
+          33,
+          34,
+          63,
+          64,
+          65
+        ]
+      },
+      {
+        "taxa": [
+          "Thevetia",
+          "Cascabela"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'oleandro giallo è molto velenoso in ogni parte: negli animali dà vomito, diarrea e battito del cuore lento. La linfa può dare allergie della pelle e il fumo dei rami bruciati è dannoso. Per le persone due fonti segnalano un pericolo se si mangia (Università della California su Thevetia peruviana; NC State su Cascabela thevetia) e dicono che può irritare la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Cascabela thevetia; ASPCA su Thevetia peruviana).",
+        "fonti": [
+          33,
+          66,
+          67
+        ]
+      },
+      {
+        "taxa": [
+          "Ficus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Quando si tagliano, i ficus perdono un lattice bianco che può dare irritazione della pelle: usa i guanti e tienili lontani dai bambini piccoli. Masticarli può bruciare la bocca e far vomitare. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Ficus lyrata; RHS su Ficus benjamina) e tre che può irritare la pelle (NC State su Ficus lyrata; Università della California; RHS su Ficus benjamina). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Ficus benjamina e Ficus lyrata; ASPCA su Ficus benjamina).",
+        "fonti": [
+          3,
+          16,
+          17,
+          19,
+          33,
+          34,
+          68,
+          69
         ]
       }
     ],
@@ -1172,7 +1535,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Ficus, Schefflera"
+      "punto": "Toxicity class: Ficus, Schefflera, Acalypha, Acokanthera, Brachychiton populneus, Caesalpinia gilliesii, Carissa macrocarpa, Cestrum, Cinnamomum, Coffea arabica, Corynocarpus laevigata, Erythrina, Jatropha, Melia azedarach, Myoporum laetum, Myrsine africana, Plumeria rubra, Polyscias, Ricinus, Thevetia peruviana, Ficus spp."
     },
     {
       "id": 34,
@@ -1181,7 +1544,322 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Plants potentially harmful to people: Schefflera"
+      "punto": "Plants potentially harmful to people: Schefflera, Acokanthera, Allamanda, Brunfelsia, Frangula, Plumeria, Polyscias, Ricinus, Ficus, Ficus benjamina"
+    },
+    {
+      "id": 35,
+      "titolo": "Acalypha virginica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/acalypha-virginica/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 36,
+      "titolo": "Copperleaf",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/copperleaf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 37,
+      "titolo": "Acalypha hispida",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/acalypha-hispida/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 38,
+      "titolo": "Acalypha wilkesiana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/acalypha-wilkesiana/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 39,
+      "titolo": "Foxtail",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/foxtail",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 40,
+      "titolo": "Allamanda cathartica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/allamanda-cathartica/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 41,
+      "titolo": "Ageratina altissima",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ageratina-altissima/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 42,
+      "titolo": "Eupatorium rugosum",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=37",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 43,
+      "titolo": "Brunfelsia pauciflora",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/brunfelsia-pauciflora/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 44,
+      "titolo": "Brunfelsia",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/brunfelsia",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 45,
+      "titolo": "Caesalpinia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/caesalpinia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 46,
+      "titolo": "Poinciana",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinciana",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 47,
+      "titolo": "Carissa macrocarpa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/carissa-macrocarpa/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 48,
+      "titolo": "Natal Plum",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/natal-plum",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 49,
+      "titolo": "Cestrum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cestrum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 50,
+      "titolo": "Clusia Rosea",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/clusia-rosea",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 51,
+      "titolo": "Croton capitatus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/croton-capitatus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 52,
+      "titolo": "Erythrina herbacea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/erythrina-herbacea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 53,
+      "titolo": "Frangula alnus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/frangula-alnus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 54,
+      "titolo": "Jatropha podagrica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/jatropha-podagrica/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 55,
+      "titolo": "Lyonia lucida",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lyonia-lucida/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 56,
+      "titolo": "Fetterbush",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fetterbush",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 57,
+      "titolo": "Maleberry",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/maleberry",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 58,
+      "titolo": "Macadamia integrifolia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/macadamia-integrifolia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 59,
+      "titolo": "Australian Nut",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-nut",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 60,
+      "titolo": "Melia azedarach",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/melia-azedarach/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 61,
+      "titolo": "Bead Tree",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bead-tree",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 62,
+      "titolo": "Polyscias",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/polyscias/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 63,
+      "titolo": "Ricinus communis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ricinus-communis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 64,
+      "titolo": "Ricinus communis",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=73",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 65,
+      "titolo": "African Wonder Tree",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-wonder-tree",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 66,
+      "titolo": "Cascabela thevetia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cascabela-thevetia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 67,
+      "titolo": "Yellow Oleander",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yellow-oleander",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 68,
+      "titolo": "Ficus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 69,
+      "titolo": "Fig",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fig",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
     }
   ],
   "verifica": {

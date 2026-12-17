@@ -760,7 +760,7 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Bosso, agrifoglio, ligustro, nandina, iperico comune, lauroceraso e lauro portoghese sono tossici per cani e gatti; la nandina contiene sostanze che liberano cianuro. Per le persone la brugmansia è molto velenosa, e bosso, agrifoglio, ligustro, nandina, evonimo, aucuba, iperico e lauroceraso sono tossici (almeno due fonti ciascuno). L'ibisco da giardino e la fatsia sono indicati non tossici per cani e gatti (due fonti). Per le altre non abbiamo dati verificati: tienile lontane da bambini e animali.",
+    "nota": "Dipende dalla pianta. Dafne, brugmansia e ginestra dei carbonai sono molto velenose per le persone. Bosso, agrifoglio, ligustro, nandina, iperico, lauroceraso e lauro portoghese sono tossici per persone, cani e gatti; la nandina contiene sostanze che liberano cianuro. Per le persone sono tossici anche evonimo, aucuba, crespino, cotoneaster, ramno, sinforicarpo e ruta (almeno due fonti ciascuno). L'ibisco da giardino e la fatsia sono indicati non tossici per cani e gatti (due fonti). Per quelli senza dati verificati, tienili lontani da bambini e animali.",
     "fonti": [
       21,
       22,
@@ -780,6 +780,7 @@
       39,
       40,
       41,
+      42,
       43,
       44,
       46,
@@ -788,7 +789,34 @@
       49,
       50,
       51,
-      52
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
     ],
     "casi": [
       {
@@ -911,18 +939,6 @@
       },
       {
         "taxa": [
-          "Hypericum calycinum"
-        ],
-        "persone": "tossica",
-        "animali": "non verificata",
-        "nota": "Per le persone NC State indica l'iperico calicino molto velenoso se mangiato (gravità alta); la linfa può irritare la pelle. Per cani e gatti non abbiamo dati verificati: tienilo comunque lontano. Anche l'Università della California indica questa pianta tra quelle pericolose per le persone.",
-        "fonti": [
-          44,
-          50
-        ]
-      },
-      {
-        "taxa": [
           "Rosa"
         ],
         "persone": "non verificata",
@@ -980,30 +996,303 @@
           49,
           51
         ]
-      }
-    ],
-    "frasi": [
-      {
-        "per": [
-          "Pyracantha"
-        ],
-        "fonti": [
-          42
-        ],
-        "testo": "La piracanta ha spine robuste: una fonte consiglia di piantarla lontano dai posti dove giocano bambini e animali."
       },
       {
-        "per": [
+        "taxa": [
+          "Lotus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "La fonte parla del ginestrino (Lotus corniculatus), non delle altre specie. Per le persone non abbiamo dati verificati. Per bovini e pecore una fonte sola (Cornell su Lotus corniculatus) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          53
+        ]
+      },
+      {
+        "taxa": [
+          "Aloysia"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "L'erba luigia si usa in cucina. Agli animali può dare disturbi di stomaco e coliche; piccole quantità come aroma non preoccupano (ASPCA). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Aloysia citriodora; ASPCA su Aloysia triphylla).",
+        "fonti": [
+          54,
+          55
+        ]
+      },
+      {
+        "taxa": [
+          "Berberis"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Corteccia, foglie e radici del crespino danno nausea, vomito e diarrea; le spine graffiano: usa i guanti. I frutti di alcune specie si mangiano. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California); può anche irritare la pelle (Università della California). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50,
+          56
+        ]
+      },
+      {
+        "taxa": [
+          "Calycanthus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "I semi del calicanto sono velenosi: possono dare convulsioni e alzare la pressione. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Calycanthus floridus; RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          51,
+          57
+        ]
+      },
+      {
+        "taxa": [
+          "Cotoneaster"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Le bacche del cotoneaster, se mangiate, danno mal di stomaco, di solito in forma lieve. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Cotoneaster integrifolius; Università della California). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50,
+          58
+        ]
+      },
+      {
+        "taxa": [
+          "Cytisus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La ginestra dei carbonai è molto velenosa, semi compresi: vomito, agitazione, debolezza dei muscoli e convulsioni. Per le persone tre fonti segnalano un pericolo se si mangia (NC State su Cytisus scoparius; Università della California; RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50,
+          51,
+          59
+        ]
+      },
+      {
+        "taxa": [
+          "Daphne"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La dafne è velenosissima: 10-12 bacche possono uccidere (NC State). Dà ulcere in bocca, vomito, diarrea con sangue, convulsioni e coma, e il contatto fa venire vesciche. Usa sempre i guanti. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State su Daphne mezereum e Daphne genkwa; Università della California; RHS; Cornell) e due che può irritare la pelle (NC State su Daphne mezereum e Daphne genkwa; RHS). Per cani e gatti due fonti segnalano un pericolo (NC State su Daphne genkwa; Cornell).",
+        "fonti": [
+          50,
+          51,
+          60,
+          61,
+          62
+        ]
+      },
+      {
+        "taxa": [
+          "Dichondra"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti se hai la pelle sensibile. Per le persone una fonte sola (Università della California su Dichondra micrantha) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50
+        ]
+      },
+      {
+        "taxa": [
+          "Echium"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I peli ruvidi dell'echio irritano la pelle: usa guanti e maniche lunghe. Nei cavalli, mangiato in grande quantità o per molto tempo, danneggia il fegato. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California su Echium vulgare) e tre che può irritare la pelle (NC State; Università della California su Echium vulgare; RHS). Per cavalli due fonti segnalano un pericolo (NC State su Echium vulgare; ASPCA su Echium vulgare).",
+        "fonti": [
+          50,
+          51,
+          63,
+          64,
+          65
+        ]
+      },
+      {
+        "taxa": [
+          "Glechoma"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "L'edera terrestre può dare vomito e diarrea alle persone. Per le persone una fonte sola (Università della California su Glechoma hederacea) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali due fonti segnalano un pericolo: NC State su Glechoma hederacea per cavalli; Cornell per cavalli e capre.",
+        "fonti": [
+          50,
+          66,
+          67
+        ]
+      },
+      {
+        "taxa": [
+          "Grevillea"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Il contatto con la grevillea può dare prurito forte e vesciche, spesso in ritardo: usa guanti e maniche lunghe. Per le persone tre fonti segnalano che può irritare la pelle (Università della California; RHS; NC State). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50,
+          51,
+          68
+        ]
+      },
+      {
+        "taxa": [
+          "Hypericum calycinum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'iperico calicino, se mangiato, può dare disturbi seri; la linfa può irritare la pelle. Agli animali gli iperici rendono la pelle sensibile al sole, con piaghe. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California) e dicono che può irritare la pelle. Per gli animali tre fonti segnalano un pericolo: NC State su Hypericum tenuifolium per cani, gatti e cavalli; ASPCA su Hypericum perforatum per cani, gatti e cavalli; Cornell su Hypericum perforatum per cavalli, pecore e capre.",
+        "fonti": [
+          44,
+          50,
+          52,
+          69,
+          70
+        ]
+      },
+      {
+        "taxa": [
           "Hypericum"
         ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Gli iperici rendono la pelle di persone e animali sensibile al sole, con piaghe negli animali, e possono dare disturbi di stomaco. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Hypericum prolificum; Università della California su Hypericum calycinum) e dicono che può irritare la pelle. Per gli animali tre fonti segnalano un pericolo: NC State su Hypericum tenuifolium per cani, gatti e cavalli; ASPCA su Hypericum perforatum per cani, gatti e cavalli; Cornell su Hypericum perforatum per cavalli, pecore e capre.",
         "fonti": [
-          40,
-          44,
-          46
+          50,
+          52,
+          69,
+          70,
+          71
+        ]
+      },
+      {
+        "taxa": [
+          "Iberis"
         ],
-        "testo": "Due specie di iperico sono tossiche: l'iperico comune per persone e animali, l'iperico calicino per le persone (due fonti ciascuno). Per questa pianta non abbiamo dati verificati: tienila lontana da bambini e animali."
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti se hai la pelle sensibile. Per le persone una fonte sola (Università della California su Iberis sempervirens) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50
+        ]
+      },
+      {
+        "taxa": [
+          "Leucothoe"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La leucotoe è molto velenosa: possono bastare poche foglie per dare salivazione, vomito, debolezza, pressione bassa, coma e anche la morte. Per le persone una fonte sola (NC State su Leucothoe fontanesiana) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Leucothoe fontanesiana; ASPCA).",
+        "fonti": [
+          72,
+          73
+        ]
+      },
+      {
+        "taxa": [
+          "Melianthus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Il melianto non va mangiato in nessuna sua parte. Per le persone una fonte sola (Università della California) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50
+        ]
+      },
+      {
+        "taxa": [
+          "Pyracantha"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "L'agazzino, se mangiato, può dare mal di stomaco e le spine graffiano: usa guanti spessi. Per le persone una fonte sola (Università della California) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro. Una fonte consiglia di piantarla lontano dai posti dove giocano bambini e animali.",
+        "fonti": [
+          42,
+          50
+        ]
+      },
+      {
+        "taxa": [
+          "Rhamnus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "I ramni, se mangiati, danno nausea, vomito e diarrea: non mangiarne nessuna parte, bacche comprese. Per le persone tre fonti segnalano un pericolo se si mangia (NC State; Università della California; RHS); può anche irritare la pelle (Università della California). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50,
+          51,
+          74
+        ]
+      },
+      {
+        "taxa": [
+          "Ruta"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La ruta toccata e poi esposta al sole può rovinare la pelle: usa guanti e maniche lunghe e non lavorarci con il sole forte. Mangiata in grande quantità dà mal di pancia, vomito, confusione e convulsioni e può uccidere. Per le persone tre fonti segnalano che può irritare la pelle (NC State su Ruta graveolens; Università della California su Ruta graveolens; RHS); una fonte sola (NC State su Ruta graveolens) segnala anche un pericolo se si mangia. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50,
+          51,
+          75
+        ]
+      },
+      {
+        "taxa": [
+          "Sambucus nigra"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Del sambuco nero si usano solo i fiori e i frutti ben maturi, cotti (RHS): foglie, fusti, radici e semi danno nausea, vomito e diarrea. Per le persone tre fonti segnalano un pericolo se si mangia (NC State; Università della California; Cornell su Sambucus canadensis). Per gli animali due fonti segnalano un pericolo: NC State su Sambucus canadensis per cavalli; Cornell su Sambucus canadensis per bovini e capre.",
+        "fonti": [
+          50,
+          51,
+          76,
+          77,
+          78
+        ]
+      },
+      {
+        "taxa": [
+          "Sambucus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Foglie, fusti, radici e frutti acerbi dei sambuchi danno nausea, vomito e diarrea e, nei casi gravi, coma. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State su Sambucus canadensis; Università della California; RHS; Cornell su Sambucus canadensis). Per gli animali due fonti segnalano un pericolo: NC State su Sambucus canadensis per cavalli; Cornell su Sambucus canadensis per bovini e capre.",
+        "fonti": [
+          50,
+          51,
+          77,
+          78
+        ]
+      },
+      {
+        "taxa": [
+          "Spartium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Non mangiare fiori, semi e baccelli della ginestra. Per le persone una fonte sola (RHS su Spartium junceum) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          51
+        ]
+      },
+      {
+        "taxa": [
+          "Symphoricarpos"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Le bacche del sinforicarpo, che possono attirare i bambini, danno vomito e diarrea. Per le persone tre fonti segnalano un pericolo se si mangia (NC State su Symphoricarpos albus; Università della California; RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          50,
+          51,
+          79
+        ]
       }
-    ]
+    ],
+    "frasi": []
   },
   "fonti": [
     {
@@ -1454,7 +1743,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Buxus, Ilex, Aucuba, Ligustrum, Euonymus, Brugmansia, Hypericum"
+      "punto": "Toxicity class: Buxus, Ilex, Aucuba, Ligustrum, Euonymus, Brugmansia, Hypericum, Berberis, Cotoneaster, Cytisus, Daphne, Dichondra micrantha, Echium vulgare, Glechoma hederacea, Grevillea, Hypericum calycinum, Iberis sempervirens, Melianthus, Pyracantha, Rhamnus, Ruta graveolens, Sambucus spp., Symphoricarpos"
     },
     {
       "id": 51,
@@ -1463,7 +1752,7 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Plants potentially harmful to people: Ligustrum, Nandina, Euonymus, Brugmansia, Prunus"
+      "punto": "Plants potentially harmful to people: Ligustrum, Nandina, Euonymus, Brugmansia, Prunus, Calycanthus, Cytisus, Daphne, Echium, Grevillea, Rhamnus, Ruta, Sambucus, Spartium junceum, Symphoricarpos"
     },
     {
       "id": 52,
@@ -1473,6 +1762,249 @@
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 53,
+      "titolo": "Lotus corniculatus",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=54",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 54,
+      "titolo": "Aloysia citriodora",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/aloysia-citriodora/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 55,
+      "titolo": "Lemon Verbena",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon-verbena",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 56,
+      "titolo": "Berberis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/berberis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 57,
+      "titolo": "Calycanthus floridus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 58,
+      "titolo": "Cotoneaster integrifolius",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cotoneaster-integrifolius/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 59,
+      "titolo": "Cytisus scoparius",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cytisus-scoparius/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 60,
+      "titolo": "Daphne mezereum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 61,
+      "titolo": "Daphne genkwa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/daphne-genkwa/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 62,
+      "titolo": "Daphne spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=31",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 63,
+      "titolo": "Echium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/echium/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 64,
+      "titolo": "Echium vulgare",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/echium-vulgare/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 65,
+      "titolo": "Viper's Bugloss (Echium vulgare)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/vipers-bugloss-echium-vulgare",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 66,
+      "titolo": "Glechoma hederacea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/glechoma-hederacea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 67,
+      "titolo": "Glechoma spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=42",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 68,
+      "titolo": "Grevillea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/grevillea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 69,
+      "titolo": "Hypericum tenuifolium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hypericum-tenuifolium/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 70,
+      "titolo": "Klamath Weed",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/klamath-weed",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 71,
+      "titolo": "Hypericum prolificum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 72,
+      "titolo": "Leucothoe fontanesiana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/leucothoe-fontanesiana/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 73,
+      "titolo": "Black Laurel",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/black-laurel",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 74,
+      "titolo": "Rhamnus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/rhamnus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 75,
+      "titolo": "Ruta graveolens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ruta-graveolens/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 76,
+      "titolo": "Sambucus nigra",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/sambucus-nigra/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 77,
+      "titolo": "Sambucus canadensis",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=76",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 78,
+      "titolo": "Sambucus canadensis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 79,
+      "titolo": "Symphoricarpos albus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/symphoricarpos-albus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
     }
   ],
   "verifica": {

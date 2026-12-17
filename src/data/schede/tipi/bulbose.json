@@ -770,7 +770,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Molte bulbose sono velenose: tieni bulbi, tuberi, foglie e fiori lontano da bambini e animali. I gigli e le emerocallidi sono molto pericolosi per i gatti (due fonti). Narciso, tulipano, giacinto, colchico, ciclamino, amarillide, gladiolo, iris, calla, gloriosa, ranuncolo e dalia sono tossici per gli animali (due fonti). Quasi tutte lo sono anche per le persone (più fonti): colchico, gloriosa e scilla sono molto pericolosi. Alstroemeria e muscari non sono tossici per gli animali (due fonti).",
+    "nota": "Molte bulbose sono velenose: tieni bulbi, tuberi, foglie e fiori lontano da bambini e animali. I gigli e le emerocallidi sono molto pericolosi per i gatti (due fonti). Narciso, tulipano, giacinto, colchico, ciclamino, amarillide, gladiolo, iris, calla, gloriosa, ranuncolo, dalia, gigaro e begonia sono tossici per gli animali (due fonti). Quasi tutte lo sono anche per le persone (più fonti): colchico, gloriosa, scilla e gigaro sono molto pericolosi. Alstroemeria e muscari non sono tossici per gli animali (due fonti).",
     "fonti": [
       10,
       16,
@@ -827,21 +827,44 @@
       80,
       81,
       82,
-      83
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
     ],
     "casi": [
       {
         "taxa": [
           "Lilium"
         ],
-        "persone": "non verificata",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "I GIGLI SONO MOLTO PERICOLOSI PER I GATTI (due fonti): possono causare un danno ai reni che mette a rischio la vita. Per il giglio di Pasqua (L. longiflorum) una fonte descrive anche vomito, perdita di appetito e abbattimento, e dice che la morte è possibile. Ogni parte della pianta è pericolosa per il gatto: foglie, fusti, petali e anche il polline. Tieni i gigli lontani dai gatti o fuori casa. Per cani e cavalli le stesse fonti non li indicano come tossici. Per le persone non abbiamo dati verificati.",
+        "nota": "I GIGLI SONO MOLTO PERICOLOSI PER I GATTI (due fonti): possono causare un danno ai reni che mette a rischio la vita. Per il giglio di Pasqua (L. longiflorum) una fonte descrive anche vomito, perdita di appetito e abbattimento, e dice che la morte è possibile. Ogni parte della pianta è pericolosa per il gatto: foglie, fusti, petali e anche il polline. Tieni i gigli lontani dai gatti o fuori casa. Per cani e cavalli le stesse fonti non li indicano come tossici. Per le persone due fonti segnalano un pericolo se si mangia (Università della California: alcune specie; NC State su Lilium regale), con vomito e salivazione; può anche irritare la pelle (Università della California).",
         "fonti": [
           16,
           55,
           56,
-          57
+          57,
+          74,
+          104
         ]
       },
       {
@@ -1130,18 +1153,6 @@
       },
       {
         "taxa": [
-          "Begonia × tuberhybrida",
-          "Begonia boliviensis"
-        ],
-        "persone": "non verificata",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (ASPCA) indica le begonie tossiche per cani, gatti e cavalli, soprattutto le parti sotto terra: salivazione e vomito; non è ancora confermato da una seconda fonte. Per le persone non abbiamo dati verificati.",
-        "fonti": [
-          71
-        ]
-      },
-      {
-        "taxa": [
           "Alstroemeria"
         ],
         "persone": "tossica",
@@ -1175,6 +1186,220 @@
         "nota": "Per la canna non abbiamo dati verificati: una fonte sola (ASPCA) la dà come non tossica per gli animali, ma ne servono due.",
         "fonti": [
           68
+        ]
+      },
+      {
+        "taxa": [
+          "Arum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il gigaro è molto velenoso in tutte le sue parti: mangiato brucia e gonfia bocca e gola, può rendere difficile respirare e, nei casi gravi, uccidere. Il succo irrita la pelle: usa i guanti. Per le persone tre fonti segnalano un pericolo se si mangia (NC State; Università della California; RHS) e dicono che può irritare la pelle. Per gli animali due fonti segnalano un pericolo: NC State per cani, gatti, cavalli e bovini; ASPCA su Arum maculatum per cani, gatti e cavalli.",
+        "fonti": [
+          74,
+          75,
+          84,
+          85
+        ]
+      },
+      {
+        "taxa": [
+          "Arisaema"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'arisema è un'aracea: cruda brucia e gonfia labbra, lingua e gola. Il succo può irritare la pelle: usa i guanti. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State; Università della California su Arisaema triphyllum; RHS; Cornell) e tre che può irritare la pelle (NC State; Università della California su Arisaema triphyllum; RHS). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Arisaema triphyllum; ASPCA su Arisaema triphyllum).",
+        "fonti": [
+          74,
+          75,
+          86,
+          87,
+          88,
+          89
+        ]
+      },
+      {
+        "taxa": [
+          "Arisarum"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "L'arisaro è un'aracea: usa i guanti quando lo tocchi e non mangiarne nessuna parte. Per le persone una fonte sola (RHS) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          75
+        ]
+      },
+      {
+        "taxa": [
+          "Dracunculus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica (una fonte)",
+        "nota": "La dragontea è un'aracea: usa i guanti quando la tocchi e tienila lontana da bambini e animali. Per le persone una fonte sola (RHS) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per cani e gatti una fonte sola (NC State su Dracunculus vulgaris) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          75,
+          90
+        ]
+      },
+      {
+        "taxa": [
+          "Sauromatum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "Il sauromato è un'aracea velenosa in ogni parte: mangiato irrita la bocca e la gola. Usa i guanti quando maneggi il tubero. Per le persone due fonti segnalano un pericolo se si mangia (NC State; RHS); può anche irritare la pelle (RHS). Per cani e gatti una fonte sola (NC State) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          75,
+          91
+        ]
+      },
+      {
+        "taxa": [
+          "Xanthosoma"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Lo xantosoma è un'aracea: crudo può irritare bocca, lingua e gola. Per le persone una fonte sola (Università della California) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          74
+        ]
+      },
+      {
+        "taxa": [
+          "Anticlea",
+          "Toxicoscordion"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "È molto velenosa: se mangiata dà vomito, pressione bassa, battito lento, tremori e debolezza, fino alla morte. Alcune fonti la chiamano con il vecchio nome Zigadenus. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State su Zigadenus glaberrimus; Università della California; RHS; Cornell). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Zigadenus glaberrimus; Cornell).",
+        "fonti": [
+          74,
+          75,
+          92,
+          93
+        ]
+      },
+      {
+        "taxa": [
+          "Crinum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "Il crino, se mangiato, dà nausea, mal di pancia, vomito e diarrea. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California); può anche irritare la pelle (Università della California). Per cani e gatti una fonte sola (NC State su Crinum americanum) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          74,
+          94,
+          95
+        ]
+      },
+      {
+        "taxa": [
+          "Hyacinthoides"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Il giacinto dei boschi (bluebell) è molto velenoso: se mangiato dà dolori alla pancia, vomito, diarrea e battito lento. Usa i guanti quando tocchi i bulbi. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Hyacinthoides hispanica; RHS); può anche irritare la pelle (NC State su Hyacinthoides hispanica). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          75,
+          96
+        ]
+      },
+      {
+        "taxa": [
+          "Hymenocallis"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "Il bulbo dell'imenocallide, se mangiato, dà nausea, vomito e diarrea. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California); può anche irritare la pelle (Università della California). Per cani e gatti una fonte sola (NC State su Hymenocallis occidentalis) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          74,
+          97,
+          98
+        ]
+      },
+      {
+        "taxa": [
+          "Leucojum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "Le campanelle (Leucojum) sono velenose nel bulbo e nelle foglie: danno nausea, vomito, dolori alla pancia e diarrea e, nei casi gravi, convulsioni; possono essere mortali. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Leucojum vernum; Università della California); può anche irritare la pelle (Università della California). Per cani, gatti e cavalli una fonte sola (NC State su Leucojum vernum) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          74,
+          99
+        ]
+      },
+      {
+        "taxa": [
+          "Lycoris"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "La licoride, se mangiata in grande quantità, può dare vomito, diarrea e convulsioni, e può uccidere. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California). Per animali di casa una fonte sola (NC State) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          74,
+          100
+        ]
+      },
+      {
+        "taxa": [
+          "Nerine"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "La nerina non va mangiata; usa i guanti se hai la pelle sensibile. Per le persone una fonte sola (Università della California) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          74
+        ]
+      },
+      {
+        "taxa": [
+          "Haemanthus",
+          "Scadoxus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Se mangiato dà salivazione, nausea, vomito e diarrea. Haemanthus e Scadoxus sono parenti stretti, quindi l'avviso vale per tutti e due. Per le persone due fonti segnalano un pericolo se si mangia (Università della California; NC State su Scadoxus multiflorus); può anche irritare la pelle (Università della California). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          74,
+          101
+        ]
+      },
+      {
+        "taxa": [
+          "Polianthes"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "La tuberosa non va mangiata: può dare vomito e diarrea. Per le persone una fonte sola (Università della California su Polianthes tuberosa) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          74
+        ]
+      },
+      {
+        "taxa": [
+          "Fritillaria"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "I bulbi freschi delle fritillarie sono velenosi: tienili lontani da bambini e animali. Per le persone due fonti segnalano un pericolo se si mangia (Università della California su Fritillaria meleagris; NC State su Fritillaria imperialis). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          74,
+          102
+        ]
+      },
+      {
+        "taxa": [
+          "Begonia × tuberhybrida",
+          "Begonia boliviensis"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Nelle begonie la parte più tossica è quella sotto terra: cani e gatti possono vomitare e salivare. La linfa può irritare la pelle. Per le persone due fonti segnalano un pericolo se si mangia (NC State; Università della California: alcune specie) e dicono che può irritare la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          71,
+          74,
+          103
         ]
       }
     ]
@@ -1844,7 +2069,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Colchicum, Scilla, Narcissus, Tulipa, Zantedeschia, Cyclamen, Amaryllis, Gladiolus, Hyacinthus, Iris, Allium, Alstroemeria, Gloriosa, Hippeastrum, Ranunculus, Anemone, Galanthus, Ornithogalum"
+      "punto": "Toxicity class: Colchicum, Scilla, Narcissus, Tulipa, Zantedeschia, Cyclamen, Amaryllis, Gladiolus, Hyacinthus, Iris, Allium, Alstroemeria, Gloriosa, Hippeastrum, Ranunculus, Anemone, Galanthus, Ornithogalum, Arum, Arisaema triphyllum, Xanthosoma, Zigadenus spp., Crinum, Hymenocallis, Leucojum, Lycoris, Nerine, Haemanthus, Polianthes tuberosa, Fritillaria meleagris, Begonia, Lilium"
     },
     {
       "id": 75,
@@ -1853,7 +2078,7 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Plants potentially harmful to people: Colchicum, Scilla, Narcissus, Tulipa, Zantedeschia, Iris, Alstroemeria, Gloriosa, Hippeastrum, Ranunculus, Galanthus, Ornithogalum"
+      "punto": "Plants potentially harmful to people: Colchicum, Scilla, Narcissus, Tulipa, Zantedeschia, Iris, Alstroemeria, Gloriosa, Hippeastrum, Ranunculus, Galanthus, Ornithogalum, Arum, Arisaema, Arisarum, Dracunculus, Sauromatum, Anticlea, Hyacinthoides"
     },
     {
       "id": 76,
@@ -1926,6 +2151,195 @@
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Species Most Often Affected"
+    },
+    {
+      "id": 84,
+      "titolo": "Arum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/arum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 85,
+      "titolo": "Adam-and-Eve",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/adam-and-eve",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 86,
+      "titolo": "Arisaema",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/arisaema/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 87,
+      "titolo": "Arisaema spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=16",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 88,
+      "titolo": "Arisaema triphyllum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/arisaema-triphyllum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 89,
+      "titolo": "Jack-in-the-pulpit",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jack-pulpit",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 90,
+      "titolo": "Dracunculus vulgaris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dracunculus-vulgaris/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 91,
+      "titolo": "Sauromatum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/sauromatum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 92,
+      "titolo": "Zigadenus glaberrimus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/zigadenus-glaberrimus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 93,
+      "titolo": "Zigadenus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=95",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 94,
+      "titolo": "Crinum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/crinum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 95,
+      "titolo": "Crinum americanum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/crinum-americanum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 96,
+      "titolo": "Hyacinthoides hispanica",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hyacinthoides-hispanica/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 97,
+      "titolo": "Hymenocallis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hymenocallis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 98,
+      "titolo": "Hymenocallis occidentalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/hymenocallis-occidentalis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 99,
+      "titolo": "Leucojum vernum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/leucojum-vernum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 100,
+      "titolo": "Lycoris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lycoris/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 101,
+      "titolo": "Scadoxus multiflorus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/scadoxus-multiflorus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 102,
+      "titolo": "Fritillaria imperialis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 103,
+      "titolo": "Begonia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/begonia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 104,
+      "titolo": "Lilium regale",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lilium-regale/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
     }
   ],
   "verifica": {

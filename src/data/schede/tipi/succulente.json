@@ -411,7 +411,7 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Albero di giada (Crassula) e kalanchoe sono tossici per cani e gatti; la kalanchoe può dare anche problemi al cuore. Per le persone una fonte sola indica la kalanchoe pericolosa anche per i bambini: non è ancora confermato da una seconda fonte. Per le altre succulente non abbiamo dati verificati: tienile lontane da bambini e animali.",
+    "nota": "Dipende dalla pianta. Albero di giada (Crassula), kalanchoe, aloe e rosa del deserto sono tossici per cani e gatti (due fonti ciascuno); kalanchoe e rosa del deserto possono dare anche problemi al cuore. Anche per le persone la rosa del deserto è molto pericolosa e l'aloe dà disturbi se si mangia (due fonti ciascuna); kalanchoe e albero di giada lo sono secondo una fonte sola. La linfa di euforbie e agavi irrita la pelle. Per quelle senza dati verificati, tienile lontane da bambini e animali.",
     "fonti": [
       4,
       5,
@@ -425,21 +425,17 @@
       14,
       15,
       16,
-      17
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
     ],
     "casi": [
-      {
-        "taxa": [
-          "Crassula"
-        ],
-        "persone": "non verificata",
-        "animali": "tossica",
-        "nota": "L'albero di giada (Crassula) è tossico per cani e gatti. Per le persone non abbiamo ancora dati verificati: tienilo comunque lontano dai bambini.",
-        "fonti": [
-          4,
-          7
-        ]
-      },
       {
         "taxa": [
           "Kalanchoe"
@@ -479,6 +475,71 @@
           15,
           16,
           17
+        ]
+      },
+      {
+        "taxa": [
+          "Aloe"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Nell'aloe la parte che dà problemi è il lattice delle foglie: mangiato dà crampi e diarrea, e sulla pelle può irritare. Cani e gatti possono vomitare ed essere abbattuti. L'ASPCA considera commestibile il gel interno, ma non usare la pianta di casa come cibo o medicina. Per le persone due fonti segnalano un pericolo se si mangia (NC State; RHS); può anche irritare la pelle (NC State). Per gli animali due fonti segnalano un pericolo: NC State per cani e gatti; ASPCA su Aloe vera per cani, gatti e cavalli.",
+        "fonti": [
+          11,
+          18,
+          19
+        ]
+      },
+      {
+        "taxa": [
+          "Agave"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La linfa delle foglie di agave può dare irritazioni della pelle, e le punte feriscono: usa guanti spessi, maniche lunghe e occhiali quando la tagli. Per le persone tre fonti segnalano che può irritare la pelle (NC State su Agave americana; Università della California; RHS); una fonte sola (Università della California) segnala anche un pericolo se si mangia. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          10,
+          11,
+          20
+        ]
+      },
+      {
+        "taxa": [
+          "Adenium"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La rosa del deserto è molto pericolosa: negli animali dà vomito e diarrea e altera il battito del cuore, fino alla morte. La linfa irrita la pelle: usa i guanti quando la poti. Per le persone due fonti segnalano un pericolo se si mangia (NC State; RHS); può anche irritare la pelle (NC State). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA su Adenium obesum).",
+        "fonti": [
+          11,
+          21,
+          22
+        ]
+      },
+      {
+        "taxa": [
+          "Crassula"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "L'albero di giada può far vomitare gli animali e renderli abbattuti e barcollanti. Può dare irritazione della pelle: usa i guanti quando lo tagli. Per le persone una fonte sola (Università della California) parla dell'albero di giada: irrita la pelle e, se si mangia, dà disturbi lievi. NC State dice cose simili di un'altra crassula, la Crassula perforata. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Crassula ovata; ASPCA su Crassula argentea).",
+        "fonti": [
+          4,
+          7,
+          10,
+          23
+        ]
+      },
+      {
+        "taxa": [
+          "Portulaca oleracea"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "La porcellana si mangia (NC State la indica commestibile), ma negli animali può dare salivazione, tremori e, di rado in cani e gatti, danni ai reni. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          24,
+          25
         ]
       }
     ],
@@ -597,7 +658,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Euphorbia spp., Solanum spp."
+      "punto": "Toxicity class: Euphorbia spp., Solanum spp., Agave, Crassula argentea"
     },
     {
       "id": 11,
@@ -606,7 +667,7 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Categorie B e C: Euphorbia, Solanum"
+      "punto": "Categorie B e C: Euphorbia, Solanum, Aloe, Agave, Adenium"
     },
     {
       "id": 12,
@@ -658,6 +719,78 @@
       "titolo": "Pencil Cactus (Euphorbia tirucalli)",
       "sito": "ASPCA Animal Poison Control",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pencil-cactus",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 18,
+      "titolo": "Aloe",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/aloe/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 19,
+      "titolo": "Aloe",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 20,
+      "titolo": "Agave americana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/agave-americana/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 21,
+      "titolo": "Adenium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/adenium/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 22,
+      "titolo": "Desert Azalea",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-azalea",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 23,
+      "titolo": "Crassula perforata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/crassula-perforata/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 24,
+      "titolo": "Portulaca oleracea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/portulaca-oleracea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 25,
+      "titolo": "Moss Rose",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/moss-rose",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"

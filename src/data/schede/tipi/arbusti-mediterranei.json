@@ -517,7 +517,7 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. L'oleandro è molto tossico per persone e animali, anche il fumo dei rami bruciati. La lantana è tossica per persone, cani e gatti; il geranio lo è per gli animali (due fonti) e, secondo una fonte sola, anche per le persone. La linfa del plumbago può irritare molto la pelle (più fonti). Pittosporo e callistemon sono indicati non tossici per cani e gatti (due fonti). Le yucche da giardino sono tossiche per cani, gatti e cavalli (due fonti). Per le altre non abbiamo dati verificati: tienile lontane da bambini e animali.",
+    "nota": "Dipende dalla pianta. L'oleandro è molto tossico per persone e animali, anche il fumo dei rami bruciati. La lantana è tossica per persone, cani e gatti; il geranio lo è per gli animali (due fonti) e, secondo una fonte sola, anche per le persone. La linfa del plumbago può irritare molto la pelle (più fonti). Pittosporo e callistemon sono indicati non tossici per cani e gatti (due fonti), ma una fonte sola segnala il pittosporo pericoloso per le persone se si mangia. Le yucche da giardino sono tossiche per cani, gatti e cavalli (due fonti). Per quelle senza dati verificati, tienile lontane da bambini e animali.",
     "fonti": [
       2,
       3,
@@ -585,12 +585,24 @@
         "taxa": [
           "Pittosporum"
         ],
-        "persone": "non verificata",
+        "persone": "tossica (una fonte)",
         "animali": "non tossica",
-        "nota": "Il pittosporo non è tossico per cani e gatti: lo indicano due fonti concordi. Per le persone non abbiamo dati verificati.",
+        "nota": "Il pittosporo non è tossico per cani e gatti: lo indicano due fonti concordi. Per le persone una fonte sola (Università della California) lo mette tra le piante pericolose se si mangiano; non è ancora confermato da una seconda. Tieni i bambini lontani da bacche e semi.",
         "fonti": [
           14,
-          15
+          15,
+          22
+        ]
+      },
+      {
+        "taxa": [
+          "Melaleuca quinquenervia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: le fonti che dicono non tossici i callistemon parlano di altre specie.",
+        "fonti": [
+          22
         ]
       },
       {
@@ -632,6 +644,39 @@
           21,
           24,
           25
+        ]
+      },
+      {
+        "taxa": [
+          "Bougainvillea"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Le spine della buganvillea graffiano e possono dare irritazione della pelle: usa guanti spessi e maniche lunghe quando la poti. Per le persone una fonte sola (Università della California: spine) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          22
+        ]
+      },
+      {
+        "taxa": [
+          "Myrtus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Bacche e foglie del mirto si usano in cucina e per i liquori: l'avviso riguarda soprattutto chi ne mangia molto. Per le persone una fonte sola (Università della California su Myrtus communis) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          22
+        ]
+      },
+      {
+        "taxa": [
+          "Teucrium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Non usare il teucrio per tisane. Per le persone una fonte sola (RHS) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          23
         ]
       }
     ],
@@ -869,7 +914,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Lantana, Plumbago"
+      "punto": "Toxicity class: Lantana, Plumbago, Bougainvillea, Myrtus communis, Pittosporum, Melaleuca quinquenervia"
     },
     {
       "id": 23,
@@ -878,7 +923,7 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Plants potentially harmful to people: Lantana, Plumbago"
+      "punto": "Plants potentially harmful to people: Lantana, Plumbago, Teucrium"
     },
     {
       "id": 24,

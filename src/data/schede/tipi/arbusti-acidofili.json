@@ -554,7 +554,7 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Azalee, rododendri, pieris, kalmia e ortensie sono tossiche per persone, cani e gatti; la gardenia dà disturbi lievi agli animali e, secondo una fonte sola, anche alle persone. Una fonte sola segnala velenose per le persone le bacche della skimmia. La camelia è indicata non tossica per cani e gatti (due fonti). Per eriche, brugo e loropetalum non abbiamo dati verificati: tienile lontane da bambini e animali.",
+    "nota": "Dipende dalla pianta. Azalee, rododendri, pieris, kalmia e ortensie sono tossiche per persone, cani e gatti; la gardenia dà disturbi lievi agli animali e, secondo una fonte sola, anche alle persone. Una fonte sola segnala velenose per le persone le bacche della skimmia, e una fonte sola il brugo. La camelia è indicata non tossica per cani e gatti (due fonti). Per eriche e loropetalum non abbiamo dati verificati: tienile lontane da bambini e animali.",
     "fonti": [
       2,
       10,
@@ -667,6 +667,17 @@
         "nota": "Una fonte sola indica velenose le bacche rosse della skimmia, in particolare per i bambini. Per cani e gatti non abbiamo dati verificati: tienila comunque lontana.",
         "fonti": [
           23
+        ]
+      },
+      {
+        "taxa": [
+          "Calluna"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Il brugo non va mangiato. Per le persone una fonte sola (Università della California su Calluna vulgaris) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          24
         ]
       }
     ],
@@ -916,7 +927,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Rhododendron, Hydrangea, Pieris, Kalmia"
+      "punto": "Toxicity class: Rhododendron, Hydrangea, Pieris, Kalmia, Calluna vulgaris"
     },
     {
       "id": 25,

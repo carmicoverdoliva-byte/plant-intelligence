@@ -692,7 +692,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Dipende dalla pianta. Glicine, clematide, edera e ortensia rampicante sono tossici per cani, gatti e cavalli (due fonti); per le persone lo sono glicine, clematide, edera, vite americana, bignonia e ortensia (più fonti) e, secondo una fonte sola, mandevilla, passiflora e caprifoglio giapponese. Gelsomino comune e falso gelsomino non sono tossici per gli animali (due fonti). Molti rampicanti irritano la pelle: pota con i guanti.",
+    "nota": "Dipende dalla pianta. Il gelsemio è molto velenoso. Glicine, clematide, edera e ortensia rampicante sono tossici per cani, gatti e cavalli (due fonti); per le persone lo sono glicine, clematide, edera, vite americana, bignonia e ortensia (più fonti) e, secondo una fonte sola, mandevilla, passiflora e caprifoglio giapponese. Il luppolo è pericoloso per i cani (due fonti). Gelsomino comune e falso gelsomino non sono tossici per gli animali (due fonti). Molti rampicanti irritano la pelle: pota con i guanti.",
     "fonti": [
       10,
       11,
@@ -723,7 +723,18 @@
       46,
       47,
       48,
-      49
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
     ],
     "casi": [
       {
@@ -930,6 +941,83 @@
           46,
           47,
           48
+        ]
+      },
+      {
+        "taxa": [
+          "Bryonia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "La brionia non va mai mangiata: tieni i bambini lontani dalle bacche. Per le persone una fonte sola (RHS su Bryonia dioica) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          44
+        ]
+      },
+      {
+        "taxa": [
+          "Celastrus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il celastro, se mangiato, dà vomito, diarrea e debolezza; nei casi gravi convulsioni. Attenzione ai frutti colorati, che possono attirare i bambini. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Celastrus scandens; Università della California su Celastrus scandens). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Celastrus scandens; ASPCA su Celastrus scandens).",
+        "fonti": [
+          43,
+          50,
+          51
+        ]
+      },
+      {
+        "taxa": [
+          "Gelsemium"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il gelsemio è molto velenoso in ogni parte: sudorazione, nausea, debolezza, pupille dilatate, convulsioni e blocco del respiro. Non confonderlo con il gelsomino. Per le persone tre fonti segnalano un pericolo se si mangia (NC State su Gelsemium sempervirens; Università della California su Gelsemium sempervirens; RHS); può anche irritare la pelle (Università della California su Gelsemium sempervirens). Per gli animali due fonti segnalano un pericolo: NC State su Gelsemium rankinii per cani; Cornell su Gelsemium sempervirens per cavalli e capre.",
+        "fonti": [
+          43,
+          44,
+          52,
+          53,
+          54
+        ]
+      },
+      {
+        "taxa": [
+          "Humulus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il luppolo si usa per la birra e in cucina, ma fiori e foglie possono irritare la pelle, anche con vesciche. Nei cani dà affanno, febbre alta, convulsioni e può uccidere. Per le persone due fonti segnalano che può irritare la pelle (RHS su Humulus lupulus; NC State su Humulus lupulus). Per cani due fonti segnalano un pericolo (NC State su Humulus lupulus; ASPCA su Humulus lupulus).",
+        "fonti": [
+          44,
+          55,
+          56
+        ]
+      },
+      {
+        "taxa": [
+          "Menispermum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "I frutti del menispermo sono molto velenosi: possono dare convulsioni ed essere mortali. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Menispermum canadense; Cornell su Menispermum canadense). Per capre una fonte sola (Cornell su Menispermum canadense) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          57,
+          58
+        ]
+      },
+      {
+        "taxa": [
+          "Tropaeolum"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Fiori, foglie e semi del nasturzio si mangiano, ma una fonte sola (RHS) avverte che toccare la pianta può dare allergia della pelle: se sei sensibile usa i guanti. Per gli animali le fonti non sono d'accordo: l'ASPCA lo dà come non tossico. Per cani, gatti e cavalli una fonte sola (NC State su Tropaeolum majus) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          44,
+          59,
+          60
         ]
       }
     ]
@@ -1320,7 +1408,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Toxicity class: Euphorbia spp., Solanum spp., Wisteria, Clematis, Hedera, Parthenocissus, Campsis, Hydrangea"
+      "punto": "Toxicity class: Euphorbia spp., Solanum spp., Wisteria, Clematis, Hedera, Parthenocissus, Campsis, Hydrangea, Celastrus scandens, Gelsemium sempervirens"
     },
     {
       "id": 44,
@@ -1329,7 +1417,7 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-17",
       "livello": "A",
-      "punto": "Categorie B e C: Euphorbia, Solanum, Clematis, Parthenocissus, Hedera"
+      "punto": "Categorie B e C: Euphorbia, Solanum, Clematis, Parthenocissus, Hedera, Bryonia dioica, Gelsemium, Humulus lupulus, Tropaeolum majus"
     },
     {
       "id": 45,
@@ -1375,6 +1463,105 @@
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 50,
+      "titolo": "Celastrus scandens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/celastrus-scandens/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 51,
+      "titolo": "American Bittersweet",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/american-bittersweet",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 52,
+      "titolo": "Gelsemium sempervirens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/gelsemium-sempervirens/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 53,
+      "titolo": "Gelsemium rankinii",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/gelsemium-rankinii/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 54,
+      "titolo": "Gelsemium sempervirens",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=41",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 55,
+      "titolo": "Humulus lupulus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/humulus-lupulus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 56,
+      "titolo": "Hops",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hops",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 57,
+      "titolo": "Menispermum canadense",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/menispermum-canadense/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 58,
+      "titolo": "Menispermum canadense",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=58",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 59,
+      "titolo": "Tropaeolum majus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tropaeolum-majus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 60,
+      "titolo": "Nasturtium",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nasturtium",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
     }
   ],
   "verifica": {

@@ -346,25 +346,27 @@ ok(tossicitaPerPianta(t("orchidee"), "Phalaenopsis amabilis", "Phalaenopsis").an
 // Tossicità solo per la pianta riconosciuta (2026-11-26): frasi per genere o famiglia, valore coerente con la nota
 const tossDi = (tipo, specie, famiglia) => tossicitaPerPianta(t(tipo), specie, specie.split(" ")[0], famiglia);
 const coerente = (x) => (x.nota === NOTA_PRUDENTE) === (x.fonti.length === 0) && (x.persone !== "varia" && x.animali !== "varia");
-for (const [specie, famiglia] of [["Chlorophytum comosum", "Asparagaceae"], ["Strelitzia reginae", "Strelitziaceae"], ["Maranta leuconeura", "Marantaceae"]]) {
+for (const [specie, famiglia] of [["Chlorophytum comosum", "Asparagaceae"], ["Calathea orbifolia", "Marantaceae"], ["Maranta leuconeura", "Marantaceae"]]) {
   const x = tossDi("foglia-tropicale", specie, famiglia);
   ok(!/arace|monstera|filodendro/i.test(x.nota) && x.persone === "non verificata" && x.animali === "non verificata" && x.nota === NOTA_PRUDENTE, `Tossicità: ${specie} → "Non verificata" con la nota prudente, niente aracee`);
 }
 const spati = tossDi("foglia-tropicale", "Spathiphyllum wallisii", "Araceae");
-ok(/aracea/.test(spati.nota) && spati.persone === "non verificata" && spati.fonti.join() === "7,9" && coerente(spati), "Tossicità: spatifillo (aracea) → frasi sulle aracee, 'Non verificata' (non abbiamo due fonti per lui)");
+ok(/aracea/.test(spati.nota) && spati.persone === "tossica" && spati.animali === "tossica" && coerente(spati), "Tossicità: spatifillo (aracea) → tossico per persone e animali (2026-12-17)");
 for (const [specie, nome] of [["Epipremnum aureum", "pothos"], ["Monstera deliciosa", "monstera"], ["Philodendron hederaceum", "filodendro"]]) {
   const x = tossDi("rampicanti-tropicali", specie, "Araceae");
   ok(x.persone === "tossica" && x.animali === "tossica" && /aracee/.test(x.nota), `Tossicità: ${nome} → Tossica, parla delle aracee`);
 }
 const scind = tossDi("rampicanti-tropicali", "Scindapsus pictus", "Araceae");
-ok(scind.persone === "non verificata" && /aracea/.test(scind.nota) && /non abbiamo ancora dati verificati/.test(scind.nota), "Tossicità: scindapsus (aracea senza caso) → 'Non verificata', frasi sulle aracee");
+ok(scind.persone === "tossica (una fonte)" && scind.animali === "tossica" && /Scindapsus treubii/.test(scind.nota), "Tossicità: scindapsus → persone una fonte (su un'altra specie, detta nella nota), animali tossica");
+const senzaCaso = tossDi("foglia-tropicale", "Homalomena rubescens", "Araceae");
+ok(senzaCaso.persone === "non verificata" && /aracea/.test(senzaCaso.nota) && /non abbiamo ancora dati verificati/.test(senzaCaso.nota) && coerente(senzaCaso), "Tossicità: homalomena (aracea senza caso) → 'Non verificata', frasi sulle aracee");
 ok(tossDi("rampicanti-tropicali", "Hoya carnosa", "Apocynaceae").nota === NOTA_PRUDENTE, "Tossicità: hoya (non aracea) → nota prudente");
-ok(tossDi("succulente", "Aloe vera", "Asphodelaceae").nota === NOTA_PRUDENTE && tossDi("orchidee", "Dendrobium nobile", "Orchidaceae").animali === "non verificata", "Tossicità: aloe → nota prudente; altra orchidea → 'Non verificata'");
+ok(tossDi("succulente", "Haworthia cooperi", "Asphodelaceae").nota === NOTA_PRUDENTE && tossDi("succulente", "Aloe vera", "Asphodelaceae").animali === "tossica" && tossDi("orchidee", "Dendrobium nobile", "Orchidaceae").animali === "non verificata", "Tossicità: haworthia → nota prudente; aloe tossica; altra orchidea → 'Non verificata'");
 ok(!/arace/i.test(tossDi("foglia-tropicale", "Chlorophytum comosum").nota), "Tossicità: senza famiglia (Vivaio vecchio) nessuna frase di altri gruppi");
 // Schede generate: la stessa tossicità, ricalcolata anche per quelle salvate
 ok(applicaRegole(base(), fontiSoloC).scheda.tossicita.nota === NOTA_PRUDENTE, "Nota prudente: la stessa nella scheda del tipo e in quella generata");
 ok(tossicitaNostra("Chlorophytum comosum", "Chlorophytum", "Asparagaceae").nota === NOTA_PRUDENTE && tossicitaNostra("Chlorophytum comosum", "Chlorophytum", "Asparagaceae").fonti.length === 0, "Schede generate: falangio → nota prudente, senza fonti");
-ok(tossicitaNostra("Monstera deliciosa", "Monstera", "Araceae").persone === "tossica" && tossicitaNostra("Strelitzia reginae", "Strelitzia", "Strelitziaceae").persone === "non verificata", "Schede generate: monstera tossica, Strelitzia non verificata");
+ok(tossicitaNostra("Monstera deliciosa", "Monstera", "Araceae").persone === "tossica" && tossicitaNostra("Strelitzia reginae", "Strelitzia", "Strelitziaceae").animali === "tossica", "Schede generate: monstera e Strelitzia tossiche");
 const tipoFoglia = JSON.parse(readFileSync(new URL("../../src/data/schede/tipi/foglia-tropicale.json", import.meta.url), "utf8"));
 ok(improntaFontiA("Chlorophytum comosum", "Chlorophytum", "Asparagaceae") === improntaFontiA("Chlorophytum comosum", "Chlorophytum", "Asparagaceae") && tipoFoglia.tossicita.frasi.length === 2, "Impronta delle fonti A: stabile (la tossicità non ne fa parte, si ricalcola a ogni lettura)");
 {
@@ -387,9 +389,9 @@ ok(tipoDi("Salvia microphylla") === "arbusti" && tipoDi("Allium giganteum") === 
 ok(scegliScheda("Ocimum basilicum", "Ocimum").scheda !== null && scegliScheda("Lavandula angustifolia", "Lavandula").scheda !== null, "Gruppo 2: le due schede del tipo esistono (non più 'in preparazione')");
 const med = t("aromatiche-mediterranee"), orto = t("ortaggi-aromatiche");
 ok(tossicitaPerPianta(med, "Lavandula angustifolia", "Lavandula", "Lamiaceae").animali === "tossica" && tossicitaPerPianta(med, "Salvia rosmarinus", "Salvia", "Lamiaceae").animali === "non tossica" && tossicitaPerPianta(med, "Origanum vulgare", "Origanum", "Lamiaceae").animali === "tossica (una fonte)", "Gruppo 2: lavanda tossica, rosmarino non tossico, origano tossico secondo una fonte (animali)");
-ok(tossicitaPerPianta(orto, "Allium cepa", "Allium", "Amaryllidaceae").animali === "tossica" && tossicitaPerPianta(orto, "Allium porrum", "Allium", "Amaryllidaceae").animali === "tossica (una fonte)" && tossicitaPerPianta(orto, "Solanum lycopersicum", "Solanum", "Solanaceae").animali === "tossica", "Gruppo 2: cipolla e pomodoro tossici, porro tossico secondo una fonte (animali)");
+ok(tossicitaPerPianta(orto, "Allium cepa", "Allium", "Amaryllidaceae").animali === "tossica" && tossicitaPerPianta(orto, "Allium porrum", "Allium", "Amaryllidaceae").animali === "tossica" && tossicitaPerPianta(orto, "Solanum lycopersicum", "Solanum", "Solanaceae").animali === "tossica", "Gruppo 2: cipolla, porro e pomodoro tossici per gli animali");
 // Regola del 2026-11-26: per segnalare un pericolo basta una fonte A, e la nota lo dice; per "non tossica" ne servono due
-for (const [sch, specie, genere, fam, chi] of [[orto, "Allium schoenoprasum", "Allium", "Amaryllidaceae", "animali"], [orto, "Solanum tuberosum", "Solanum", "Solanaceae", "persone"], [orto, "Solanum lycopersicum", "Solanum", "Solanaceae", "persone"], [t("succulente"), "Kalanchoe blossfeldiana", "Kalanchoe", "Crassulaceae", "persone"]]) {
+for (const [sch, specie, genere, fam, chi] of [[orto, "Allium porrum", "Allium", "Amaryllidaceae", "persone"], [t("succulente"), "Kalanchoe blossfeldiana", "Kalanchoe", "Crassulaceae", "persone"]]) {
   const x = tossicitaPerPianta(sch, specie, genere, fam);
   ok(x[chi] === "tossica (una fonte)" && /fonte sola|una fonte/.test(x.nota), `Una fonte: ${specie} → ${chi} "Tossica (una fonte)" e la nota lo spiega`);
 }
@@ -402,7 +404,7 @@ ok(tossicitaPerPianta(orto, "Ocimum basilicum", "Ocimum", "Lamiaceae").animali =
   ok(nonTossici.every((f) => !/basilico/i.test(f) || /non basta|non è verificato/.test(f)) && /basilico[^.]*non è verificato/i.test(nota.testo), "Lamiacee: il basilico non è tra i non tossici (una fonte sola)");
   ok(["salvia-rosmarinus", "salvia-officinalis", "thymus-vulgaris"].every(nc), "Lamiacee: rosmarino, salvia e timo 'non tossici' con due fonti A citate nella nota");
 }
-ok(tossicitaPerPianta(orto, "Lactuca sativa", "Lactuca", "Asteraceae").nota === NOTA_PRUDENTE && tossicitaPerPianta(orto, "Capsicum annuum", "Capsicum", "Solanaceae").nota.includes("pomodoro, patata e melanzana"), "Gruppo 2: lattuga → nota prudente; peperone → solo le frasi sulle solanacee");
+ok(tossicitaPerPianta(orto, "Lactuca sativa", "Lactuca", "Asteraceae").nota === NOTA_PRUDENTE && tossicitaPerPianta(orto, "Capsicum annuum", "Capsicum", "Solanaceae").persone === "tossica", "Gruppo 2: lattuga → nota prudente; peperone → tossico al contatto (due fonti)");
 // Gruppo 3 (2026-11-26): alberi e arbusti tropicali da appartamento
 ok(tipoDi("Heptapleurum arboricola") === "alberi-arbusti-tropicali" && tipoDi("Schefflera arboricola") === "alberi-arbusti-tropicali" && tipoDi("Yucca gigantea") === "alberi-arbusti-tropicali" && tipoDi("Cycas revoluta") === "alberi-arbusti-tropicali" && tipoDi("Musa acuminata") === "alberi-arbusti-tropicali", "Gruppo 3: schefflera (anche col nome nuovo), yucca d'appartamento, Cycas e banano → alberi e arbusti tropicali");
 ok(tipoDi("Beaucarnea recurvata") === "succulente" && tipoDi("Brugmansia suaveolens") === "arbusti" && tipoDi("Ficus pumila") === "rampicanti-tropicali" && tipoDi("Ficus carica") === "alberi-frutto" && tipoDi("Yucca filamentosa") === "arbusti-mediterranei", "Gruppo 3: beaucarnea, brugmansia, ficus rampicante, fico e altre yucche fuori dal tipo");
@@ -413,7 +415,7 @@ ok(["Nerium oleander", "Bougainvillea glabra", "Pelargonium zonale", "Hibiscus r
   const x = (tt, sp, fam) => tossicitaPerPianta(tt, sp, sp.split(" ")[0], fam);
   const ole = x(med, "Nerium oleander", "Apocynaceae");
   ok(ole.persone === "tossica" && ole.animali === "tossica" && /fumo/.test(ole.nota) && !/vaso/.test(ole.nota), "Gruppo 4: oleandro tossico per persone e animali, con il fumo (due fonti A), niente acqua del vaso (nessuna fonte A)");
-  ok(x(med, "Pelargonium zonale", "Geraniaceae").animali === "tossica" && x(med, "Pittosporum tobira").animali === "non tossica" && x(med, "Bougainvillea glabra", "Nyctaginaceae").nota === NOTA_PRUDENTE, "Gruppo 4: geranio tossico per gli animali (due fonti dal 2026-12-17), pittosporo non tossico, buganvillea senza dati → nota prudente");
+  ok(x(med, "Pelargonium zonale", "Geraniaceae").animali === "tossica" && x(med, "Pittosporum tobira").animali === "non tossica" && x(med, "Pittosporum tobira").persone === "tossica (una fonte)" && x(med, "Bougainvillea glabra", "Nyctaginaceae").persone === "tossica (una fonte)" && /irritazione della pelle/.test(x(med, "Bougainvillea glabra", "Nyctaginaceae").nota), "Gruppo 4: geranio tossico per gli animali (due fonti dal 2026-12-17), pittosporo non tossico per loro e una fonte per le persone, buganvillea una fonte (pelle)");
   ok(x(acid, "Rhododendron simsii", "Ericaceae").animali === "tossica" && x(acid, "Hydrangea macrophylla", "Hydrangeaceae").persone === "tossica" && x(acid, "Camellia japonica", "Theaceae").animali === "non tossica" && x(acid, "Kalmia latifolia", "Ericaceae").animali === "tossica" && /azalee/.test(x(acid, "Erica carnea", "Ericaceae").nota), "Gruppo 4: azalea e ortensia tossiche, camelia non tossica, kalmia tossica, erica → frase sulle ericacee");
 }
 // Gruppo 5 (2026-11-27): arbusti da giardino e da balcone (tipo "arbusti"), nota delle rosacee
@@ -423,7 +425,7 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   const x = (sp, fam) => tossicitaPerPianta(giar, sp, sp.split(" ")[0], fam);
   ok(!!giar && x("Buxus sempervirens").animali === "tossica" && x("Buxus sempervirens").persone === "tossica" && x("Nandina domestica").animali === "tossica" && x("Nandina domestica").persone === "tossica" && x("Ilex aquifolium").persone === "tossica", "Gruppo 5: bosso tossico per gli animali; bosso, nandina e agrifoglio tossici anche per le persone (due fonti dal 2026-12-17)");
   // Regola dell'utente del 2026-11-27: la sezione 'Poisonous to Humans' di NC State vale come fonte A per le persone (piante ornamentali)
-  ok(["Ligustrum japonicum", "Euonymus japonicus", "Aucuba japonica", "Hypericum calycinum", "Hypericum perforatum"].every((sp) => /Università della California/.test(x(sp).nota) && x(sp).persone === "tossica") && x("Euonymus japonicus").animali === "tossica (una fonte)" && x("Hypericum androsaemum").persone === "non verificata" && tossicitaPerPianta(t("arbusti-mediterranei"), "Pelargonium zonale", "Pelargonium", "Geraniaceae").persone === "tossica (una fonte)", "Persone: ligustro, evonimo, aucuba e iperici tossici (NC State e Università della California); geranio una fonte; altri iperici non verificati");
+  ok(["Ligustrum japonicum", "Euonymus japonicus", "Aucuba japonica", "Hypericum calycinum", "Hypericum perforatum"].every((sp) => /Università della California/.test(x(sp).nota) && x(sp).persone === "tossica") && x("Euonymus japonicus").animali === "tossica (una fonte)" && x("Hypericum androsaemum").persone === "tossica" && /Hypericum prolificum/.test(x("Hypericum androsaemum").nota) && tossicitaPerPianta(t("arbusti-mediterranei"), "Pelargonium zonale", "Pelargonium", "Geraniaceae").persone === "tossica (una fonte)", "Persone: ligustro, evonimo, aucuba e iperici tossici (NC State e Università della California); geranio una fonte; altri iperici tossici, con le specie delle fonti");
   ok(x("Hibiscus syriacus").animali === "non tossica" && x("Fatsia japonica").animali === "non tossica" && x("Rosa chinensis").animali === "non verificata" && /non basta/.test(x("Rosa chinensis").nota), "Gruppo 5: ibisco da giardino e fatsia non tossici (due fonti); rosa 'non verificata' (una fonte sola)");
   ok(x("Brugmansia suaveolens").persone === "tossica" && x("Viburnum tinus").nota === NOTA_PRUDENTE && /spine/.test(x("Pyracantha coccinea").nota), "Gruppo 5: brugmansia tossica per le persone (più fonti); viburno senza dati → nota prudente; piracanta → frase sulle spine");
   const ros = JSON.parse(readFileSync(new URL("../../src/data/schede/famiglie.json", import.meta.url), "utf8")).find((n) => n.famiglia === "Rosaceae");
@@ -437,7 +439,7 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   const fo = t("foglia-tropicale"), orto = t("ortaggi-aromatiche");
   const cal = tossicitaPerPianta(fo, "Caladium bicolor", "Caladium", "Araceae");
   ok(cal.persone === "tossica" && cal.animali === "tossica" && tossicitaPerPianta(fo, "Monstera deliciosa", "Monstera", "Araceae").persone === "non verificata", "Caladium tossico per persone e animali; le altre aracee del tipo restano con le frasi di famiglia");
-  ok(["Allium ampeloprasum", "Petroselinum crispum", "Mentha spicata"].every((sp) => { const x = tossicitaPerPianta(orto, sp, sp.split(" ")[0]); return x.persone === "non verificata" && /in grande quantità/.test(x.nota); }), "Porro, prezzemolo e menta: persone 'non verificata' con la nota 'in grande quantità' (scelta dell'utente)");
+  ok(["Petroselinum crispum", "Mentha spicata"].every((sp) => { const x = tossicitaPerPianta(orto, sp, sp.split(" ")[0]); return x.persone === "non verificata" && /in grande quantità/.test(x.nota); }), "Prezzemolo e menta: persone 'non verificata' con la nota 'in grande quantità' (scelta dell'utente)");
 }
 // Correzione dell'indice del 2026-11-26 (sera): generi da giardino o da balcone finiti per errore tra le piante tropicali
 {
@@ -449,7 +451,7 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   const alb = t("alberi-arbusti-tropicali");
   const x = (sp, fam) => tossicitaPerPianta(alb, sp, sp.split(" ")[0], fam);
   ok(x("Cycas revoluta").animali === "tossica" && x("Cycas revoluta").persone === "tossica" && /semi/.test(x("Cycas revoluta").nota), "Gruppo 3: Cycas tossica per persone e animali, semi compresi");
-  ok(x("Musa acuminata").animali === "non tossica" && x("Ficus benjamina", "Moraceae").animali === "tossica" && x("Ficus elastica", "Moraceae").persone === "tossica" && x("Ficus benjamina", "Moraceae").persone === "non verificata", "Gruppo 3: banano non tossico; ficus tossici per gli animali; albero della gomma tossico per le persone (due fonti)");
+  ok(x("Musa acuminata").animali === "non tossica" && x("Ficus benjamina", "Moraceae").animali === "tossica" && x("Ficus elastica", "Moraceae").persone === "tossica" && x("Ficus benjamina", "Moraceae").persone === "tossica (una fonte)" && /irritazione della pelle/.test(x("Ficus benjamina", "Moraceae").nota), "Gruppo 3: banano non tossico; ficus tossici per gli animali; albero della gomma tossico per le persone (due fonti), benjamina una fonte (decisione dell'utente, pelle)");
   ok(x("Pachira aquatica").animali === "tossica (una fonte)" && /semi/.test(x("Pachira aquatica").nota) && /ASPCA/.test(x("Pachira aquatica").nota) && x("Pachira aquatica").persone === "tossica (una fonte)" && x("Radermachera sinica").nota === NOTA_PRUDENTE, "Gruppo 3: pachira 'Tossica (una fonte)' per persone e animali, nota sui semi e su ASPCA; Radermachera senza dati → nota prudente");
 }
 
@@ -473,8 +475,8 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   ok(scm.sezioni.problemi.elenco.some((p) => /mosca/i.test(p.nome)) && scm.sezioni.problemi.elenco.some((p) => /pavone/i.test(p.nome)) && scm.falsiMiti.length >= 2 && ["luce", "acqua", "temperatura", "terriccio", "concime", "travaso", "coltivarla"].every((k) => scm.sezioni[k].lineeGuida.fonti.length >= 2), "Alberi mediterranei: mosca delle olive e occhio di pavone tra i problemi; ogni sezione con almeno due fonti");
   const ag = t("agrumi");
   const x = (sp) => tossicitaPerPianta(ag, sp, sp.split(" ")[0], "Rutaceae");
-  ok(x("Citrus limon").animali === "tossica (una fonte)" && x("Citrus limon").persone === "non verificata" && /ASPCA/.test(x("Citrus limon").nota), "Agrumi: limone tossico per gli animali (una fonte, ASPCA), per le persone non verificato (si mangia)");
-  ok(x("Citrus trifoliata").persone === "tossica (una fonte)" && x("Citrus trifoliata").animali === "tossica (una fonte)" && /bambini/.test(x("Citrus trifoliata").nota) && /non nomina questa specie/.test(x("Citrus trifoliata").nota), "Agrumi: arancio trifogliato tossico per le persone (una fonte, anche bambini) e, come gli altri agrumi, per gli animali (una fonte)");
+  ok(x("Citrus limon").animali === "tossica" && x("Citrus limon").persone === "tossica" && x("Citrus sinensis").persone === "tossica" && /si mangiano/.test(x("Citrus limon").nota) && /ASPCA/.test(x("Citrus limon").nota), "Agrumi: tossici per gli animali (due fonti); per le persone il pericolo è la pelle al sole (due fonti)");
+  ok(x("Citrus trifoliata").persone === "tossica (una fonte)" && x("Citrus trifoliata").animali === "tossica" && /altri agrumi/.test(x("Citrus trifoliata").nota), "Agrumi: arancio trifogliato tossico per le persone (una fonte) e, come gli altri agrumi, per gli animali (due fonti)");
   const sc = JSON.parse(readFileSync(new URL("../../src/data/schede/tipi/agrumi.json", import.meta.url), "utf8"));
   ok(["luce", "acqua", "temperatura", "terriccio", "concime", "travaso", "coltivarla"].every((k) => sc.sezioni[k].lineeGuida.fonti.length >= 2) && sc.eccezioni.some((e) => /trifogliato/.test(e)), "Agrumi: ogni sezione con almeno due fonti; eccezione per l'arancio trifogliato");
   const arb = t("arbusti");
@@ -497,11 +499,11 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   const fr = t("alberi-frutto");
   const w = (sp, fam) => tossicitaPerPianta(fr, sp, sp.split(" ")[0], fam);
   ok(["Prunus persica", "Prunus armeniaca", "Prunus domestica", "Prunus avium"].every((s) => w(s, "Rosaceae").animali === "tossica" && w(s, "Rosaceae").persone === "non verificata") && /cianuro/.test(w("Prunus persica", "Rosaceae").nota), "Alberi da frutto: Prunus tossici per gli animali (due fonti: foglie, rametti e semi, cianuro); persone non verificate");
-  ok(w("Malus domestica", "Rosaceae").animali === "tossica (una fonte)" && w("Pyrus communis", "Rosaceae").animali === "non verificata", "Alberi da frutto: melo una fonte per gli animali, pero non verificato");
+  ok(w("Malus domestica", "Rosaceae").animali === "tossica" && /NON masticare i semi/.test(w("Pyrus communis", "Rosaceae").nota) && /NON masticare i semi/.test(w("Malus domestica", "Rosaceae").nota) && w("Pyrus communis", "Rosaceae").animali === "non verificata", "Alberi da frutto: melo tossico per gli animali (due fonti), pero non verificato, avviso sui semi");
   const fi = w("Ficus carica", "Moraceae");
-  ok(fi.animali === "tossica (una fonte)" && fi.persone === "non verificata" && /una fonte sola/i.test(fi.nota) && /lattice/.test(fi.nota), "Fico (2026-11-30): una fonte per gli animali; per le persone non verificata, con l'avviso sul lattice");
+  ok(fi.animali === "tossica" && fi.persone === "tossica" && /si mangiano/.test(fi.nota) && /lattice/.test(fi.nota), "Fico (2026-11-30): due fonti per gli animali; per le persone tossica al contatto (lattice, tre fonti)");
   ok(sc("Rhaphiolepis bibas", "Rosaceae") === "tipo/alberi-frutto" && w("Rhaphiolepis bibas", "Rosaceae").animali === "non verificata" && sc("Rhaphiolepis indica", "Rosaceae") !== "tipo/alberi-frutto", "Nespolo del Giappone col nome GBIF (Rhaphiolepis bibas): alberi da frutto e stesso caso di tossicità; le altre Rhaphiolepis restano arbusti");
-  ok(w("Juglans nigra", "Juglandaceae").animali === "tossica" && w("Juglans regia", "Juglandaceae").animali === "non verificata", "Noce: il noce nero è tossico per gli animali (due fonti), il noce comune non verificato");
+  ok(w("Juglans nigra", "Juglandaceae").animali === "tossica" && w("Juglans regia", "Juglandaceae").animali === "tossica" && /noce nero/.test(w("Juglans regia", "Juglandaceae").nota), "Noce: il noce nero è tossico per gli animali (due fonti), il noce comune per analogia, detto nella nota");
   ok(w("Morus alba", "Moraceae").animali === "non tossica" && w("Morus alba", "Moraceae").persone === "non verificata", "Gelso: non tossico per gli animali (due fonti A), persone non verificata");
   ok(["Punica granatum", "Diospyros kaki", "Acca sellowiana", "Ziziphus jujuba", "Castanea sativa", "Pistacia vera"].every((s) => { const x = w(s, ""); return x.persone === "non verificata" && x.animali === "non verificata"; }), "Melograno, kaki, feijoa, giuggiolo, castagno e pistacchio: non verificati (nessun 'varia' generico)");
 }
@@ -516,8 +518,8 @@ ok(["Viburnum tinus", "Photinia x fraseri", "Syringa vulgaris", "Osmanthus fragr
   const w = (sp, fam) => tossicitaPerPianta(or, sp, sp.split(" ")[0], fam);
   ok(w("Melia azedarach", "Meliaceae").animali === "tossica" && w("Melia azedarach", "Meliaceae").persone === "tossica", "Melia: tossica per gli animali (due fonti), e per le persone (due fonti)");
   ok(w("Prunus serrulata", "Rosaceae").animali === "tossica" && w("Lagerstroemia indica", "Lythraceae").animali === "non tossica", "Ciliegi da fiore tossici per gli animali; lagerstroemia non tossica (due fonti)");
-  ok(w("Acer rubrum", "Sapindaceae").animali === "tossica" && w("Acer palmatum", "Sapindaceae").animali === "non verificata", "Acero rosso: due fonti per i cavalli; gli altri aceri non verificati");
-  ok(w("Ginkgo biloba", "Ginkgoaceae").persone === "tossica" && w("Quercus robur", "Fagaceae").animali === "non verificata", "Ginkgo: più fonti per le persone; gli alberi senza caso restano non verificati");
+  ok(w("Acer rubrum", "Sapindaceae").animali === "tossica" && w("Acer palmatum", "Sapindaceae").animali === "tossica" && w("Acer palmatum", "Sapindaceae").persone === "tossica (una fonte)" && /acero rosso/.test(w("Acer palmatum", "Sapindaceae").nota), "Acero rosso: due fonti per i cavalli; gli altri aceri per analogia, detto nella nota");
+  ok(w("Ginkgo biloba", "Ginkgoaceae").persone === "tossica" && w("Tilia cordata", "Malvaceae").animali === "non verificata" && w("Quercus robur", "Fagaceae").animali === "tossica", "Ginkgo: più fonti per le persone; gli alberi senza caso restano non verificati");
 }
 
 // Rampicanti da esterno (2026-11-30): indice sistemato (decisione dell'utente)
@@ -557,7 +559,7 @@ ok(tipoDi("Salvia officinalis") === "aromatiche-mediterranee" &&tipoDi("Begonia 
   ok(["Petunia × atkinsiana", "Calendula officinalis", "Zinnia elegans", "Celosia argentea", "Gerbera jamesonii"].every((x) => w(x, "").animali === "non tossica"), "Petunia, calendula, zinnia, celosia e gerbera non tossiche per gli animali (due fonti)");
   ok(w("Ipomoea tricolor", "").animali === "tossica" && w("Dianthus chinensis", "").animali === "tossica" && w("Catharanthus roseus", "").persone === "tossica (una fonte)", "Ipomea e garofanini tossici per gli animali (due fonti); pervinca del Madagascar una fonte per le persone");
   ok(["Tropaeolum majus", "Helianthus annuus", "Calendula officinalis", "Viola × wittrockiana"].every((x) => w(x, "").persone === "non verificata"), "Piante che si mangiano (nasturzio, girasole, calendula, viola del pensiero): persone non verificata (decisione dell'utente)");
-  ok(w("Cosmos bipinnatus", "").animali === "non verificata" && w("Begonia cucullata", "").animali === "tossica (una fonte)", "Cosmos senza dati: non verificata; begonia da aiuola una fonte per gli animali");
+  ok(w("Cosmos bipinnatus", "").animali === "non verificata" && w("Begonia cucullata", "").animali === "tossica", "Cosmos senza dati: non verificata; begonia da aiuola tossica per gli animali");
 }
 
 // Bulbose (2026-12-01): indice sistemato (decisione dell'utente)
@@ -597,7 +599,7 @@ ok(["Hylocereus undatus", "Trichocereus pachanoi", "Lobivia jajoiana", "Notocact
   ok([["Mammillaria elongata","Cactaceae"],["Schlumbergera truncata","Cactaceae"],["Opuntia ficus-indica","Cactaceae"],["Hylocereus undatus","Cactaceae"],["Epiphyllum oxypetalum","Cactaceae"],["Cactusinventato ignota","Cactaceae"]].every(([s, f]) => sc(s, f) === "tipo/cactus"), "Cactus: scheda verificata per mammillaria, cactus di Natale, fico d'India, pitaya (anche col nome vecchio), Epiphyllum e generi sconosciuti della famiglia");
   const ca = t("cactus");
   const w = (sp) => tossicitaPerPianta(ca, sp, sp.split(" ")[0], "Cactaceae");
-  ok(w("Hylocereus undatus").animali === "non tossica" && w("Selenicereus undatus").animali === "non tossica" && w("Schlumbergera truncata").animali === "non verificata" && w("Opuntia ficus-indica").persone === "non verificata", "Cactus: pitaya non tossica (due fonti, stessa specie); cactus di Natale non verificato (specie diverse, decisione dell'utente); opunzia commestibile non verificata");
+  ok(w("Hylocereus undatus").animali === "non tossica" && w("Selenicereus undatus").animali === "non tossica" && w("Schlumbergera truncata").animali === "non verificata" && w("Opuntia ficus-indica").persone === "tossica" && /si mangiano/.test(w("Opuntia ficus-indica").nota), "Cactus: pitaya non tossica (due fonti, stessa specie); cactus di Natale non verificato (specie diverse, decisione dell'utente); opunzia commestibile ma pericolosa al contatto (glochidi, due fonti)");
   ok(!/fico d.india/i.test(JSON.stringify(scegliScheda("Opuntia ficus-indica", "Opuntia", "Cactaceae").scheda)), "Cactus: niente di specifico sul fico d'India (nessuna fonte A leggibile)");
 }
 
@@ -648,8 +650,8 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   ok(ta.persone === "tossica" && ta.animali === "tossica" && /Non mangiare le bacche/.test(ta.nota) && !/si può mangiare|commestibil/.test(ta.nota), "Tasso: tossico per persone e animali, 'non mangiare le bacche', mai 'la polpa si può mangiare'");
   ok(w("Araucaria heterophylla").animali === "non tossica" && w("Araucaria araucana").animali === "non verificata", "Araucaria da appartamento non tossica per gli animali (due fonti); le altre araucarie non verificate");
   const gi = w("Juniperus communis"), pi = w("Pinus pinea");
-  ok(gi.persone === "tossica" && /virginiana/.test(gi.nota) && /bassa/.test(gi.nota) && pi.animali === "tossica (una fonte)" && /cavalli/.test(pi.nota) && /ponderosa/.test(pi.nota) && pi.persone === "non verificata", "Ginepro: più fonti per le persone (J. virginiana, gravità bassa); pini: una fonte per gli animali (cavalli, P. ponderosa)");
-  ok(/irrita/.test(tossicitaPerPianta(co, "Cupressus × leylandii", "Cupressus", "Cupressaceae").nota) && w("Thuja plicata").persone === "non verificata", "Cipresso di Leyland: avviso sulla pelle; tuia non verificata");
+  ok(gi.persone === "tossica" && /virginiana/.test(gi.nota) && /bassa/.test(gi.nota) && pi.animali === "tossica" && /cavalli e bovini/.test(pi.nota) && /ponderosa/.test(pi.nota) && pi.persone === "non verificata", "Ginepro: più fonti per le persone (J. virginiana, gravità bassa); pini: due fonti per cavalli e bovini (P. ponderosa)");
+  ok(/irrita/.test(tossicitaPerPianta(co, "Cupressus × leylandii", "Cupressus", "Cupressaceae").nota) && w("Thuja plicata").persone === "tossica" && w("Cryptomeria japonica").persone === "non verificata", "Cipresso di Leyland: avviso sulla pelle; tuia tossica (due fonti); criptomeria non verificata");
   const ecc = scegliScheda("Pinus pinea", "Pinus", "Pinaceae").scheda.eccezioni.join(" ");
   ok(/6 dicembre 2021/.test(ecc) && /Piemonte/.test(ecc) && /informati presso il tuo Comune o il servizio fitosanitario della tua regione/i.test(ecc) && /cani/.test(ecc) && /3 giugno 2021/.test(ecc) && /segnala al servizio fitosanitario della tua regione/.test(ecc) && /cancro del cipresso/i.test(ecc) && !/Wildlife|legge inglese|lotta obbligatoria nazionale è in vigore/.test(JSON.stringify(co) + ecc), "Conifere: processionaria (abrogazione 2021, esempio del Piemonte, cani), cocciniglia con la data, cancro con il rinvio; niente legge inglese sui nidi");
 }
@@ -662,7 +664,7 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   const w = (sp) => tossicitaPerPianta(br, sp, sp.split(" ")[0], "Bromeliaceae");
   ok(w("Neoregelia carolinae").animali === "non tossica" && w("Cryptanthus bivittatus").animali === "non tossica" && w("Cryptanthus zonatus").animali === "non verificata" && w("Guzmania lingulata").animali === "non verificata" && w("Tillandsia ionantha").animali === "non verificata", "Bromelie: neoregelia e Cryptanthus bivittatus non tossiche per gli animali (due fonti); guzmania e tillandsia non verificate");
   const an = w("Ananas comosus");
-  ok(an.persone === "non verificata" && an.animali === "non verificata" && /spine/.test(an.nota) && /bocca/.test(an.nota), "Ananas: non verificata (pianta commestibile), con la nota su spine e irritazione di pelle e bocca");
+  ok(an.persone === "tossica" && an.animali === "non verificata" && /spine/.test(an.nota) && /bocca/.test(an.nota), "Ananas: il frutto si mangia, ma il succo irrita la pelle (due fonti); nota su spine e bocca");
   const sch = scegliScheda("Guzmania lingulata", "Guzmania", "Bromeliaceae").scheda;
   const dis = Object.values(sch.sezioni).flatMap((z) => z.lineeGuida.disaccordi ?? []);
   ok(dis.length >= 3 && dis.every((d) => d.sceltaPrudente) && ["frutta", "tillandsie", "rubinetto"].every((x) => dis.some((d) => d.tema.toLowerCase().includes(x))) && /muore/.test(sch.eccezioni.join(" ")) && /12 °C/.test(sch.eccezioni.join(" ")), "Bromelie: i disaccordi (frutta matura, acqua alle tillandsie, rubinetto e altri) dichiarati con la via prudente; pianta madre che muore dopo la fioritura; tillandsie mai sotto i 12 °C");
@@ -696,7 +698,7 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   const aq = t("acquatiche");
   const w = (sp, fam = "") => tossicitaPerPianta(aq, sp, sp.split(" ")[0], fam);
   ok(w("Cicuta virosa").persone === "tossica" && w("Cicuta virosa").animali === "tossica" && w("Calla palustris").persone === "tossica" && w("Iris pseudacorus").animali === "tossica" && w("Caltha palustris").persone === "tossica" && w("Caltha palustris").animali === "tossica (una fonte)" && w("Pistia stratiotes").persone === "tossica" && w("Acorus calamus").persone === "tossica" && w("Cyperus alternifolius").persone === "tossica (una fonte)", "Acquatiche: cicuta, calla palustre, iris d'acqua, calta, lattuga d'acqua, calamo e cipero ombrello tossici come da tabella");
-  ok(w("Pontederia crassipes").animali === "non tossica" && w("Eichhornia crassipes").animali === "non tossica" && w("Pontederia cordata").animali === "non verificata" && w("Nymphaea alba").persone === "non verificata" && w("Typha latifolia").animali === "tossica (una fonte)" && w("Nasturtium officinale").animali === "tossica (una fonte)" && /mai mangiato crudo/.test(w("Nasturtium officinale").nota) && w("Cyperus papyrus").persone === "non verificata", "Acquatiche: giacinto d'acqua non tossico per gli animali (due fonti); ninfee e papiro non verificate; tifa e crescione una fonte");
+  ok(w("Pontederia crassipes").animali === "non tossica" && w("Eichhornia crassipes").animali === "non tossica" && w("Pontederia cordata").animali === "non verificata" && w("Nymphaea alba").persone === "non verificata" && w("Typha latifolia").animali === "tossica (una fonte)" && w("Nasturtium officinale").animali === "tossica (una fonte)" && /mai mangiato crudo/.test(w("Nasturtium officinale").nota) && w("Cyperus papyrus").persone === "tossica (una fonte)" && /cipero ombrello/.test(w("Cyperus papyrus").nota), "Acquatiche: giacinto d'acqua non tossico per gli animali (due fonti); ninfee non verificate; papiro una fonte su un'altra specie; tifa e crescione una fonte");
   const sch = scegliScheda("Nymphaea alba", "Nymphaea", "Nymphaeaceae").scheda;
   const dis = Object.values(sch.sezioni).flatMap((z) => z.lineeGuida.disaccordi ?? []);
   const ecc = sch.eccezioni.join(" ");
@@ -751,7 +753,7 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
     ["Liriope muscari", "tossica (una fonte)", "non tossica"], ["Heuchera sanguinea", "non verificata", "non tossica"], ["Rheum rhabarbarum", "non verificata", "tossica"],
     ["Urtica dioica", "tossica", "tossica (una fonte)"], ["Heracleum mantegazzianum", "tossica", "tossica"], ["Euphorbia characias", "tossica", "tossica"],
     ["Salvia nemorosa", "non verificata", "non verificata"], ["Echinacea purpurea", "non verificata", "non verificata"], ["Phlox subulata", "non verificata", "non tossica"],
-    ["Phlox paniculata", "non verificata", "non verificata"], ["Nepeta cataria", "non verificata", "tossica"], ["Asparagus officinalis", "non verificata", "tossica (una fonte)"], ["Mandragora autumnalis", "tossica", "non verificata"],
+    ["Phlox paniculata", "non verificata", "non verificata"], ["Nepeta cataria", "non verificata", "tossica"], ["Asparagus officinalis", "tossica", "tossica"], ["Mandragora autumnalis", "tossica", "non verificata"],
   ].filter(([s, p, a]) => w(s).persone !== p || w(s).animali !== a).map(([s, p, a]) => `${s}: ${w(s).persone}/${w(s).animali} (attesi ${p}/${a})`);
   ok(tab.length === 0, "Perenni: tabella della tossicità (aconito, digitale, mughetto, elleboro, delfinio, iris, garofano, hosta, peonia, liriope, heuchera, rabarbaro, ortica, panace, euforbie, valori generali)" + (tab.length ? " — " + tab.join("; ") : ""));
   ok(/una fonte sola/.test(w("Liriope muscari").nota) && /nessun|senza casi/.test(w("Liriope muscari").nota) && /solo i gambi/.test(w("Rheum rhabarbarum").nota), "Perenni: liriope 'una fonte, gravità bassa, è prudenza'; rabarbaro 'si mangiano solo i gambi'");
@@ -777,9 +779,41 @@ ok(["Pellaea rotundifolia", "Matteuccia struthiopteris", "Ceterach officinarum",
   const attese = fam.filter((n) => n.famiglia !== "Crassulaceae" && n.note.some((x) => x.tema === "tossicità"));
   ok(attese.length === tu.frasi.length && attese.every((n) => w("Genereignoto ignotus", n.famiglia).nota === n.note.find((x) => x.tema === "tossicità").testo), "Universale: gli avvisi di tossicità per famiglia restano uguali alle note di famiglia (aracee, solanacee, apocinacee…)");
   const tutti = readFileSync(new URL("../../src/content/tipi-di-pianta.ts", import.meta.url), "utf8").match(/^  "?[a-z-]+"?: \{ nome:/gm).length;
-  const sp = [["Euphorbia trigona", "succulente"], ["Euphorbia tirucalli", "succulente"], ["Euphorbia ingens", "succulente"], ["Euphorbia lactea", "succulente"], ["Euphorbia obesa", "succulente"], ["Euphorbia milii", "succulente"], ["Solanum laxum", "rampicanti"], ["Solanum jasminoides", "rampicanti"], ["Solanum crispum", "rampicanti"], ["Euphorbia pulcherrima", "universale"], ["Solanum pseudocapsicum", "universale"], ["Euphorbia characias", "erbacee-perenni"], ["Solanum lycopersicum", "ortaggi-aromatiche"]].filter(([s, a]) => { const x = u(s, "").scheda, y = tossicitaPerPianta(x.tossicita, s, s.split(" ")[0], ""); return x.id !== "tipo/" + a || !/^tossica/.test(y.persone) || y.animali !== "tossica"; });
+  const sp = [["Euphorbia trigona", "succulente"], ["Euphorbia tirucalli", "succulente"], ["Euphorbia ingens", "succulente"], ["Euphorbia lactea", "succulente"], ["Euphorbia obesa", "succulente"], ["Euphorbia milii", "succulente"], ["Solanum laxum", "rampicanti"], ["Solanum jasminoides", "rampicanti"], ["Solanum crispum", "rampicanti"], ["Euphorbia pulcherrima", "universale"], ["Solanum pseudocapsicum", "universale"], ["Euphorbia characias", "erbacee-perenni"], ].filter(([s, a]) => { const x = u(s, "").scheda, y = tossicitaPerPianta(x.tossicita, s, s.split(" ")[0], ""); return x.id !== "tipo/" + a || !/^tossica/.test(y.persone) || y.animali !== "tossica"; });
   ok(sp.length === 0, "Euforbie grasse nelle succulente, solani rampicanti nei rampicanti, con i casi di tossicità" + (sp.length ? " — " + JSON.stringify(sp) : ""));
   ok(tutti === 26 && readdirSync(new URL("../../src/data/schede/tipi/", import.meta.url)).filter((f) => f.endsWith(".json")).length === 26, "Tutti i 26 tipi hanno la loro scheda");
+}
+
+// Blocco tossicità dei generi "non verificata" (2026-12-17): ogni pianta letta alla fonte
+{
+  const w = (sp) => tossicitaPerPianta(scegliScheda(sp, sp.split(" ")[0], "").scheda.tossicita, sp, sp.split(" ")[0], "");
+  const T = "tossica", U = "tossica (una fonte)", V = "non verificata", O = "non tossica";
+  const male = [
+    ["Dieffenbachia seguine", T, T], ["Spathiphyllum wallisii", T, T], ["Anthurium andraeanum", T, T],
+    ["Aglaonema commutatum", T, T], ["Alocasia amazonica", T, T], ["Zamioculcas zamiifolia", T, U],
+    ["Syngonium podophyllum", T, T], ["Scindapsus pictus", U, T], ["Abrus precatorius", T, T],
+    ["Ipomoea batatas", V, O], ["Cucurbita pepo", V, O], ["Cissus alata", U, O],
+    ["Ipomoea indica", T, T], ["Aloe vera", T, T], ["Agave americana", T, V],
+    ["Crassula ovata", U, T], ["Adenium obesum", T, T], ["Arum italicum", T, T],
+    ["Lilium candidum", T, T], ["Begonia rex", T, T], ["Begonia × tuberhybrida", T, T],
+    ["Begonia cucullata", T, T], ["Conium maculatum", T, T], ["Datura stramonium", T, T],
+    ["Ricinus communis", T, T], ["Cascabela thevetia", T, T], ["Ficus benjamina", U, T],
+    ["Ficus microcarpa", T, T], ["Ficus pumila", T, T], ["Gelsemium sempervirens", T, T],
+    ["Aesculus hippocastanum", T, T], ["Laburnum anagyroides", T, T], ["Xanthium strumarium", T, T],
+    ["Robinia pseudoacacia", T, T], ["Eucalyptus gunnii", T, T], ["Acer palmatum", U, T],
+    ["Daphne odora", T, T], ["Sambucus nigra", T, T], ["Pinus pinea", V, T],
+    ["Cortaderia selloana", U, O], ["Pittosporum tobira", U, O], ["Festuca glauca", U, V],
+    ["Festuca arundinacea", V, T], ["Bougainvillea glabra", U, V], ["Yucca gloriosa", U, T],
+    ["Salvia rosmarinus", U, O], ["Viola odorata", V, V], ["Viola × wittrockiana", V, V],
+    ["Tropaeolum majus", V, U], ["Solanum tuberosum", V, T], ["Solanum melongena", V, T],
+    ["Solanum lycopersicum", V, T], ["Malus domestica", V, T], ["Pyrus communis", V, V],
+    ["Eriobotrya japonica", V, V], ["Prunus persica", V, T], ["Allium schoenoprasum", V, T],
+    ["Allium porrum", U, T], ["Physalis peruviana", V, U], ["Centaurea cyanus", V, V],
+    ["Centaurea solstitialis", V, T],
+  ].filter(([s, p, a]) => w(s).persone !== p || w(s).animali !== a).map(([s, p, a]) => `${s}: ${w(s).persone}/${w(s).animali} (attesi ${p}/${a})`);
+  ok(male.length === 0, "Blocco tossicità: valori delle piante velenose, di casa, di giardino e commestibili" + (male.length ? " — " + male.join("; ") : ""));
+  ok(["Solanum tuberosum", "Solanum melongena", "Solanum lycopersicum", "Malus domestica", "Pyrus communis", "Prunus persica", "Eriobotrya japonica", "Phaseolus vulgaris", "Viola odorata"].every((s) => /\b(NON|SOLO)\b/.test(w(s).nota)), "Piante che si mangiano: la nota dice quali parti NON mangiare (parti verdi, semi, crudi)");
+  ok(/cani e gatti l'ASPCA lo dice non tossico/.test(w("Pinus pinea").nota) && /FAVISMO/.test(w("Vicia faba").nota) && /GATTI/.test(w("Lilium candidum").nota), "Note richieste: pini, fave e favismo, gigli e gatti");
 }
 
 // Controllo finale di coerenza sui 26 tipi (2026-12-17)

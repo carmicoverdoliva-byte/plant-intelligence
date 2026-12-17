@@ -534,7 +534,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Molte palme da appartamento non sono tossiche per cani e gatti (due fonti): kenzia, palmetta, areca, Rhapis e palma cinese. Per le altre non abbiamo dati verificati. Attenzione: la cicas, che spesso si chiama \"palma\", non è una palma ed è molto tossica per gli animali (due fonti) e per le persone (due fonti).",
+    "nota": "Molte palme da appartamento non sono tossiche per cani e gatti (due fonti): kenzia, palmetta, areca, Rhapis e palma cinese. La palma a coda di pesce (Caryota) invece irrita bocca e pelle (due fonti). Per le altre non abbiamo dati verificati. Attenzione: la cicas, che spesso si chiama \"palma\", non è una palma ed è molto tossica per gli animali (due fonti) e per le persone (due fonti).",
     "fonti": [
       3,
       4,
@@ -550,7 +550,9 @@
       16,
       17,
       18,
-      20
+      20,
+      21,
+      22
     ],
     "casi": [
       {
@@ -633,6 +635,18 @@
         "animali": "non verificata",
         "nota": "Per la palma nana non abbiamo dati sulla tossicità. Ha spine robuste sui piccioli: attenzione a bambini e animali.",
         "fonti": []
+      },
+      {
+        "taxa": [
+          "Caryota"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "I frutti della palma a coda di pesce bruciano la bocca e gonfiano labbra, lingua e gola. Toccarli irrita la pelle: usa i guanti. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Caryota mitis; Università della California) e dicono che può irritare la pelle. Per cani, gatti e cavalli una fonte sola (NC State su Caryota mitis) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          21,
+          22
+        ]
       }
     ]
   },
@@ -816,6 +830,24 @@
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Plants potentially harmful to people: Cycas"
+    },
+    {
+      "id": 21,
+      "titolo": "Caryota mitis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/caryota-mitis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 22,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Caryota"
     }
   ],
   "verifica": {

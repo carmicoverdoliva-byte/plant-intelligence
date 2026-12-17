@@ -1485,53 +1485,35 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Pesco, albicocco, susino e ciliegio sono tossici per cani, gatti e cavalli (due fonti): foglie, rametti e semi liberano cianuro. Lo sono anche il noce nero per cani e cavalli (due fonti) e, secondo una fonte sola, melo, cotogno e fico. Il gelso non è tossico per gli animali (due fonti). Per le persone non abbiamo dati verificati: i frutti si mangiano, ma non vanno masticati né rotti i noccioli e i semi.",
+    "nota": "Dipende dalla pianta. Pesco, albicocco, susino, ciliegio, melo e fico sono tossici per cani, gatti e cavalli (due fonti); il noce nero per cani e cavalli (due fonti); il cotogno secondo una fonte sola. Il gelso non è tossico per gli animali (due fonti). I frutti si mangiano, ma NON masticare né rompere noccioli e semi. Il lattice del fico, al sole, può ustionare la pelle (tre fonti).",
     "fonti": [
+      23,
       30,
       32,
       33,
       34,
+      36,
       38,
       39,
       40,
       41,
       42,
+      43,
       44,
+      48,
+      50,
+      59,
       60,
       62,
       68,
-      70
+      69,
+      70,
+      72,
+      73,
+      74,
+      75
     ],
     "casi": [
-      {
-        "taxa": [
-          "Prunus"
-        ],
-        "persone": "non verificata",
-        "animali": "tossica",
-        "nota": "Pesco, albicocco, susino e ciliegio sono tossici per cani, gatti e cavalli (due fonti): foglie, rametti e semi contengono sostanze che liberano cianuro, soprattutto quando le foglie appassiscono. I segni sono mucose rosso mattone, pupille dilatate, fatica a respirare, affanno e shock. Raccogli i rami potati e i noccioli caduti. Per le persone non abbiamo dati verificati: i frutti si mangiano. Una fonte sola (NC State) avverte che i semi dentro i noccioli, se rotti o masticati, possono avvelenare: togli sempre il nocciolo.",
-        "fonti": [
-          30,
-          32,
-          33,
-          34,
-          39,
-          40,
-          41,
-          42
-        ]
-      },
-      {
-        "taxa": [
-          "Malus"
-        ],
-        "persone": "non verificata",
-        "animali": "tossica (una fonte)",
-        "nota": "Per cani, gatti e cavalli una fonte sola (ASPCA) indica tossici rametti, foglie e semi del melo, che liberano cianuro; non è ancora confermato da una seconda fonte. Non dare agli animali torsoli e semi. Per le persone non abbiamo dati verificati: le mele si mangiano.",
-        "fonti": [
-          38
-        ]
-      },
       {
         "taxa": [
           "Cydonia"
@@ -1545,61 +1527,15 @@
       },
       {
         "taxa": [
-          "Eriobotrya",
-          "Rhaphiolepis bibas"
-        ],
-        "persone": "non verificata",
-        "animali": "non verificata",
-        "nota": "Per gli animali la fonte che abbiamo si contraddice, quindi non abbiamo dati verificati: per prudenza non dare loro semi e foglie. Per le persone i frutti si mangiano; una fonte sola avverte che i semi contengono sostanze che liberano cianuro e sono pericolosi solo se se ne mangiano molti rotti: non mangiarli.",
-        "fonti": [
-          36
-        ]
-      },
-      {
-        "taxa": [
-          "Pyrus",
-          "Mespilus"
-        ],
-        "persone": "non verificata",
-        "animali": "non verificata",
-        "nota": "Per pero e nespolo comune non abbiamo dati verificati sulla tossicità: i frutti si mangiano, ma per prudenza non dare agli animali foglie e semi.",
-        "fonti": []
-      },
-      {
-        "taxa": [
-          "Ficus carica"
-        ],
-        "persone": "non verificata",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola (NC State) segnala il fico come un problema per cani, gatti e cavalli, senza dire quali disturbi dà; non è ancora confermato da una seconda fonte. Per le persone non abbiamo dati verificati: i fichi si mangiano. Una fonte sola (NC State) avverte che il lattice bianco di foglie e rami, al sole, può causare macchie e bruciature sulla pelle; anche la RHS consiglia i guanti perché irrita. Pota con i guanti e lavati se ti sporchi.",
-        "fonti": [
-          43,
-          44
-        ]
-      },
-      {
-        "taxa": [
           "Juglans nigra"
         ],
-        "persone": "non verificata",
+        "persone": "tossica (una fonte)",
         "animali": "tossica",
-        "nota": "Il noce nero è tossico per cani e cavalli (due fonti), non per i gatti. Nei cani le noci e i malli ammuffiti possono dare tremori e convulsioni; i trucioli del legno danno problemi di equilibrio; nei cavalli laminite e coliche. Raccogli le noci cadute. Per le persone non abbiamo dati verificati: le noci si mangiano.",
+        "nota": "Le noci si mangiano, ma la pianta può dare irritazione della pelle. Nei cani le noci e i malli ammuffiti danno tremori e convulsioni, e i trucioli del legno problemi di equilibrio; nei cavalli laminite e coliche. Per i gatti ASPCA e NC State lo danno come non tossico. Raccogli le noci cadute. Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per cani e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
         "fonti": [
           60,
-          62
-        ]
-      },
-      {
-        "taxa": [
-          "Juglans"
-        ],
-        "persone": "non verificata",
-        "animali": "non verificata",
-        "nota": "Per il noce comune non abbiamo dati verificati sulla tossicità. Il noce nero, un suo parente, è tossico per cani e cavalli (due fonti), soprattutto con le noci e i malli ammuffiti: per prudenza raccogli le noci cadute e non lasciarle ai cani. Le noci si mangiano.",
-        "fonti": [
-          59,
-          60,
-          62
+          62,
+          72
         ]
       },
       {
@@ -1649,6 +1585,100 @@
         "animali": "non verificata",
         "nota": "Per feijoa, giuggiolo, castagno e pistacchio non abbiamo dati verificati sulla tossicità: i frutti si mangiano, ma per prudenza non dare agli animali foglie, ricci e gusci.",
         "fonti": []
+      },
+      {
+        "taxa": [
+          "Prunus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "I frutti si mangiano, ma NON rompere e non masticare i noccioli: i semi dentro liberano cianuro e possono avvelenare (NC State e Università della California). Anche foglie e rametti, soprattutto appassiti, sono tossici: negli animali danno mucose rosso mattone, pupille dilatate, affanno e shock. Raccogli rami potati e noccioli caduti. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Prunus persica; ASPCA su Prunus persica).",
+        "fonti": [
+          30,
+          32,
+          33,
+          34,
+          39,
+          40,
+          41,
+          42,
+          72
+        ]
+      },
+      {
+        "taxa": [
+          "Malus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Le mele si mangiano, ma NON masticare i semi: liberano cianuro e in grande quantità sono pericolosi (NC State e Università della California). Agli animali non dare torsoli, foglie e rametti, tossici soprattutto quando appassiscono. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Malus sylvestris; ASPCA su Malus sylvestris).",
+        "fonti": [
+          38,
+          72,
+          73
+        ]
+      },
+      {
+        "taxa": [
+          "Pyrus"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Le pere si mangiano, ma NON masticare i semi: l'Università della California li mette tra le parti molto tossiche. Per prudenza non dare agli animali torsoli, foglie e semi. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          72
+        ]
+      },
+      {
+        "taxa": [
+          "Mespilus"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Le nespole comuni si mangiano, ma per prudenza non masticare i semi e non dare agli animali foglie e semi. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": []
+      },
+      {
+        "taxa": [
+          "Eriobotrya",
+          "Rhaphiolepis bibas"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "Le nespole del Giappone si mangiano, ma NON i semi: se rotti o masticati in grande quantità sono pericolosi (NC State e Università della California). Per gli animali una fonte sola (NC State) la indica non tossica, e non basta per dirlo: non dare i semi nemmeno a loro.",
+        "fonti": [
+          36,
+          72
+        ]
+      },
+      {
+        "taxa": [
+          "Ficus carica"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I fichi si mangiano, ma il lattice bianco di foglie e rami, al sole, può causare macchie e bruciature sulla pelle: pota con i guanti e lavati se ti sporchi. Per le persone tre fonti segnalano che può irritare la pelle (NC State; RHS; Università della California). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          43,
+          44,
+          72,
+          74,
+          75
+        ]
+      },
+      {
+        "taxa": [
+          "Juglans"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Le noci si mangiano, ma la pianta può dare irritazione della pelle. Sugli animali le fonti parlano del noce nero: nei cani le noci e i malli ammuffiti danno tremori e convulsioni. Raccogli le noci cadute e non lasciarle ai cani. Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per cani e cavalli due fonti segnalano un pericolo (NC State su Juglans nigra; ASPCA su Juglans nigra).",
+        "fonti": [
+          59,
+          60,
+          62,
+          72
+        ]
       }
     ]
   },
@@ -2291,6 +2321,42 @@
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Pagina 1 (impollinazione incrociata, terreno)"
+    },
+    {
+      "id": 72,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Prunus, Malus, Pyrus, Eriobotrya japonica, Ficus, Juglans spp."
+    },
+    {
+      "id": 73,
+      "titolo": "Malus sylvestris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/malus-sylvestris/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 74,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Ficus"
+    },
+    {
+      "id": 75,
+      "titolo": "Weeping Fig",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
     }
   ],
   "verifica": {

@@ -583,7 +583,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Per la maggior parte delle bromelie non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali.",
+    "nota": "Per la maggior parte delle bromelie non abbiamo dati verificati sulla tossicità: per prudenza tienile lontane da bambini e animali. Il succo dell'ananas può irritare la pelle (due fonti).",
     "fonti": [
       3,
       5,
@@ -591,7 +591,8 @@
       8,
       9,
       10,
-      11
+      11,
+      15
     ],
     "casi": [
       {
@@ -635,11 +636,12 @@
         "taxa": [
           "Ananas"
         ],
-        "persone": "non verificata",
+        "persone": "tossica",
         "animali": "non verificata",
-        "nota": "Per l'ananas non abbiamo dati verificati sulla tossicità. Una fonte (NC State) segnala che il succo può irritare la pelle e gli occhi, che il frutto può irritare bocca, labbra e lingua, e che mangiarne molto crudo irrita la gola ed è lassativo; le foglie hanno spine che possono ferire. Usa i guanti e tieni la pianta lontana da bambini e animali.",
+        "nota": "Il frutto dell'ananas si mangia, ma il succo può irritare la pelle e gli occhi e le foglie hanno spine: usa i guanti. Mangiarne molto crudo può irritare bocca e gola. Per le persone due fonti segnalano che può irritare la pelle (Università della California su Ananas comosus; NC State su Ananas comosus). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
         "fonti": [
-          8
+          8,
+          15
         ]
       }
     ]
@@ -770,6 +772,15 @@
       "consultato": "2026-12-14",
       "livello": "A",
       "punto": "Light, Temperature, Humidity, Water, Potting, Fertilizing, Propagation"
+    },
+    {
+      "id": 15,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Ananas comosus"
     }
   ],
   "verifica": {

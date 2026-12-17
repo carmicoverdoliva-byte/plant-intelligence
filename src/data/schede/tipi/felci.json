@@ -460,7 +460,8 @@
       20,
       21,
       22,
-      23
+      23,
+      24
     ],
     "casi": [
       {
@@ -529,6 +530,17 @@
           20,
           21,
           22
+        ]
+      },
+      {
+        "taxa": [
+          "Onoclea sensibilis"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Nei cavalli sono pericolose le foglie: non lasciarla crescere dove pascolano. Per le persone non abbiamo dati verificati. Per cavalli una fonte sola (Cornell) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          24
         ]
       }
     ]
@@ -737,6 +749,15 @@
       "titolo": "Pteridium aquilinum",
       "sito": "Cornell University, Plants Poisonous to Livestock",
       "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=69",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 24,
+      "titolo": "Onoclea sensibilis",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=61",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Species Most Often Affected, Poisonous Parts"

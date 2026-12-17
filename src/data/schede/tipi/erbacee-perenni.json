@@ -1036,7 +1036,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "non verificata",
-    "nota": "Molte perenni sono velenose, alcune in modo grave (per esempio aconito, digitale, mughetto, elleboro, delfinio, veratro). Per quelle senza dati verificati tienile lontane da bambini e animali, usa i guanti quando le tagli o le dividi e non mangiare mai piante raccolte se non sei sicuro di cosa sono.",
+    "nota": "Molte perenni sono velenose, alcune in modo grave (per esempio aconito, digitale, mughetto, elleboro, delfinio, veratro, actea, podofillo). Per quelle senza dati verificati tienile lontane da bambini e animali, usa i guanti quando le tagli o le dividi e non mangiare mai piante raccolte se non sei sicuro di cosa sono.",
     "fonti": [
       13,
       32,
@@ -1135,7 +1135,67 @@
       149,
       151,
       152,
-      153
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213
     ],
     "casi": [
       {
@@ -1602,11 +1662,12 @@
           "Chelidonium"
         ],
         "persone": "tossica",
-        "animali": "non verificata",
-        "nota": "La celidonia è tossica per le persone, con gravità alta: se mangiata dà nausea e vomito e può danneggiare il fegato; il lattice irrita molto pelle e occhi (due fonti). Per gli animali non abbiamo dati verificati.",
+        "animali": "tossica (una fonte)",
+        "nota": "La celidonia è tossica per le persone, con gravità alta: se mangiata dà nausea e vomito e può danneggiare il fegato; il lattice irrita molto pelle e occhi (due fonti). Per i bovini una fonte sola (Cornell) segnala un pericolo, soprattutto nelle radici; non è ancora confermato da una seconda.",
         "fonti": [
           34,
-          93
+          93,
+          213
         ]
       },
       {
@@ -1675,20 +1736,6 @@
       },
       {
         "taxa": [
-          "Asparagus officinalis"
-        ],
-        "persone": "non verificata",
-        "animali": "tossica (una fonte)",
-        "nota": "Dell'asparago si mangiano i germogli. Può irritare la pelle (Università della California), e le bacche non vanno mangiate: la RHS lo dice dell'asparago ornamentale. Per gli animali una fonte sola (ASPCA, su un'altra specie, l'asparago ornamentale Asparagus densiflorus) lo segnala tossico per cani e gatti; non è ancora confermato da una seconda.",
-        "fonti": [
-          37,
-          34,
-          75,
-          120
-        ]
-      },
-      {
-        "taxa": [
           "Gypsophila"
         ],
         "persone": "tossica",
@@ -1706,19 +1753,6 @@
         "persone": "tossica",
         "animali": "non verificata",
         "nota": "Il Cypripedium può dare allergia o irritazione della pelle (due fonti). Per gli animali non abbiamo dati verificati.",
-        "fonti": [
-          37,
-          34
-        ]
-      },
-      {
-        "taxa": [
-          "Tradescantia virginiana",
-          "Tradescantia × andersoniana"
-        ],
-        "persone": "tossica",
-        "animali": "non verificata",
-        "nota": "Le tradescanzie possono dare allergia o irritazione della pelle (due fonti). Per gli animali non abbiamo dati verificati.",
         "fonti": [
           37,
           34
@@ -1849,6 +1883,447 @@
         "fonti": [
           119,
           69
+        ]
+      },
+      {
+        "taxa": [
+          "Tetradymia"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Il pericolo riguarda gli animali al pascolo. Per le persone non abbiamo dati verificati. Per bovini e pecore una fonte sola (Cornell) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          154
+        ]
+      },
+      {
+        "taxa": [
+          "Actaea"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "L'actea ha bacche e radici molto velenose: bruciano bocca e gola, danno disturbi di stomaco e possono uccidere. Per le persone due fonti segnalano un pericolo se si mangia (NC State; RHS). Per cani, gatti e cavalli una fonte sola (NC State) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          34,
+          155
+        ]
+      },
+      {
+        "taxa": [
+          "Ambrosia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "L'ambrosia è una causa importante di allergie, anche da polline: se la trovi in giardino toglila prima che fiorisca, con guanti e mascherina. Per le persone una fonte sola (NC State su Ambrosia artemisiifolia) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          156
+        ]
+      },
+      {
+        "taxa": [
+          "Apocynum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'apocino agisce sul cuore: nausea, vomito, debolezza, battito lento e, nei casi gravi, arresto cardiaco. Il lattice può dare vesciche sulla pelle. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Apocynum cannabinum; Cornell); può anche irritare la pelle (NC State su Apocynum cannabinum). Per gli animali tre fonti segnalano un pericolo: NC State su Apocynum cannabinum per cani, gatti e cavalli; ASPCA per cani, gatti e cavalli; Cornell per cani, gatti, cavalli, bovini, pecore e capre.",
+        "fonti": [
+          157,
+          158,
+          159
+        ]
+      },
+      {
+        "taxa": [
+          "Artemisia dracunculus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le foglie del dragoncello si usano in cucina. Agli animali può dare vomito e diarrea, di solito lievi; se ne mangiano molto anche perdita di equilibrio, pressione bassa e coma (NC State). Per le persone due fonti segnalano che può irritare la pelle (NC State; Università della California). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          37,
+          160,
+          161
+        ]
+      },
+      {
+        "taxa": [
+          "Artemisia"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le artemisie, come l'assenzio, in grande quantità agiscono sul sistema nervoso: confusione e convulsioni. Possono irritare la pelle. Per le persone due fonti segnalano che può irritare la pelle (NC State su Artemisia absinthium; Università della California); una fonte sola (NC State su Artemisia absinthium) segnala anche un pericolo se si mangia. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA su Artemisia dracunculus).",
+        "fonti": [
+          37,
+          161,
+          162,
+          163
+        ]
+      },
+      {
+        "taxa": [
+          "Asarum"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "L'asaro contiene una sostanza che rovina i reni e può causare tumori: non mangiarne nessuna parte e non usarlo per tisane. Per le persone due fonti segnalano un pericolo se si mangia (NC State; RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          34,
+          164
+        ]
+      },
+      {
+        "taxa": [
+          "Asparagus officinalis"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Dell'asparago si mangiano i germogli. Quelli giovani e crudi possono irritare la pelle di chi li maneggia, e le bacche non si mangiano: danno disturbi di stomaco (NC State). Per le persone due fonti segnalano che può irritare la pelle (Università della California; NC State). Per gli animali due fonti segnalano un pericolo: NC State su Asparagus setaceus per cani e gatti; ASPCA su Asparagus densiflorus per cani, gatti e cavalli.",
+        "fonti": [
+          34,
+          37,
+          75,
+          120,
+          165,
+          166
+        ]
+      },
+      {
+        "taxa": [
+          "Asparagus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Le bacche degli asparagi ornamentali danno vomito, mal di pancia e diarrea; toccare spesso la pianta può irritare la pelle. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Asparagus setaceus; RHS) e tre che può irritare la pelle (NC State su Asparagus setaceus; Università della California su Asparagus densiflorus; RHS). Per gli animali due fonti segnalano un pericolo: NC State su Asparagus setaceus per cani e gatti; ASPCA su Asparagus densiflorus per cani, gatti e cavalli.",
+        "fonti": [
+          34,
+          37,
+          165,
+          166
+        ]
+      },
+      {
+        "taxa": [
+          "Astragalus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Alcuni astragali fanno ammalare i cavalli al pascolo: perdono l'equilibrio, sono abbattuti e non riescono più a mangiare e bere. Per le persone una fonte sola (NC State su Astragalus canadensis) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali tre fonti segnalano un pericolo: NC State su Astragalus canadensis per cavalli; ASPCA per cavalli; Cornell per cavalli, bovini e pecore.",
+        "fonti": [
+          167,
+          168,
+          169
+        ]
+      },
+      {
+        "taxa": [
+          "Bellis"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La pratolina in quantità può dare stitichezza, diarrea e vomito ed è da evitare in gravidanza e allattamento. Per le persone due fonti segnalano che può irritare la pelle (NC State su Bellis perennis; Università della California su Bellis perennis); una fonte sola (NC State su Bellis perennis) segnala anche un pericolo se si mangia. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          37,
+          170
+        ]
+      },
+      {
+        "taxa": [
+          "Carum"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "I semi del cumino dei prati si usano in cucina. Agli animali la pianta può dare vomito e diarrea lievi. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Carum carvi; ASPCA su Carum carvi).",
+        "fonti": [
+          171,
+          172
+        ]
+      },
+      {
+        "taxa": [
+          "Centaurea solstitialis"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Nei cavalli la centaurea gialla causa una malattia grave: non riescono più a deglutire, e possono morire di fame e di sete. Per cani e gatti ASPCA e NC State la danno come non tossica. Per le persone non abbiamo dati verificati. Per cavalli tre fonti segnalano un pericolo (NC State; ASPCA; Cornell).",
+        "fonti": [
+          173,
+          174,
+          175
+        ]
+      },
+      {
+        "taxa": [
+          "Cymopterus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Rende la pelle sensibile al sole, con scottature e dermatiti. Per le persone non abbiamo dati verificati. Per cani, gatti e cavalli una fonte sola (ASPCA su Cymopterus watsonii) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          176
+        ]
+      },
+      {
+        "taxa": [
+          "Erigeron"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Gli erigeron possono dare dermatiti e, agli animali che li mangiano, un lieve mal di stomaco. Per le persone due fonti segnalano che può irritare la pelle (NC State su Erigeron bonariensis; Università della California). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Erigeron speciosus; ASPCA su Erigeron speciosus).",
+        "fonti": [
+          37,
+          177,
+          178,
+          179
+        ]
+      },
+      {
+        "taxa": [
+          "Eupatorium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Gli eupatori contengono sostanze che, con il tempo, possono danneggiare il fegato: non usarli per tisane. Per le persone una fonte sola (NC State su Eupatorium capillifolium e Eupatorium perfoliatum) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          180,
+          181
+        ]
+      },
+      {
+        "taxa": [
+          "Lathyrus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I semi e i baccelli dei piselli da fiore non sono quelli dell'orto: in grande quantità danno debolezza, tremori, paralisi e convulsioni. Per cani e gatti le fonti non sono d'accordo: l'ASPCA dice che non è tossico. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State; Università della California su Lathyrus odoratus; RHS; Cornell). Per gli animali tre fonti segnalano un pericolo: NC State su Lathyrus latifolius per cani, gatti e cavalli; ASPCA su Lathyrus latifolius per cavalli; Cornell per cavalli, pecore, roditori e tacchini.",
+        "fonti": [
+          34,
+          37,
+          182,
+          183,
+          184,
+          185
+        ]
+      },
+      {
+        "taxa": [
+          "Levisticum"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Il sedano di monte si usa in cucina. Gli animali che lo mangiano urinano di più. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Levisticum officinale; ASPCA su Levisticum officinale).",
+        "fonti": [
+          186,
+          187
+        ]
+      },
+      {
+        "taxa": [
+          "Linum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Del lino si mangiano i semi, ma la pianta in grande quantità può dare difficoltà di respiro e convulsioni; l'olio può irritare la pelle. Per le persone due fonti segnalano che può irritare la pelle (NC State su Linum usitatissimum; Università della California su Linum usitatissimum); una fonte sola (NC State su Linum usitatissimum) segnala anche un pericolo se si mangia. Per gli animali due fonti segnalano un pericolo: NC State su Linum lewisii per bestiame; Cornell su Linum usitatissimum per bovini e pecore.",
+        "fonti": [
+          37,
+          188,
+          189,
+          190
+        ]
+      },
+      {
+        "taxa": [
+          "Lithotoma"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "È chiamata anche Isotoma. Usa i guanti e non toccarti gli occhi quando la tagli. Per le persone due fonti segnalano che può irritare la pelle (RHS su Lithotoma axillaris; NC State su Isotoma fluviatilis). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          34,
+          191
+        ]
+      },
+      {
+        "taxa": [
+          "Mirabilis"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Radici e semi della bella di notte danno mal di pancia, nausea, vomito e diarrea; maneggiare le radici può irritare la pelle. Per le persone tre fonti segnalano un pericolo se si mangia (NC State su Mirabilis jalapa; Università della California su Mirabilis jalapa; RHS) e dicono che può irritare la pelle. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          34,
+          37,
+          192
+        ]
+      },
+      {
+        "taxa": [
+          "Oxytropis"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Negli animali al pascolo il veleno si accumula e dà tremori, agitazione, paralisi e anche la morte. Per cani e gatti ASPCA e NC State la danno come non tossica. Per le persone una fonte sola (NC State) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali tre fonti segnalano un pericolo: NC State per cavalli e bovini; ASPCA per cavalli; Cornell per cavalli, bovini e pecore.",
+        "fonti": [
+          169,
+          193,
+          194
+        ]
+      },
+      {
+        "taxa": [
+          "Physalis peruviana",
+          "Physalis philadelphica",
+          "Physalis ixocarpa",
+          "Physalis pruinosa",
+          "Physalis grisea"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica (una fonte)",
+        "nota": "Di questi alchechengi si mangia solo il frutto ben maturo: tutto il resto è velenoso (NC State) e può dare mal di testa, mal di pancia, vomito e disturbi gravi. Per cavalli una fonte sola (NC State) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          195
+        ]
+      },
+      {
+        "taxa": [
+          "Physalis"
+        ],
+        "persone": "tossica",
+        "animali": "tossica (una fonte)",
+        "nota": "È velenosa in ogni parte, tranne il frutto ben maturo: mal di testa, mal di pancia, vomito, diarrea e, nei casi gravi, problemi di respiro. Per le persone tre fonti segnalano un pericolo se si mangia (NC State; Università della California; RHS su Physalis alkekengi). Per cavalli una fonte sola (NC State) segnala un pericolo; non è ancora confermato da una seconda.",
+        "fonti": [
+          34,
+          37,
+          195
+        ]
+      },
+      {
+        "taxa": [
+          "Podophyllum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il podofillo è molto velenoso: vomito, diarrea, febbre, abbattimento e, di rado, coma. Foglie e radici danno irritazioni forti e ulcere sulla pelle e agli occhi: usa i guanti. Per le persone tre fonti segnalano un pericolo se si mangia (NC State su Podophyllum peltatum; Università della California su Podophyllum peltatum; Cornell su Podophyllum peltatum); può anche irritare la pelle (NC State su Podophyllum peltatum). Per gli animali tre fonti segnalano un pericolo: NC State su Podophyllum peltatum per cani, gatti e cavalli; ASPCA su Podophyllum peltatum per cani, gatti e cavalli; Cornell su Podophyllum peltatum per bovini e maiali.",
+        "fonti": [
+          37,
+          196,
+          197,
+          198
+        ]
+      },
+      {
+        "taxa": [
+          "Rumex acetosa",
+          "Rumex scutatus"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Le foglie dell'acetosa si mangiano in piccole quantità; in grande quantità, soprattutto poco cotte, danno nausea, crampi e vomito (NC State e RHS). Gli animali che ne mangiano molta possono avere tremori e danni ai reni. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          34,
+          199,
+          200,
+          201
+        ]
+      },
+      {
+        "taxa": [
+          "Rumex"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I romici, in grande quantità, danno nausea, crampi, vomito e mal di testa e, negli animali, salivazione, tremori e danni ai reni. Per le persone due fonti segnalano un pericolo se si mangia (NC State; RHS). Per gli animali tre fonti segnalano un pericolo: NC State per cani, gatti e cavalli; ASPCA per cani, gatti e cavalli; Cornell per bovini e pecore.",
+        "fonti": [
+          34,
+          201,
+          202,
+          203
+        ]
+      },
+      {
+        "taxa": [
+          "Symplocarpus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il simplocarpo è un'aracea: brucia e gonfia labbra, lingua e gola, con vomito e diarrea. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Symplocarpus foetidus; Cornell su Symplocarpus foetidus). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Symplocarpus foetidus; ASPCA su Symplocarpus foetidus).",
+        "fonti": [
+          204,
+          205,
+          206
+        ]
+      },
+      {
+        "taxa": [
+          "Thermopsis"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Non mangiarne nessuna parte, baccelli compresi. Per le persone una fonte sola (RHS) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          34
+        ]
+      },
+      {
+        "taxa": [
+          "Zigadenus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "È una pianta molto velenosa: dà vomito, pressione bassa, battito lento, tremori e debolezza, fino alla morte. Per le persone quattro fonti segnalano un pericolo se si mangia (NC State su Zigadenus glaberrimus; Università della California; RHS: alcune specie; Cornell). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Zigadenus glaberrimus; Cornell).",
+        "fonti": [
+          34,
+          37,
+          207,
+          208
+        ]
+      },
+      {
+        "taxa": [
+          "Pericallis"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "La cineraria dei fioristi (il vecchio Senecio hybridus) non va mangiata; usa i guanti se hai la pelle sensibile. Per le persone una fonte sola (Università della California su Senecio hybridus) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Tradescantia virginiana",
+          "Tradescantia × andersoniana"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "La linfa e le foglie possono arrossare la pelle e far venire prurito, anche agli animali; mangiate, danno un fastidio di solito lieve a bocca e stomaco. Per le persone tre fonti segnalano che può irritare la pelle (NC State; Università della California; RHS); una fonte sola (NC State) segnala anche un pericolo se si mangia. Per gli animali due fonti segnalano un pericolo: NC State per cani e gatti; ASPCA su Tradescantia fluminensis per cani, gatti e cavalli.",
+        "fonti": [
+          34,
+          37,
+          209,
+          210
+        ]
+      },
+      {
+        "taxa": [
+          "Viola"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "I fiori delle viole si mangiano, ma NON i semi: per l'Università della California possono dare vomito e diarrea. Mangia solo fiori di piante non trattate. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          37
+        ]
+      },
+      {
+        "taxa": [
+          "Vicia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "I semi delle vecce non si mangiano: non confonderli con piselli e lenticchie. Per le persone una fonte sola (Cornell) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali due fonti segnalano un pericolo: NC State su Vicia villosa per mammiferi e pollame; Cornell per cavalli e pollame.",
+        "fonti": [
+          211,
+          212
         ]
       }
     ]
@@ -2158,7 +2633,7 @@
       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
       "consultato": "2026-12-16",
       "livello": "A",
-      "punto": "Plants potentially harmful to people (categorie B e C), Dictamnus"
+      "punto": "Plants potentially harmful to people (categorie B e C), Dictamnus, Actaea, Asarum, Asparagus, Lathyrus, Lithotoma axillaris, Mirabilis, Physalis alkekengi, Rumex, Thermopsis, Zigadenus, Tradescantia"
     },
     {
       "id": 35,
@@ -2185,7 +2660,7 @@
       "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
       "consultato": "2026-12-16",
       "livello": "A",
-      "punto": "Toxicity class, Anemone"
+      "punto": "Toxicity class, Anemone, Artemisia spp., Asparagus, Asparagus densiflorus, Bellis perennis, Erigeron, Lathyrus odoratus, Linum usitatissimum, Mirabilis jalapa, Physalis, Podophyllum peltatum, Zigadenus, Senecio hybridus, Tradescantia, Viola"
     },
     {
       "id": 38,
@@ -3227,6 +3702,546 @@
       "titolo": "Phytolacca americana",
       "sito": "Cornell University, Plants Poisonous to Livestock",
       "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=64",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 154,
+      "titolo": "Tetradymia spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=84",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 155,
+      "titolo": "Actaea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/actaea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 156,
+      "titolo": "Ambrosia artemisiifolia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ambrosia-artemisiifolia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 157,
+      "titolo": "Apocynum cannabinum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/apocynum-cannabinum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 158,
+      "titolo": "Apocynum spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=14",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 159,
+      "titolo": "Dogbane Hemp",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dogbane-hemp",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 160,
+      "titolo": "Artemisia dracunculus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/artemisia-dracunculus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 161,
+      "titolo": "Tarragon",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tarragon",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 162,
+      "titolo": "Artemisia",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/artemisia/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 163,
+      "titolo": "Artemisia absinthium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/artemisia-absinthium/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 164,
+      "titolo": "Asarum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/asarum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 165,
+      "titolo": "Asparagus setaceus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/asparagus-setaceus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 166,
+      "titolo": "Emerald Feather",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/emerald-feather",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 167,
+      "titolo": "Astragalus canadensis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/astragalus-canadensis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 168,
+      "titolo": "Loco Weed (Astragalus spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/loco-weed-astragalus-spp",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 169,
+      "titolo": "Astragalus and Oxytropis spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=18",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 170,
+      "titolo": "Bellis perennis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/bellis-perennis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 171,
+      "titolo": "Carum carvi",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/carum-carvi/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 172,
+      "titolo": "Caraway",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/caraway",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 173,
+      "titolo": "Centaurea solstitialis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/centaurea-solstitialis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 174,
+      "titolo": "Barnaby's Thistle",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/barnabys-thistle",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 175,
+      "titolo": "Centaurea solstitialis",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=23",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 176,
+      "titolo": "Spring Parsley",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spring-parsley",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 177,
+      "titolo": "Erigeron bonariensis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/erigeron-bonariensis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 178,
+      "titolo": "Erigeron speciosus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/erigeron-speciosus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 179,
+      "titolo": "Fleabane",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fleabane",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 180,
+      "titolo": "Eupatorium capillifolium",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/eupatorium-capillifolium/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 181,
+      "titolo": "Eupatorium perfoliatum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/eupatorium-perfoliatum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 182,
+      "titolo": "Lathyrus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lathyrus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 183,
+      "titolo": "Lathyrus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=50",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 184,
+      "titolo": "Lathyrus latifolius",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lathyrus-latifolius/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 185,
+      "titolo": "Sweet Pea",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweet-pea",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 186,
+      "titolo": "Levisticum officinale",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/levisticum-officinale/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 187,
+      "titolo": "Lovage",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lovage",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 188,
+      "titolo": "Linum usitatissimum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/linum-usitatissimum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 189,
+      "titolo": "Linum lewisii",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/linum-lewisii/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 190,
+      "titolo": "Linum usitatissimum",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=52",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 191,
+      "titolo": "Isotoma fluviatilis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/isotoma-fluviatilis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 192,
+      "titolo": "Mirabilis jalapa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/mirabilis-jalapa/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 193,
+      "titolo": "Oxytropis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/oxytropis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 194,
+      "titolo": "Loco Weed (Oxytropis spp.)",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/loco-weed-oxytropis-spp",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 195,
+      "titolo": "Physalis",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/physalis/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 196,
+      "titolo": "Podophyllum peltatum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/podophyllum-peltatum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 197,
+      "titolo": "Podophyllum peltatum",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=67",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 198,
+      "titolo": "American Mandrake",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/american-mandrake",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 199,
+      "titolo": "Rumex scutatus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/rumex-scutatus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 200,
+      "titolo": "Sorrel",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sorrel",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 201,
+      "titolo": "Rumex",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/rumex/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 202,
+      "titolo": "Dock",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dock",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 203,
+      "titolo": "Rumex spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=75",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 204,
+      "titolo": "Symplocarpus foetidus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/symplocarpus-foetidus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 205,
+      "titolo": "Symplocarpus foetidus",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=82",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 206,
+      "titolo": "Skunk Cabbage",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/skunk-cabbage",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 207,
+      "titolo": "Zigadenus glaberrimus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/zigadenus-glaberrimus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 208,
+      "titolo": "Zigadenus spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=95",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 209,
+      "titolo": "Tradescantia virginiana",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/tradescantia-virginiana/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 210,
+      "titolo": "Inch Plant",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/inch-plant",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 211,
+      "titolo": "Vicia spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=91",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 212,
+      "titolo": "Vicia villosa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/vicia-villosa/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 213,
+      "titolo": "Chelidonium majus",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=24",
       "consultato": "2026-12-17",
       "livello": "A",
       "punto": "Species Most Often Affected, Poisonous Parts"

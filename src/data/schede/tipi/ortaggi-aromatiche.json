@@ -582,10 +582,12 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Cipolla e aglio sono tossici per cani e gatti (due fonti); porro ed erba cipollina anche, secondo una fonte sola. Le parti verdi del pomodoro sono tossiche per gli animali (il frutto maturo no); per foglie e fusti di pomodoro, patata e melanzana una fonte sola segnala un pericolo anche per le persone. Prezzemolo e menta danno disturbi agli animali solo se mangiati in grande quantità. Tieni le piante lontane da bambini e animali.",
+    "nota": "Dipende dalla pianta. Cipolla, aglio, porro ed erba cipollina sono tossici per cani, gatti e cavalli (due fonti). Di pomodoro, patata e melanzana si mangiano solo i frutti maturi o i tuberi cotti: NON mangiare foglie, fusti e parti verdi, pericolose anche per gli animali (due fonti). Prezzemolo e menta danno disturbi agli animali solo se mangiati in grande quantità. Tieni le piante lontane da bambini e animali.",
     "fonti": [
       15,
       16,
+      17,
+      18,
       19,
       20,
       21,
@@ -596,66 +598,32 @@
       26,
       27,
       28,
+      29,
+      30,
+      31,
       32,
       37,
-      38
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
     ],
     "casi": [
-      {
-        "taxa": [
-          "Allium cepa",
-          "Allium sativum"
-        ],
-        "persone": "non verificata",
-        "animali": "tossica",
-        "nota": "Cipolla e aglio sono tossici per cani e gatti (due fonti): possono rovinare i globuli rossi e dare vomito e debolezza. Per le persone le fonti non indicano rischi se mangiati; una fonte dice che l'aglio può irritare la pelle di alcune persone: usa i guanti se lo maneggi a lungo.",
-        "fonti": [
-          19,
-          20,
-          23,
-          24
-        ]
-      },
-      {
-        "taxa": [
-          "Allium porrum",
-          "Allium ampeloprasum",
-          "Allium schoenoprasum"
-        ],
-        "persone": "non verificata",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte indica porro ed erba cipollina tossici per cani e gatti, come cipolla e aglio: possono rovinare i globuli rossi. È una fonte sola, non ancora confermata da una seconda: tienili lontani dagli animali. Per le persone non abbiamo dati verificati; una fonte dice che il porro, in grande quantità, può dare disturbi allo stomaco, e che può irritare la pelle di alcune persone.",
-        "fonti": [
-          21,
-          22,
-          32
-        ]
-      },
-      {
-        "taxa": [
-          "Solanum lycopersicum"
-        ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica",
-        "nota": "Foglie e fusti del pomodoro sono tossici per cani e gatti (due fonti; il frutto maturo no). Per le persone una fonte sola indica foglie e fusti tossici se mangiati in grande quantità: tienili lontani dai bambini.",
-        "fonti": [
-          15,
-          16
-        ]
-      },
-      {
-        "taxa": [
-          "Solanum tuberosum",
-          "Solanum melongena"
-        ],
-        "persone": "tossica (una fonte)",
-        "animali": "tossica (una fonte)",
-        "nota": "Una fonte sola indica tossiche, per persone e animali, foglie, fusti e radici di patata e melanzana (per la melanzana anche i fiori; per la patata anche le bacche e i tuberi diventati verdi), con effetti che possono essere gravi. Non è ancora confermato da una seconda fonte: tienile lontane da bambini e animali.",
-        "fonti": [
-          17,
-          18
-        ]
-      },
       {
         "taxa": [
           "Petroselinum"
@@ -666,6 +634,19 @@
         "fonti": [
           25,
           26
+        ]
+      },
+      {
+        "taxa": [
+          "Mentha pulegium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "La menta pulegio non è una menta da cucina: non usarla per tisane. Gli animali che mangiano molta menta possono avere vomito e diarrea. Per le persone una fonte sola (RHS) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Mentha spicata; ASPCA).",
+        "fonti": [
+          27,
+          28,
+          39
         ]
       },
       {
@@ -724,6 +705,232 @@
           37,
           38
         ]
+      },
+      {
+        "taxa": [
+          "Apium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Coste e radice del sedano si mangiano, ma il contatto con la pianta, poi al sole, può irritare la pelle: se ne tagli molto, usa i guanti. Per le persone una fonte sola (RHS su Apium graveolens) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          39
+        ]
+      },
+      {
+        "taxa": [
+          "Brassica nigra"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I semi della senape nera si usano in cucina, ma la pianta può irritare la pelle. Agli animali la senape irrita stomaco e intestino. Per le persone due fonti segnalano che può irritare la pelle (RHS; NC State). Per gli animali tre fonti segnalano un pericolo: NC State per cavalli; ASPCA per cavalli; Cornell per bovini, pecore, capre, maiali e pollame.",
+        "fonti": [
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "taxa": [
+          "Brassica juncea"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Foglie e semi della senape indiana si mangiano, ma la pianta può irritare la pelle. Agli animali la senape irrita stomaco e intestino. Per le persone una fonte sola (RHS) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali tre fonti segnalano un pericolo: NC State per cavalli; ASPCA per cavalli; Cornell per bovini, pecore, capre, maiali e pollame.",
+        "fonti": [
+          39,
+          41,
+          42,
+          43
+        ]
+      },
+      {
+        "taxa": [
+          "Brassica"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Cavoli, broccoli e parenti si mangiano. Il pericolo riguarda soprattutto cavalli e bestiame che ne mangiano molti, in particolare semi e radici: disturbi di stomaco, coliche e anemia. Per gli animali due fonti segnalano un pericolo: ASPCA per cavalli; Cornell per bovini, pecore, capre, maiali e pollame.",
+        "fonti": [
+          41,
+          42
+        ]
+      },
+      {
+        "taxa": [
+          "Capsicum"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "I frutti si mangiano, ma quelli piccanti e quelli ornamentali bruciano bocca, pelle e occhi: usa i guanti, non toccarti gli occhi e tienili lontani dai bambini piccoli. Foglie e fusti non si mangiano. Per le persone due fonti segnalano che può irritare la pelle (RHS: varietà ornamentali; NC State su Capsicum frutescens). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          39,
+          44
+        ]
+      },
+      {
+        "taxa": [
+          "Cucurbita"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "Zucche e zucchine si mangiano, ma se sono amare NON vanno mangiate (RHS). Le zucchette ornamentali servono solo per decorare: la RHS le indica tossiche. Per cani, gatti e cavalli zucche e zucchine non sono tossiche (due fonti, ASPCA e NC State), ma non dare nemmeno a loro quelle amare o ornamentali.",
+        "fonti": [
+          39,
+          45,
+          46,
+          47
+        ]
+      },
+      {
+        "taxa": [
+          "Daucus"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "La radice della carota si mangia, ma il succo delle foglie sulla pelle, alla luce del sole, può irritare: usa i guanti se sei sensibile. Per le persone due fonti segnalano che può irritare la pelle (Università della California su Daucus carota; NC State su Daucus carota). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          48,
+          49
+        ]
+      },
+      {
+        "taxa": [
+          "Phaseolus"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "I fagioli si mangiano SOLO ben cotti: crudi o poco cotti danno forte nausea, vomito e diarrea (NC State e RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          39,
+          50
+        ]
+      },
+      {
+        "taxa": [
+          "Vicia faba"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Le fave si mangiano, MA SONO PERICOLOSE PER CHI HA IL FAVISMO: in queste persone possono causare una grave anemia, anche solo passando in un campo in fiore (NC State). Se in famiglia c'è il favismo, non coltivarle. Per gli animali due fonti segnalano un pericolo: NC State su Vicia villosa per mammiferi e pollame; Cornell per cavalli e pollame.",
+        "fonti": [
+          51,
+          52,
+          53
+        ]
+      },
+      {
+        "taxa": [
+          "Allium sativum"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'aglio si mangia, ma maneggiato a lungo può irritare la pelle: usa i guanti. Per gli animali è pericoloso: rovina i globuli rossi e dà vomito e debolezza. Per le persone due fonti segnalano che può irritare la pelle (NC State; RHS). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          19,
+          20,
+          23,
+          24,
+          39
+        ]
+      },
+      {
+        "taxa": [
+          "Allium porrum",
+          "Allium ampeloprasum"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Il porro si mangia, ma può irritare la pelle di chi è sensibile. Per gli animali è pericoloso come cipolla e aglio: rovina i globuli rossi e dà vomito e debolezza. Per le persone una fonte sola (NC State) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          21,
+          22,
+          32
+        ]
+      },
+      {
+        "taxa": [
+          "Allium schoenoprasum"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "L'erba cipollina si mangia. Per gli animali è pericolosa come cipolla e aglio: rovina i globuli rossi e dà vomito e debolezza. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          21,
+          22,
+          32,
+          54
+        ]
+      },
+      {
+        "taxa": [
+          "Allium cepa"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "La cipolla si mangia. Per gli animali è pericolosa: rovina i globuli rossi e dà vomito e debolezza. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          19,
+          20,
+          23,
+          24
+        ]
+      },
+      {
+        "taxa": [
+          "Solanum tuberosum"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Si mangiano solo i tuberi sani e cotti: NON mangiare foglie, fusti, bacche, germogli e patate diventate verdi, che sono velenosi (NC State e RHS) e possono dare nausea, vomito, sonnolenza e problemi di respiro. Per gli animali due fonti segnalano un pericolo: NC State per cani, gatti e cavalli; Cornell per cavalli, bovini, pecore, capre e roditori.",
+        "fonti": [
+          17,
+          18,
+          39,
+          55
+        ]
+      },
+      {
+        "taxa": [
+          "Solanum melongena"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Della melanzana si mangia solo il frutto, cotto: NON mangiare foglie, fiori, fusti e radici, che sono velenosi (NC State) e possono dare bruciore in gola, vomito e battito irregolare. Per gli animali due fonti segnalano un pericolo: NC State per cani, gatti e cavalli; Cornell per cavalli, bovini, pecore, capre e roditori.",
+        "fonti": [
+          17,
+          18,
+          55
+        ]
+      },
+      {
+        "taxa": [
+          "Solanum lycopersicum"
+        ],
+        "persone": "non verificata",
+        "animali": "tossica",
+        "nota": "Del pomodoro si mangia il frutto maturo: NON mangiare foglie e fusti, che in grande quantità sono velenosi (NC State): mal di testa, mal di pancia, vomito e diarrea. Toccare la pianta può irritare la pelle (Università della California): usa i guanti se sei sensibile. Anche per gli animali sono tossiche le parti verdi, non il frutto maturo. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          15,
+          16,
+          48
+        ]
+      },
+      {
+        "taxa": [
+          "Lathyrus oleraceus",
+          "Pisum sativum",
+          "Pisum"
+        ],
+        "persone": "non verificata",
+        "animali": "non verificata",
+        "nota": "I piselli dell'orto si mangiano. NON confonderli con i piselli odorosi e gli altri piselli da fiore, che hanno semi velenosi (NC State, Università della California e RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          39,
+          48,
+          56
+        ]
       }
     ],
     "frasi": [
@@ -737,7 +944,7 @@
           17,
           18
         ],
-        "testo": "Nella sua famiglia, foglie e fusti di pomodoro, patata e melanzana sono indicati come tossici."
+        "testo": "Nella sua famiglia, le parti verdi di pomodoro, patata e melanzana sono tossiche."
       },
       {
         "per": [
@@ -747,9 +954,11 @@
           19,
           20,
           21,
-          22
+          22,
+          32,
+          54
         ],
-        "testo": "Nella sua famiglia, cipolla e aglio sono tossici per cani e gatti (due fonti); per porro ed erba cipollina lo indica una fonte sola."
+        "testo": "Nella sua famiglia, cipolla, aglio, porro ed erba cipollina sono tossici per cani e gatti (due fonti)."
       },
       {
         "per": [
@@ -1110,6 +1319,168 @@
       "consultato": "2026-12-16",
       "livello": "A",
       "punto": "Edibility, Tags"
+    },
+    {
+      "id": 39,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Apium graveolens, Brassica, Capsicum annuum, Cucurbita, Phaseolus, Mentha, Allium, Solanum tuberosum, Lathyrus"
+    },
+    {
+      "id": 40,
+      "titolo": "Brassica nigra",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/brassica-nigra/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 41,
+      "titolo": "White/Black/Yellow Indian Mustard",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/whiteblackyellow-indian-mustard",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 42,
+      "titolo": "Brassica spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=20",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 43,
+      "titolo": "Brassica juncea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/brassica-juncea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 44,
+      "titolo": "Capsicum frutescens",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/capsicum-frutescens/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 45,
+      "titolo": "Acorn Squash",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/acorn-squash",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 46,
+      "titolo": "Cucurbita pepo",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 47,
+      "titolo": "Cucurbita maxima",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cucurbita-maxima/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 48,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Daucus carota, Lycopersicon esculentum, Lathyrus odoratus"
+    },
+    {
+      "id": 49,
+      "titolo": "Daucus carota",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/daucus-carota/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 50,
+      "titolo": "Phaseolus vulgaris",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/phaseolus-vulgaris/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 51,
+      "titolo": "Vicia villosa",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/vicia-villosa/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 52,
+      "titolo": "Vicia spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=91",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 53,
+      "titolo": "Vicia faba",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/vicia-faba/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 54,
+      "titolo": "Allium schoenoprasum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 55,
+      "titolo": "Solanum spp.",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=80",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 56,
+      "titolo": "Lathyrus odoratus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/lathyrus-odoratus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
     }
   ],
   "verifica": {

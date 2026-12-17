@@ -531,7 +531,7 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "varia",
-    "nota": "Dipende dalla pianta. Rosmarino, salvia e timo non sono tossici per cani e gatti (due fonti). La lavanda lo è: può dare nausea e vomito. Origano e maggiorana sono indicati tossici da una fonte sola: vomito e diarrea lievi. Per le persone non abbiamo dati verificati: tienile comunque lontane dai bambini piccoli.",
+    "nota": "Dipende dalla pianta. Rosmarino, salvia e timo non sono tossici per cani e gatti (due fonti). La lavanda lo è: può dare nausea e vomito. Origano e maggiorana sono indicati tossici da una fonte sola: vomito e diarrea lievi. Per le persone una fonte sola (RHS) segnala che il rosmarino può dare allergia della pelle; per le altre non abbiamo dati verificati: tienile comunque lontane dai bambini piccoli.",
     "fonti": [
       6,
       7,
@@ -541,7 +541,9 @@
       12,
       13,
       14,
-      15
+      15,
+      16,
+      17
     ],
     "casi": [
       {
@@ -558,7 +560,19 @@
       },
       {
         "taxa": [
-          "Salvia rosmarinus",
+          "Salvia rosmarinus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non tossica",
+        "nota": "Il rosmarino si mangia, ma una fonte sola (RHS) segnala che toccarlo può dare allergia della pelle; non è ancora confermato da una seconda: se sei sensibile usa i guanti quando lo poti. Non è tossico per cani e gatti: lo indicano due fonti concordi.",
+        "fonti": [
+          6,
+          12,
+          17
+        ]
+      },
+      {
+        "taxa": [
           "Salvia officinalis",
           "Thymus"
         ],
@@ -566,10 +580,8 @@
         "animali": "non tossica",
         "nota": "Non è tossica per cani e gatti: lo indicano due fonti concordi. Per le persone non abbiamo dati verificati.",
         "fonti": [
-          6,
           8,
           9,
-          12,
           13,
           14
         ]
@@ -758,6 +770,15 @@
       "consultato": "2026-11-26",
       "livello": "A",
       "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 17,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Salvia rosmarinus (Rosmarinus officinalis)"
     }
   ],
   "verifica": {

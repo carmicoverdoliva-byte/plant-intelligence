@@ -342,12 +342,34 @@
   "tossicita": {
     "persone": "varia",
     "animali": "varia",
-    "nota": "Pothos, filodendro e monstera sono aracee: masticate irritano bocca, lingua e gola, possono dare vomito e la linfa irrita la pelle. Tienile lontane da bambini e animali e, per prudenza, usa i guanti quando le tagli. Per altre piante di questo tipo (per esempio singonio e scindapsus) non abbiamo ancora dati verificati.",
+    "nota": "Pothos, filodendro, monstera e singonio sono aracee: masticate irritano bocca, lingua e gola, possono dare vomito e la linfa irrita la pelle. Altre piante di questo tipo sono più pericolose: l'abro ha semi mortali e l'aristolochia rovina i reni. Tienile lontane da bambini e animali e, per prudenza, usa i guanti quando le tagli.",
     "fonti": [
       1,
       2,
       3,
-      4
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
     ],
     "casi": [
       {
@@ -364,6 +386,148 @@
           2,
           3,
           4
+        ]
+      },
+      {
+        "taxa": [
+          "Abrus"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "L'abro (Abrus precatorius) è velenosissimo: i semi rossi e neri, se rotti o masticati, possono uccidere. I primi disturbi (nausea, vomito, diarrea, forti dolori alla pancia) possono comparire anche dopo ore o giorni. Per le persone tre fonti segnalano un pericolo se si mangia (NC State su Abrus precatorius; Università della California su Abrus precatorius; Cornell su Abrus precatorius). Per cani, gatti e cavalli tre fonti segnalano un pericolo (NC State su Abrus precatorius; ASPCA su Abrus precatorius; Cornell su Abrus precatorius).",
+        "fonti": [
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "taxa": [
+          "Aristolochia"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "L'aristolochia è molto pericolosa: chi ne mangia una parte qualsiasi può avere danni ai reni che non guariscono. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Aristolochia fimbriata e Aristolochia gigantea; RHS). Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "taxa": [
+          "Syngonium"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Il singonio è un'aracea: masticato irrita e gonfia bocca, lingua e labbra, fa salivare e rende difficile deglutire. Usa i guanti quando lo tagli. Per le persone tre fonti segnalano un pericolo se si mangia (NC State su Syngonium podophyllum; Università della California su Syngonium podophyllum; RHS) e dicono che può irritare la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Syngonium podophyllum; ASPCA su Syngonium podophyllum).",
+        "fonti": [
+          11,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "taxa": [
+          "Scindapsus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "tossica",
+        "nota": "Lo scindapsus è un'aracea: masticato irrita e gonfia bocca, lingua e labbra e può dare vomito. Tienilo lontano da bambini e animali. Per le persone una fonte sola (NC State su Scindapsus treubii) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Scindapsus pictus; ASPCA su Scindapsus pictus).",
+        "fonti": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "taxa": [
+          "Ipomoea batatas"
+        ],
+        "persone": "non verificata",
+        "animali": "non tossica",
+        "nota": "La patata dolce si mangia cotta. Non confonderla con le ipomee da fiore, che hanno semi velenosi. Non è tossica per cani, gatti e cavalli (due fonti, ASPCA e NC State).",
+        "fonti": [
+          22,
+          23
+        ]
+      },
+      {
+        "taxa": [
+          "Ipomoea"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "I semi delle ipomee sono la parte più pericolosa: se mangiati in quantità possono dare vomito, diarrea, sonnolenza e allucinazioni. Per le persone tre fonti segnalano un pericolo se si mangia (NC State; Università della California; RHS). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          11,
+          16,
+          24,
+          25
+        ]
+      },
+      {
+        "taxa": [
+          "Dioscorea"
+        ],
+        "persone": "tossica",
+        "animali": "non verificata",
+        "nota": "Le dioscoree crude irritano la bocca e la pelle. I tuberi di alcune specie coltivate (ignami) si mangiano, ma solo ben cotti. Per le persone due fonti segnalano un pericolo se si mangia (NC State su Dioscorea polystachya; RHS) e dicono che può irritare la pelle. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          16,
+          26
+        ]
+      },
+      {
+        "taxa": [
+          "Lagenaria"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Le zucche a fiasco coltivate per ornamento non si mangiano. Anche quelle da mangiare, se il frutto è amaro, vanno buttate. Per le persone una fonte sola (RHS) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          16
+        ]
+      },
+      {
+        "taxa": [
+          "Cissus alata",
+          "Cissus rhombifolia"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non tossica",
+        "nota": "Usa i guanti quando lo poti, se hai la pelle sensibile. Non è tossico per cani, gatti e cavalli (due fonti, ASPCA e NC State). Per le persone una fonte sola (Università della California) segnala che può irritare la pelle; non è ancora confermato da una seconda.",
+        "fonti": [
+          11,
+          27,
+          28
+        ]
+      },
+      {
+        "taxa": [
+          "Cissus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Usa i guanti quando lo poti, se hai la pelle sensibile. Per le persone una fonte sola (Università della California su Cissus rhombifolia) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          11
+        ]
+      },
+      {
+        "taxa": [
+          "Ficus pumila"
+        ],
+        "persone": "tossica",
+        "animali": "tossica",
+        "nota": "Come gli altri ficus, quando si taglia perde un lattice bianco: usa i guanti e tienilo lontano dai bambini piccoli. Per le persone due fonti segnalano che può irritare la pelle (NC State; Università della California). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "fonti": [
+          11,
+          29,
+          30,
+          31
         ]
       }
     ],
@@ -390,7 +554,7 @@
           3,
           4
         ],
-        "testo": "Per le altre aracee di questo tipo (per esempio singonio e scindapsus) non abbiamo ancora dati verificati: tienila lontana da bambini e animali e, per prudenza, usa i guanti quando la tagli."
+        "testo": "Per questa aracea non abbiamo ancora dati verificati: tienila lontana da bambini e animali e, per prudenza, usa i guanti quando la tagli."
       }
     ]
   },
@@ -474,6 +638,204 @@
       "consultato": "2026-11-18",
       "livello": "A",
       "punto": "sotto 55 °F riportarle in casa"
+    },
+    {
+      "id": 10,
+      "titolo": "Abrus precatorius",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/abrus-precatorius/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 11,
+      "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+      "sito": "University of California, Agriculture and Natural Resources",
+      "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity class: Abrus precatorius, Syngonium podophyllum, Ipomoea, Cissus rhombifolia, Ficus spp."
+    },
+    {
+      "id": 12,
+      "titolo": "Abrus precatorius",
+      "sito": "Cornell University, Plants Poisonous to Livestock",
+      "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=1",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Species Most Often Affected, Poisonous Parts"
+    },
+    {
+      "id": 13,
+      "titolo": "Rosary Pea",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosary-pea",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 14,
+      "titolo": "Aristolochia fimbriata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/aristolochia-fimbriata/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 15,
+      "titolo": "Aristolochia gigantea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/aristolochia-gigantea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 16,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Aristolochia, Syngonium, Ipomoea, Dioscorea, Lagenaria"
+    },
+    {
+      "id": 17,
+      "titolo": "Syngonium podophyllum",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/syngonium-podophyllum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 18,
+      "titolo": "Arrow-Head Vine",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/arrow-head-vine",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 19,
+      "titolo": "Scindapsus treubii",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/scindapsus-treubii/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 20,
+      "titolo": "Scindapsus pictus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/scindapsus-pictus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 21,
+      "titolo": "Satin Pothos",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/satin-pothos",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 22,
+      "titolo": "Sweet Potato Vine",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweet-potato-vine",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 23,
+      "titolo": "Ipomoea batatas",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ipomoea-batatas/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 24,
+      "titolo": "Ipomoea",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ipomoea/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 25,
+      "titolo": "Morning Glory",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/morning-glory",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 26,
+      "titolo": "Dioscorea polystachya",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/dioscorea-polystachya/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 27,
+      "titolo": "Grape Ivy",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/grape-ivy",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
+    },
+    {
+      "id": 28,
+      "titolo": "Cissus alata",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/cissus-alata/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 29,
+      "titolo": "Ficus",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 30,
+      "titolo": "Ficus pumila",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-pumila/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 31,
+      "titolo": "Weeping Fig",
+      "sito": "ASPCA Animal Poison Control",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Toxicity, Clinical Signs"
     }
   ],
   "verifica": {

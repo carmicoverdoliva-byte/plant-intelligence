@@ -788,7 +788,9 @@
       93,
       94,
       95,
-      96
+      96,
+      97,
+      98
     ],
     "frasi": [
       {
@@ -835,7 +837,7 @@
         ]
       },
       {
-        "testo": "Foglie e fusti di pomodoro, patata e melanzana contengono solanina e sostanze simili: se mangiati possono dare disturbi allo stomaco e, in grande quantità, effetti più gravi (per patata e melanzana lo dice una fonte sola, anche per le persone). Il pomodoro maturo non è tossico per cani e gatti. Tieni le parti verdi lontane da bambini e animali.",
+        "testo": "Foglie e fusti di pomodoro, patata e melanzana contengono solanina e sostanze simili: NON vanno mangiati, perché possono dare disturbi allo stomaco e, in grande quantità, effetti più gravi. Sono tossici anche per gli animali. Il pomodoro maturo non è tossico per cani e gatti. Tieni le parti verdi lontane da bambini e animali.",
         "per": [
           "Solanaceae"
         ],
@@ -843,7 +845,8 @@
           45,
           46,
           47,
-          48
+          48,
+          26
         ]
       },
       {
@@ -857,7 +860,7 @@
         ]
       },
       {
-        "testo": "Cipolla e aglio sono tossici per cani e gatti (due fonti), e una fonte indica lo stesso per porro ed erba cipollina: possono rovinare i globuli rossi e dare vomito, sangue nelle urine e debolezza. Tienili lontani da cani e gatti.",
+        "testo": "Cipolla, aglio, porro ed erba cipollina sono tossici per cani e gatti (due fonti): possono rovinare i globuli rossi e dare vomito, sangue nelle urine e debolezza. Tienili lontani da cani e gatti.",
         "per": [
           "Amaryllidaceae"
         ],
@@ -867,7 +870,9 @@
           53,
           54,
           55,
-          56
+          56,
+          97,
+          98
         ]
       },
       {
@@ -933,7 +938,7 @@
         ]
       },
       {
-        "testo": "Dipende dalla pianta. Azalee, rododendri e pieris contengono grayanotossine e sono tossici per cani e gatti (due fonti); per la pieris anche poche foglie possono causare problemi seri (una fonte). Per eriche e brugo non abbiamo dati verificati.",
+        "testo": "Dipende dalla pianta. Azalee, rododendri e pieris contengono grayanotossine e sono tossici per cani e gatti (due fonti); per la pieris anche poche foglie possono causare problemi seri (una fonte). Una fonte sola segnala il brugo pericoloso per le persone se si mangia. Per le eriche non abbiamo dati verificati.",
         "per": [
           "Ericaceae"
         ],
@@ -942,7 +947,8 @@
           86,
           87,
           88,
-          89
+          89,
+          15
         ]
       },
       {
@@ -1871,6 +1877,24 @@
       "punto": "Poison Symptoms, Poisonous to Humans, Tags",
       "consultato": "2026-12-17",
       "livello": "A"
+    },
+    {
+      "id": 97,
+      "titolo": "Allium ampeloprasum (Leek)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/allium-ampeloprasum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
+    },
+    {
+      "id": 98,
+      "titolo": "Allium schoenoprasum (Chives)",
+      "sito": "NC State Extension Gardener Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Poisonous to Humans, Problems, Tags"
     }
   ],
   "verifica": {

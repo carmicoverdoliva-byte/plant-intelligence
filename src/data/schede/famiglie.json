@@ -448,12 +448,13 @@
     "note": [
       {
         "tema": "tossicità",
-        "testo": "Foglie e fusti di pomodoro, patata e melanzana contengono solanina e sostanze simili: se mangiati possono dare disturbi allo stomaco e, in grande quantità, effetti più gravi (per patata e melanzana lo dice una fonte sola, anche per le persone). Il pomodoro maturo non è tossico per cani e gatti. Tieni le parti verdi lontane da bambini e animali.",
+        "testo": "Foglie e fusti di pomodoro, patata e melanzana contengono solanina e sostanze simili: NON vanno mangiati, perché possono dare disturbi allo stomaco e, in grande quantità, effetti più gravi. Sono tossici anche per gli animali. Il pomodoro maturo non è tossico per cani e gatti. Tieni le parti verdi lontane da bambini e animali.",
         "fonti": [
           1,
           2,
           3,
-          4
+          4,
+          7
         ]
       },
       {
@@ -518,6 +519,15 @@
         "consultato": "2026-11-26",
         "livello": "A",
         "punto": "Planting in the ground"
+      },
+      {
+        "id": 7,
+        "titolo": "Solanum spp.",
+        "sito": "Cornell University, Plants Poisonous to Livestock",
+        "url": "https://poisonousplants.ansci.cornell.edu/php/plants.php?action=indiv&byname=scientific&keynum=80",
+        "consultato": "2026-12-17",
+        "livello": "A",
+        "punto": "Species Most Often Affected, Poisonous Parts"
       }
     ],
     "verifica": {
@@ -525,7 +535,7 @@
       "verificaIndipendente": "2026-11-26",
       "tabellaTossicita": "2026-11-26"
     },
-    "aggiornata": "2026-11-26"
+    "aggiornata": "2026-12-17"
   },
   {
     "famiglia": "Apiaceae",
@@ -588,14 +598,16 @@
     "note": [
       {
         "tema": "tossicità",
-        "testo": "Cipolla e aglio sono tossici per cani e gatti (due fonti), e una fonte indica lo stesso per porro ed erba cipollina: possono rovinare i globuli rossi e dare vomito, sangue nelle urine e debolezza. Tienili lontani da cani e gatti.",
+        "testo": "Cipolla, aglio, porro ed erba cipollina sono tossici per cani e gatti (due fonti): possono rovinare i globuli rossi e dare vomito, sangue nelle urine e debolezza. Tienili lontani da cani e gatti.",
         "fonti": [
           1,
           2,
           3,
           4,
           5,
-          6
+          6,
+          8,
+          9
         ]
       },
       {
@@ -665,6 +677,24 @@
         "consultato": "2026-11-26",
         "livello": "A",
         "punto": "Problems"
+      },
+      {
+        "id": 8,
+        "titolo": "Allium ampeloprasum (Leek)",
+        "sito": "NC State Extension Gardener Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/allium-ampeloprasum/",
+        "consultato": "2026-12-17",
+        "livello": "A",
+        "punto": "Poisonous to Humans, Problems, Tags"
+      },
+      {
+        "id": 9,
+        "titolo": "Allium schoenoprasum (Chives)",
+        "sito": "NC State Extension Gardener Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+        "consultato": "2026-12-17",
+        "livello": "A",
+        "punto": "Poisonous to Humans, Problems, Tags"
       }
     ],
     "verifica": {
@@ -672,7 +702,7 @@
       "verificaIndipendente": "2026-11-26",
       "tabellaTossicita": "2026-11-26"
     },
-    "aggiornata": "2026-11-26"
+    "aggiornata": "2026-12-17"
   },
   {
     "famiglia": "Moraceae",
@@ -1121,13 +1151,14 @@
     "note": [
       {
         "tema": "tossicità",
-        "testo": "Dipende dalla pianta. Azalee, rododendri e pieris contengono grayanotossine e sono tossici per cani e gatti (due fonti); per la pieris anche poche foglie possono causare problemi seri (una fonte). Per eriche e brugo non abbiamo dati verificati.",
+        "testo": "Dipende dalla pianta. Azalee, rododendri e pieris contengono grayanotossine e sono tossici per cani e gatti (due fonti); per la pieris anche poche foglie possono causare problemi seri (una fonte). Una fonte sola segnala il brugo pericoloso per le persone se si mangia. Per le eriche non abbiamo dati verificati.",
         "fonti": [
           1,
           2,
           3,
           4,
-          5
+          5,
+          9
         ]
       },
       {
@@ -1212,6 +1243,15 @@
         "consultato": "2026-11-26",
         "livello": "A",
         "punto": "Problems"
+      },
+      {
+        "id": 9,
+        "titolo": "Toxic plants (by common name), Safe and Poisonous Garden Plants",
+        "sito": "University of California, Agriculture and Natural Resources",
+        "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2022-02/363609.pdf",
+        "consultato": "2026-12-17",
+        "livello": "A",
+        "punto": "Toxicity class: Calluna vulgaris"
       }
     ],
     "verifica": {
@@ -1219,7 +1259,7 @@
       "verificaIndipendente": "2026-11-26",
       "tabellaTossicita": "2026-11-27"
     },
-    "aggiornata": "2026-11-26"
+    "aggiornata": "2026-12-17"
   },
   {
     "famiglia": "Hydrangeaceae",

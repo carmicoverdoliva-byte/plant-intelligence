@@ -483,11 +483,12 @@
   "tossicita": {
     "persone": "non verificata",
     "animali": "varia",
-    "nota": "Per la Phalaenopsis (orchidea farfalla) due fonti concordano: non è tossica per cani e gatti. Questo vale solo per la Phalaenopsis, non per tutte le orchidee: per le altre orchidee di questo tipo non abbiamo dati verificati. Per le persone non abbiamo fonti: tienila comunque fuori dalla portata dei bambini piccoli.",
+    "nota": "Per la Phalaenopsis (orchidea farfalla) due fonti concordano: non è tossica per cani e gatti. Questo vale solo per la Phalaenopsis, non per tutte le orchidee: per le altre orchidee di questo tipo non abbiamo dati verificati. Per le persone una fonte sola (RHS) segnala che il cimbidio può dare allergia della pelle; per le altre orchidee non abbiamo fonti: tienile comunque fuori dalla portata dei bambini piccoli.",
     "fonti": [
       4,
       7,
-      8
+      8,
+      9
     ],
     "casi": [
       {
@@ -501,6 +502,17 @@
           4,
           7,
           8
+        ]
+      },
+      {
+        "taxa": [
+          "Cymbidium"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "Il cimbidio può dare allergia della pelle: se sei sensibile, usa i guanti quando lo rinvasi. Per le persone una fonte sola (RHS) segnala che può irritare la pelle; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          9
         ]
       }
     ],
@@ -601,6 +613,15 @@
       "consultato": "2026-11-18",
       "livello": "A",
       "punto": "sezione Non-Toxic to Dogs: Phalaenopsis Orchid (Moth Orchid, Moon Orchid)"
+    },
+    {
+      "id": 9,
+      "titolo": "Potentially harmful garden plants",
+      "sito": "Royal Horticultural Society",
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "consultato": "2026-12-17",
+      "livello": "A",
+      "punto": "Plants potentially harmful to people: Cymbidium"
     }
   ],
   "verifica": {

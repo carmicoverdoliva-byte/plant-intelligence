@@ -1191,6 +1191,17 @@
           70,
           71
         ]
+      },
+      {
+        "taxa": [
+          "Cyperus"
+        ],
+        "persone": "tossica (una fonte)",
+        "animali": "non verificata",
+        "nota": "La fonte parla solo del cipero ombrello (Cyperus alternifolius); per prudenza l'avviso vale per tutti i ciperi. Per le persone una fonte sola (Università della California su Cyperus alternifolius) segnala un pericolo se si mangia; non è ancora confermato da una seconda. Per gli animali non abbiamo dati verificati: per prudenza tieni la pianta lontana da loro.",
+        "fonti": [
+          64
+        ]
       }
     ]
   },
