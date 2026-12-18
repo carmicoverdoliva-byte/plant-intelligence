@@ -554,8 +554,8 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
   - **Erbacee perenni, blocco 2 (scheda), 2026-12-17 (tabella della tossicità approvata dall'utente):**
     - Scheda del tipo in quattro gruppi (bordura al sole, ombra, roccia e coprisuolo, spontanee), cinque disaccordi, due falsi
       miti, specie vietate dall'UE con le date, invasive in Italia (Galasso et al. 2024), esempio della Lombardia.
-    - Piante che si mangiano: l'eccezione vale per l'ingestione, non per i pericoli da contatto (ortica "tossica" perché
-      punge; rabarbaro "non verificata" con l'avviso sulle foglie). Regola aggiunta alla skill plant-schede.
+    - Piante che si mangiano: rabarbaro "non verificata" con l'avviso sulle foglie; ortica "tossica" perché punge (regola
+      del contatto, poi limitata alle piante non alimentari il 2026-12-18). Regola aggiunta alla skill plant-schede.
     - Mandragola tossica per le persone (ATS Val Padana; casi clinici di Siviglia e Catania).
     - Tropicali da foglia: clivia tossica; nome vecchio Sansevieria. Annuali: garofanino cinese e garofano dei poeti
       tossici anche per le persone, come il genere Dianthus.
@@ -575,11 +575,17 @@ Legenda della colonna "Tu": **—** = non serve niente da parte tua, oltre a leg
     - Dubbi (circa 220 generi "non verificata" con fonti di pericolo già disponibili): risolti con il blocco qui sotto.
   - **Blocco sulla tossicità dei generi "non verificata", 2026-12-17 (decisioni dell'utente):**
     - Ogni pianta letta alla fonte (NC State, ASPCA, Cornell, Università della California, RHS): 240 casi nuovi o aggiornati.
-    - Piante che si mangiano: persone "non verificata" con l'avviso su parti verdi, semi o cottura; i pericoli da contatto
-      contano (fico, agrumi, ananas, opunzia, carota). Nasturzio e viola: "non verificata" per decisione dell'utente.
-    - Disaccordi: vale l'avviso (pampas, pittosporo, pini). Albero di giada e Ficus benjamina: persone "una fonte"
-      (decisione dell'utente), con le altre fonti sul genere dette nella nota.
+    - Piante che si mangiano: persone "non verificata" con l'avviso su parti verdi, semi o cottura. Nasturzio e viola:
+      "non verificata" per decisione dell'utente.
+    - Disaccordi: vale l'avviso (pampas, pittosporo, pini).
     - Verifica indipendente fatta; prove automatiche con una tabella di circa 60 piante.
+  - **Correzione della regola del contatto, 2026-12-18 (decisione dell'utente):**
+    - Piante coltivate per mangiarle (ortaggi, frutti, aromatiche, erbe da tisana): persone "non verificata" anche per i
+      pericoli da contatto, che restano nella nota con le loro fonti. 22 piante corrette, tra cui fico, agrumi (anche
+      Poncirus), ananas, opunzia, carota, aglio, porro, sedano, peperone, rosmarino, camomilla, noci, luppolo e senape
+      bianca. La regola del contatto resta solo per le piante non alimentari come l'ortica (e la ruta).
+    - Albero di giada e Ficus benjamina: persone "tossica" (due o più fonti concordi). Carissa, opunzia ed edera velenosa:
+      animali "non tossica" (ASPCA e NC State), con la nota sulle spine e sul pericolo dell'edera per le persone.
   - **Elenco casa e orto approvato** (2026-11-18), con Phalaenopsis (gruppo di ibridi commerciali) nel rilascio 1 e
     oleandro, olivo, buganvillea, cetriolo, cipolla nel rilascio 2: 67 specie e 42 generi, nomi controllati con GBIF.
   - **Aggiornamento dell'app sull'iPhone:** l'app confronta la sua versione con quella pubblicata (`/api/versione`)

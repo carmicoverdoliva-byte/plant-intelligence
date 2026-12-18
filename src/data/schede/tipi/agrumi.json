@@ -728,7 +728,7 @@
   ],
   "approfondimenti": [],
   "tossicita": {
-    "persone": "tossica",
+    "persone": "non verificata",
     "animali": "tossica",
     "nota": "I frutti si mangiano. Agli animali, però, buccia, foglie e oli degli agrumi possono dare vomito, diarrea e abbattimento: sono tossici per cani, gatti e cavalli (due fonti). Alle persone il succo e la buccia possono irritare la pelle, soprattutto al sole (due fonti, RHS e NC State). Quando poti usa guanti spessi, anche per le spine.",
     "fonti": [
@@ -748,9 +748,9 @@
           "Citrus trifoliata",
           "Poncirus trifoliata"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "non verificata",
         "animali": "tossica",
-        "nota": "Il frutto dell'arancio trifogliato è molto aspro e in quantità può dare forte mal di pancia e nausea; il suo succo sulla pelle, al sole, può irritare. Sugli animali le fonti parlano degli altri agrumi: vomito, diarrea e abbattimento. Ha spine robuste. Per le persone una fonte sola (NC State) segnala un pericolo se si mangia e dice che può irritare la pelle; non è ancora confermato da una seconda. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Citrus x limon; ASPCA su Citrus limon).",
+        "nota": "Il frutto dell'arancio trifogliato è molto aspro e in quantità può dare forte mal di pancia e nausea (NC State); il suo succo sulla pelle, al sole, può irritare. Sugli animali le fonti parlano degli altri agrumi: vomito, diarrea e abbattimento. Ha spine robuste. Fonti sul rischio per la pelle: NC State. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Citrus x limon; ASPCA su Citrus limon).",
         "fonti": [
           15,
           16,
@@ -765,9 +765,9 @@
           "Citrus limon",
           "Citrus × limon"
         ],
-        "persone": "tossica",
+        "persone": "non verificata",
         "animali": "tossica",
-        "nota": "I limoni si mangiano: il rischio è il succo o la buccia sulla pelle, che poi al sole può irritarsi. Lavati le mani dopo averne maneggiati molti. Agli animali buccia e foglie danno vomito, diarrea e abbattimento. Per le persone due fonti segnalano che può irritare la pelle (NC State; RHS: limone). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "nota": "I limoni si mangiano: il rischio è il succo o la buccia sulla pelle, che poi al sole può irritarsi. Lavati le mani dopo averne maneggiati molti. Agli animali buccia e foglie danno vomito, diarrea e abbattimento. Fonti sul rischio per la pelle: NC State; RHS (limone). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
         "fonti": [
           16,
           20,
@@ -778,9 +778,9 @@
         "taxa": [
           "Citrus"
         ],
-        "persone": "tossica",
+        "persone": "non verificata",
         "animali": "tossica",
-        "nota": "I frutti si mangiano: il rischio è il succo o la buccia sulla pelle, che poi al sole può irritarsi. Agli animali buccia e foglie danno vomito, diarrea e abbattimento. Per le persone due fonti segnalano che può irritare la pelle (RHS: limone, lime e bergamotto; NC State su Citrus x sinensis). Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Citrus x sinensis; ASPCA su Citrus sinensis).",
+        "nota": "I frutti si mangiano: il rischio è il succo o la buccia sulla pelle, che poi al sole può irritarsi. Agli animali buccia e foglie danno vomito, diarrea e abbattimento. Fonti sul rischio per la pelle: RHS (limone, lime e bergamotto); NC State su Citrus x sinensis. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State su Citrus x sinensis; ASPCA su Citrus sinensis).",
         "fonti": [
           17,
           21,

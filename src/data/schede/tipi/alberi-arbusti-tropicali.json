@@ -737,9 +737,9 @@
         "taxa": [
           "Ficus benjamina"
         ],
-        "persone": "tossica (una fonte)",
+        "persone": "tossica",
         "animali": "tossica",
-        "nota": "Quando si taglia, il benjamina perde un lattice bianco che può dare irritazione della pelle: usa i guanti e tienilo lontano dai bambini piccoli. Per le persone una fonte sola (RHS) parla proprio del benjamina: può irritare la pelle ed è pericoloso se si mangia. NC State e Università della California lo dicono dei ficus in generale, per la pelle. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
+        "nota": "Quando si taglia, il benjamina perde un lattice bianco che può dare irritazione della pelle: usa i guanti e tienilo lontano dai bambini piccoli. L'Università della California lo mette nella sua lista come «weeping fig»; NC State parla dei ficus in generale. Per le persone tre fonti segnalano che può irritare la pelle (RHS; Università della California; NC State); una fonte sola (RHS) segnala anche un pericolo se si mangia. Per cani, gatti e cavalli due fonti segnalano un pericolo (NC State; ASPCA).",
         "fonti": [
           16,
           17,
@@ -930,7 +930,7 @@
           "Carissa"
         ],
         "persone": "tossica",
-        "animali": "non verificata",
+        "animali": "non tossica",
         "nota": "I frutti ben maturi della carissa si mangiano, ma il lattice, in quantità, dà vomito e diarrea. Per gli animali ASPCA e NC State la indicano non tossica, ma ha spine che possono ferire. Per le persone due fonti segnalano un pericolo se si mangia (Università della California su Carissa macrocarpa; NC State su Carissa macrocarpa).",
         "fonti": [
           33,

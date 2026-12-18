@@ -90,11 +90,15 @@ fonte).
    - **Fonti su un'altra specie dello stesso genere** (decisione dell'utente del 2026-12-01): valgono per gli avvisi di
      pericolo ("tossica", "tossica (una fonte)"), scrivendo sempre nella nota di quale specie parla la fonte (es. lobelia,
      pisello odoroso, portulaca). Per dire **"non tossica"** invece non bastano (es. girasole: resta "non verificata").
-   - **Piante che si mangiano** (decisioni dell'utente del 2026-12-16 e 2026-12-17): per le persone "non verificata", con
-     un avviso chiaro nella nota su ciò che non si mangia (es. rabarbaro: solo i gambi, cotti). L'eccezione riguarda
-     **l'ingestione, non i pericoli da contatto**: se la pianta punge, ustiona o irrita la pelle valgono le regole
-     normali, e la nota dice anche che cosa si mangia e come (es. ortica: "tossica" perché punge; le foglie giovani,
-     cotte, si mangiano).
+   - **Piante coltivate per mangiarle** (ortaggi, frutti, aromatiche, erbe da tisana; decisioni dell'utente del
+     2026-12-16, 2026-12-17 e 2026-12-18): per le persone "non verificata", **sia per l'ingestione sia per il contatto**.
+     La nota dice chiaramente ciò che non si mangia (es. rabarbaro: solo i gambi, cotti) e i pericoli da contatto, con
+     le loro fonti (es. "il succo sulla pelle al sole può irritare", "il lattice irrita la pelle", "le spinette si
+     piantano nella pelle"). Es. fico, agrumi (anche Poncirus), carota, aglio, rosmarino, camomilla. Gli animali seguono
+     la regola normale.
+   - **Regola del contatto** (piante non coltivate per mangiarle, come l'**ortica**): se la pianta punge, ustiona o irrita
+     la pelle valgono le regole normali anche se qualche parte si mangia, e la nota dice che cosa si mangia e come
+     (es. ortica: "tossica" perché punge; le foglie giovani, cotte, si mangiano).
    - **Due fonti per "tossica" devono parlare dello stesso rischio** (decisione dell'utente del 2026-12-17, dal caso della
      yucca): ingestione o pelle. Se una parla di ingestione e l'altra di pelle resta "tossica (una fonte)".
    - **Fonti in disaccordo** (stessa data): vale l'avviso, e la nota dice chi non è d'accordo (es. pini, acalifa).
